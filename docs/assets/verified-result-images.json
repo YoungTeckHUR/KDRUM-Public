@@ -1,0 +1,233 @@
+{
+  "schema": "KDRUM_PUBLIC_RESULT_IMAGES_V1",
+  "revision": "2026-11-30",
+  "items": [
+    {
+      "id": "viewer-1d-profile",
+      "asset_path": "assets/results-20261130/viewer-1d-profile.png",
+      "features": [
+        "river-viewer",
+        "dwnet"
+      ],
+      "kind": "verified-software-screenshot",
+      "source": "River original archived application capture",
+      "original_sha256": "ea20de800a7a4be04db02b5cdc34e5d07c749b1c3b599da59182abf6824cba19",
+      "sha256": "ea20de800a7a4be04db02b5cdc34e5d07c749b1c3b599da59182abf6824cba19",
+      "bytes": 112477,
+      "width": 1918,
+      "height": 986,
+      "captionKo": "1D Viewer의 종단면 표시",
+      "captionEn": "Longitudinal profile in the 1D Viewer",
+      "conditionsKo": "보존된 1D 단일시각 입력자료를 읽은 실제 프로그램 화면. 2020-07-29 01:00의 초기 수위를 표시하며 시간 변화나 관측 정확도를 검증한 결과가 아닙니다.",
+      "conditionsEn": "Actual application rendering of a retained single-time 1D fixture. Initial water level at 2020-07-29 01:00; this does not demonstrate temporal dynamics or observation-based accuracy.",
+      "observationValidation": "not-established-by-this-image",
+      "publicReview": "screened-for-requested-website-draft",
+      "reviewDate": "2026-11-30",
+      "reviewFindings": [
+        "Original pixels, axes, units and values preserved byte for byte",
+        "No credentials, personal identifiers or workstation paths visible",
+        "Caption separates application/experiment evidence from observation-based accuracy",
+        "Final website publication remains subject to user review"
+      ],
+      "replacement": "Replace the independent original file only after provenance and public-suitability review; update hash, dimensions, bilingual captions and the safety allowlist."
+    },
+    {
+      "id": "viewer-1d-section",
+      "asset_path": "assets/results-20261130/viewer-1d-section.png",
+      "features": [
+        "river-viewer",
+        "dwnet"
+      ],
+      "kind": "verified-software-screenshot",
+      "source": "River original archived application capture",
+      "original_sha256": "6b417e1c870ced3dfaa4a288ef9d2603c477fc9e591c931d1adcf66cbd763de4",
+      "sha256": "6b417e1c870ced3dfaa4a288ef9d2603c477fc9e591c931d1adcf66cbd763de4",
+      "bytes": 120199,
+      "width": 1918,
+      "height": 986,
+      "captionKo": "1D Viewer의 선택 횡단면",
+      "captionEn": "Selected cross section in the 1D Viewer",
+      "conditionsKo": "보존된 1D 단일시각 입력자료를 읽은 실제 프로그램 화면. 2020-07-29 01:00의 초기 수위를 표시하며 시간 변화나 관측 정확도를 검증한 결과가 아닙니다.",
+      "conditionsEn": "Actual application rendering of a retained single-time 1D fixture. Initial water level at 2020-07-29 01:00; this does not demonstrate temporal dynamics or observation-based accuracy.",
+      "observationValidation": "not-established-by-this-image",
+      "publicReview": "screened-for-requested-website-draft",
+      "reviewDate": "2026-11-30",
+      "reviewFindings": [
+        "Original pixels, axes, units and values preserved byte for byte",
+        "No credentials, personal identifiers or workstation paths visible",
+        "Caption separates application/experiment evidence from observation-based accuracy",
+        "Final website publication remains subject to user review"
+      ],
+      "replacement": "Replace the independent original file only after provenance and public-suitability review; update hash, dimensions, bilingual captions and the safety allowlist."
+    },
+    {
+      "id": "viewer-network",
+      "asset_path": "assets/results-20261130/viewer-network.png",
+      "features": [
+        "junction"
+      ],
+      "kind": "verified-software-screenshot",
+      "source": "River original archived application capture",
+      "original_sha256": "4a018874af13eb916dc63b4250c8c56f7cd51b4f253bfd5f34fff261259b26c5",
+      "sha256": "4a018874af13eb916dc63b4250c8c56f7cd51b4f253bfd5f34fff261259b26c5",
+      "bytes": 116752,
+      "width": 1918,
+      "height": 986,
+      "captionKo": "1D Viewer의 하천망 표시",
+      "captionEn": "River-network display in the 1D Viewer",
+      "conditionsKo": "보존된 1D 단일시각 입력자료를 읽은 실제 프로그램 화면. 2020-07-29 01:00의 초기 수위를 표시하며 시간 변화나 관측 정확도를 검증한 결과가 아닙니다.",
+      "conditionsEn": "Actual application rendering of a retained single-time 1D fixture. Initial water level at 2020-07-29 01:00; this does not demonstrate temporal dynamics or observation-based accuracy.",
+      "observationValidation": "not-established-by-this-image",
+      "publicReview": "screened-for-requested-website-draft",
+      "reviewDate": "2026-11-30",
+      "reviewFindings": [
+        "Original pixels, axes, units and values preserved byte for byte",
+        "No credentials, personal identifiers or workstation paths visible",
+        "Caption separates application/experiment evidence from observation-based accuracy",
+        "Final website publication remains subject to user review"
+      ],
+      "replacement": "Replace the independent original file only after provenance and public-suitability review; update hash, dimensions, bilingual captions and the safety allowlist."
+    },
+    {
+      "id": "structure-orifice-replay",
+      "asset_path": "assets/results-20261130/structure-orifice-replay.png",
+      "features": [
+        "structures"
+      ],
+      "kind": "verified-software-screenshot",
+      "source": "Core original archived application capture",
+      "original_sha256": "08128340dce5dca0b0e27d041391bbfd00846b6c7e4ae8f045f24175eba337a3",
+      "sha256": "08128340dce5dca0b0e27d041391bbfd00846b6c7e4ae8f045f24175eba337a3",
+      "bytes": 104094,
+      "width": 1320,
+      "height": 820,
+      "captionKo": "고정 오리피스 시험의 양측 수위·유량",
+      "captionEn": "Head and discharge in a fixed-orifice test",
+      "conditionsKo": "실유역 입력과 저장 유량 재생에 합성 오리피스 제원을 추가한 제한 시험. 현장 수문 성능·운영 개도·홍수위 관측 검증 자료가 아닙니다.",
+      "conditionsEn": "Limited replay test with basin inputs and synthetic orifice dimensions. It is not field gate calibration, an operating schedule or observed flood-level validation.",
+      "observationValidation": "not-established-by-this-image",
+      "publicReview": "screened-for-requested-website-draft",
+      "reviewDate": "2026-11-30",
+      "reviewFindings": [
+        "Original pixels, axes, units and values preserved byte for byte",
+        "No credentials, personal identifiers or workstation paths visible",
+        "Caption separates application/experiment evidence from observation-based accuracy",
+        "Final website publication remains subject to user review"
+      ],
+      "replacement": "Replace the independent original file only after provenance and public-suitability review; update hash, dimensions, bilingual captions and the safety allowlist."
+    },
+    {
+      "id": "floodviewer-native",
+      "asset_path": "assets/results-20261130/floodviewer-native.png",
+      "features": [
+        "viewer",
+        "local-inertia"
+      ],
+      "kind": "verified-software-screenshot",
+      "source": "Flood original archived application capture",
+      "original_sha256": "5ce6a8c0f2e0a65f76199230ac5ee1e7d82ae3ea10ec4b8249313a7e758bbb6d",
+      "sha256": "5ce6a8c0f2e0a65f76199230ac5ee1e7d82ae3ea10ec4b8249313a7e758bbb6d",
+      "bytes": 508087,
+      "width": 1482,
+      "height": 864,
+      "captionKo": "FloodViewer의 수평 결과 표시 화면",
+      "captionEn": "Horizontal-result display in FloodViewer",
+      "conditionsKo": "기존 native GUI 시험의 FLOOD 최종 저장 프레임(2.67 h). 지형 위 결과 표시와 범례를 보이는 소프트웨어 시험이며 관측 침수범위 검증은 아닙니다.",
+      "conditionsEn": "Final retained FLOOD frame (2.67 h) from native GUI acceptance. This shows terrain/result display and its legend, not validation against observed inundation.",
+      "observationValidation": "not-established-by-this-image",
+      "publicReview": "screened-for-requested-website-draft",
+      "reviewDate": "2026-11-30",
+      "reviewFindings": [
+        "Original pixels, axes, units and values preserved byte for byte",
+        "No credentials, personal identifiers or workstation paths visible",
+        "Caption separates application/experiment evidence from observation-based accuracy",
+        "Final website publication remains subject to user review"
+      ],
+      "replacement": "Replace the independent original file only after provenance and public-suitability review; update hash, dimensions, bilingual captions and the safety allowlist."
+    },
+    {
+      "id": "studio-spatial-editor",
+      "asset_path": "assets/results-20261130/studio-spatial-editor.png",
+      "features": [
+        "inputstudio"
+      ],
+      "kind": "verified-software-screenshot",
+      "source": "Studio original archived application capture",
+      "original_sha256": "9dd0bfcfc6e550409af2b88b88e47da9c92760303d06f4f15866fb5c5de2e7aa",
+      "sha256": "9dd0bfcfc6e550409af2b88b88e47da9c92760303d06f4f15866fb5c5de2e7aa",
+      "bytes": 349622,
+      "width": 1920,
+      "height": 1080,
+      "captionKo": "Studio 공간자료와 단면 편집 화면",
+      "captionEn": "Spatial data and section editing in Studio",
+      "conditionsKo": "기존 Studio 수용시험의 입력자료 편집 화면. 지도상 추정 단면과 원본 측점의 차이는 화면에 표시된 설명을 따르며, 실제 측량 또는 모의 완료 결과로 해석하지 않습니다.",
+      "conditionsEn": "Input-editing screen from retained Studio acceptance. Respect the displayed distinction between approximate map sections and source points; this is not a survey or completed simulation result.",
+      "observationValidation": "not-established-by-this-image",
+      "publicReview": "screened-for-requested-website-draft",
+      "reviewDate": "2026-11-30",
+      "reviewFindings": [
+        "Original pixels, axes, units and values preserved byte for byte",
+        "No credentials, personal identifiers or workstation paths visible",
+        "Caption separates application/experiment evidence from observation-based accuracy",
+        "Final website publication remains subject to user review"
+      ],
+      "replacement": "Replace the independent original file only after provenance and public-suitability review; update hash, dimensions, bilingual captions and the safety allowlist."
+    },
+    {
+      "id": "estuary-research-salinity",
+      "asset_path": "assets/results-20261130/estuary-research-salinity.png",
+      "features": [
+        "estuary"
+      ],
+      "kind": "verified-simulation-output",
+      "source": "Estuary original archived numerical-output figure",
+      "original_sha256": "a2d0142eec0bf398a130db0c4784b0666dfb31b10bc3ed046dfeda4df241738f",
+      "sha256": "a2d0142eec0bf398a130db0c4784b0666dfb31b10bc3ed046dfeda4df241738f",
+      "bytes": 129777,
+      "width": 1873,
+      "height": 1227,
+      "captionKo": "연직 2DV 연구계산의 염분 분포",
+      "captionEn": "Salinity in a longitudinal–vertical research run",
+      "conditionsKo": "낙동강 하구를 대상으로 한 72시간 연구계산의 24·48·72 h 저장장. 좌안 근사와 합성 외해·연구용 경계를 포함합니다. 실제 지리·관측 검보정과 Studio/Viewer 통합은 미검증이며 현장 예측·운영 승인 자료가 아닙니다.",
+      "conditionsEn": "24/48/72 h fields from a 72-hour Nakdong-estuary research calculation using a left-channel approximation, synthetic offshore extension and research boundaries. Geographic/observational calibration and Studio/Viewer integration are unverified; this is not an approved field forecast or operating study.",
+      "observationValidation": "not-established-by-this-image",
+      "publicReview": "screened-for-requested-website-draft",
+      "reviewDate": "2026-11-30",
+      "reviewFindings": [
+        "Original pixels, axes, units and values preserved byte for byte",
+        "No credentials, personal identifiers or workstation paths visible",
+        "Caption separates application/experiment evidence from observation-based accuracy",
+        "Final website publication remains subject to user review"
+      ],
+      "replacement": "Replace the independent original file only after provenance and public-suitability review; update hash, dimensions, bilingual captions and the safety allowlist."
+    },
+    {
+      "id": "estuary-research-velocity",
+      "asset_path": "assets/results-20261130/estuary-research-velocity.png",
+      "features": [
+        "estuary"
+      ],
+      "kind": "verified-simulation-output",
+      "source": "Estuary original archived numerical-output figure",
+      "original_sha256": "432d15fe00058df2f3f94a7ba713d746fbd4a2fd8ad193ed14e241df241295d2",
+      "sha256": "432d15fe00058df2f3f94a7ba713d746fbd4a2fd8ad193ed14e241df241295d2",
+      "bytes": 148536,
+      "width": 1873,
+      "height": 1227,
+      "captionKo": "같은 연구계산의 종방향 유속",
+      "captionEn": "Longitudinal velocity from the same research run",
+      "conditionsKo": "낙동강 하구를 대상으로 한 72시간 연구계산의 24·48·72 h 저장장. 좌안 근사와 합성 외해·연구용 경계를 포함합니다. 실제 지리·관측 검보정과 Studio/Viewer 통합은 미검증이며 현장 예측·운영 승인 자료가 아닙니다. 양의 유속은 하류 방향입니다.",
+      "conditionsEn": "24/48/72 h fields from a 72-hour Nakdong-estuary research calculation using a left-channel approximation, synthetic offshore extension and research boundaries. Geographic/observational calibration and Studio/Viewer integration are unverified; this is not an approved field forecast or operating study. Positive velocity is downstream.",
+      "observationValidation": "not-established-by-this-image",
+      "publicReview": "screened-for-requested-website-draft",
+      "reviewDate": "2026-11-30",
+      "reviewFindings": [
+        "Original pixels, axes, units and values preserved byte for byte",
+        "No credentials, personal identifiers or workstation paths visible",
+        "Caption separates application/experiment evidence from observation-based accuracy",
+        "Final website publication remains subject to user review"
+      ],
+      "replacement": "Replace the independent original file only after provenance and public-suitability review; update hash, dimensions, bilingual captions and the safety allowlist."
+    }
+  ]
+}

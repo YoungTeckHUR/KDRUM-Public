@@ -1,0 +1,1216 @@
+{
+  "content": [
+    {
+      "file": "site-content.json",
+      "status": "PASS"
+    },
+    {
+      "file": "capability-review.json",
+      "status": "PASS"
+    },
+    {
+      "file": "technical-method-register.json",
+      "status": "PASS"
+    },
+    {
+      "file": "numerical-review.json",
+      "status": "PASS"
+    },
+    {
+      "file": "equations.json",
+      "status": "PASS"
+    },
+    {
+      "file": "equations-mathml.json",
+      "status": "PASS"
+    },
+    {
+      "file": "theory-current.json",
+      "status": "PASS"
+    }
+  ],
+  "originals": [
+    {
+      "id": "viewer-1d-profile",
+      "bytes": 112477,
+      "status": "PASS"
+    },
+    {
+      "id": "viewer-1d-section",
+      "bytes": 120199,
+      "status": "PASS"
+    },
+    {
+      "id": "viewer-network",
+      "bytes": 116752,
+      "status": "PASS"
+    },
+    {
+      "id": "structure-orifice-replay",
+      "bytes": 104094,
+      "status": "PASS"
+    },
+    {
+      "id": "floodviewer-native",
+      "bytes": 508087,
+      "status": "PASS"
+    },
+    {
+      "id": "studio-spatial-editor",
+      "bytes": 349622,
+      "status": "PASS"
+    },
+    {
+      "id": "estuary-research-salinity",
+      "bytes": 129777,
+      "status": "PASS"
+    },
+    {
+      "id": "estuary-research-velocity",
+      "bytes": 148536,
+      "status": "PASS"
+    }
+  ],
+  "svg": [
+    {
+      "type": "system",
+      "lang": "ko",
+      "status": "PASS",
+      "file": "diagram-system-ko.png"
+    },
+    {
+      "type": "system",
+      "lang": "en",
+      "status": "PASS",
+      "file": "diagram-system-en.png"
+    },
+    {
+      "type": "layers",
+      "lang": "ko",
+      "status": "PASS",
+      "file": "diagram-layers-ko.png"
+    },
+    {
+      "type": "layers",
+      "lang": "en",
+      "status": "PASS",
+      "file": "diagram-layers-en.png"
+    },
+    {
+      "type": "infiltration",
+      "lang": "ko",
+      "status": "PASS",
+      "file": "diagram-infiltration-ko.png"
+    },
+    {
+      "type": "infiltration",
+      "lang": "en",
+      "status": "PASS",
+      "file": "diagram-infiltration-en.png"
+    },
+    {
+      "type": "hillslope",
+      "lang": "ko",
+      "status": "PASS",
+      "file": "diagram-hillslope-ko.png"
+    },
+    {
+      "type": "hillslope",
+      "lang": "en",
+      "status": "PASS",
+      "file": "diagram-hillslope-en.png"
+    },
+    {
+      "type": "kinematic",
+      "lang": "ko",
+      "status": "PASS",
+      "file": "diagram-kinematic-ko.png"
+    },
+    {
+      "type": "kinematic",
+      "lang": "en",
+      "status": "PASS",
+      "file": "diagram-kinematic-en.png"
+    },
+    {
+      "type": "river1d",
+      "lang": "ko",
+      "status": "PASS",
+      "file": "diagram-river1d-ko.png"
+    },
+    {
+      "type": "river1d",
+      "lang": "en",
+      "status": "PASS",
+      "file": "diagram-river1d-en.png"
+    },
+    {
+      "type": "inertia2d",
+      "lang": "ko",
+      "status": "PASS",
+      "file": "diagram-inertia2d-ko.png"
+    },
+    {
+      "type": "inertia2d",
+      "lang": "en",
+      "status": "PASS",
+      "file": "diagram-inertia2d-en.png"
+    },
+    {
+      "type": "swe2d",
+      "lang": "ko",
+      "status": "PASS",
+      "file": "diagram-swe2d-ko.png"
+    },
+    {
+      "type": "swe2d",
+      "lang": "en",
+      "status": "PASS",
+      "file": "diagram-swe2d-en.png"
+    },
+    {
+      "type": "exchange",
+      "lang": "ko",
+      "status": "PASS",
+      "file": "diagram-exchange-ko.png"
+    },
+    {
+      "type": "exchange",
+      "lang": "en",
+      "status": "PASS",
+      "file": "diagram-exchange-en.png"
+    },
+    {
+      "type": "structures",
+      "lang": "ko",
+      "status": "PASS",
+      "file": "diagram-structures-ko.png"
+    },
+    {
+      "type": "structures",
+      "lang": "en",
+      "status": "PASS",
+      "file": "diagram-structures-en.png"
+    },
+    {
+      "type": "reservoir",
+      "lang": "ko",
+      "status": "PASS",
+      "file": "diagram-reservoir-ko.png"
+    },
+    {
+      "type": "reservoir",
+      "lang": "en",
+      "status": "PASS",
+      "file": "diagram-reservoir-en.png"
+    },
+    {
+      "type": "thermal",
+      "lang": "ko",
+      "status": "PASS",
+      "file": "diagram-thermal-ko.png"
+    },
+    {
+      "type": "thermal",
+      "lang": "en",
+      "status": "PASS",
+      "file": "diagram-thermal-en.png"
+    },
+    {
+      "type": "estuary",
+      "lang": "ko",
+      "status": "PASS",
+      "file": "diagram-estuary-ko.png"
+    },
+    {
+      "type": "estuary",
+      "lang": "en",
+      "status": "PASS",
+      "file": "diagram-estuary-en.png"
+    },
+    {
+      "type": "erosion",
+      "lang": "ko",
+      "status": "PASS",
+      "file": "diagram-erosion-ko.png"
+    },
+    {
+      "type": "erosion",
+      "lang": "en",
+      "status": "PASS",
+      "file": "diagram-erosion-en.png"
+    },
+    {
+      "type": "sediment",
+      "lang": "ko",
+      "status": "PASS",
+      "file": "diagram-sediment-ko.png"
+    },
+    {
+      "type": "sediment",
+      "lang": "en",
+      "status": "PASS",
+      "file": "diagram-sediment-en.png"
+    },
+    {
+      "type": "tracer",
+      "lang": "ko",
+      "status": "PASS",
+      "file": "diagram-tracer-ko.png"
+    },
+    {
+      "type": "tracer",
+      "lang": "en",
+      "status": "PASS",
+      "file": "diagram-tracer-en.png"
+    },
+    {
+      "type": "parallel",
+      "lang": "ko",
+      "status": "PASS",
+      "file": "diagram-parallel-ko.png"
+    },
+    {
+      "type": "parallel",
+      "lang": "en",
+      "status": "PASS",
+      "file": "diagram-parallel-en.png"
+    }
+  ],
+  "pages": [
+    {
+      "lang": "ko",
+      "size": "desktop",
+      "view": "overview",
+      "originals": 0,
+      "status": "PASS"
+    },
+    {
+      "lang": "ko",
+      "size": "desktop",
+      "view": "cap-runoff",
+      "originals": 0,
+      "status": "PASS"
+    },
+    {
+      "lang": "ko",
+      "size": "desktop",
+      "view": "cap-ga",
+      "originals": 0,
+      "status": "PASS"
+    },
+    {
+      "lang": "ko",
+      "size": "desktop",
+      "view": "cap-kw-hill",
+      "originals": 0,
+      "status": "PASS"
+    },
+    {
+      "lang": "ko",
+      "size": "desktop",
+      "view": "cap-kw-river",
+      "originals": 0,
+      "status": "PASS"
+    },
+    {
+      "lang": "ko",
+      "size": "desktop",
+      "view": "cap-dwnet",
+      "originals": 2,
+      "status": "PASS"
+    },
+    {
+      "lang": "ko",
+      "size": "desktop",
+      "view": "cap-local-inertia",
+      "originals": 1,
+      "status": "PASS"
+    },
+    {
+      "lang": "ko",
+      "size": "desktop",
+      "view": "cap-fullswe",
+      "originals": 0,
+      "status": "PASS"
+    },
+    {
+      "lang": "ko",
+      "size": "desktop",
+      "view": "cap-coupling",
+      "originals": 0,
+      "status": "PASS"
+    },
+    {
+      "lang": "ko",
+      "size": "desktop",
+      "view": "cap-structures",
+      "originals": 1,
+      "status": "PASS"
+    },
+    {
+      "lang": "ko",
+      "size": "desktop",
+      "view": "cap-dam-operation",
+      "originals": 0,
+      "status": "PASS"
+    },
+    {
+      "lang": "ko",
+      "size": "desktop",
+      "view": "cap-temperature",
+      "originals": 0,
+      "status": "PASS"
+    },
+    {
+      "lang": "ko",
+      "size": "desktop",
+      "view": "cap-estuary",
+      "originals": 2,
+      "status": "PASS"
+    },
+    {
+      "lang": "ko",
+      "size": "desktop",
+      "view": "cap-sed-hill",
+      "originals": 0,
+      "status": "PASS"
+    },
+    {
+      "lang": "ko",
+      "size": "desktop",
+      "view": "cap-sed-river",
+      "originals": 0,
+      "status": "PASS"
+    },
+    {
+      "lang": "ko",
+      "size": "desktop",
+      "view": "cap-dye",
+      "originals": 0,
+      "status": "PASS"
+    },
+    {
+      "lang": "ko",
+      "size": "desktop",
+      "view": "cap-parallel",
+      "originals": 0,
+      "status": "PASS"
+    },
+    {
+      "lang": "ko",
+      "size": "desktop",
+      "view": "cap-river-viewer",
+      "originals": 2,
+      "status": "PASS"
+    },
+    {
+      "lang": "ko",
+      "size": "desktop",
+      "view": "cap-junction",
+      "originals": 1,
+      "status": "PASS"
+    },
+    {
+      "lang": "ko",
+      "size": "desktop",
+      "view": "cap-viewer",
+      "originals": 1,
+      "status": "PASS"
+    },
+    {
+      "lang": "ko",
+      "size": "desktop",
+      "view": "cap-inputstudio",
+      "originals": 1,
+      "status": "PASS"
+    },
+    {
+      "lang": "ko",
+      "size": "tablet",
+      "view": "overview",
+      "originals": 0,
+      "status": "PASS"
+    },
+    {
+      "lang": "ko",
+      "size": "tablet",
+      "view": "cap-runoff",
+      "originals": 0,
+      "status": "PASS"
+    },
+    {
+      "lang": "ko",
+      "size": "tablet",
+      "view": "cap-ga",
+      "originals": 0,
+      "status": "PASS"
+    },
+    {
+      "lang": "ko",
+      "size": "tablet",
+      "view": "cap-kw-hill",
+      "originals": 0,
+      "status": "PASS"
+    },
+    {
+      "lang": "ko",
+      "size": "tablet",
+      "view": "cap-kw-river",
+      "originals": 0,
+      "status": "PASS"
+    },
+    {
+      "lang": "ko",
+      "size": "tablet",
+      "view": "cap-dwnet",
+      "originals": 2,
+      "status": "PASS"
+    },
+    {
+      "lang": "ko",
+      "size": "tablet",
+      "view": "cap-local-inertia",
+      "originals": 1,
+      "status": "PASS"
+    },
+    {
+      "lang": "ko",
+      "size": "tablet",
+      "view": "cap-fullswe",
+      "originals": 0,
+      "status": "PASS"
+    },
+    {
+      "lang": "ko",
+      "size": "tablet",
+      "view": "cap-coupling",
+      "originals": 0,
+      "status": "PASS"
+    },
+    {
+      "lang": "ko",
+      "size": "tablet",
+      "view": "cap-structures",
+      "originals": 1,
+      "status": "PASS"
+    },
+    {
+      "lang": "ko",
+      "size": "tablet",
+      "view": "cap-dam-operation",
+      "originals": 0,
+      "status": "PASS"
+    },
+    {
+      "lang": "ko",
+      "size": "tablet",
+      "view": "cap-temperature",
+      "originals": 0,
+      "status": "PASS"
+    },
+    {
+      "lang": "ko",
+      "size": "tablet",
+      "view": "cap-estuary",
+      "originals": 2,
+      "status": "PASS"
+    },
+    {
+      "lang": "ko",
+      "size": "tablet",
+      "view": "cap-sed-hill",
+      "originals": 0,
+      "status": "PASS"
+    },
+    {
+      "lang": "ko",
+      "size": "tablet",
+      "view": "cap-sed-river",
+      "originals": 0,
+      "status": "PASS"
+    },
+    {
+      "lang": "ko",
+      "size": "tablet",
+      "view": "cap-dye",
+      "originals": 0,
+      "status": "PASS"
+    },
+    {
+      "lang": "ko",
+      "size": "tablet",
+      "view": "cap-parallel",
+      "originals": 0,
+      "status": "PASS"
+    },
+    {
+      "lang": "ko",
+      "size": "tablet",
+      "view": "cap-river-viewer",
+      "originals": 2,
+      "status": "PASS"
+    },
+    {
+      "lang": "ko",
+      "size": "tablet",
+      "view": "cap-junction",
+      "originals": 1,
+      "status": "PASS"
+    },
+    {
+      "lang": "ko",
+      "size": "tablet",
+      "view": "cap-viewer",
+      "originals": 1,
+      "status": "PASS"
+    },
+    {
+      "lang": "ko",
+      "size": "tablet",
+      "view": "cap-inputstudio",
+      "originals": 1,
+      "status": "PASS"
+    },
+    {
+      "lang": "ko",
+      "size": "mobile",
+      "view": "overview",
+      "originals": 0,
+      "status": "PASS"
+    },
+    {
+      "lang": "ko",
+      "size": "mobile",
+      "view": "cap-runoff",
+      "originals": 0,
+      "status": "PASS"
+    },
+    {
+      "lang": "ko",
+      "size": "mobile",
+      "view": "cap-ga",
+      "originals": 0,
+      "status": "PASS"
+    },
+    {
+      "lang": "ko",
+      "size": "mobile",
+      "view": "cap-kw-hill",
+      "originals": 0,
+      "status": "PASS"
+    },
+    {
+      "lang": "ko",
+      "size": "mobile",
+      "view": "cap-kw-river",
+      "originals": 0,
+      "status": "PASS"
+    },
+    {
+      "lang": "ko",
+      "size": "mobile",
+      "view": "cap-dwnet",
+      "originals": 2,
+      "status": "PASS"
+    },
+    {
+      "lang": "ko",
+      "size": "mobile",
+      "view": "cap-local-inertia",
+      "originals": 1,
+      "status": "PASS"
+    },
+    {
+      "lang": "ko",
+      "size": "mobile",
+      "view": "cap-fullswe",
+      "originals": 0,
+      "status": "PASS"
+    },
+    {
+      "lang": "ko",
+      "size": "mobile",
+      "view": "cap-coupling",
+      "originals": 0,
+      "status": "PASS"
+    },
+    {
+      "lang": "ko",
+      "size": "mobile",
+      "view": "cap-structures",
+      "originals": 1,
+      "status": "PASS"
+    },
+    {
+      "lang": "ko",
+      "size": "mobile",
+      "view": "cap-dam-operation",
+      "originals": 0,
+      "status": "PASS"
+    },
+    {
+      "lang": "ko",
+      "size": "mobile",
+      "view": "cap-temperature",
+      "originals": 0,
+      "status": "PASS"
+    },
+    {
+      "lang": "ko",
+      "size": "mobile",
+      "view": "cap-estuary",
+      "originals": 2,
+      "status": "PASS"
+    },
+    {
+      "lang": "ko",
+      "size": "mobile",
+      "view": "cap-sed-hill",
+      "originals": 0,
+      "status": "PASS"
+    },
+    {
+      "lang": "ko",
+      "size": "mobile",
+      "view": "cap-sed-river",
+      "originals": 0,
+      "status": "PASS"
+    },
+    {
+      "lang": "ko",
+      "size": "mobile",
+      "view": "cap-dye",
+      "originals": 0,
+      "status": "PASS"
+    },
+    {
+      "lang": "ko",
+      "size": "mobile",
+      "view": "cap-parallel",
+      "originals": 0,
+      "status": "PASS"
+    },
+    {
+      "lang": "ko",
+      "size": "mobile",
+      "view": "cap-river-viewer",
+      "originals": 2,
+      "status": "PASS"
+    },
+    {
+      "lang": "ko",
+      "size": "mobile",
+      "view": "cap-junction",
+      "originals": 1,
+      "status": "PASS"
+    },
+    {
+      "lang": "ko",
+      "size": "mobile",
+      "view": "cap-viewer",
+      "originals": 1,
+      "status": "PASS"
+    },
+    {
+      "lang": "ko",
+      "size": "mobile",
+      "view": "cap-inputstudio",
+      "originals": 1,
+      "status": "PASS"
+    },
+    {
+      "lang": "en",
+      "size": "desktop",
+      "view": "overview",
+      "originals": 0,
+      "status": "PASS"
+    },
+    {
+      "lang": "en",
+      "size": "desktop",
+      "view": "cap-runoff",
+      "originals": 0,
+      "status": "PASS"
+    },
+    {
+      "lang": "en",
+      "size": "desktop",
+      "view": "cap-ga",
+      "originals": 0,
+      "status": "PASS"
+    },
+    {
+      "lang": "en",
+      "size": "desktop",
+      "view": "cap-kw-hill",
+      "originals": 0,
+      "status": "PASS"
+    },
+    {
+      "lang": "en",
+      "size": "desktop",
+      "view": "cap-kw-river",
+      "originals": 0,
+      "status": "PASS"
+    },
+    {
+      "lang": "en",
+      "size": "desktop",
+      "view": "cap-dwnet",
+      "originals": 2,
+      "status": "PASS"
+    },
+    {
+      "lang": "en",
+      "size": "desktop",
+      "view": "cap-local-inertia",
+      "originals": 1,
+      "status": "PASS"
+    },
+    {
+      "lang": "en",
+      "size": "desktop",
+      "view": "cap-fullswe",
+      "originals": 0,
+      "status": "PASS"
+    },
+    {
+      "lang": "en",
+      "size": "desktop",
+      "view": "cap-coupling",
+      "originals": 0,
+      "status": "PASS"
+    },
+    {
+      "lang": "en",
+      "size": "desktop",
+      "view": "cap-structures",
+      "originals": 1,
+      "status": "PASS"
+    },
+    {
+      "lang": "en",
+      "size": "desktop",
+      "view": "cap-dam-operation",
+      "originals": 0,
+      "status": "PASS"
+    },
+    {
+      "lang": "en",
+      "size": "desktop",
+      "view": "cap-temperature",
+      "originals": 0,
+      "status": "PASS"
+    },
+    {
+      "lang": "en",
+      "size": "desktop",
+      "view": "cap-estuary",
+      "originals": 2,
+      "status": "PASS"
+    },
+    {
+      "lang": "en",
+      "size": "desktop",
+      "view": "cap-sed-hill",
+      "originals": 0,
+      "status": "PASS"
+    },
+    {
+      "lang": "en",
+      "size": "desktop",
+      "view": "cap-sed-river",
+      "originals": 0,
+      "status": "PASS"
+    },
+    {
+      "lang": "en",
+      "size": "desktop",
+      "view": "cap-dye",
+      "originals": 0,
+      "status": "PASS"
+    },
+    {
+      "lang": "en",
+      "size": "desktop",
+      "view": "cap-parallel",
+      "originals": 0,
+      "status": "PASS"
+    },
+    {
+      "lang": "en",
+      "size": "desktop",
+      "view": "cap-river-viewer",
+      "originals": 2,
+      "status": "PASS"
+    },
+    {
+      "lang": "en",
+      "size": "desktop",
+      "view": "cap-junction",
+      "originals": 1,
+      "status": "PASS"
+    },
+    {
+      "lang": "en",
+      "size": "desktop",
+      "view": "cap-viewer",
+      "originals": 1,
+      "status": "PASS"
+    },
+    {
+      "lang": "en",
+      "size": "desktop",
+      "view": "cap-inputstudio",
+      "originals": 1,
+      "status": "PASS"
+    },
+    {
+      "lang": "en",
+      "size": "tablet",
+      "view": "overview",
+      "originals": 0,
+      "status": "PASS"
+    },
+    {
+      "lang": "en",
+      "size": "tablet",
+      "view": "cap-runoff",
+      "originals": 0,
+      "status": "PASS"
+    },
+    {
+      "lang": "en",
+      "size": "tablet",
+      "view": "cap-ga",
+      "originals": 0,
+      "status": "PASS"
+    },
+    {
+      "lang": "en",
+      "size": "tablet",
+      "view": "cap-kw-hill",
+      "originals": 0,
+      "status": "PASS"
+    },
+    {
+      "lang": "en",
+      "size": "tablet",
+      "view": "cap-kw-river",
+      "originals": 0,
+      "status": "PASS"
+    },
+    {
+      "lang": "en",
+      "size": "tablet",
+      "view": "cap-dwnet",
+      "originals": 2,
+      "status": "PASS"
+    },
+    {
+      "lang": "en",
+      "size": "tablet",
+      "view": "cap-local-inertia",
+      "originals": 1,
+      "status": "PASS"
+    },
+    {
+      "lang": "en",
+      "size": "tablet",
+      "view": "cap-fullswe",
+      "originals": 0,
+      "status": "PASS"
+    },
+    {
+      "lang": "en",
+      "size": "tablet",
+      "view": "cap-coupling",
+      "originals": 0,
+      "status": "PASS"
+    },
+    {
+      "lang": "en",
+      "size": "tablet",
+      "view": "cap-structures",
+      "originals": 1,
+      "status": "PASS"
+    },
+    {
+      "lang": "en",
+      "size": "tablet",
+      "view": "cap-dam-operation",
+      "originals": 0,
+      "status": "PASS"
+    },
+    {
+      "lang": "en",
+      "size": "tablet",
+      "view": "cap-temperature",
+      "originals": 0,
+      "status": "PASS"
+    },
+    {
+      "lang": "en",
+      "size": "tablet",
+      "view": "cap-estuary",
+      "originals": 2,
+      "status": "PASS"
+    },
+    {
+      "lang": "en",
+      "size": "tablet",
+      "view": "cap-sed-hill",
+      "originals": 0,
+      "status": "PASS"
+    },
+    {
+      "lang": "en",
+      "size": "tablet",
+      "view": "cap-sed-river",
+      "originals": 0,
+      "status": "PASS"
+    },
+    {
+      "lang": "en",
+      "size": "tablet",
+      "view": "cap-dye",
+      "originals": 0,
+      "status": "PASS"
+    },
+    {
+      "lang": "en",
+      "size": "tablet",
+      "view": "cap-parallel",
+      "originals": 0,
+      "status": "PASS"
+    },
+    {
+      "lang": "en",
+      "size": "tablet",
+      "view": "cap-river-viewer",
+      "originals": 2,
+      "status": "PASS"
+    },
+    {
+      "lang": "en",
+      "size": "tablet",
+      "view": "cap-junction",
+      "originals": 1,
+      "status": "PASS"
+    },
+    {
+      "lang": "en",
+      "size": "tablet",
+      "view": "cap-viewer",
+      "originals": 1,
+      "status": "PASS"
+    },
+    {
+      "lang": "en",
+      "size": "tablet",
+      "view": "cap-inputstudio",
+      "originals": 1,
+      "status": "PASS"
+    },
+    {
+      "lang": "en",
+      "size": "mobile",
+      "view": "overview",
+      "originals": 0,
+      "status": "PASS"
+    },
+    {
+      "lang": "en",
+      "size": "mobile",
+      "view": "cap-runoff",
+      "originals": 0,
+      "status": "PASS"
+    },
+    {
+      "lang": "en",
+      "size": "mobile",
+      "view": "cap-ga",
+      "originals": 0,
+      "status": "PASS"
+    },
+    {
+      "lang": "en",
+      "size": "mobile",
+      "view": "cap-kw-hill",
+      "originals": 0,
+      "status": "PASS"
+    },
+    {
+      "lang": "en",
+      "size": "mobile",
+      "view": "cap-kw-river",
+      "originals": 0,
+      "status": "PASS"
+    },
+    {
+      "lang": "en",
+      "size": "mobile",
+      "view": "cap-dwnet",
+      "originals": 2,
+      "status": "PASS"
+    },
+    {
+      "lang": "en",
+      "size": "mobile",
+      "view": "cap-local-inertia",
+      "originals": 1,
+      "status": "PASS"
+    },
+    {
+      "lang": "en",
+      "size": "mobile",
+      "view": "cap-fullswe",
+      "originals": 0,
+      "status": "PASS"
+    },
+    {
+      "lang": "en",
+      "size": "mobile",
+      "view": "cap-coupling",
+      "originals": 0,
+      "status": "PASS"
+    },
+    {
+      "lang": "en",
+      "size": "mobile",
+      "view": "cap-structures",
+      "originals": 1,
+      "status": "PASS"
+    },
+    {
+      "lang": "en",
+      "size": "mobile",
+      "view": "cap-dam-operation",
+      "originals": 0,
+      "status": "PASS"
+    },
+    {
+      "lang": "en",
+      "size": "mobile",
+      "view": "cap-temperature",
+      "originals": 0,
+      "status": "PASS"
+    },
+    {
+      "lang": "en",
+      "size": "mobile",
+      "view": "cap-estuary",
+      "originals": 2,
+      "status": "PASS"
+    },
+    {
+      "lang": "en",
+      "size": "mobile",
+      "view": "cap-sed-hill",
+      "originals": 0,
+      "status": "PASS"
+    },
+    {
+      "lang": "en",
+      "size": "mobile",
+      "view": "cap-sed-river",
+      "originals": 0,
+      "status": "PASS"
+    },
+    {
+      "lang": "en",
+      "size": "mobile",
+      "view": "cap-dye",
+      "originals": 0,
+      "status": "PASS"
+    },
+    {
+      "lang": "en",
+      "size": "mobile",
+      "view": "cap-parallel",
+      "originals": 0,
+      "status": "PASS"
+    },
+    {
+      "lang": "en",
+      "size": "mobile",
+      "view": "cap-river-viewer",
+      "originals": 2,
+      "status": "PASS"
+    },
+    {
+      "lang": "en",
+      "size": "mobile",
+      "view": "cap-junction",
+      "originals": 1,
+      "status": "PASS"
+    },
+    {
+      "lang": "en",
+      "size": "mobile",
+      "view": "cap-viewer",
+      "originals": 1,
+      "status": "PASS"
+    },
+    {
+      "lang": "en",
+      "size": "mobile",
+      "view": "cap-inputstudio",
+      "originals": 1,
+      "status": "PASS"
+    }
+  ],
+  "performance": [
+    {
+      "lang": "ko",
+      "size": "desktop",
+      "loadMs": 104,
+      "imageBytes": 393007,
+      "originalImagesRequestedOnHome": 0
+    },
+    {
+      "lang": "ko",
+      "size": "tablet",
+      "loadMs": 139,
+      "imageBytes": 393007,
+      "originalImagesRequestedOnHome": 0
+    },
+    {
+      "lang": "ko",
+      "size": "mobile",
+      "loadMs": 113,
+      "imageBytes": 393007,
+      "originalImagesRequestedOnHome": 0
+    },
+    {
+      "lang": "en",
+      "size": "desktop",
+      "loadMs": 165,
+      "imageBytes": 393007,
+      "originalImagesRequestedOnHome": 0
+    },
+    {
+      "lang": "en",
+      "size": "tablet",
+      "loadMs": 98,
+      "imageBytes": 393007,
+      "originalImagesRequestedOnHome": 0
+    },
+    {
+      "lang": "en",
+      "size": "mobile",
+      "loadMs": 144,
+      "imageBytes": 393007,
+      "originalImagesRequestedOnHome": 0
+    }
+  ],
+  "scope": {
+    "baseline": "merged PR #98",
+    "date": "2026-11-30",
+    "browser": "Chromium / Playwright",
+    "actualDevices": false,
+    "modelRunsPerformed": false,
+    "finalSystemDiagramRecaptured": true
+  }
+}
