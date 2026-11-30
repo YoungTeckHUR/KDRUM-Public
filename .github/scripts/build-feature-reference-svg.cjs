@@ -2,7 +2,8 @@
 const fs=require('node:fs'),path=require('node:path');
 const directory='assets/diagrams/feature-reference-wave2-2026-09-19/';
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const text=(x,y,value,size=26,weight=400,anchor='start',color='#173d59')=>`<text x="${x}" y="${y}" font-size="${size}" font-weight="${weight}" text-anchor="${anchor}" fill="${color}">${esc(value)}</text>`;
+const fittedSizes={"Update D storage and connect it to the upper runoff path":17,"Conservative transport":21,"Current operating state":17,"Computation supports operator review":15,"Release and downstream":20,"Connect to downstream river":14,"Forecast inflow + initial state":17,"Forecast inflow series":17,"Compare timing, magnitude and structures":15,"Compare and review":23,"Limited by infiltration capacity and bed conditions":16,"Remaining load continues downstream":15,"States for enabled functions":16,"Starting point for next run":16,"Continue with later forcing":16,"Grid/flow paths · rainfall":17,"Engine inputs unchanged":18};
+const text=(x,y,value,size=26,weight=400,anchor='start',color='#173d59')=>`<text x="${x}" y="${y}" font-size="${Math.min(size,fittedSizes[value]||size)}" font-weight="${weight}" text-anchor="${anchor}" fill="${color}">${esc(value)}</text>`;
 const rect=(x,y,w,h,fill='#f1f7fb',stroke='#aac7d7',radius=16)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${radius}" fill="${fill}" stroke="${stroke}" stroke-width="2"/>`;
 const line=(x1,y1,x2,y2,color='#247eaa',arrow=false,dash='')=>`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${color}" stroke-width="3"${arrow?' marker-end="url(#arrow)"':''}${dash?` stroke-dasharray="${dash}"`:''}/>`;
 const route=(d,arrow=true)=>`<path d="${d}" fill="none" stroke="#247eaa" stroke-width="3"${arrow?' marker-end="url(#arrow)"':''}/>`;
@@ -24,7 +25,7 @@ ${line(60,663,1140,663,'#d7e4ec')}${text(60,697,note,19,400,'start','#607789')}
 function diagram(name,lang){
  const L=(ko,en)=>lang==='ko'?ko:en;
  if(name==='snow-process')return frame(name,lang,L('적설 저장량과 융설계수 보정','Snow storage and melt-factor adjustment'),L('강수 분리와 경험적 보정을 거쳐 융설수를 수문 계산에 전달합니다.','Partition precipitation and adjust melt empirically before hydrologic routing.'),
-  box(60,192,330,153,L('기상 입력','Meteorological inputs'),[L('강수 · 기온 · 풍속','Precipitation · temp · wind'),L('표고에 따른 기온보정','Elevation-adjusted temp')])+
+  box(60,192,330,153,L('기상 입력','Meteorological inputs'),[L('강수 · 기온','Precipitation · temperature'),L('표고에 따른 기온보정','Elevation-adjusted temp')])+
   box(435,192,330,153,L('강우·강설 구분','Rain / snow partition'),[L('기온 기준으로 분리','Temperature-based split'),L('강설은 적설에 누적','Snowfall adds to storage')])+
   box(810,192,330,153,L('융설계수 보정','Melt adjustment'),[L('계절 · 경사 · D8 흐름방향','Season · slope · D8'),L('시간대의 경험적 보정','Empirical time adjustment')])+
   line(395,262,427,262,undefined,true)+route('M600 353V399')+route('M460 353V382H225V401')+text(274,373,L('강우','Rain'),20)+route('M975 353V435H776')+
@@ -308,7 +309,7 @@ function diagram(name,lang){
  }
  if(name==='estuary-xz-section'){
   let body=rect(60,195,1080,405,'#f5f9fb','#aac7d7',14)+text(86,235,L('종·연직 x-z 하구 단면','Longitudinal–vertical x-z estuary section'),lang==='ko'?29:26,700);
-  body+=line(110,525,1090,525,'#9aafbd')+line(110,525,110,285,'#9aafbd')+text(1080,555,'x →',20,600,'end','#486171')+text(92,300,'z ↑',20,600,'end','#486171');
+  body+=line(110,525,1090,525,'#9aafbd')+line(110,525,110,285,'#9aafbd')+text(1080,555,'x →',20,600,'end','#486171')+text(104,300,'z ↑',20,600,'end','#486171');
   body+='<path d="M120 470 C300 455 500 470 720 500 C860 520 980 535 1080 540 L1080 560 L120 560 Z" fill="#e2d3ba" stroke="#a98f6a" stroke-width="3"/>';
   body+='<path d="M120 340 C360 335 660 350 1080 365 L1080 505 C950 500 820 485 700 465 C470 430 290 430 120 445 Z" fill="#dceef8" stroke="#78bfdc" stroke-width="2"/>';
   body+='<path d="M520 410 C700 425 880 450 1080 475 L1080 505 C940 500 815 485 700 465 C620 452 555 443 500 440 Z" fill="#b9d8e8" opacity="0.9"/>';
@@ -317,8 +318,8 @@ function diagram(name,lang){
   body+=route('M680 435C720 395 780 395 830 430')+route('M825 455C775 485 720 480 690 450')+text(755,382,L('연직 교환·성층','Vertical exchange / stratification'),lang==='ko'?17:15,600,'middle','#75470f');
   body+=text(170,505,L('담수 우세','Fresher'),17,600,'start','#486171')+text(1010,505,L('염수 영향 증가','More saline influence'),lang==='ko'?17:15,600,'end','#486171');
   body+=rect(735,245,330,70,'#fff6e7','#e6bf7d',8)+(lang==='ko'?(text(900,274,'폭평균 · 정수압 가정',17,700,'middle','#75470f')+text(900,299,'평면 범람해석과 좌표계가 다름',15,600,'middle','#75470f')):(text(900,272,'Width-averaged · hydrostatic',15,700,'middle','#75470f')+text(900,298,'Distinct from plan-view flooding',14,600,'middle','#75470f')));
-  body+=text(600,625,L('Estuary2DV는 K-DRUM 기본 계산엔진과 분리된 실험적 하구 수리동역학·염분 연구모형입니다.','Estuary2DV is a separate experimental estuary hydrodynamics/salinity model, not the standard K-DRUM engine.'),17,600,'middle');
-  return frame(name,lang,L('Estuary2DV 하구 x-z 연구영역','Estuary2DV x-z research domain'),L('하천 유입과 조위 경계 사이의 종·연직 수리동역학과 염분 분포를 개념적으로 나타냅니다.','Conceptualize longitudinal–vertical hydrodynamics and salinity between river and sea boundaries.'),body);
+  body+=text(600,625,L('선택형 1D → 2DV 순차 해석 · Core로 되먹임 없음 · 관측 검증·배포는 별도입니다.','Optional sequential 1D → 2DV; no feedback to Core. Observation validation and distribution are separate.'),17,600,'middle');
+  return frame(name,lang,L('Estuary2DV 종·연직 해석영역','Estuary2DV longitudinal–vertical domain'),L('하천 유입과 조위 경계 사이의 종·연직 수리동역학과 염분 분포를 개념적으로 나타냅니다.','Conceptualize longitudinal–vertical hydrodynamics and salinity between river and sea boundaries.'),body);
  }
  if(name==='parallel-execution-modes'){
   let body=rect(60,205,215,350,'#f5f9fb','#aac7d7',14)+text(86,245,L('동일 입력','Same inputs'),27,700);

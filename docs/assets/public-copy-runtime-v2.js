@@ -19,16 +19,16 @@
 
   if(ko){
     document.title='K-DRUM | 분포형 강우유출·하천수리·홍수범람해석';
-    meta('description','K-DRUM은 K-water에서 개발한 물리적 기반의 격자단위 분포형 강우유출모형입니다. 유역 강우유출해석을 기반으로 1차원 하천수리해석과 2차원 홍수범람해석까지 기능을 확장하고 있습니다.');
+    meta('description','K-DRUM은 K-water에서 개발한 물리적 기반의 격자단위 분포형 강우유출모형입니다. 유역 강우유출을 기반으로 1차원 하천수리·수평 2차원 홍수범람과 선택형 종·연직 하구 해석을 제공합니다.');
     setText(document.querySelector('.eyebrow'),'분포형 강우유출 · 하천수리 · 홍수범람해석');
     setText(document.querySelector('.lead'),'K-DRUM은 K-water에서 개발한 물리적 기반의 격자단위 분포형 강우유출모형입니다.');
-    setText(document.querySelector('.supporting'),'강우의 공간분포, 침투, 지표·지표하 유출, 유출추적과 하천 흐름을 해석하며, 현재는 1차원 하천수리해석과 2차원 홍수범람해석까지 기능을 확장하고 있습니다.');
+    setText(document.querySelector('.supporting'),'강우의 공간분포, 침투, 지표·지표하 유출, 유출추적과 하천 흐름을 해석하며, 지원 범위 내 1차원 하천수리와 2차원 홍수범람을 해석하며 선택형 종·연직 하구 해석도 포함합니다.');
   }else{
     document.title='K-DRUM | Distributed rainfall-runoff, river hydraulics and flood inundation';
-    meta('description',"K-DRUM is K-water's physically based, grid-unit distributed rainfall-runoff model, extending toward one-dimensional river hydraulics and two-dimensional flood-inundation analysis.");
+    meta('description',"K-DRUM is K-water's physically based, grid-unit distributed rainfall-runoff model, with supported one-dimensional river hydraulics, horizontal flood-inundation analysis and selectable longitudinal–vertical estuary analysis.");
     setText(document.querySelector('.eyebrow'),'Distributed rainfall-runoff · river hydraulics · flood inundation');
     setText(document.querySelector('.lead'),"K-DRUM is K-water's physically based, grid-unit distributed rainfall-runoff model.");
-    setText(document.querySelector('.supporting'),'It represents spatial rainfall, infiltration, surface and subsurface runoff, flow routing and river flow, with current extensions toward one-dimensional river hydraulics and two-dimensional flood-inundation analysis.');
+    setText(document.querySelector('.supporting'),'It represents spatial rainfall, infiltration, surface and subsurface runoff, flow routing and river flow, with supported one-dimensional river hydraulics, horizontal flood-inundation analysis and selectable longitudinal–vertical estuary analysis.');
   }
 
   if(ko){
@@ -62,7 +62,7 @@
         if(heading==='FloodViewer')setText(card.querySelector('p'),'수문·수리 계산결과를 지도, 시계열과 그래프로 조회·비교하는 통합 결과분석 프로그램입니다.');
         if(heading==='ChannelBed')setText(card.querySelector('p'),'고해상도 지형자료와 하천선형을 이용해 하상 및 하천지형 자료를 보완·작성하는 지원도구입니다.');
         if(heading==='통합 출력'){setText(card.querySelector('h3'),'통합 결과출력');setText(card.querySelector('p'),'계산결과와 결과분석 프로그램 사이의 자료교환을 위해 NetCDF 중심의 통합 출력체계를 사용합니다.');}
-        if(heading==='Estuary2DV')setText(card.querySelector('p'),'하구의 종·연직 2차원 수리동역학과 염분거동 해석을 위한 별도 연구용 모형입니다.');
+        if(heading==='Estuary2DV')setText(card.querySelector('p'),'실측 단면 기반 종·연직 수리·수온·염분 해석을 수행하는 선택형 모듈입니다.');
       }
     }
     const grid=platform.querySelector('.tool-grid');
@@ -92,7 +92,7 @@
     audit:['물수지·매개변수 보정·결과보고','물수지, 관측자료 비교, 매개변수 보정과 결과보고 기능을 통해 계산결과의 적정성을 평가합니다.'],
     river:['하천수리·수리구조물·댐 운영','1차원 하천수리, 수리구조물과 댐·저수지 운영 시나리오를 해석합니다.'],
     flood:['1차원–2차원 연계·홍수범람','하천과 홍수터 사이의 양방향 유량교환과 2차원 홍수범람해석을 다룹니다.'],
-    transport:['유사·물질추적·수질','유사 및 물질추적은 연구기능으로, 수질해석은 비활성 재개발 검토기능으로 구분합니다.'],
+    transport:['유사·물질추적·수질','유사·보존성 물질추적 및 연직 하구 해석은 지원 계산 경로를 구분하고 반응성 수질은 비활성으로 유지합니다.'],
     platform:['병렬계산·결과출력·지원도구','병렬계산, NetCDF 결과출력, 입력자료 작성과 결과분석 프로그램을 함께 구성합니다.']
   };
   const statusKo={

@@ -81,7 +81,7 @@ async function navigation(page,lang,width){
 }
 async function run(mode='navigation'){
  guidance.validate(data);require('./capability-contract.cjs').validate(data);
- const out=process.env.CAPABILITY_AUDIT_DIR||process.env.READABILITY_AUDIT_DIR||process.env.LAYOUT_AUDIT_DIR||process.env.AUDIT_DIR||'browser-artifacts/workspace';fs.mkdirSync(out,{recursive:true});
+ const out=process.env.CAPABILITY_AUDIT_DIR||process.env.READABILITY_AUDIT_DIR||process.env.LAYOUT_AUDIT_DIR||process.env.AUDIT_DIR||('browser-artifacts/workspace-'+mode);fs.mkdirSync(out,{recursive:true});
  const results=[],browser=await chromium.launch({headless:true,...(process.env.BROWSER_CHANNEL?{channel:process.env.BROWSER_CHANNEL}:{})});
  const widths=mode==='details'?[1440,390]:mode==='navigation'?[1440,768,390,320]:[1920,1536,1440,1366,1024,768,390,320];
  try{

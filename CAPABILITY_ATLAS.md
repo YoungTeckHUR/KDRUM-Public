@@ -1,10 +1,10 @@
 # K-DRUM 기능별 현재 설명 / Current capability reference
 
-**검토일 / Reviewed: 2026-11-13**
+**검토일 / Reviewed: 2026-11-30**
 
-1D 하천망 수리, 분기·합류, 2D 국부관성 범람과 양방향 1D–2D 연계는 **개발 완료** 기능입니다. Full SWE는 지원하는 격자·경계·연계 조건에 맞춰 사용하는 **개발 완료·선택 적용** 기능입니다. 기능 개선이나 새로운 유역 검증이 계속된다는 이유로 완료된 기능을 개발 중으로 되돌리지 않습니다.
+1D 하천망 수리, 분기·합류, 2D 국부관성 범람과 양방향 1D–2D 연계는 **개발 완료** 기능입니다. Full SWE는 독립·선택형 경로의 격자·경계 조건에 맞춰 사용하는 **개발 완료·선택 적용** 기능입니다. 기능 개선이나 새로운 유역 검증이 계속된다는 이유로 완료된 기능을 개발 중으로 되돌리지 않습니다.
 
-**1D river-network hydraulics, junctions, 2D local-inertial inundation and two-way 1D–2D exchange are development-complete.** Full SWE is complete for supported configurations. Continued refinement and basin-specific evaluation do not change implementation completion into an unfinished capability.
+**1D river-network hydraulics, junctions, 2D local-inertial inundation and two-way 1D–2D exchange are development-complete.** Full SWE is complete for supported standalone/selectable configurations; latest 1D–Full SWE bilateral coupling remains a future extension. Continued refinement and basin-specific evaluation do not change implementation completion into an unfinished capability.
 
 구현 완료, 유역별 적용·관측 검증, 공식 배포는 별개의 정보입니다. 개발 완료는 모든 유역의 무조건적 정확도 인증이나 모든 공식 배포본에 포함되었다는 뜻이 아닙니다. 공식 설치파일·이용조건은 [MyWater K-Series](https://www.water.or.kr/kor/board/index.do?bid=BD_00026&menuId=15_126_128&mode=list)에서 확인합니다.
 
@@ -77,15 +77,15 @@ Implementation completion, application/observation-based validation and official
 | [다중해상도·관심영역(Patch) 2D](https://youngteckhur.github.io/KDRUM-Public/ko/#cap-multires) / [Multi-resolution & local-area (Patch) 2D](https://youngteckhur.github.io/KDRUM-Public/#cap-multires) | 구현 · 조건부 적용 / Implemented · conditional use | 관심영역은 원지형 해상도를 유지하고 배경영역을 묶어 계산량을 조절합니다. / Retains original terrain resolution in selected patches while aggregating the background domain. |
 | [2D 직접강우·배수·구조물·물질추적](https://youngteckhur.github.io/KDRUM-Public/ko/#cap-flood-extras) / [2D rainfall, drainage, structures & material tracking](https://youngteckhur.github.io/KDRUM-Public/#cap-flood-extras) | 구현 · 조건부 적용 / Implemented · conditional use | 2D 계산에 직접강우·배수·구조물과 추적물질·입자 기능을 선택적으로 연결합니다. / Adds optional direct rainfall, drainage, structures, tracers and particles to supported 2D paths. |
 
-## 연구·확장 기능 / Research & extensions
+## 물질이동·하구 해석 / Transport & estuary hydraulics
 
 | 기능 | 현재 구현 | 핵심 역할 |
 |---|---|---|
-| [사면 유사·침식·퇴적](https://youngteckhur.github.io/KDRUM-Public/ko/#cap-sed-hill) / [Hillslope sediment, erosion & deposition](https://youngteckhur.github.io/KDRUM-Public/#cap-sed-hill) | 연구 기능 / Research function | 사면의 토양조건·유출과 운반능을 이용해 침식·유사 이동·퇴적을 연구합니다. / Represents hillslope detachment, sediment transport and deposition using soil and runoff conditions. |
-| [하천 유사이송](https://youngteckhur.github.io/KDRUM-Public/ko/#cap-sed-river) / [River sediment transport](https://youngteckhur.github.io/KDRUM-Public/#cap-sed-river) | 연구 기능 / Research function | 하천으로 공급된 유사와 구간 운반능을 비교하여 이송·퇴적을 연구합니다. / Studies river sediment transport and deposition using upstream supply and reach transport capacity. |
-| [보존성 물질·염료 추적](https://youngteckhur.github.io/KDRUM-Public/ko/#cap-dye) / [Conservative material & dye tracking](https://youngteckhur.github.io/KDRUM-Public/#cap-dye) | 연구 기능 / Research function | 주입한 보존성 물질의 질량이 흐름과 저장에 따라 이동하는 과정을 추적합니다. / Tracks injected conservative mass as it moves through flow and storage. |
+| [사면 유사·침식·퇴적](https://youngteckhur.github.io/KDRUM-Public/ko/#cap-sed-hill) / [Hillslope sediment, erosion & deposition](https://youngteckhur.github.io/KDRUM-Public/#cap-sed-hill) | 구현 · 조건부 적용 / Implemented · conditional use | 사면의 토양조건·유출과 운반능을 이용해 침식·유사 이동·퇴적을 연구합니다. / Represents hillslope detachment, sediment transport and deposition using soil and runoff conditions. |
+| [하천 유사이송](https://youngteckhur.github.io/KDRUM-Public/ko/#cap-sed-river) / [River sediment transport](https://youngteckhur.github.io/KDRUM-Public/#cap-sed-river) | 구현 · 조건부 적용 / Implemented · conditional use | 하천으로 공급된 유사와 구간 운반능을 비교하여 이송·퇴적을 연구합니다. / Studies river sediment transport and deposition using upstream supply and reach transport capacity. |
+| [보존성 물질·염료 추적](https://youngteckhur.github.io/KDRUM-Public/ko/#cap-dye) / [Conservative material & dye tracking](https://youngteckhur.github.io/KDRUM-Public/#cap-dye) | 구현 완료 / Implemented | 주입한 보존성 물질의 질량이 흐름과 저장에 따라 이동하는 과정을 추적합니다. / Tracks injected conservative mass as it moves through flow and storage. |
 | [수질 과정 모듈](https://youngteckhur.github.io/KDRUM-Public/ko/#cap-wq) / [Water-quality process module](https://youngteckhur.github.io/KDRUM-Public/#cap-wq) | 비활성 · 재개발 대상 / Disabled · redevelopment | 질소·인·BOD 등 반응성 수질 과정은 현재 활성 계산·출력 기능과 구분합니다. / Separates historical reactive nutrient/BOD processes from currently active calculations and outputs. |
-| [Estuary2DV 하구 연구모형](https://youngteckhur.github.io/KDRUM-Public/ko/#cap-estuary) / [Estuary2DV estuary research model](https://youngteckhur.github.io/KDRUM-Public/#cap-estuary) | 실험 연구모형 / Experimental research model | 폭평균 종·연직 영역에서 하구 흐름과 염분 성층을 연구하는 별도 모형입니다. / A separate research model for width-averaged longitudinal–vertical estuary flow and salinity stratification. |
+| [Estuary2DV 종·연직 2차원 하구 해석](https://youngteckhur.github.io/KDRUM-Public/ko/#cap-estuary) / [Estuary2DV longitudinal–vertical estuary hydraulics](https://youngteckhur.github.io/KDRUM-Public/#cap-estuary) | 구현 완료 · 정식 배포 예정 / Implemented · official distribution planned | 폭평균 종·연직 격자에서 수위·유속·수온·염분·밀도 및 성층을 계산하는 선택형 모듈입니다. / Selectable width-averaged longitudinal–vertical module for stage, velocity, temperature, salinity, density and stratification. |
 
 ## 입력·실행·결과도구 / Input, execution & result tools
 

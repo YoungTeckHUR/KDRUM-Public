@@ -1,0 +1,14 @@
+{
+  "name": "kdrum-public-review",
+  "private": true,
+  "scripts": {
+    "build": "node .github/scripts/build-site.cjs",
+    "check": "node .github/scripts/site-static-audit.cjs",
+    "compile:math": "node .github/scripts/compile-equations.cjs",
+    "review:browser": "node .github/scripts/release-review-browser.cjs"
+  },
+  "devDependencies": {
+    "katex": "0.16.22",
+    "playwright": "1.55.0"
+  }
+}

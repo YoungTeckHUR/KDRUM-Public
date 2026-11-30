@@ -7,7 +7,7 @@ const theory=require('../../docs/assets/theory-current.json');
 const base=(process.env.BASE_URL||'http://127.0.0.1:8000').replace(/\/$/,'');
 const out=process.env.METHOD_AUDIT_DIR||'browser-artifacts/methodology';
 async function checkBounds(page,label){
- const r=await page.evaluate(()=>({overflow:document.documentElement.scrollWidth>innerWidth+1,clipped:[...document.querySelectorAll('.feature-methodology p,.lifecycle-status dd,.numerical-body p,.formula')].filter(e=>e.getClientRects().length&&e.scrollWidth>e.clientWidth+2).map(e=>e.textContent.slice(0,100))}));
+ const r=await page.evaluate(()=>({overflow:document.documentElement.scrollWidth>innerWidth+1,clipped:[...document.querySelectorAll('.feature-methodology p,.lifecycle-status dd,.numerical-body p,.formula')].filter(e=>e.getClientRects().length&&e.scrollWidth>e.clientWidth+2&&!(['auto','scroll'].includes(getComputedStyle(e).overflowX)&&e.tabIndex>=0)).map(e=>e.textContent.slice(0,100))}));
  assert.equal(r.overflow,false,label+' page overflow');assert.deepEqual(r.clipped,[],label+' method text clipped');
 }
 async function run(){

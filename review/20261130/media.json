@@ -1,0 +1,104 @@
+[
+  {
+    "name": "en-1440",
+    "result": "PASS",
+    "images": 18,
+    "enlarged": 18,
+    "slideLayout": "18 natural aspect ratios and image frames checked",
+    "pdf": "HTTP 200, PDF bytes match, link opened",
+    "playback": {
+      "duration": 23.7,
+      "width": 1280,
+      "height": 720,
+      "frames": 35,
+      "time": 1.0105
+    },
+    "languageSwitch": "PASS",
+    "homeNavigation": "PASS"
+  },
+  {
+    "name": "en-768",
+    "result": "PASS",
+    "images": 18,
+    "enlarged": 18,
+    "slideLayout": "18 natural aspect ratios and image frames checked",
+    "pdf": "HTTP 200, PDF bytes match, link opened",
+    "playback": {
+      "duration": 23.7,
+      "width": 1280,
+      "height": 720,
+      "frames": 35,
+      "time": 1.0128
+    },
+    "languageSwitch": "PASS",
+    "homeNavigation": "PASS"
+  },
+  {
+    "name": "en-390",
+    "result": "PASS",
+    "images": 18,
+    "enlarged": 18,
+    "slideLayout": "18 natural aspect ratios and image frames checked",
+    "pdf": "HTTP 200, PDF bytes match, link opened",
+    "playback": {
+      "duration": 23.7,
+      "width": 1280,
+      "height": 720,
+      "frames": 35,
+      "time": 1.0095
+    },
+    "languageSwitch": "PASS",
+    "homeNavigation": "PASS"
+  },
+  {
+    "name": "ko-1440",
+    "result": "PASS",
+    "images": 18,
+    "enlarged": 18,
+    "slideLayout": "18 natural aspect ratios and image frames checked",
+    "pdf": "HTTP 200, PDF bytes match, link opened",
+    "playback": {
+      "duration": 23.7,
+      "width": 1280,
+      "height": 720,
+      "frames": 35,
+      "time": 1.0125
+    },
+    "languageSwitch": "PASS",
+    "homeNavigation": "PASS"
+  },
+  {
+    "name": "ko-768",
+    "result": "PASS",
+    "images": 18,
+    "enlarged": 18,
+    "slideLayout": "18 natural aspect ratios and image frames checked",
+    "pdf": "HTTP 200, PDF bytes match, link opened",
+    "playback": {
+      "duration": 23.7,
+      "width": 1280,
+      "height": 720,
+      "frames": 35,
+      "time": 1.0113
+    },
+    "languageSwitch": "PASS",
+    "homeNavigation": "PASS"
+  },
+  {
+    "name": "ko-390",
+    "result": "PASS",
+    "images": 18,
+    "enlarged": 18,
+    "slideLayout": "18 natural aspect ratios and image frames checked",
+    "pdf": "HTTP 200, PDF bytes match, link opened",
+    "playback": {
+      "duration": 23.7,
+      "width": 1280,
+      "height": 720,
+      "frames": 35,
+      "time": 1.0095
+    },
+    "languageSwitch": "PASS",
+    "homeNavigation": "PASS"
+  }
+]

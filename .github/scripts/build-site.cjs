@@ -84,3 +84,5 @@ fs.writeFileSync(path.join(docs,'seo-kdrum.html'),buildGuide());
 module.exports={head,header,footer,viewer,figure,esc,t,origin,repo,docs,data};
 
 require('./build-current-docs.cjs');
+
+require('./typeset-equations.cjs').build();

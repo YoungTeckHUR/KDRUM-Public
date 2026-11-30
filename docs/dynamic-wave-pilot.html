@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Technical review draft for the K-DRUM 1D dynamic-wave river-network solver.">
+<title>K-DRUM — 1D dynamic-wave hydraulics | Review draft</title>
+<style>
+:root{color-scheme:light;--ink:#173349;--muted:#516577;--line:#d7e4eb;--accent:#006b99;--bg:#f4f8fb}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,Arial,sans-serif;color:var(--ink);line-height:1.75}main{max-width:1060px;margin:auto;padding:28px 24px 80px}.eyebrow{color:var(--accent);font-weight:700;font-size:.88rem}.lead{font-size:1.12rem;max-width:790px}.summary-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:24px 0}.tile{border:1px solid var(--line);border-radius:10px;padding:16px}.tile strong{display:block;margin-bottom:5px}.tile p{margin:0;color:var(--muted);font-size:.93rem}h1{line-height:1.35;font-size:clamp(1.8rem,4vw,2.5rem)}h2{margin:36px 0 12px;font-size:1.45rem}.eq{padding:20px;border-radius:10px;background:var(--bg);overflow-x:auto;font-family:Georgia,serif;font-size:1.16rem;white-space:nowrap}.muted,small{color:var(--muted)}details{border:1px solid var(--line);border-radius:10px;margin:14px 0;padding:12px 18px}summary{cursor:pointer;font-weight:700}.figure-slot{border:1px dashed #9db5c4;border-radius:10px;padding:20px 22px;background:#f9fbfd}.figure-slot p{margin:.4rem 0} .section-nav{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}.section-nav a{display:inline-block;padding:5px 11px;border:1px solid var(--line);border-radius:20px;text-decoration:none;font-weight:600;font-size:.87rem}.section-nav a:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:3px}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}.tag{font-size:.8rem;font-weight:700;background:#eaf3f7;color:#145a73;padding:3px 9px;border-radius:20px}footer{margin-top:40px;border-top:1px solid var(--line);padding-top:20px;font-size:.87rem;color:var(--muted)}a{color:var(--accent)}@media(max-width:700px){main{padding:20px 16px 60px}.summary-grid{grid-template-columns:1fr}}
+.formula{max-width:100%;overflow-x:auto;padding:1rem;background:#f2f7fa}.formula math{font-family:"Cambria Math",math;font-size:1.1rem}</style>
+</head><body><main>
+<p class="eyebrow">K-DRUM technical content pilot · Internal review draft</p>
+<h1>One-dimensional dynamic-wave river hydraulics</h1>
+<p class="muted">The page proceeds from physical intuition to equations and numerical methods, then to measured test evidence. It is not linked from the public home page.</p>
+<nav aria-label="Page sections" class="section-nav"><a href="#concept">Physical concept</a><a href="#equations">Equations</a><a href="#algorithm">Methods</a><a href="#evidence">Test evidence</a></nav><p class="lead">River stage and discharge depend on momentum changes, bed and friction forces, cross-section geometry, downstream stage, and river-network connectivity. K-DRUM's one-dimensional dynamic-wave route resolves changes in water level and discharge along a connected river network.</p>
+<p><span class="tag">Implementation complete</span> <span class="tag">Basin-specific validation separate</span> <span class="tag">Official release separate</span></p>
+<div class="summary-grid">
+<div class="tile"><strong>What is predicted?</strong><p>Stage and discharge at river cross sections and network junctions.</p></div>
+<div class="tile"><strong>Why dynamic wave?</strong><p>Advective momentum is retained, unlike the local-inertial approximation.</p></div>
+<div class="tile"><strong>What data are needed?</strong><p>Cross sections, bed elevations, network connections and hydraulic boundaries.</p></div>
+</div>
+<section id="concept"><h2>1. Physical phenomena and domain</h2>
+<p>A rise in downstream stage can affect upstream water-surface slope and velocity. The model derives wetted area, top width, wetted perimeter and hydrostatic integrals from cross sections, while handling upstream, downstream and lateral boundaries consistently.</p>
+
+</section>
+<section id="equations"><h2>2. Governing equations</h2>
+<p>A representative conservative form of the one-dimensional Saint-Venant equations is shown below. For non-prismatic sections, pressure, geometry and friction/source terms require corresponding treatment.</p>
+<div class="formula" role="region" tabindex="0" aria-label="Continuity equation"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mfrac><mrow><mi mathvariant="normal">∂</mi><mi>A</mi></mrow><mrow><mi mathvariant="normal">∂</mi><mi>t</mi></mrow></mfrac><mo>+</mo><mfrac><mrow><mi mathvariant="normal">∂</mi><mi>Q</mi></mrow><mrow><mi mathvariant="normal">∂</mi><mi>x</mi></mrow></mfrac><mo>=</mo><msub><mi>q</mi><mi>l</mi></msub></mrow><annotation encoding="application/x-tex">\frac{\partial A}{\partial t}+\frac{\partial Q}{\partial x}=q_l</annotation></semantics></math></div>
+<div class="formula" role="region" tabindex="0" aria-label="Momentum equation"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mfrac><mrow><mi mathvariant="normal">∂</mi><mi>Q</mi></mrow><mrow><mi mathvariant="normal">∂</mi><mi>t</mi></mrow></mfrac><mo>+</mo><mfrac><mi mathvariant="normal">∂</mi><mrow><mi mathvariant="normal">∂</mi><mi>x</mi></mrow></mfrac><mrow><mo fence="true">(</mo><mfrac><msup><mi>Q</mi><mn>2</mn></msup><mi>A</mi></mfrac><mo>+</mo><mi>g</mi><msub><mi>I</mi><mn>1</mn></msub><mo fence="true">)</mo></mrow><mo>=</mo><msub><mi>S</mi><mrow><mi mathvariant="normal">g</mi><mi mathvariant="normal">e</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">m</mi></mrow></msub><mo>+</mo><msub><mi>S</mi><mrow><mi mathvariant="normal">f</mi><mi mathvariant="normal">r</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">c</mi></mrow></msub><mo>+</mo><msub><mi>S</mi><mrow><mi mathvariant="normal">l</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">t</mi></mrow></msub></mrow><annotation encoding="application/x-tex">\frac{\partial Q}{\partial t}+\frac{\partial}{\partial x}\left(\frac{Q^2}{A}+gI_1\right)=S_{\mathrm{geom}}+S_{\mathrm{fric}}+S_{\mathrm{lat}}</annotation></semantics></math></div>
+<p class="muted">A: wetted area [m²], Q: discharge [m³/s], qₗ: lateral discharge per river length [m²/s], g: gravity [m/s²], I₁: hydrostatic section integral [m³]. The source terms represent geometry, friction and lateral-momentum effects. Do not interpret the hydrostatic term and the sources as duplicating the water-surface slope. These are explanatory forms, not a reproduction of every discrete code term.</p>
+<details><summary>More on cross-section geometry and mass conservation</summary>
+<p>Measured X–Z relative shape is preserved and positioned using longitudinal bed levels. Treating all sections as rectangles can change stage–storage and conveyance relationships. Neighboring finite volumes share the same interface flux with opposite signs.</p>
+</details>
+</section>
+<section id="algorithm"><h2>3. Numerical methods</h2>
+<p>The dynamic-wave path uses finite-volume spatial discretization, HLLE-family numerical fluxes and selectable reconstruction. Backward Euler and TR-BDF2 are available in the implicit time-integration route, with nonlinear iterations reducing residuals. Numerical techniques should be distinguished from the governing physical equations.</p>
+<details><summary>Time integration, solution controls and interpretation</summary>
+<p>Implicit convergence does not by itself guarantee time-step-independent flood peaks or travel times. Time-resolution sensitivity and solution checks must be evaluated independently. Local-inertial and dynamic-wave solvers retain different momentum terms.</p>
+</details>
+
+</section>
+<section id="evidence"><h2>4. Basin test evidence</h2>
+<p>Bounded basin execution and conservation tests are distinct from observation-based accuracy. Detailed trial values and actual-result images require separate publication review; this review page presents no new trial results.</p>
+
+<details><summary>What must accompany a simulation figure?</summary><p>Disclose suitable basin and period information, solver selection, geometry and boundary assumptions, and whether run completion, conservation, observation accuracy and computational performance have actually been verified. Do not disclose private input paths or operational data.</p></details>
+</section>
+<section><h2>5. Independent image review</h2><p>All figures remain separate from approved technical prose. The asset register records the intended image, provenance, caption, replacement path and approval status. Unapproved figures and placeholders stay out of the live website.</p></section>
+<footer><a href="https://github.com/YoungTeckHUR/KDRUM-Public/blob/main/TECHNICAL_METHODS.md">Technical-methods reference</a> · 2026-11-30 internal Core trial evidence · <a href="visual-assets/README.md">Image-review requirements</a> · Draft only, not a public release.</footer>
+</main></body></html>
