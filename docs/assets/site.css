@@ -270,3 +270,6 @@
 .formula:focus-visible { outline:2px solid #14648c; outline-offset:2px; }
 .method-subtopic { margin-block:1.25rem; padding-block-start:.75rem; border-top:1px solid #c7d6df; }
 @media(max-width:600px){ .formula math { font-size:1rem; } }
+
+/* Original image evidence retains aspect ratio and full labels. */
+.verified-visuals{margin:1.8rem 0}.verified-result img{display:block;width:100%;height:auto;object-fit:contain}.verified-result figcaption{display:block}.verified-result figcaption p{margin:.65rem 0}.verified-result figcaption>a{display:block;margin-top:.65rem}.verified-result figcaption small{display:block}

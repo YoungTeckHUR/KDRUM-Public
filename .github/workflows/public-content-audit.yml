@@ -35,6 +35,46 @@ jobs:
           }
 
           approved_binary_assets = {
+              'docs/assets/results-20261130/viewer-1d-profile.png': {
+                  'max_bytes': 112477,
+                  'magic': b'\x89PNG\r\n\x1a\n',
+                  'sha256': 'ea20de800a7a4be04db02b5cdc34e5d07c749b1c3b599da59182abf6824cba19',
+              },
+              'docs/assets/results-20261130/viewer-1d-section.png': {
+                  'max_bytes': 120199,
+                  'magic': b'\x89PNG\r\n\x1a\n',
+                  'sha256': '6b417e1c870ced3dfaa4a288ef9d2603c477fc9e591c931d1adcf66cbd763de4',
+              },
+              'docs/assets/results-20261130/viewer-network.png': {
+                  'max_bytes': 116752,
+                  'magic': b'\x89PNG\r\n\x1a\n',
+                  'sha256': '4a018874af13eb916dc63b4250c8c56f7cd51b4f253bfd5f34fff261259b26c5',
+              },
+              'docs/assets/results-20261130/structure-orifice-replay.png': {
+                  'max_bytes': 104094,
+                  'magic': b'\x89PNG\r\n\x1a\n',
+                  'sha256': '08128340dce5dca0b0e27d041391bbfd00846b6c7e4ae8f045f24175eba337a3',
+              },
+              'docs/assets/results-20261130/floodviewer-native.png': {
+                  'max_bytes': 508087,
+                  'magic': b'\x89PNG\r\n\x1a\n',
+                  'sha256': '5ce6a8c0f2e0a65f76199230ac5ee1e7d82ae3ea10ec4b8249313a7e758bbb6d',
+              },
+              'docs/assets/results-20261130/studio-spatial-editor.png': {
+                  'max_bytes': 349622,
+                  'magic': b'\x89PNG\r\n\x1a\n',
+                  'sha256': '9dd0bfcfc6e550409af2b88b88e47da9c92760303d06f4f15866fb5c5de2e7aa',
+              },
+              'docs/assets/results-20261130/estuary-research-salinity.png': {
+                  'max_bytes': 129777,
+                  'magic': b'\x89PNG\r\n\x1a\n',
+                  'sha256': 'a2d0142eec0bf398a130db0c4784b0666dfb31b10bc3ed046dfeda4df241738f',
+              },
+              'docs/assets/results-20261130/estuary-research-velocity.png': {
+                  'max_bytes': 148536,
+                  'magic': b'\x89PNG\r\n\x1a\n',
+                  'sha256': '432d15fe00058df2f3f94a7ba713d746fbd4a2fd8ad193ed14e241df241295d2',
+              },
               'docs/assets/diagrams/feature-reference-wave2-2026-09-19/connected-river-network-en.webp': {
                   'max_bytes': 450_000,
                   'magic': b'RIFF',

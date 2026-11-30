@@ -8,12 +8,12 @@
       "feature": "dwnet",
       "kind": "physical-concept",
       "format": "svg-or-png",
-      "status": "awaiting-design-and-review",
-      "public": false,
+      "status": "reviewed-concept-for-website-draft",
+      "public": true,
       "alt_ko": "실측 횡단면과 상·하류 수위 영향의 물리 개념도",
       "caption_ko": "개념 설명용 그림(실제 계산 결과 아님)",
-      "source": null,
-      "asset_path": null
+      "source": ".github/scripts/engineering-figures.cjs",
+      "asset_path": "assets/diagrams/engineering-20261130/river1d-ko.svg"
     },
     {
       "id": "river-dw-solver",
@@ -44,12 +44,12 @@
       "feature": "river-viewer",
       "kind": "verified-software-screenshot",
       "format": "png",
-      "status": "awaiting-source-clearance",
-      "public": false,
+      "status": "screened-for-requested-website-draft",
+      "public": true,
       "alt_ko": "K-DRUM 1차원 하천 Viewer 실제 화면",
       "caption_ko": "실제 프로그램 화면",
-      "source": null,
-      "asset_path": null
+      "source": "Original archived Viewer fixture screen; see resultImages",
+      "asset_path": "assets/results-20261130/viewer-1d-profile.png"
     }
   ],
   "inventory": [
@@ -99,6 +99,478 @@
       "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Identity/navigation asset, outside the four technical illustration categories",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-engineering-20261130-erosion-en-svg",
+      "asset_path": "assets/diagrams/engineering-20261130/erosion-en.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "index.html"
+      ],
+      "sha256": "0a20e88d33720be72b8a59d723f1ce94645cf8c74fa7f736391411780df7a1dc",
+      "bytes": 3731,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-engineering-20261130-erosion-ko-svg",
+      "asset_path": "assets/diagrams/engineering-20261130/erosion-ko.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "ko/index.html"
+      ],
+      "sha256": "f7effe3a425b04cbfb9b365d7c113dabb1248047c0eda63f3a6131bafe6899f7",
+      "bytes": 3743,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-engineering-20261130-estuary-en-svg",
+      "asset_path": "assets/diagrams/engineering-20261130/estuary-en.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "index.html"
+      ],
+      "sha256": "38673bc09b41cb88c45aa18f8a09e7ee30aea43d179ceb1d5a17176026790998",
+      "bytes": 4706,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-engineering-20261130-estuary-ko-svg",
+      "asset_path": "assets/diagrams/engineering-20261130/estuary-ko.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "ko/index.html"
+      ],
+      "sha256": "c3b29a3ba3f6f6028176ea20ef41df38fc4274c1e2e42a885b9eb34e5d81e984",
+      "bytes": 4747,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-engineering-20261130-exchange-en-svg",
+      "asset_path": "assets/diagrams/engineering-20261130/exchange-en.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "index.html"
+      ],
+      "sha256": "b3b541c57ac0242c0aa5d4765bbd611218c11f900699a143aa5f22b3dc708026",
+      "bytes": 3232,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-engineering-20261130-exchange-ko-svg",
+      "asset_path": "assets/diagrams/engineering-20261130/exchange-ko.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "ko/index.html"
+      ],
+      "sha256": "5a1c4928cd6ccf2bfeded8725ca8bc4666070ea0d5e233ee581e022f90f5b7f2",
+      "bytes": 3267,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-engineering-20261130-hillslope-en-svg",
+      "asset_path": "assets/diagrams/engineering-20261130/hillslope-en.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "index.html"
+      ],
+      "sha256": "5a613fdd3a1883ef9f0b6de6f1e2e0d58e439439cd732353a70e9a3c1c480b4e",
+      "bytes": 4233,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-engineering-20261130-hillslope-ko-svg",
+      "asset_path": "assets/diagrams/engineering-20261130/hillslope-ko.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "ko/index.html"
+      ],
+      "sha256": "a6028dc19a98ba511a677ff04784537464c6410172a47d9c8d5bf84d8ba97354",
+      "bytes": 4303,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-engineering-20261130-inertia2d-en-svg",
+      "asset_path": "assets/diagrams/engineering-20261130/inertia2d-en.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "index.html"
+      ],
+      "sha256": "28217d011d57c5d8b7c4bba852e18bb891f22fc7f9adec7f925887973ed4e7f0",
+      "bytes": 4157,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-engineering-20261130-inertia2d-ko-svg",
+      "asset_path": "assets/diagrams/engineering-20261130/inertia2d-ko.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "ko/index.html"
+      ],
+      "sha256": "05d086d89a1c58e4a3bf4b45c58442cd7238256c7fa153fc8c9fa523de269b64",
+      "bytes": 4226,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-engineering-20261130-infiltration-en-svg",
+      "asset_path": "assets/diagrams/engineering-20261130/infiltration-en.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "index.html"
+      ],
+      "sha256": "efb82574a552d99a587432a3d5e79711a2f092f34b70fbb723277c9418ff6a7b",
+      "bytes": 3510,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-engineering-20261130-infiltration-ko-svg",
+      "asset_path": "assets/diagrams/engineering-20261130/infiltration-ko.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "ko/index.html"
+      ],
+      "sha256": "15c0628ef8de7cac6bec14fa13a0100af72d26155ace54431b3db438d02c70f1",
+      "bytes": 3608,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-engineering-20261130-kinematic-en-svg",
+      "asset_path": "assets/diagrams/engineering-20261130/kinematic-en.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "index.html"
+      ],
+      "sha256": "179c19c038b720b4dd3a123c8d33e83f3728d571cfaca134f698f4d923d657bf",
+      "bytes": 4241,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-engineering-20261130-kinematic-ko-svg",
+      "asset_path": "assets/diagrams/engineering-20261130/kinematic-ko.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "ko/index.html"
+      ],
+      "sha256": "b676de60b36a1c807a5bab873e12c9bc23aa603ed066ccf2420bbfd79fb4236e",
+      "bytes": 4292,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-engineering-20261130-layers-en-svg",
+      "asset_path": "assets/diagrams/engineering-20261130/layers-en.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "index.html"
+      ],
+      "sha256": "630b98a5a867ebcf192e6ae5193448a7cefd261b0626f60361ce8d08e7f2492b",
+      "bytes": 4916,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-engineering-20261130-layers-ko-svg",
+      "asset_path": "assets/diagrams/engineering-20261130/layers-ko.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "ko/index.html"
+      ],
+      "sha256": "f1913e17be977e2cf0121986cedf1b3c83a7032bcebd1e98ec2952ba381dc73a",
+      "bytes": 5036,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-engineering-20261130-parallel-en-svg",
+      "asset_path": "assets/diagrams/engineering-20261130/parallel-en.svg",
+      "kind": "numerical-architecture",
+      "usedBy": [
+        "index.html"
+      ],
+      "sha256": "c9a1823348c0a9c539979cb8b6726aa91aae19d1a93d303fd5b853db5e62aa2c",
+      "bytes": 5781,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-engineering-20261130-parallel-ko-svg",
+      "asset_path": "assets/diagrams/engineering-20261130/parallel-ko.svg",
+      "kind": "numerical-architecture",
+      "usedBy": [
+        "ko/index.html"
+      ],
+      "sha256": "575300bf6acc842ecbc8bf354a2c84c7e9cc5b917d2456ae69f7eace401e313c",
+      "bytes": 5822,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-engineering-20261130-reservoir-en-svg",
+      "asset_path": "assets/diagrams/engineering-20261130/reservoir-en.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "index.html"
+      ],
+      "sha256": "a81b1f08988790ed7970068ef106ee3e353f780be27dd832c610d181d0f08518",
+      "bytes": 3482,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-engineering-20261130-reservoir-ko-svg",
+      "asset_path": "assets/diagrams/engineering-20261130/reservoir-ko.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "ko/index.html"
+      ],
+      "sha256": "c0f6410c219e9fd04bfa30467072bbcbde8bc6dcbf972a17d704804ea3b97502",
+      "bytes": 3547,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-engineering-20261130-river1d-en-svg",
+      "asset_path": "assets/diagrams/engineering-20261130/river1d-en.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "index.html"
+      ],
+      "sha256": "760b901ea02709f0b5c31b4938599215ddfce47452f89e973ae2652b044b4a28",
+      "bytes": 3592,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-engineering-20261130-river1d-ko-svg",
+      "asset_path": "assets/diagrams/engineering-20261130/river1d-ko.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "ko/index.html"
+      ],
+      "sha256": "50a09ab3dba577f3754c47b51f7032b67e2f1cddee1fc771e04b0447948f1b66",
+      "bytes": 3676,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-engineering-20261130-sediment-en-svg",
+      "asset_path": "assets/diagrams/engineering-20261130/sediment-en.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "index.html"
+      ],
+      "sha256": "bb561fced54358edda04a7060a3c8246522b4c462485eeacb50b522ef48426c7",
+      "bytes": 3940,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-engineering-20261130-sediment-ko-svg",
+      "asset_path": "assets/diagrams/engineering-20261130/sediment-ko.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "ko/index.html"
+      ],
+      "sha256": "cb8ec9a2231dc82df273dd92237b234e9baa0bd041dbeea8fe147b0ec7e1bda0",
+      "bytes": 3994,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-engineering-20261130-structures-en-svg",
+      "asset_path": "assets/diagrams/engineering-20261130/structures-en.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "index.html"
+      ],
+      "sha256": "b7b2ebd514de2fc3c760530fb9a3891e2cf31ca1bf0734330df221ea1f6a3c4c",
+      "bytes": 3440,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-engineering-20261130-structures-ko-svg",
+      "asset_path": "assets/diagrams/engineering-20261130/structures-ko.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "ko/index.html"
+      ],
+      "sha256": "78710d1c0ef4b0eb48f32ce45ece0bef81b66c5a038a1de551bb2b996a984b47",
+      "bytes": 3508,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-engineering-20261130-swe2d-en-svg",
+      "asset_path": "assets/diagrams/engineering-20261130/swe2d-en.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "index.html"
+      ],
+      "sha256": "231f7a19903b473206386cc290e1001b303e7ce0aa016fef9a43353f80f85a04",
+      "bytes": 4131,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-engineering-20261130-swe2d-ko-svg",
+      "asset_path": "assets/diagrams/engineering-20261130/swe2d-ko.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "ko/index.html"
+      ],
+      "sha256": "14f1c9d05ca6f6a80ff64e5ae63a8fac97d1636328163ae2ca49769632744b33",
+      "bytes": 4210,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-engineering-20261130-system-en-svg",
+      "asset_path": "assets/diagrams/engineering-20261130/system-en.svg",
+      "kind": "physical-concept",
+      "usedBy": [],
+      "sha256": "f588472937d3aa7c13c294b2c77b735669bb48b03ab21decf58cc48b3191aeec",
+      "bytes": 6372,
+      "status": "retained-inactive-not-current-page",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-engineering-20261130-system-ko-svg",
+      "asset_path": "assets/diagrams/engineering-20261130/system-ko.svg",
+      "kind": "physical-concept",
+      "usedBy": [],
+      "sha256": "a1ec6404b7f0291bf4956a856c5ddd099324031a2269969fd1d590727875f331",
+      "bytes": 6471,
+      "status": "retained-inactive-not-current-page",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-engineering-20261130-thermal-en-svg",
+      "asset_path": "assets/diagrams/engineering-20261130/thermal-en.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "index.html"
+      ],
+      "sha256": "9988346272edfc88a627a36e71ee04edabf20f96f4872487f62f229d5b7876fa",
+      "bytes": 4595,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-engineering-20261130-thermal-ko-svg",
+      "asset_path": "assets/diagrams/engineering-20261130/thermal-ko.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "ko/index.html"
+      ],
+      "sha256": "8f6fca252c468bae57ff89aeddcf04364dd2a0babb6928c8635841d184ae110e",
+      "bytes": 4634,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-engineering-20261130-tracer-en-svg",
+      "asset_path": "assets/diagrams/engineering-20261130/tracer-en.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "index.html"
+      ],
+      "sha256": "56e9e39d714ca9c1866a894985e2f0fe628436b4151a8799b130f8876e40604d",
+      "bytes": 3946,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-engineering-20261130-tracer-ko-svg",
+      "asset_path": "assets/diagrams/engineering-20261130/tracer-ko.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "ko/index.html"
+      ],
+      "sha256": "780bb069a42463ac985b30a58d5592bb18d10e499a107533e81aab180d240fbf",
+      "bytes": 3984,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
       "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
     },
     {
@@ -317,12 +789,10 @@
       "id": "assets-diagrams-feature-reference-wave2-2026-09-19-conservative-tracer-path-en-svg",
       "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/conservative-tracer-path-en.svg",
       "kind": "physical-concept",
-      "usedBy": [
-        "index.html"
-      ],
+      "usedBy": [],
       "sha256": "60df4b0d929191e11cd41040cc5ba21357d1142aea3df5a8dcb90264cbaa792e",
       "bytes": 4866,
-      "status": "current-public-illustration",
+      "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
       "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
@@ -331,12 +801,10 @@
       "id": "assets-diagrams-feature-reference-wave2-2026-09-19-conservative-tracer-path-ko-svg",
       "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/conservative-tracer-path-ko.svg",
       "kind": "physical-concept",
-      "usedBy": [
-        "ko/index.html"
-      ],
+      "usedBy": [],
       "sha256": "3adb013e9ecaac864f7412e87737bd98979ffc011cf66ec3ce9cc1562164f3cd",
       "bytes": 4741,
-      "status": "current-public-illustration",
+      "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
       "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
@@ -413,12 +881,10 @@
       "id": "assets-diagrams-feature-reference-wave2-2026-09-19-estuary-xz-section-en-svg",
       "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/estuary-xz-section-en.svg",
       "kind": "physical-concept",
-      "usedBy": [
-        "index.html"
-      ],
+      "usedBy": [],
       "sha256": "03f5fe5db3e38963c14da697df8ed28f2654815f1c8e0ab435c0c9557781ac14",
       "bytes": 4148,
-      "status": "current-public-illustration",
+      "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
       "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
@@ -427,12 +893,10 @@
       "id": "assets-diagrams-feature-reference-wave2-2026-09-19-estuary-xz-section-ko-svg",
       "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/estuary-xz-section-ko.svg",
       "kind": "physical-concept",
-      "usedBy": [
-        "ko/index.html"
-      ],
+      "usedBy": [],
       "sha256": "7e979b93c890cac24f8e18c16b7c04239fef33feb3f831da0cff01c72f2066d2",
       "bytes": 4184,
-      "status": "current-public-illustration",
+      "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
       "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
@@ -465,12 +929,10 @@
       "id": "assets-diagrams-feature-reference-wave2-2026-09-19-hydraulic-structures-en-svg",
       "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/hydraulic-structures-en.svg",
       "kind": "physical-concept",
-      "usedBy": [
-        "index.html"
-      ],
+      "usedBy": [],
       "sha256": "777c846dfa9c95f732d74ae778a163f5c756dd2d64a8c260f5d2865d639f7229",
       "bytes": 3992,
-      "status": "current-public-illustration",
+      "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
       "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
@@ -479,12 +941,10 @@
       "id": "assets-diagrams-feature-reference-wave2-2026-09-19-hydraulic-structures-ko-svg",
       "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/hydraulic-structures-ko.svg",
       "kind": "physical-concept",
-      "usedBy": [
-        "ko/index.html"
-      ],
+      "usedBy": [],
       "sha256": "bad6051928d0477fa5f80470b15c950d88fc1f05f53b11a8917dce6f6e00ea06",
       "bytes": 3962,
-      "status": "current-public-illustration",
+      "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
       "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
@@ -549,12 +1009,10 @@
       "id": "assets-diagrams-feature-reference-wave2-2026-09-19-local-inertia-grid-en-svg",
       "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/local-inertia-grid-en.svg",
       "kind": "numerical-architecture",
-      "usedBy": [
-        "index.html"
-      ],
+      "usedBy": [],
       "sha256": "0b8fb150b880fcf8b0f3dc5600b0478c30c618b02ea4b7009fed8438cc4e7c9a",
       "bytes": 5950,
-      "status": "current-public-illustration",
+      "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
       "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
@@ -563,12 +1021,10 @@
       "id": "assets-diagrams-feature-reference-wave2-2026-09-19-local-inertia-grid-ko-svg",
       "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/local-inertia-grid-ko.svg",
       "kind": "numerical-architecture",
-      "usedBy": [
-        "ko/index.html"
-      ],
+      "usedBy": [],
       "sha256": "6ac7b3499d48c41728215a8a0c9a11b57cdcb5ac5228625c5ef847ebddcd90af",
       "bytes": 6024,
-      "status": "current-public-illustration",
+      "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
       "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
@@ -605,12 +1061,10 @@
       "id": "assets-diagrams-feature-reference-wave2-2026-09-19-parallel-execution-modes-en-svg",
       "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/parallel-execution-modes-en.svg",
       "kind": "numerical-architecture",
-      "usedBy": [
-        "index.html"
-      ],
+      "usedBy": [],
       "sha256": "c91010bd1bee6bc4a12e23f3fd15f98387fd460587beefed3a4d4417db332692",
       "bytes": 5702,
-      "status": "current-public-illustration",
+      "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
       "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
@@ -619,12 +1073,10 @@
       "id": "assets-diagrams-feature-reference-wave2-2026-09-19-parallel-execution-modes-ko-svg",
       "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/parallel-execution-modes-ko.svg",
       "kind": "numerical-architecture",
-      "usedBy": [
-        "ko/index.html"
-      ],
+      "usedBy": [],
       "sha256": "819c01c3efd0a187d1549fb1f92dc67974bfa370c385ea0b4337c025ef078285",
       "bytes": 5730,
-      "status": "current-public-illustration",
+      "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
       "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
@@ -689,12 +1141,10 @@
       "id": "assets-diagrams-feature-reference-wave2-2026-09-19-reservoir-operation-en-svg",
       "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/reservoir-operation-en.svg",
       "kind": "physical-concept",
-      "usedBy": [
-        "index.html"
-      ],
+      "usedBy": [],
       "sha256": "94c0faa512e720c5b77fc4d3525d0e0aec44650a3bbb98b16f8ac705a64c7cc7",
       "bytes": 4858,
-      "status": "current-public-illustration",
+      "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
       "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
@@ -703,12 +1153,10 @@
       "id": "assets-diagrams-feature-reference-wave2-2026-09-19-reservoir-operation-ko-svg",
       "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/reservoir-operation-ko.svg",
       "kind": "physical-concept",
-      "usedBy": [
-        "ko/index.html"
-      ],
+      "usedBy": [],
       "sha256": "fcd316586360248042e9f6455e43981e3b448c8cb5715e5a67668bd753d106ff",
       "bytes": 4970,
-      "status": "current-public-illustration",
+      "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
       "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
@@ -813,12 +1261,10 @@
       "id": "assets-diagrams-feature-reference-wave2-2026-09-19-river-floodplain-coupling-en-svg",
       "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/river-floodplain-coupling-en.svg",
       "kind": "physical-concept",
-      "usedBy": [
-        "index.html"
-      ],
+      "usedBy": [],
       "sha256": "a63f977f111d53d9e73620691780aae757fcf9ec6e6b8331adacfd04a53573e3",
       "bytes": 6257,
-      "status": "current-public-illustration",
+      "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
       "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
@@ -827,12 +1273,10 @@
       "id": "assets-diagrams-feature-reference-wave2-2026-09-19-river-floodplain-coupling-ko-svg",
       "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/river-floodplain-coupling-ko.svg",
       "kind": "physical-concept",
-      "usedBy": [
-        "ko/index.html"
-      ],
+      "usedBy": [],
       "sha256": "fc39bfc2e8cc87ad68854b70f07080466d0e4639051bb4c6b385eafa4f2d8018",
       "bytes": 6247,
-      "status": "current-public-illustration",
+      "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
       "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
@@ -909,12 +1353,10 @@
       "id": "assets-diagrams-feature-reference-wave2-2026-09-19-sediment-transport-pathways-en-svg",
       "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/sediment-transport-pathways-en.svg",
       "kind": "physical-concept",
-      "usedBy": [
-        "index.html"
-      ],
+      "usedBy": [],
       "sha256": "c52407a8b5f92df11e8bd7fcafe2bceacc21577a5623f2b4a8fe37c892917104",
       "bytes": 4102,
-      "status": "current-public-illustration",
+      "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
       "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
@@ -923,12 +1365,10 @@
       "id": "assets-diagrams-feature-reference-wave2-2026-09-19-sediment-transport-pathways-ko-svg",
       "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/sediment-transport-pathways-ko.svg",
       "kind": "physical-concept",
-      "usedBy": [
-        "ko/index.html"
-      ],
+      "usedBy": [],
       "sha256": "25bfa1912b207092407fe5d345975dd51c6c1a6f7ca0748c3050fdf374e04c2e",
       "bytes": 4148,
-      "status": "current-public-illustration",
+      "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
       "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
@@ -1373,8 +1813,8 @@
       "usedBy": [
         "index.html"
       ],
-      "sha256": "01046d4128baecb32a385de863518453cca4fafcedc2a182e77a2f4ea3e14fe9",
-      "bytes": 7446,
+      "sha256": "630b98a5a867ebcf192e6ae5193448a7cefd261b0626f60361ce8d08e7f2492b",
+      "bytes": 4916,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -1387,8 +1827,8 @@
       "usedBy": [
         "ko/index.html"
       ],
-      "sha256": "dc3b0b5ceb1877868791b36cbc6a0281b178a6542f72bd0f47ae4b61a0c4b05b",
-      "bytes": 7576,
+      "sha256": "f1913e17be977e2cf0121986cedf1b3c83a7032bcebd1e98ec2952ba381dc73a",
+      "bytes": 5036,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -1401,8 +1841,8 @@
       "usedBy": [
         "index.html"
       ],
-      "sha256": "bd47203bb040853bc22a3593c6dca2777abb8ae7a960d77c7508560c98297ea2",
-      "bytes": 5763,
+      "sha256": "f588472937d3aa7c13c294b2c77b735669bb48b03ab21decf58cc48b3191aeec",
+      "bytes": 6372,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -1415,8 +1855,8 @@
       "usedBy": [
         "ko/index.html"
       ],
-      "sha256": "74129d27efe700b314d8bedc09b17b07c17742ab206e75425084332da3793c68",
-      "bytes": 5857,
+      "sha256": "a1ec6404b7f0291bf4956a856c5ddd099324031a2269969fd1d590727875f331",
+      "bytes": 6471,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -1594,12 +2034,10 @@
       "id": "assets-diagrams-thermal-thermal-process-en-svg",
       "asset_path": "assets/diagrams/thermal/thermal-process-en.svg",
       "kind": "physical-concept",
-      "usedBy": [
-        "index.html"
-      ],
+      "usedBy": [],
       "sha256": "0aa930cece71c4777a0f8cbd7530431e7956d96fd7942cef497a2f8f0f632c6c",
       "bytes": 5394,
-      "status": "current-public-illustration",
+      "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
       "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
@@ -1608,12 +2046,10 @@
       "id": "assets-diagrams-thermal-thermal-process-ko-svg",
       "asset_path": "assets/diagrams/thermal/thermal-process-ko.svg",
       "kind": "physical-concept",
-      "usedBy": [
-        "ko/index.html"
-      ],
+      "usedBy": [],
       "sha256": "03ed17e39defa5704802f51ad887cf694b31afba17b53e2f55fce9c39bee13b7",
       "bytes": 5411,
-      "status": "current-public-illustration",
+      "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
       "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
@@ -1960,6 +2396,230 @@
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Identity/navigation asset, outside the four technical illustration categories",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "conditions": {
+        "ko": "낙동강 하구를 대상으로 한 72시간 연구계산의 24·48·72 h 저장장. 좌안 근사와 합성 외해·연구용 경계를 포함합니다. 실제 지리·관측 검보정과 Studio/Viewer 통합은 미검증이며 현장 예측·운영 승인 자료가 아닙니다.",
+        "en": "24/48/72 h fields from a 72-hour Nakdong-estuary research calculation using a left-channel approximation, synthetic offshore extension and research boundaries. Geographic/observational calibration and Studio/Viewer integration are unverified; this is not an approved field forecast or operating study."
+      },
+      "caption": {
+        "ko": "연직 2DV 연구계산의 염분 분포",
+        "en": "Salinity in a longitudinal–vertical research run"
+      },
+      "resolution": {
+        "width": 1873,
+        "height": 1227
+      },
+      "publicReview": "screened-for-requested-website-draft",
+      "id": "assets-results-20261130-estuary-research-salinity-png",
+      "asset_path": "assets/results-20261130/estuary-research-salinity.png",
+      "kind": "verified-simulation-output",
+      "usedBy": [
+        "index.html",
+        "ko/index.html"
+      ],
+      "sha256": "a2d0142eec0bf398a130db0c4784b0666dfb31b10bc3ed046dfeda4df241738f",
+      "bytes": 129777,
+      "status": "reviewed-original-for-user-review",
+      "provenance": "Estuary original archived numerical-output figure",
+      "verification": "Byte-identical source image; caption and public-suitability review in resultImages; no new model run",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "conditions": {
+        "ko": "낙동강 하구를 대상으로 한 72시간 연구계산의 24·48·72 h 저장장. 좌안 근사와 합성 외해·연구용 경계를 포함합니다. 실제 지리·관측 검보정과 Studio/Viewer 통합은 미검증이며 현장 예측·운영 승인 자료가 아닙니다. 양의 유속은 하류 방향입니다.",
+        "en": "24/48/72 h fields from a 72-hour Nakdong-estuary research calculation using a left-channel approximation, synthetic offshore extension and research boundaries. Geographic/observational calibration and Studio/Viewer integration are unverified; this is not an approved field forecast or operating study. Positive velocity is downstream."
+      },
+      "caption": {
+        "ko": "같은 연구계산의 종방향 유속",
+        "en": "Longitudinal velocity from the same research run"
+      },
+      "resolution": {
+        "width": 1873,
+        "height": 1227
+      },
+      "publicReview": "screened-for-requested-website-draft",
+      "id": "assets-results-20261130-estuary-research-velocity-png",
+      "asset_path": "assets/results-20261130/estuary-research-velocity.png",
+      "kind": "verified-simulation-output",
+      "usedBy": [
+        "index.html",
+        "ko/index.html"
+      ],
+      "sha256": "432d15fe00058df2f3f94a7ba713d746fbd4a2fd8ad193ed14e241df241295d2",
+      "bytes": 148536,
+      "status": "reviewed-original-for-user-review",
+      "provenance": "Estuary original archived numerical-output figure",
+      "verification": "Byte-identical source image; caption and public-suitability review in resultImages; no new model run",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "conditions": {
+        "ko": "기존 native GUI 시험의 FLOOD 최종 저장 프레임(2.67 h). 지형 위 결과 표시와 범례를 보이는 소프트웨어 시험이며 관측 침수범위 검증은 아닙니다.",
+        "en": "Final retained FLOOD frame (2.67 h) from native GUI acceptance. This shows terrain/result display and its legend, not validation against observed inundation."
+      },
+      "caption": {
+        "ko": "FloodViewer의 수평 결과 표시 화면",
+        "en": "Horizontal-result display in FloodViewer"
+      },
+      "resolution": {
+        "width": 1482,
+        "height": 864
+      },
+      "publicReview": "screened-for-requested-website-draft",
+      "id": "assets-results-20261130-floodviewer-native-png",
+      "asset_path": "assets/results-20261130/floodviewer-native.png",
+      "kind": "verified-software-screenshot",
+      "usedBy": [
+        "index.html",
+        "ko/index.html"
+      ],
+      "sha256": "5ce6a8c0f2e0a65f76199230ac5ee1e7d82ae3ea10ec4b8249313a7e758bbb6d",
+      "bytes": 508087,
+      "status": "reviewed-original-for-user-review",
+      "provenance": "Flood original archived application capture",
+      "verification": "Byte-identical source image; caption and public-suitability review in resultImages; no new model run",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "conditions": {
+        "ko": "실유역 입력과 저장 유량 재생에 합성 오리피스 제원을 추가한 제한 시험. 현장 수문 성능·운영 개도·홍수위 관측 검증 자료가 아닙니다.",
+        "en": "Limited replay test with basin inputs and synthetic orifice dimensions. It is not field gate calibration, an operating schedule or observed flood-level validation."
+      },
+      "caption": {
+        "ko": "고정 오리피스 시험의 양측 수위·유량",
+        "en": "Head and discharge in a fixed-orifice test"
+      },
+      "resolution": {
+        "width": 1320,
+        "height": 820
+      },
+      "publicReview": "screened-for-requested-website-draft",
+      "id": "assets-results-20261130-structure-orifice-replay-png",
+      "asset_path": "assets/results-20261130/structure-orifice-replay.png",
+      "kind": "verified-software-screenshot",
+      "usedBy": [
+        "index.html",
+        "ko/index.html"
+      ],
+      "sha256": "08128340dce5dca0b0e27d041391bbfd00846b6c7e4ae8f045f24175eba337a3",
+      "bytes": 104094,
+      "status": "reviewed-original-for-user-review",
+      "provenance": "Core original archived application capture",
+      "verification": "Byte-identical source image; caption and public-suitability review in resultImages; no new model run",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "conditions": {
+        "ko": "기존 Studio 수용시험의 입력자료 편집 화면. 지도상 추정 단면과 원본 측점의 차이는 화면에 표시된 설명을 따르며, 실제 측량 또는 모의 완료 결과로 해석하지 않습니다.",
+        "en": "Input-editing screen from retained Studio acceptance. Respect the displayed distinction between approximate map sections and source points; this is not a survey or completed simulation result."
+      },
+      "caption": {
+        "ko": "Studio 공간자료와 단면 편집 화면",
+        "en": "Spatial data and section editing in Studio"
+      },
+      "resolution": {
+        "width": 1920,
+        "height": 1080
+      },
+      "publicReview": "screened-for-requested-website-draft",
+      "id": "assets-results-20261130-studio-spatial-editor-png",
+      "asset_path": "assets/results-20261130/studio-spatial-editor.png",
+      "kind": "verified-software-screenshot",
+      "usedBy": [
+        "index.html",
+        "ko/index.html"
+      ],
+      "sha256": "9dd0bfcfc6e550409af2b88b88e47da9c92760303d06f4f15866fb5c5de2e7aa",
+      "bytes": 349622,
+      "status": "reviewed-original-for-user-review",
+      "provenance": "Studio original archived application capture",
+      "verification": "Byte-identical source image; caption and public-suitability review in resultImages; no new model run",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "conditions": {
+        "ko": "보존된 1D 단일시각 입력자료를 읽은 실제 프로그램 화면. 2020-07-29 01:00의 초기 수위를 표시하며 시간 변화나 관측 정확도를 검증한 결과가 아닙니다.",
+        "en": "Actual application rendering of a retained single-time 1D fixture. Initial water level at 2020-07-29 01:00; this does not demonstrate temporal dynamics or observation-based accuracy."
+      },
+      "caption": {
+        "ko": "1D Viewer의 종단면 표시",
+        "en": "Longitudinal profile in the 1D Viewer"
+      },
+      "resolution": {
+        "width": 1918,
+        "height": 986
+      },
+      "publicReview": "screened-for-requested-website-draft",
+      "id": "assets-results-20261130-viewer-1d-profile-png",
+      "asset_path": "assets/results-20261130/viewer-1d-profile.png",
+      "kind": "verified-software-screenshot",
+      "usedBy": [
+        "index.html",
+        "ko/index.html"
+      ],
+      "sha256": "ea20de800a7a4be04db02b5cdc34e5d07c749b1c3b599da59182abf6824cba19",
+      "bytes": 112477,
+      "status": "reviewed-original-for-user-review",
+      "provenance": "River original archived application capture",
+      "verification": "Byte-identical source image; caption and public-suitability review in resultImages; no new model run",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "conditions": {
+        "ko": "보존된 1D 단일시각 입력자료를 읽은 실제 프로그램 화면. 2020-07-29 01:00의 초기 수위를 표시하며 시간 변화나 관측 정확도를 검증한 결과가 아닙니다.",
+        "en": "Actual application rendering of a retained single-time 1D fixture. Initial water level at 2020-07-29 01:00; this does not demonstrate temporal dynamics or observation-based accuracy."
+      },
+      "caption": {
+        "ko": "1D Viewer의 선택 횡단면",
+        "en": "Selected cross section in the 1D Viewer"
+      },
+      "resolution": {
+        "width": 1918,
+        "height": 986
+      },
+      "publicReview": "screened-for-requested-website-draft",
+      "id": "assets-results-20261130-viewer-1d-section-png",
+      "asset_path": "assets/results-20261130/viewer-1d-section.png",
+      "kind": "verified-software-screenshot",
+      "usedBy": [
+        "index.html",
+        "ko/index.html"
+      ],
+      "sha256": "6b417e1c870ced3dfaa4a288ef9d2603c477fc9e591c931d1adcf66cbd763de4",
+      "bytes": 120199,
+      "status": "reviewed-original-for-user-review",
+      "provenance": "River original archived application capture",
+      "verification": "Byte-identical source image; caption and public-suitability review in resultImages; no new model run",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "conditions": {
+        "ko": "보존된 1D 단일시각 입력자료를 읽은 실제 프로그램 화면. 2020-07-29 01:00의 초기 수위를 표시하며 시간 변화나 관측 정확도를 검증한 결과가 아닙니다.",
+        "en": "Actual application rendering of a retained single-time 1D fixture. Initial water level at 2020-07-29 01:00; this does not demonstrate temporal dynamics or observation-based accuracy."
+      },
+      "caption": {
+        "ko": "1D Viewer의 하천망 표시",
+        "en": "River-network display in the 1D Viewer"
+      },
+      "resolution": {
+        "width": 1918,
+        "height": 986
+      },
+      "publicReview": "screened-for-requested-website-draft",
+      "id": "assets-results-20261130-viewer-network-png",
+      "asset_path": "assets/results-20261130/viewer-network.png",
+      "kind": "verified-software-screenshot",
+      "usedBy": [
+        "index.html",
+        "ko/index.html"
+      ],
+      "sha256": "4a018874af13eb916dc63b4250c8c56f7cd51b4f253bfd5f34fff261259b26c5",
+      "bytes": 116752,
+      "status": "reviewed-original-for-user-review",
+      "provenance": "River original archived application capture",
+      "verification": "Byte-identical source image; caption and public-suitability review in resultImages; no new model run",
       "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
     },
     {
@@ -2316,5 +2976,926 @@
       "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
     }
   ],
-  "inventoryNote": "Four technical kinds: physical-concept, numerical-architecture, verified-simulation-output, verified-software-screenshot. Branding and QR assets are separately identified. Pending actual results/screenshots remain public:false and are not substituted with synthetic results."
+  "inventoryNote": "Four technical kinds: physical-concept, numerical-architecture, verified-simulation-output, verified-software-screenshot. Branding and QR assets are separately identified. Pending actual results/screenshots remain public:false and are not substituted with synthetic results.",
+  "resultImages": [
+    {
+      "id": "viewer-1d-profile",
+      "asset_path": "assets/results-20261130/viewer-1d-profile.png",
+      "features": [
+        "river-viewer",
+        "dwnet"
+      ],
+      "kind": "verified-software-screenshot",
+      "source": "River original archived application capture",
+      "original_sha256": "ea20de800a7a4be04db02b5cdc34e5d07c749b1c3b599da59182abf6824cba19",
+      "sha256": "ea20de800a7a4be04db02b5cdc34e5d07c749b1c3b599da59182abf6824cba19",
+      "bytes": 112477,
+      "width": 1918,
+      "height": 986,
+      "captionKo": "1D Viewer의 종단면 표시",
+      "captionEn": "Longitudinal profile in the 1D Viewer",
+      "conditionsKo": "보존된 1D 단일시각 입력자료를 읽은 실제 프로그램 화면. 2020-07-29 01:00의 초기 수위를 표시하며 시간 변화나 관측 정확도를 검증한 결과가 아닙니다.",
+      "conditionsEn": "Actual application rendering of a retained single-time 1D fixture. Initial water level at 2020-07-29 01:00; this does not demonstrate temporal dynamics or observation-based accuracy.",
+      "observationValidation": "not-established-by-this-image",
+      "publicReview": "screened-for-requested-website-draft",
+      "reviewDate": "2026-11-30",
+      "reviewFindings": [
+        "Original pixels, axes, units and values preserved byte for byte",
+        "No credentials, personal identifiers or workstation paths visible",
+        "Caption separates application/experiment evidence from observation-based accuracy",
+        "Final website publication remains subject to user review"
+      ],
+      "replacement": "Replace the independent original file only after provenance and public-suitability review; update hash, dimensions, bilingual captions and the safety allowlist."
+    },
+    {
+      "id": "viewer-1d-section",
+      "asset_path": "assets/results-20261130/viewer-1d-section.png",
+      "features": [
+        "river-viewer",
+        "dwnet"
+      ],
+      "kind": "verified-software-screenshot",
+      "source": "River original archived application capture",
+      "original_sha256": "6b417e1c870ced3dfaa4a288ef9d2603c477fc9e591c931d1adcf66cbd763de4",
+      "sha256": "6b417e1c870ced3dfaa4a288ef9d2603c477fc9e591c931d1adcf66cbd763de4",
+      "bytes": 120199,
+      "width": 1918,
+      "height": 986,
+      "captionKo": "1D Viewer의 선택 횡단면",
+      "captionEn": "Selected cross section in the 1D Viewer",
+      "conditionsKo": "보존된 1D 단일시각 입력자료를 읽은 실제 프로그램 화면. 2020-07-29 01:00의 초기 수위를 표시하며 시간 변화나 관측 정확도를 검증한 결과가 아닙니다.",
+      "conditionsEn": "Actual application rendering of a retained single-time 1D fixture. Initial water level at 2020-07-29 01:00; this does not demonstrate temporal dynamics or observation-based accuracy.",
+      "observationValidation": "not-established-by-this-image",
+      "publicReview": "screened-for-requested-website-draft",
+      "reviewDate": "2026-11-30",
+      "reviewFindings": [
+        "Original pixels, axes, units and values preserved byte for byte",
+        "No credentials, personal identifiers or workstation paths visible",
+        "Caption separates application/experiment evidence from observation-based accuracy",
+        "Final website publication remains subject to user review"
+      ],
+      "replacement": "Replace the independent original file only after provenance and public-suitability review; update hash, dimensions, bilingual captions and the safety allowlist."
+    },
+    {
+      "id": "viewer-network",
+      "asset_path": "assets/results-20261130/viewer-network.png",
+      "features": [
+        "junction"
+      ],
+      "kind": "verified-software-screenshot",
+      "source": "River original archived application capture",
+      "original_sha256": "4a018874af13eb916dc63b4250c8c56f7cd51b4f253bfd5f34fff261259b26c5",
+      "sha256": "4a018874af13eb916dc63b4250c8c56f7cd51b4f253bfd5f34fff261259b26c5",
+      "bytes": 116752,
+      "width": 1918,
+      "height": 986,
+      "captionKo": "1D Viewer의 하천망 표시",
+      "captionEn": "River-network display in the 1D Viewer",
+      "conditionsKo": "보존된 1D 단일시각 입력자료를 읽은 실제 프로그램 화면. 2020-07-29 01:00의 초기 수위를 표시하며 시간 변화나 관측 정확도를 검증한 결과가 아닙니다.",
+      "conditionsEn": "Actual application rendering of a retained single-time 1D fixture. Initial water level at 2020-07-29 01:00; this does not demonstrate temporal dynamics or observation-based accuracy.",
+      "observationValidation": "not-established-by-this-image",
+      "publicReview": "screened-for-requested-website-draft",
+      "reviewDate": "2026-11-30",
+      "reviewFindings": [
+        "Original pixels, axes, units and values preserved byte for byte",
+        "No credentials, personal identifiers or workstation paths visible",
+        "Caption separates application/experiment evidence from observation-based accuracy",
+        "Final website publication remains subject to user review"
+      ],
+      "replacement": "Replace the independent original file only after provenance and public-suitability review; update hash, dimensions, bilingual captions and the safety allowlist."
+    },
+    {
+      "id": "structure-orifice-replay",
+      "asset_path": "assets/results-20261130/structure-orifice-replay.png",
+      "features": [
+        "structures"
+      ],
+      "kind": "verified-software-screenshot",
+      "source": "Core original archived application capture",
+      "original_sha256": "08128340dce5dca0b0e27d041391bbfd00846b6c7e4ae8f045f24175eba337a3",
+      "sha256": "08128340dce5dca0b0e27d041391bbfd00846b6c7e4ae8f045f24175eba337a3",
+      "bytes": 104094,
+      "width": 1320,
+      "height": 820,
+      "captionKo": "고정 오리피스 시험의 양측 수위·유량",
+      "captionEn": "Head and discharge in a fixed-orifice test",
+      "conditionsKo": "실유역 입력과 저장 유량 재생에 합성 오리피스 제원을 추가한 제한 시험. 현장 수문 성능·운영 개도·홍수위 관측 검증 자료가 아닙니다.",
+      "conditionsEn": "Limited replay test with basin inputs and synthetic orifice dimensions. It is not field gate calibration, an operating schedule or observed flood-level validation.",
+      "observationValidation": "not-established-by-this-image",
+      "publicReview": "screened-for-requested-website-draft",
+      "reviewDate": "2026-11-30",
+      "reviewFindings": [
+        "Original pixels, axes, units and values preserved byte for byte",
+        "No credentials, personal identifiers or workstation paths visible",
+        "Caption separates application/experiment evidence from observation-based accuracy",
+        "Final website publication remains subject to user review"
+      ],
+      "replacement": "Replace the independent original file only after provenance and public-suitability review; update hash, dimensions, bilingual captions and the safety allowlist."
+    },
+    {
+      "id": "floodviewer-native",
+      "asset_path": "assets/results-20261130/floodviewer-native.png",
+      "features": [
+        "viewer",
+        "local-inertia"
+      ],
+      "kind": "verified-software-screenshot",
+      "source": "Flood original archived application capture",
+      "original_sha256": "5ce6a8c0f2e0a65f76199230ac5ee1e7d82ae3ea10ec4b8249313a7e758bbb6d",
+      "sha256": "5ce6a8c0f2e0a65f76199230ac5ee1e7d82ae3ea10ec4b8249313a7e758bbb6d",
+      "bytes": 508087,
+      "width": 1482,
+      "height": 864,
+      "captionKo": "FloodViewer의 수평 결과 표시 화면",
+      "captionEn": "Horizontal-result display in FloodViewer",
+      "conditionsKo": "기존 native GUI 시험의 FLOOD 최종 저장 프레임(2.67 h). 지형 위 결과 표시와 범례를 보이는 소프트웨어 시험이며 관측 침수범위 검증은 아닙니다.",
+      "conditionsEn": "Final retained FLOOD frame (2.67 h) from native GUI acceptance. This shows terrain/result display and its legend, not validation against observed inundation.",
+      "observationValidation": "not-established-by-this-image",
+      "publicReview": "screened-for-requested-website-draft",
+      "reviewDate": "2026-11-30",
+      "reviewFindings": [
+        "Original pixels, axes, units and values preserved byte for byte",
+        "No credentials, personal identifiers or workstation paths visible",
+        "Caption separates application/experiment evidence from observation-based accuracy",
+        "Final website publication remains subject to user review"
+      ],
+      "replacement": "Replace the independent original file only after provenance and public-suitability review; update hash, dimensions, bilingual captions and the safety allowlist."
+    },
+    {
+      "id": "studio-spatial-editor",
+      "asset_path": "assets/results-20261130/studio-spatial-editor.png",
+      "features": [
+        "inputstudio"
+      ],
+      "kind": "verified-software-screenshot",
+      "source": "Studio original archived application capture",
+      "original_sha256": "9dd0bfcfc6e550409af2b88b88e47da9c92760303d06f4f15866fb5c5de2e7aa",
+      "sha256": "9dd0bfcfc6e550409af2b88b88e47da9c92760303d06f4f15866fb5c5de2e7aa",
+      "bytes": 349622,
+      "width": 1920,
+      "height": 1080,
+      "captionKo": "Studio 공간자료와 단면 편집 화면",
+      "captionEn": "Spatial data and section editing in Studio",
+      "conditionsKo": "기존 Studio 수용시험의 입력자료 편집 화면. 지도상 추정 단면과 원본 측점의 차이는 화면에 표시된 설명을 따르며, 실제 측량 또는 모의 완료 결과로 해석하지 않습니다.",
+      "conditionsEn": "Input-editing screen from retained Studio acceptance. Respect the displayed distinction between approximate map sections and source points; this is not a survey or completed simulation result.",
+      "observationValidation": "not-established-by-this-image",
+      "publicReview": "screened-for-requested-website-draft",
+      "reviewDate": "2026-11-30",
+      "reviewFindings": [
+        "Original pixels, axes, units and values preserved byte for byte",
+        "No credentials, personal identifiers or workstation paths visible",
+        "Caption separates application/experiment evidence from observation-based accuracy",
+        "Final website publication remains subject to user review"
+      ],
+      "replacement": "Replace the independent original file only after provenance and public-suitability review; update hash, dimensions, bilingual captions and the safety allowlist."
+    },
+    {
+      "id": "estuary-research-salinity",
+      "asset_path": "assets/results-20261130/estuary-research-salinity.png",
+      "features": [
+        "estuary"
+      ],
+      "kind": "verified-simulation-output",
+      "source": "Estuary original archived numerical-output figure",
+      "original_sha256": "a2d0142eec0bf398a130db0c4784b0666dfb31b10bc3ed046dfeda4df241738f",
+      "sha256": "a2d0142eec0bf398a130db0c4784b0666dfb31b10bc3ed046dfeda4df241738f",
+      "bytes": 129777,
+      "width": 1873,
+      "height": 1227,
+      "captionKo": "연직 2DV 연구계산의 염분 분포",
+      "captionEn": "Salinity in a longitudinal–vertical research run",
+      "conditionsKo": "낙동강 하구를 대상으로 한 72시간 연구계산의 24·48·72 h 저장장. 좌안 근사와 합성 외해·연구용 경계를 포함합니다. 실제 지리·관측 검보정과 Studio/Viewer 통합은 미검증이며 현장 예측·운영 승인 자료가 아닙니다.",
+      "conditionsEn": "24/48/72 h fields from a 72-hour Nakdong-estuary research calculation using a left-channel approximation, synthetic offshore extension and research boundaries. Geographic/observational calibration and Studio/Viewer integration are unverified; this is not an approved field forecast or operating study.",
+      "observationValidation": "not-established-by-this-image",
+      "publicReview": "screened-for-requested-website-draft",
+      "reviewDate": "2026-11-30",
+      "reviewFindings": [
+        "Original pixels, axes, units and values preserved byte for byte",
+        "No credentials, personal identifiers or workstation paths visible",
+        "Caption separates application/experiment evidence from observation-based accuracy",
+        "Final website publication remains subject to user review"
+      ],
+      "replacement": "Replace the independent original file only after provenance and public-suitability review; update hash, dimensions, bilingual captions and the safety allowlist."
+    },
+    {
+      "id": "estuary-research-velocity",
+      "asset_path": "assets/results-20261130/estuary-research-velocity.png",
+      "features": [
+        "estuary"
+      ],
+      "kind": "verified-simulation-output",
+      "source": "Estuary original archived numerical-output figure",
+      "original_sha256": "432d15fe00058df2f3f94a7ba713d746fbd4a2fd8ad193ed14e241df241295d2",
+      "sha256": "432d15fe00058df2f3f94a7ba713d746fbd4a2fd8ad193ed14e241df241295d2",
+      "bytes": 148536,
+      "width": 1873,
+      "height": 1227,
+      "captionKo": "같은 연구계산의 종방향 유속",
+      "captionEn": "Longitudinal velocity from the same research run",
+      "conditionsKo": "낙동강 하구를 대상으로 한 72시간 연구계산의 24·48·72 h 저장장. 좌안 근사와 합성 외해·연구용 경계를 포함합니다. 실제 지리·관측 검보정과 Studio/Viewer 통합은 미검증이며 현장 예측·운영 승인 자료가 아닙니다. 양의 유속은 하류 방향입니다.",
+      "conditionsEn": "24/48/72 h fields from a 72-hour Nakdong-estuary research calculation using a left-channel approximation, synthetic offshore extension and research boundaries. Geographic/observational calibration and Studio/Viewer integration are unverified; this is not an approved field forecast or operating study. Positive velocity is downstream.",
+      "observationValidation": "not-established-by-this-image",
+      "publicReview": "screened-for-requested-website-draft",
+      "reviewDate": "2026-11-30",
+      "reviewFindings": [
+        "Original pixels, axes, units and values preserved byte for byte",
+        "No credentials, personal identifiers or workstation paths visible",
+        "Caption separates application/experiment evidence from observation-based accuracy",
+        "Final website publication remains subject to user review"
+      ],
+      "replacement": "Replace the independent original file only after provenance and public-suitability review; update hash, dimensions, bilingual captions and the safety allowlist."
+    }
+  ],
+  "engineeringIllustrations": {
+    "generator": ".github/scripts/engineering-figures.cjs",
+    "directory": "assets/diagrams/engineering-20261130",
+    "kinds": [
+      "physical-concept",
+      "numerical-architecture"
+    ],
+    "languages": [
+      "ko",
+      "en"
+    ],
+    "resolution": "1200 x 720, scalable SVG",
+    "replacement": "Edit the generator and rebuild; do not edit generated SVGs alone."
+  },
+  "engineeringImages": [
+    {
+      "asset_path": "assets/diagrams/engineering-20261130/system-ko.svg",
+      "features": [],
+      "kind": "numerical-architecture",
+      "source": ".github/scripts/engineering-figures.cjs",
+      "conditions": "Concept illustration; not to scale; no simulation or observation values",
+      "publicReview": "reviewed-concept-for-website-draft",
+      "caption": {
+        "ko": "K-DRUM 해석 영역과 선택 경로",
+        "en": "K-DRUM domains and selected pathways"
+      },
+      "resolution": {
+        "width": 1200,
+        "height": 720,
+        "scalable": true
+      },
+      "replacement": "Edit engineering-figures.cjs, run build-site.cjs and visual-inventory.cjs, review both languages."
+    },
+    {
+      "asset_path": "assets/diagrams/engineering-20261130/system-en.svg",
+      "features": [],
+      "kind": "numerical-architecture",
+      "source": ".github/scripts/engineering-figures.cjs",
+      "conditions": "Concept illustration; not to scale; no simulation or observation values",
+      "publicReview": "reviewed-concept-for-website-draft",
+      "caption": {
+        "ko": "K-DRUM 해석 영역과 선택 경로",
+        "en": "K-DRUM domains and selected pathways"
+      },
+      "resolution": {
+        "width": 1200,
+        "height": 720,
+        "scalable": true
+      },
+      "replacement": "Edit engineering-figures.cjs, run build-site.cjs and visual-inventory.cjs, review both languages."
+    },
+    {
+      "asset_path": "assets/diagrams/engineering-20261130/layers-ko.svg",
+      "features": [
+        "runoff"
+      ],
+      "kind": "physical-concept",
+      "source": ".github/scripts/engineering-figures.cjs",
+      "conditions": "Concept illustration; not to scale; no simulation or observation values",
+      "publicReview": "reviewed-concept-for-website-draft",
+      "caption": {
+        "ko": "격자 내 저장층과 물의 이동",
+        "en": "Storage layers and water movement"
+      },
+      "resolution": {
+        "width": 1200,
+        "height": 720,
+        "scalable": true
+      },
+      "replacement": "Edit engineering-figures.cjs, run build-site.cjs and visual-inventory.cjs, review both languages."
+    },
+    {
+      "asset_path": "assets/diagrams/engineering-20261130/layers-en.svg",
+      "features": [
+        "runoff"
+      ],
+      "kind": "physical-concept",
+      "source": ".github/scripts/engineering-figures.cjs",
+      "conditions": "Concept illustration; not to scale; no simulation or observation values",
+      "publicReview": "reviewed-concept-for-website-draft",
+      "caption": {
+        "ko": "격자 내 저장층과 물의 이동",
+        "en": "Storage layers and water movement"
+      },
+      "resolution": {
+        "width": 1200,
+        "height": 720,
+        "scalable": true
+      },
+      "replacement": "Edit engineering-figures.cjs, run build-site.cjs and visual-inventory.cjs, review both languages."
+    },
+    {
+      "asset_path": "assets/diagrams/engineering-20261130/infiltration-ko.svg",
+      "features": [
+        "ga"
+      ],
+      "kind": "physical-concept",
+      "source": ".github/scripts/engineering-figures.cjs",
+      "conditions": "Concept illustration; not to scale; no simulation or observation values",
+      "publicReview": "reviewed-concept-for-website-draft",
+      "caption": {
+        "ko": "Green–Ampt 침투 전선",
+        "en": "Green–Ampt wetting front"
+      },
+      "resolution": {
+        "width": 1200,
+        "height": 720,
+        "scalable": true
+      },
+      "replacement": "Edit engineering-figures.cjs, run build-site.cjs and visual-inventory.cjs, review both languages."
+    },
+    {
+      "asset_path": "assets/diagrams/engineering-20261130/infiltration-en.svg",
+      "features": [
+        "ga"
+      ],
+      "kind": "physical-concept",
+      "source": ".github/scripts/engineering-figures.cjs",
+      "conditions": "Concept illustration; not to scale; no simulation or observation values",
+      "publicReview": "reviewed-concept-for-website-draft",
+      "caption": {
+        "ko": "Green–Ampt 침투 전선",
+        "en": "Green–Ampt wetting front"
+      },
+      "resolution": {
+        "width": 1200,
+        "height": 720,
+        "scalable": true
+      },
+      "replacement": "Edit engineering-figures.cjs, run build-site.cjs and visual-inventory.cjs, review both languages."
+    },
+    {
+      "asset_path": "assets/diagrams/engineering-20261130/hillslope-ko.svg",
+      "features": [
+        "kw-hill"
+      ],
+      "kind": "physical-concept",
+      "source": ".github/scripts/engineering-figures.cjs",
+      "conditions": "Concept illustration; not to scale; no simulation or observation values",
+      "publicReview": "reviewed-concept-for-website-draft",
+      "caption": {
+        "ko": "사면 운동파: 지표수의 전달",
+        "en": "Hillslope kinematic routing"
+      },
+      "resolution": {
+        "width": 1200,
+        "height": 720,
+        "scalable": true
+      },
+      "replacement": "Edit engineering-figures.cjs, run build-site.cjs and visual-inventory.cjs, review both languages."
+    },
+    {
+      "asset_path": "assets/diagrams/engineering-20261130/hillslope-en.svg",
+      "features": [
+        "kw-hill"
+      ],
+      "kind": "physical-concept",
+      "source": ".github/scripts/engineering-figures.cjs",
+      "conditions": "Concept illustration; not to scale; no simulation or observation values",
+      "publicReview": "reviewed-concept-for-website-draft",
+      "caption": {
+        "ko": "사면 운동파: 지표수의 전달",
+        "en": "Hillslope kinematic routing"
+      },
+      "resolution": {
+        "width": 1200,
+        "height": 720,
+        "scalable": true
+      },
+      "replacement": "Edit engineering-figures.cjs, run build-site.cjs and visual-inventory.cjs, review both languages."
+    },
+    {
+      "asset_path": "assets/diagrams/engineering-20261130/kinematic-ko.svg",
+      "features": [
+        "kw-river"
+      ],
+      "kind": "physical-concept",
+      "source": ".github/scripts/engineering-figures.cjs",
+      "conditions": "Concept illustration; not to scale; no simulation or observation values",
+      "publicReview": "reviewed-concept-for-website-draft",
+      "caption": {
+        "ko": "하도 운동파: 유량의 전달",
+        "en": "Channel kinematic routing"
+      },
+      "resolution": {
+        "width": 1200,
+        "height": 720,
+        "scalable": true
+      },
+      "replacement": "Edit engineering-figures.cjs, run build-site.cjs and visual-inventory.cjs, review both languages."
+    },
+    {
+      "asset_path": "assets/diagrams/engineering-20261130/kinematic-en.svg",
+      "features": [
+        "kw-river"
+      ],
+      "kind": "physical-concept",
+      "source": ".github/scripts/engineering-figures.cjs",
+      "conditions": "Concept illustration; not to scale; no simulation or observation values",
+      "publicReview": "reviewed-concept-for-website-draft",
+      "caption": {
+        "ko": "하도 운동파: 유량의 전달",
+        "en": "Channel kinematic routing"
+      },
+      "resolution": {
+        "width": 1200,
+        "height": 720,
+        "scalable": true
+      },
+      "replacement": "Edit engineering-figures.cjs, run build-site.cjs and visual-inventory.cjs, review both languages."
+    },
+    {
+      "asset_path": "assets/diagrams/engineering-20261130/river1d-ko.svg",
+      "features": [
+        "dwnet"
+      ],
+      "kind": "physical-concept",
+      "source": ".github/scripts/engineering-figures.cjs",
+      "conditions": "Concept illustration; not to scale; no simulation or observation values",
+      "publicReview": "reviewed-concept-for-website-draft",
+      "caption": {
+        "ko": "1D 수리: 단면과 수위 영향",
+        "en": "1D hydraulics: sections and water levels"
+      },
+      "resolution": {
+        "width": 1200,
+        "height": 720,
+        "scalable": true
+      },
+      "replacement": "Edit engineering-figures.cjs, run build-site.cjs and visual-inventory.cjs, review both languages."
+    },
+    {
+      "asset_path": "assets/diagrams/engineering-20261130/river1d-en.svg",
+      "features": [
+        "dwnet"
+      ],
+      "kind": "physical-concept",
+      "source": ".github/scripts/engineering-figures.cjs",
+      "conditions": "Concept illustration; not to scale; no simulation or observation values",
+      "publicReview": "reviewed-concept-for-website-draft",
+      "caption": {
+        "ko": "1D 수리: 단면과 수위 영향",
+        "en": "1D hydraulics: sections and water levels"
+      },
+      "resolution": {
+        "width": 1200,
+        "height": 720,
+        "scalable": true
+      },
+      "replacement": "Edit engineering-figures.cjs, run build-site.cjs and visual-inventory.cjs, review both languages."
+    },
+    {
+      "asset_path": "assets/diagrams/engineering-20261130/inertia2d-ko.svg",
+      "features": [
+        "local-inertia"
+      ],
+      "kind": "physical-concept",
+      "source": ".github/scripts/engineering-figures.cjs",
+      "conditions": "Concept illustration; not to scale; no simulation or observation values",
+      "publicReview": "reviewed-concept-for-website-draft",
+      "caption": {
+        "ko": "2D 국부관성: 격자면의 유량",
+        "en": "2D local inertia: flow across cell faces"
+      },
+      "resolution": {
+        "width": 1200,
+        "height": 720,
+        "scalable": true
+      },
+      "replacement": "Edit engineering-figures.cjs, run build-site.cjs and visual-inventory.cjs, review both languages."
+    },
+    {
+      "asset_path": "assets/diagrams/engineering-20261130/inertia2d-en.svg",
+      "features": [
+        "local-inertia"
+      ],
+      "kind": "physical-concept",
+      "source": ".github/scripts/engineering-figures.cjs",
+      "conditions": "Concept illustration; not to scale; no simulation or observation values",
+      "publicReview": "reviewed-concept-for-website-draft",
+      "caption": {
+        "ko": "2D 국부관성: 격자면의 유량",
+        "en": "2D local inertia: flow across cell faces"
+      },
+      "resolution": {
+        "width": 1200,
+        "height": 720,
+        "scalable": true
+      },
+      "replacement": "Edit engineering-figures.cjs, run build-site.cjs and visual-inventory.cjs, review both languages."
+    },
+    {
+      "asset_path": "assets/diagrams/engineering-20261130/swe2d-ko.svg",
+      "features": [
+        "fullswe"
+      ],
+      "kind": "physical-concept",
+      "source": ".github/scripts/engineering-figures.cjs",
+      "conditions": "Concept illustration; not to scale; no simulation or observation values",
+      "publicReview": "reviewed-concept-for-website-draft",
+      "caption": {
+        "ko": "Full SWE: 수평 질량·운동량 전달",
+        "en": "Full SWE: horizontal mass and momentum"
+      },
+      "resolution": {
+        "width": 1200,
+        "height": 720,
+        "scalable": true
+      },
+      "replacement": "Edit engineering-figures.cjs, run build-site.cjs and visual-inventory.cjs, review both languages."
+    },
+    {
+      "asset_path": "assets/diagrams/engineering-20261130/swe2d-en.svg",
+      "features": [
+        "fullswe"
+      ],
+      "kind": "physical-concept",
+      "source": ".github/scripts/engineering-figures.cjs",
+      "conditions": "Concept illustration; not to scale; no simulation or observation values",
+      "publicReview": "reviewed-concept-for-website-draft",
+      "caption": {
+        "ko": "Full SWE: 수평 질량·운동량 전달",
+        "en": "Full SWE: horizontal mass and momentum"
+      },
+      "resolution": {
+        "width": 1200,
+        "height": 720,
+        "scalable": true
+      },
+      "replacement": "Edit engineering-figures.cjs, run build-site.cjs and visual-inventory.cjs, review both languages."
+    },
+    {
+      "asset_path": "assets/diagrams/engineering-20261130/exchange-ko.svg",
+      "features": [
+        "coupling"
+      ],
+      "kind": "physical-concept",
+      "source": ".github/scripts/engineering-figures.cjs",
+      "conditions": "Concept illustration; not to scale; no simulation or observation values",
+      "publicReview": "reviewed-concept-for-website-draft",
+      "caption": {
+        "ko": "1D–2D 양방향 체적 교환",
+        "en": "Bidirectional 1D–2D volume exchange"
+      },
+      "resolution": {
+        "width": 1200,
+        "height": 720,
+        "scalable": true
+      },
+      "replacement": "Edit engineering-figures.cjs, run build-site.cjs and visual-inventory.cjs, review both languages."
+    },
+    {
+      "asset_path": "assets/diagrams/engineering-20261130/exchange-en.svg",
+      "features": [
+        "coupling"
+      ],
+      "kind": "physical-concept",
+      "source": ".github/scripts/engineering-figures.cjs",
+      "conditions": "Concept illustration; not to scale; no simulation or observation values",
+      "publicReview": "reviewed-concept-for-website-draft",
+      "caption": {
+        "ko": "1D–2D 양방향 체적 교환",
+        "en": "Bidirectional 1D–2D volume exchange"
+      },
+      "resolution": {
+        "width": 1200,
+        "height": 720,
+        "scalable": true
+      },
+      "replacement": "Edit engineering-figures.cjs, run build-site.cjs and visual-inventory.cjs, review both languages."
+    },
+    {
+      "asset_path": "assets/diagrams/engineering-20261130/structures-ko.svg",
+      "features": [
+        "structures"
+      ],
+      "kind": "physical-concept",
+      "source": ".github/scripts/engineering-figures.cjs",
+      "conditions": "Concept illustration; not to scale; no simulation or observation values",
+      "publicReview": "reviewed-concept-for-website-draft",
+      "caption": {
+        "ko": "위어와 수문의 수위차 흐름",
+        "en": "Head-driven weir and gate flows"
+      },
+      "resolution": {
+        "width": 1200,
+        "height": 720,
+        "scalable": true
+      },
+      "replacement": "Edit engineering-figures.cjs, run build-site.cjs and visual-inventory.cjs, review both languages."
+    },
+    {
+      "asset_path": "assets/diagrams/engineering-20261130/structures-en.svg",
+      "features": [
+        "structures"
+      ],
+      "kind": "physical-concept",
+      "source": ".github/scripts/engineering-figures.cjs",
+      "conditions": "Concept illustration; not to scale; no simulation or observation values",
+      "publicReview": "reviewed-concept-for-website-draft",
+      "caption": {
+        "ko": "위어와 수문의 수위차 흐름",
+        "en": "Head-driven weir and gate flows"
+      },
+      "resolution": {
+        "width": 1200,
+        "height": 720,
+        "scalable": true
+      },
+      "replacement": "Edit engineering-figures.cjs, run build-site.cjs and visual-inventory.cjs, review both languages."
+    },
+    {
+      "asset_path": "assets/diagrams/engineering-20261130/reservoir-ko.svg",
+      "features": [
+        "dam-operation"
+      ],
+      "kind": "physical-concept",
+      "source": ".github/scripts/engineering-figures.cjs",
+      "conditions": "Concept illustration; not to scale; no simulation or observation values",
+      "publicReview": "reviewed-concept-for-website-draft",
+      "caption": {
+        "ko": "저수지 저장·수위와 방류",
+        "en": "Reservoir storage, stage and release"
+      },
+      "resolution": {
+        "width": 1200,
+        "height": 720,
+        "scalable": true
+      },
+      "replacement": "Edit engineering-figures.cjs, run build-site.cjs and visual-inventory.cjs, review both languages."
+    },
+    {
+      "asset_path": "assets/diagrams/engineering-20261130/reservoir-en.svg",
+      "features": [
+        "dam-operation"
+      ],
+      "kind": "physical-concept",
+      "source": ".github/scripts/engineering-figures.cjs",
+      "conditions": "Concept illustration; not to scale; no simulation or observation values",
+      "publicReview": "reviewed-concept-for-website-draft",
+      "caption": {
+        "ko": "저수지 저장·수위와 방류",
+        "en": "Reservoir storage, stage and release"
+      },
+      "resolution": {
+        "width": 1200,
+        "height": 720,
+        "scalable": true
+      },
+      "replacement": "Edit engineering-figures.cjs, run build-site.cjs and visual-inventory.cjs, review both languages."
+    },
+    {
+      "asset_path": "assets/diagrams/engineering-20261130/thermal-ko.svg",
+      "features": [
+        "temperature"
+      ],
+      "kind": "physical-concept",
+      "source": ".github/scripts/engineering-figures.cjs",
+      "conditions": "Concept illustration; not to scale; no simulation or observation values",
+      "publicReview": "reviewed-concept-for-website-draft",
+      "caption": {
+        "ko": "토양 열전도와 하천 현열수송",
+        "en": "Soil conduction and river heat transport"
+      },
+      "resolution": {
+        "width": 1200,
+        "height": 720,
+        "scalable": true
+      },
+      "replacement": "Edit engineering-figures.cjs, run build-site.cjs and visual-inventory.cjs, review both languages."
+    },
+    {
+      "asset_path": "assets/diagrams/engineering-20261130/thermal-en.svg",
+      "features": [
+        "temperature"
+      ],
+      "kind": "physical-concept",
+      "source": ".github/scripts/engineering-figures.cjs",
+      "conditions": "Concept illustration; not to scale; no simulation or observation values",
+      "publicReview": "reviewed-concept-for-website-draft",
+      "caption": {
+        "ko": "토양 열전도와 하천 현열수송",
+        "en": "Soil conduction and river heat transport"
+      },
+      "resolution": {
+        "width": 1200,
+        "height": 720,
+        "scalable": true
+      },
+      "replacement": "Edit engineering-figures.cjs, run build-site.cjs and visual-inventory.cjs, review both languages."
+    },
+    {
+      "asset_path": "assets/diagrams/engineering-20261130/estuary-ko.svg",
+      "features": [
+        "estuary"
+      ],
+      "kind": "physical-concept",
+      "source": ".github/scripts/engineering-figures.cjs",
+      "conditions": "Concept illustration; not to scale; no simulation or observation values",
+      "publicReview": "reviewed-concept-for-website-draft",
+      "caption": {
+        "ko": "종·연직 2DV와 염분 성층",
+        "en": "Longitudinal–vertical 2DV and stratification"
+      },
+      "resolution": {
+        "width": 1200,
+        "height": 720,
+        "scalable": true
+      },
+      "replacement": "Edit engineering-figures.cjs, run build-site.cjs and visual-inventory.cjs, review both languages."
+    },
+    {
+      "asset_path": "assets/diagrams/engineering-20261130/estuary-en.svg",
+      "features": [
+        "estuary"
+      ],
+      "kind": "physical-concept",
+      "source": ".github/scripts/engineering-figures.cjs",
+      "conditions": "Concept illustration; not to scale; no simulation or observation values",
+      "publicReview": "reviewed-concept-for-website-draft",
+      "caption": {
+        "ko": "종·연직 2DV와 염분 성층",
+        "en": "Longitudinal–vertical 2DV and stratification"
+      },
+      "resolution": {
+        "width": 1200,
+        "height": 720,
+        "scalable": true
+      },
+      "replacement": "Edit engineering-figures.cjs, run build-site.cjs and visual-inventory.cjs, review both languages."
+    },
+    {
+      "asset_path": "assets/diagrams/engineering-20261130/erosion-ko.svg",
+      "features": [
+        "sed-hill"
+      ],
+      "kind": "physical-concept",
+      "source": ".github/scripts/engineering-figures.cjs",
+      "conditions": "Concept illustration; not to scale; no simulation or observation values",
+      "publicReview": "reviewed-concept-for-website-draft",
+      "caption": {
+        "ko": "사면 침식·이송·퇴적",
+        "en": "Hillslope erosion, transport and deposition"
+      },
+      "resolution": {
+        "width": 1200,
+        "height": 720,
+        "scalable": true
+      },
+      "replacement": "Edit engineering-figures.cjs, run build-site.cjs and visual-inventory.cjs, review both languages."
+    },
+    {
+      "asset_path": "assets/diagrams/engineering-20261130/erosion-en.svg",
+      "features": [
+        "sed-hill"
+      ],
+      "kind": "physical-concept",
+      "source": ".github/scripts/engineering-figures.cjs",
+      "conditions": "Concept illustration; not to scale; no simulation or observation values",
+      "publicReview": "reviewed-concept-for-website-draft",
+      "caption": {
+        "ko": "사면 침식·이송·퇴적",
+        "en": "Hillslope erosion, transport and deposition"
+      },
+      "resolution": {
+        "width": 1200,
+        "height": 720,
+        "scalable": true
+      },
+      "replacement": "Edit engineering-figures.cjs, run build-site.cjs and visual-inventory.cjs, review both languages."
+    },
+    {
+      "asset_path": "assets/diagrams/engineering-20261130/sediment-ko.svg",
+      "features": [
+        "sed-river"
+      ],
+      "kind": "physical-concept",
+      "source": ".github/scripts/engineering-figures.cjs",
+      "conditions": "Concept illustration; not to scale; no simulation or observation values",
+      "publicReview": "reviewed-concept-for-website-draft",
+      "caption": {
+        "ko": "하천 유사: 부유와 하상 교환",
+        "en": "River sediment and bed exchange"
+      },
+      "resolution": {
+        "width": 1200,
+        "height": 720,
+        "scalable": true
+      },
+      "replacement": "Edit engineering-figures.cjs, run build-site.cjs and visual-inventory.cjs, review both languages."
+    },
+    {
+      "asset_path": "assets/diagrams/engineering-20261130/sediment-en.svg",
+      "features": [
+        "sed-river"
+      ],
+      "kind": "physical-concept",
+      "source": ".github/scripts/engineering-figures.cjs",
+      "conditions": "Concept illustration; not to scale; no simulation or observation values",
+      "publicReview": "reviewed-concept-for-website-draft",
+      "caption": {
+        "ko": "하천 유사: 부유와 하상 교환",
+        "en": "River sediment and bed exchange"
+      },
+      "resolution": {
+        "width": 1200,
+        "height": 720,
+        "scalable": true
+      },
+      "replacement": "Edit engineering-figures.cjs, run build-site.cjs and visual-inventory.cjs, review both languages."
+    },
+    {
+      "asset_path": "assets/diagrams/engineering-20261130/tracer-ko.svg",
+      "features": [
+        "dye"
+      ],
+      "kind": "physical-concept",
+      "source": ".github/scripts/engineering-figures.cjs",
+      "conditions": "Concept illustration; not to scale; no simulation or observation values",
+      "publicReview": "reviewed-concept-for-website-draft",
+      "caption": {
+        "ko": "보존성 물질의 이류·분산",
+        "en": "Conservative transport: advection and dispersion"
+      },
+      "resolution": {
+        "width": 1200,
+        "height": 720,
+        "scalable": true
+      },
+      "replacement": "Edit engineering-figures.cjs, run build-site.cjs and visual-inventory.cjs, review both languages."
+    },
+    {
+      "asset_path": "assets/diagrams/engineering-20261130/tracer-en.svg",
+      "features": [
+        "dye"
+      ],
+      "kind": "physical-concept",
+      "source": ".github/scripts/engineering-figures.cjs",
+      "conditions": "Concept illustration; not to scale; no simulation or observation values",
+      "publicReview": "reviewed-concept-for-website-draft",
+      "caption": {
+        "ko": "보존성 물질의 이류·분산",
+        "en": "Conservative transport: advection and dispersion"
+      },
+      "resolution": {
+        "width": 1200,
+        "height": 720,
+        "scalable": true
+      },
+      "replacement": "Edit engineering-figures.cjs, run build-site.cjs and visual-inventory.cjs, review both languages."
+    },
+    {
+      "asset_path": "assets/diagrams/engineering-20261130/parallel-ko.svg",
+      "features": [
+        "parallel"
+      ],
+      "kind": "numerical-architecture",
+      "source": ".github/scripts/engineering-figures.cjs",
+      "conditions": "Concept illustration; not to scale; no simulation or observation values",
+      "publicReview": "reviewed-concept-for-website-draft",
+      "caption": {
+        "ko": "영역 분할과 경계정보 교환",
+        "en": "Domain partitioning and boundary exchange"
+      },
+      "resolution": {
+        "width": 1200,
+        "height": 720,
+        "scalable": true
+      },
+      "replacement": "Edit engineering-figures.cjs, run build-site.cjs and visual-inventory.cjs, review both languages."
+    },
+    {
+      "asset_path": "assets/diagrams/engineering-20261130/parallel-en.svg",
+      "features": [
+        "parallel"
+      ],
+      "kind": "numerical-architecture",
+      "source": ".github/scripts/engineering-figures.cjs",
+      "conditions": "Concept illustration; not to scale; no simulation or observation values",
+      "publicReview": "reviewed-concept-for-website-draft",
+      "caption": {
+        "ko": "영역 분할과 경계정보 교환",
+        "en": "Domain partitioning and boundary exchange"
+      },
+      "resolution": {
+        "width": 1200,
+        "height": 720,
+        "scalable": true
+      },
+      "replacement": "Edit engineering-figures.cjs, run build-site.cjs and visual-inventory.cjs, review both languages."
+    }
+  ]
 }
