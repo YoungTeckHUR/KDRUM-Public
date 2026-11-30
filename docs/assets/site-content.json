@@ -44,10 +44,10 @@
     },
     {
       "id": "transport",
-      "ko": "연구·확장 기능",
-      "en": "Research & extensions",
-      "descKo": "유사·물질추적과 비활성 수질기능, 별도 하구 연구모형처럼 적용범위를 명확히 밝혀야 하는 연구·확장 기능을 모읍니다.",
-      "descEn": "Group research and extension functions that require explicit scope boundaries, including sediment/tracer paths, disabled water quality and the separate estuary research model."
+      "ko": "물질이동·하구 해석",
+      "en": "Transport & estuary hydraulics",
+      "descKo": "유사·보존성 물질추적, 종·연직 하구 수리·수온·염분 및 비활성 수질 과정의 지원 범위를 구분합니다.",
+      "descEn": "Distinguishes sediment and conservative tracer transport, longitudinal–vertical estuary hydrodynamics and thermohaline transport from inactive water-quality processes."
     },
     {
       "id": "platform",
@@ -354,8 +354,8 @@
       "en": "Coupled soil & river temperature",
       "sumKo": "기온·토양수분·적설과 물의 이동을 연결해 A/B/C/D층 온도와 1D 하천수온을 모의합니다.",
       "sumEn": "Links meteorology, soil moisture, snow and water movement to A/B/C/D soil temperatures and 1D river temperature.",
-      "detailKo": "격자별 토양온도는 수분에 따른 열물성, 대기와 토양 사이 및 토양층 사이의 열전도, 적설의 단열효과를 반영합니다. 융설수·유출수·토양수의 이동에 따른 현열을 하천 유입과 연결하고, 1D 하천에서는 수리계산에서 확정된 물의 이동량으로 열을 전달하며 대기와 선형 열교환을 계산합니다. 초기 온도는 대표 기상 또는 사전 기상을 이용해 생성하고, 시작시각·격자·수분·적설·초기 수리상태가 호환되면 저장한 상태를 재사용합니다.",
-      "detailEn": "Cell-based soil temperatures account for moisture-dependent thermal properties, atmospheric and interlayer conduction, and snow insulation. Sensible heat carried by meltwater, runoff and soil water supplies the river. The 1D river transports heat with accepted hydraulic water volumes and uses linear air–water heat exchange. Initial temperatures can be generated from representative or actual prestart meteorology and reused when start time, grid, moisture, snow and initial hydraulics are compatible.",
+      "detailKo": "격자별 토양온도는 수분에 따른 열물성, 대기와 토양 사이 및 토양층 사이의 열전도, 적설의 단열효과를 반영합니다. 융설수·유출수·토양수의 이동에 따른 현열을 하천 유입과 연결하고, 1D 하천에서는 수리계산에서 확정된 물의 이동량으로 열을 전달하며 대기와 선형 열교환을 계산합니다. 초기 온도는 대표 기상 또는 사전 기상을 이용해 생성하고, 시작시각·격자·수분·적설·초기 수리상태가 호환되면 저장한 상태를 재사용합니다. 선택한 1D 결과의 유량·수위·수온을 연직 2DV 영역의 경계로 전달할 수 있습니다.",
+      "detailEn": "Cell-based soil temperatures account for moisture-dependent thermal properties, atmospheric and interlayer conduction, and snow insulation. Sensible heat carried by meltwater, runoff and soil water supplies the river. The 1D river transports heat with accepted hydraulic water volumes and uses linear air–water heat exchange. Initial temperatures can be generated from representative or actual prestart meteorology and reused when start time, grid, moisture, snow and initial hydraulics are compatible. Selected 1D discharge, stage and temperature results can supply boundaries for a longitudinal–vertical 2DV domain.",
       "nowKo": "토양온도·하천수온 연계 모의: 구현 완료 · 정식 배포 예정.",
       "nowEn": "Coupled soil & river temperature: Implemented · official distribution planned.",
       "stepsKo": [
@@ -423,8 +423,8 @@
       ],
       "nowKo": "상태 저장·재시작 (HotStart): 구현 완료.",
       "nowEn": "State save & restart (HotStart): Implemented.",
-      "detailKo": "재시작은 저장 시점의 상태를 복원하여 이후 구간을 계산하는 기능입니다. 수문 준비상태만 재사용하는 캐시는 준비운전을 줄이지만 적설·댐·하천 등 모든 상태를 동일하게 이어받는 전체 재시작과 같지 않습니다. 복원 대상과 시작시각을 확인하고 불일치한 상태는 무리하게 혼용하지 않습니다.",
-      "detailEn": "Restart resumes from a saved state and time. A cache of hydrologic warm-up state can shorten initialization but is not equivalent to restoring every snow, reservoir and hydraulic variable. Check restored scope and time identity rather than combining incompatible states.",
+      "detailKo": "재시작은 저장 시점의 상태를 복원하여 이후 구간을 계산하는 기능입니다. 수문 준비상태만 재사용하는 캐시는 준비운전을 줄이지만 적설·댐·하천 등 모든 상태를 동일하게 이어받는 전체 재시작과 같지 않습니다. 복원 대상과 시작시각을 확인하고 불일치한 상태는 무리하게 혼용하지 않습니다. 연직 2DV는 수리·수온·염분 등 지원되는 상태를 자체 체크포인트로 복원합니다.",
+      "detailEn": "Restart resumes from a saved state and time. A cache of hydrologic warm-up state can shorten initialization but is not equivalent to restoring every snow, reservoir and hydraulic variable. Check restored scope and time identity rather than combining incompatible states. The 2DV module restores supported hydraulic, temperature and salinity states from its own checkpoint.",
       "diagram": null,
       "diagramCaptionKo": null,
       "diagramCaptionEn": null
@@ -816,8 +816,8 @@
       ],
       "nowKo": "1D 하천망 수리 해석: 개발 완료.",
       "nowEn": "1D river-network hydraulics: Development complete.",
-      "detailKo": "1D 하천수리 기능은 개발 완료되었습니다. 국부관성 경로와 이류 운동량을 포함하는 동역학파 경로를 선택 목적에 맞춰 구분합니다. 동역학파는 단면 수리량과 공유 경계의 보존형 플럭스를 하천망에 연결하며, 현재 음해 계산 경로는 후방 오일러법(Backward Euler)·TR-BDF2와 비선형 반복을 사용합니다. 실측 단면의 상대 형상을 유지하면서 종단 하상고에 배치하므로 단순 직사각형 하도로 일괄 치환하는 방식과 다릅니다.",
-      "detailEn": "Development of the 1D hydraulic capability is complete. Local-inertial and dynamic-wave paths are distinguished by their treatment of advective momentum. The dynamic-wave network combines section metrics and conservative interface fluxes; its implicit path uses Backward Euler/TR-BDF2 and nonlinear iteration. Measured section shape is retained while being placed on longitudinal bed elevations rather than universally replaced by rectangles.",
+      "detailKo": "1D 하천수리는 개발 완료된 기능입니다. 국부관성파는 국부가속도와 수면경사·마찰을 고려하며, 동역학파는 이류 운동량도 포함합니다. 실측 횡단면으로 통수면적·수면폭·윤변·정수압 적분을 산정하고, 유한체적법과 HLLE 계열의 경계 플럭스로 하천망의 수량·운동량을 계산합니다. 음해 시간적분 경로의 후방 오일러법(Backward Euler)과 TR-BDF2는 시간 해법이며 비선형 반복으로 상태를 갱신합니다.",
+      "detailEn": "The 1D hydraulic capability is development-complete. Local inertia retains local acceleration, surface slope and friction; dynamic waves additionally retain advective momentum. Measured sections supply wetted area, top width, wetted perimeter and hydrostatic integrals. Finite-volume spatial discretization and HLLE-family interface fluxes update mass and momentum across the network. Backward Euler and TR-BDF2 are implicit time-integration methods, with nonlinear iterations updating the solution.",
       "diagram": null,
       "diagramCaptionKo": null,
       "diagramCaptionEn": null
@@ -984,8 +984,8 @@
       ],
       "nowKo": "양방향 1D-2D 연계: 개발 완료.",
       "nowEn": "Bidirectional 1D-2D coupling: Development complete.",
-      "detailKo": "양방향 연계 기능은 개발 완료되었습니다. 같은 교환경계에서 하천과 범람원 수위를 비교하고 교환체적을 1D와 2D에 반대 부호로 적용합니다. 결합 반복은 동일한 구간 시작상태에서 수행하며 확정된 교환만 채택합니다. 현행 동역학파–국부관성 경로와 단방향 후처리, 다른 계산기 조합은 구분해야 합니다.",
-      "detailEn": "Development of bidirectional coupling is complete. River and floodplain heads determine exchange at a common interface, with equal/opposite volume changes. Coupling trials restart from the same interval-start states, and only accepted exchange is committed. The current dynamic-wave/local-inertial route is distinguished from one-way postprocessing and other solver combinations.",
+      "detailKo": "양방향 연계 기능은 개발 완료되었습니다. 같은 교환경계에서 하천과 범람원 수위를 비교하고 교환체적을 1D와 2D에 반대 부호로 적용합니다. 결합 반복은 동일한 구간 시작상태에서 수행하며 확정된 교환만 채택합니다. 현행 동역학파–국부관성 경로와 단방향 후처리, 다른 계산기 조합은 구분해야 합니다. 수평 2D 국부관성 연계의 지원 범위와 Full SWE의 선택형 해석 경로는 구분합니다.",
+      "detailEn": "Development of bidirectional coupling is complete. River and floodplain heads determine exchange at a common interface, with equal/opposite volume changes. Coupling trials restart from the same interval-start states, and only accepted exchange is committed. The current dynamic-wave/local-inertial route is distinguished from one-way postprocessing and other solver combinations. Supported horizontal local-inertial exchange is distinct from the selectable Full SWE route.",
       "diagram": "river-floodplain",
       "diagramCaptionKo": "개념도: 하천–범람원 경계에서 월류와 복귀유량을 양방향으로 전달하고 같은 교환체적을 반대 부호로 반영하는 원리입니다. 실제 계산 결과가 아닙니다.",
       "diagramCaptionEn": "Process-family schematic: overflow and return flow use the same exchanged volume with opposite signs in the river and floodplain. This is not a simulation result."
@@ -1106,7 +1106,7 @@
     {
       "id": "sed-hill",
       "g": "transport",
-      "s": "RESEARCH FUNCTION",
+      "s": "IMPLEMENTED",
       "kind": "transport",
       "v": "sedhill",
       "ko": "사면 유사·침식·퇴적",
@@ -1123,10 +1123,10 @@
         "transport capacity",
         "sediment export"
       ],
-      "nowKo": "사면 유사·침식·퇴적: 연구 기능.",
-      "nowEn": "Hillslope sediment, erosion & deposition: Research function.",
-      "detailKo": "사면에서 생성된 유사와 물의 운반능을 비교하여 이동·퇴적을 계산하는 연구 기능입니다. 강우유출량이 같아도 토양 침식특성과 경사에 따라 유사량은 달라집니다. 유출량을 바로 유사량으로 바꾸는 것이 아니며 입경·침식식 등 선택한 조건에 맞는 관측자료로 적용성을 평가해야 합니다.",
-      "detailEn": "This research function relates sediment supply to hydraulic transport capacity to calculate movement/deposition. Equal runoff need not imply equal sediment yield because soil and slope differ. Sediment is not a direct conversion of runoff; application requires data consistent with the selected erosion/particle assumptions.",
+      "nowKo": "사면 유사·침식·퇴적: 구현 완료.",
+      "nowEn": "Hillslope sediment, erosion & deposition: Implemented.",
+      "detailKo": "사면에서 생성된 유사와 물의 운반능을 비교하여 이동·퇴적을 계산합니다. 강우유출량이 같아도 토양 침식특성과 경사에 따라 유사량은 달라집니다. 유출량을 바로 유사량으로 바꾸는 것이 아니며 입경·침식식 등 선택한 조건에 맞는 관측자료로 적용성을 평가합니다.",
+      "detailEn": "Calculates sediment movement and deposition by comparing hillslope supply with hydraulic transport capacity. Equal runoff need not imply equal sediment yield because soil and slope differ. Application requires observation data consistent with erosion and particle assumptions.",
       "diagram": null,
       "diagramCaptionKo": null,
       "diagramCaptionEn": null
@@ -1134,7 +1134,7 @@
     {
       "id": "sed-river",
       "g": "transport",
-      "s": "RESEARCH FUNCTION",
+      "s": "IMPLEMENTED",
       "kind": "transport",
       "v": "sedriver",
       "ko": "하천 유사이송",
@@ -1151,10 +1151,10 @@
         "transport capacity",
         "transport/deposition"
       ],
-      "nowKo": "하천 유사이송: 연구 기능.",
-      "nowEn": "River sediment transport: Research function.",
-      "detailKo": "상류에서 들어온 유사와 사면 기여를 하천의 운반능과 비교하여 하류 이송과 퇴적에 배분합니다. 물의 이동과 유사의 공급제한은 다르므로 유량만 맞아도 유사 농도가 맞는 것은 아닙니다. 하상 형태변화의 상세 해석까지 가능한지는 해당 연구 경로의 상태변수와 출력 범위를 별도로 확인합니다.",
-      "detailEn": "Upstream and hillslope sediment inputs are compared with channel transport capacity to partition downstream transport and deposition. Sediment supply limitation differs from water transport, so accurate flow alone does not establish concentration accuracy. Detailed morphodynamic interpretation depends on the research path’s actual states and outputs.",
+      "nowKo": "하천 유사이송: 구현 완료.",
+      "nowEn": "River sediment transport: Implemented.",
+      "detailKo": "상류와 사면의 유사 공급을 하천 운반능과 비교해 하류 이송과 퇴적에 배분합니다. 물의 이동과 유사의 공급제한은 다르므로 유량 재현만으로 유사 농도 정확도를 판단하지 않습니다. 완전한 하상변동 해석과는 적용 범위를 구분합니다.",
+      "detailEn": "Partitions upstream and hillslope sediment supply into downstream transport and deposition according to channel transport capacity. Accurate flow alone does not establish concentration accuracy. Distinguish this scope from a complete morphodynamic model.",
       "diagram": null,
       "diagramCaptionKo": null,
       "diagramCaptionEn": null
@@ -1162,7 +1162,7 @@
     {
       "id": "dye",
       "g": "transport",
-      "s": "RESEARCH FUNCTION",
+      "s": "IMPLEMENTED",
       "kind": "transport",
       "v": "dye",
       "ko": "보존성 물질·염료 추적",
@@ -1179,10 +1179,10 @@
         "mass transport",
         "concentration curve"
       ],
-      "nowKo": "보존성 물질·염료 추적: 연구 기능.",
-      "nowEn": "Conservative material & dye tracking: Research function.",
-      "detailKo": "물에 포함된 질량을 유입·유출과 함께 갱신하고 가용 물의 체적으로 나누어 농도를 계산합니다. 농도 변화는 유입 질량뿐 아니라 희석·저장 변화에도 영향을 받습니다. 보존성 추적은 생화학적 반응이나 오염물질 분해를 자동 포함하지 않으므로 비활성 수질 과정 모듈과 구분합니다.",
-      "detailEn": "Solute mass is updated with inflow/outflow and divided by water volume to obtain concentration. Concentration reflects dilution and changing storage as well as mass loading. Conservative tracking does not automatically include biochemical reactions or degradation and is distinct from the disabled water-quality process module.",
+      "nowKo": "보존성 물질·염료 추적: 구현 완료.",
+      "nowEn": "Conservative material & dye tracking: Implemented.",
+      "detailKo": "물과 함께 이동하는 보존성 물질의 질량을 갱신하고 가용 물의 체적으로 나누어 농도를 계산합니다. 유입 질량·희석·저장 변화에 따른 농도 변화를 추적하며 반응성 수질 과정과는 구분합니다.",
+      "detailEn": "Updates conservative constituent mass carried by water and divides by available water volume to obtain concentration. Tracks loading, dilution and storage changes; distinct from reactive water quality.",
       "diagram": null,
       "diagramCaptionKo": null,
       "diagramCaptionEn": null
@@ -1237,8 +1237,8 @@
       ],
       "nowKo": "단일·병렬계산(OpenMP·MPI): 구현 · 성능 개선.",
       "nowEn": "Serial & parallel execution (OpenMP/MPI): Implemented · performance refinement.",
-      "detailKo": "OpenMP는 공유메모리 스레드, MPI는 프로세스 간 분할을 사용합니다. 흐름방향의 선후관계나 하천망 연결 때문에 모든 작업을 독립적으로 나눌 수는 없습니다. 현재 점검한 소스 패키지는 OMP 중심이며, 과거 MPI 연구 성과와 실행파일별 지원 방식은 구분해야 합니다. 스레드를 늘릴 때는 계산 이득뿐 아니라 대기·동기화·입출력 비용도 평가합니다.",
-      "detailEn": "OpenMP uses shared-memory threads and MPI distributes work across processes. Routing dependencies and network connectivity limit independent work. The source package reviewed here is OMP-focused; historical MPI evidence is distinguished from support in a particular executable. More threads require evaluating synchronization, waiting and I/O costs as well as arithmetic gains.",
+      "detailKo": "OpenMP는 공유메모리 스레드, MPI는 프로세스 간 영역 분할을 사용합니다. 유역의 상하류 의존성과 하천망 연결, 경계 교환 및 입출력 비용을 고려해야 합니다. 최신 통합 소스에서는 단일·OpenMP·MPI 빌드와 연직 2DV MPI/OpenMP 선택형 병렬계산을 시험했습니다. 실행파일별 지원 범위와 실제 CPU 배치를 구분합니다.",
+      "detailEn": "OpenMP uses shared-memory threads and MPI partitions work among processes. Routing dependencies, network connections, interface exchange and I/O costs constrain parallelism. The integrated source has exercised serial/OpenMP/MPI builds and selectable MPI/OpenMP parallel execution for 2DV. Support and CPU placement depend on the executable.",
       "diagram": null,
       "diagramCaptionKo": null,
       "diagramCaptionEn": null
@@ -1331,27 +1331,27 @@
     {
       "id": "estuary",
       "g": "transport",
-      "s": "EXPERIMENTAL",
+      "s": "IMPLEMENTED / RELEASE PLANNED",
       "kind": "platform",
       "v": "estuary",
-      "ko": "Estuary2DV 하구 연구모형",
-      "en": "Estuary2DV estuary research model",
-      "sumKo": "폭평균 종·연직 영역에서 하구 흐름과 염분 성층을 연구하는 별도 모형입니다.",
-      "sumEn": "A separate research model for width-averaged longitudinal–vertical estuary flow and salinity stratification.",
+      "ko": "Estuary2DV 종·연직 2차원 하구 해석",
+      "en": "Estuary2DV longitudinal–vertical estuary hydraulics",
+      "sumKo": "폭평균 종·연직 격자에서 수위·유속·수온·염분·밀도 및 성층을 계산하는 선택형 모듈입니다.",
+      "sumEn": "Selectable width-averaged longitudinal–vertical module for stage, velocity, temperature, salinity, density and stratification.",
       "stepsKo": [
-        "상류·조위",
-        "x-z 수리동역학",
-        "염분·성층"
+        "상류·조위·수온·염분",
+        "종·연직 수리·열염분 수송",
+        "수위·유속·성층"
       ],
       "stepsEn": [
-        "river + tide",
-        "x-z hydrodynamics",
-        "salinity/stratification"
+        "river, tide, temperature and salinity",
+        "longitudinal–vertical hydraulics and heat/salt transport",
+        "stage, velocity and stratification"
       ],
-      "nowKo": "Estuary2DV 하구 연구모형: 실험 연구모형.",
-      "nowEn": "Estuary2DV estuary research model: Experimental research model.",
-      "detailKo": "평면 x–y 범람과 달리 종·연직 x–z 단면에서 수직 방향 염분·흐름 차이를 다룹니다. 폭평균·정수압 가정과 해당 버전의 수송·혼합 표현을 사용하며 Core의 기본 1D·2D 홍수 기능과 구분됩니다. 염수 침입과 성층 해석에는 조위·염분·형상·혼합 자료가 필요합니다.",
-      "detailEn": "Unlike plan-view x–y inundation, this model examines vertical salinity/flow structure on an x–z section. Width-averaged/hydrostatic assumptions and version-specific transport/mixing make it distinct from the completed Core river/flood solvers. Salt intrusion and stratification require tidal, salinity, geometry and mixing information.",
+      "nowKo": "Estuary2DV 종·연직 2차원 하구 해석: 구현 완료 · 정식 배포 예정.",
+      "nowEn": "Estuary2DV longitudinal–vertical estuary hydraulics: Implemented · official distribution planned.",
+      "detailKo": "종·연직(x–z) 해석은 수평(x–y) 범람과 다릅니다. 실측 횡단면의 폭을 반영하는 고정 표고 격자와 부분 셀을 사용하고, 정수압·Boussinesq 근사 아래 수온·염분의 밀도 효과와 수직 혼합을 고려합니다. 수리계산에서 확정된 물의 이동량을 바탕으로 열·염분을 보존형으로 수송합니다. 전체 1D 하천망을 먼저 계산한 뒤 선택한 2DV 영역을 순차 계산하며, 2DV 결과를 1D에 되돌리는 양방향 결합은 아닙니다.",
+      "detailEn": "Longitudinal–vertical (x–z) analysis differs from horizontal (x–y) inundation. Fixed-elevation layers and partial cells represent measured section widths. Hydrostatic and Boussinesq approximations account for temperature/salinity density effects and vertical mixing. Heat and salt are transported conservatively using accepted hydraulic water volumes. The connected 1D network is solved first, then selected 2DV domains are calculated sequentially; this is not two-way feedback to 1D.",
       "diagram": null,
       "diagramCaptionKo": null,
       "diagramCaptionEn": null
