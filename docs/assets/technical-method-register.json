@@ -162,8 +162,8 @@
       "status": "IMPLEMENTED / RELEASE PLANNED",
       "equation": "Cᵥ ∂T/∂t = ∂(kₜ ∂T/∂z)/∂z + Sₜ",
       "equationType": "representative-relationship",
-      "algorithmKo": "열전도·보존형 현열수송",
-      "algorithmEn": "Heat conduction and conservative sensible-heat transport",
+      "algorithmKo": "층별 열저항·열용량 / 보존형 현열수송 / 대기 열교환",
+      "algorithmEn": "Layer heat resistance/capacity / conservative sensible-heat transport / atmospheric exchange",
       "scopeKo": "Core v3.0.5.18 정본에서 섬진강 335시간 결합운영과 재시작 시험을 확인했습니다. 실행은 완료되었지만 운영 보고서에는 물수지 경고(2.416%)가 남아 있으며 관측 지온·수온 정확도와 장기 계절 반응은 별도 검증이 필요합니다. 직접 단파·장파복사, 증발·승화 잠열, 하상전도와 동결·하천결빙은 포함하지 않습니다. 온도 NetCDF의 기존 Viewer 실제 표출과 MyWater 공식 배포본 포함 여부는 확인되지 않았습니다. 이후 섬진강 1D→2DV 순차 수온 연계 단기 시험도 확인했습니다.",
       "scopeEn": "Canonical Core v3.0.5.18 includes Seomjin 335-hour coupled-operation and restart evidence. The run completed with a reported 2.416% water-balance warning; observed soil/river-temperature accuracy and seasonal behavior remain unverified. Direct shortwave/longwave radiation, evaporation/sublimation latent heat, conductive riverbed exchange and freezing/river ice are excluded. Actual temperature rendering in the existing Viewer and inclusion in the MyWater release remain unverified. A subsequent bounded Seomjin 1D-to-2DV temperature transfer trial was also checked.",
       "subtopics": [
@@ -173,6 +173,20 @@
           "textKo": "토양층 열전도와 수리계산의 물 이동에 따른 현열이동을 구분하고 대기 열교환을 적용합니다.",
           "textEn": "Separate soil-layer conduction from water-borne heat transport and atmospheric exchange.",
           "equation": "E = ρ c V T"
+        },
+        {
+          "ko": "토양층 열저항과 적설 단열",
+          "en": "Soil-layer resistance and snow insulation",
+          "textKo": "토양층의 수분 상태에 따른 열물성을 사용하고 적설층 및 토양층의 열저항을 연결하여 대기–토양 경계의 열전달을 계산합니다.",
+          "textEn": "Moisture-dependent thermal properties and combined snow/soil thermal resistances determine atmospheric–soil heat transfer.",
+          "equation": "qₕ = (T_air − T_soil)/R_th"
+        },
+        {
+          "ko": "하천의 보존형 현열수송",
+          "en": "Conservative river sensible-heat transport",
+          "textKo": "운동파·국부관성파·동역학파의 수락된 물 이동량을 이용해 현열 재고와 유입·유출을 연결합니다. 대기와의 선형 열교환을 포함하며 완전한 복사·잠열 수지와 구분합니다.",
+          "textEn": "Accepted water transfers from kinematic, local-inertial and dynamic-wave routes link sensible-heat inventories to inflows/outflows. Linear atmospheric exchange is distinct from a complete radiative/latent heat budget.",
+          "equation": "E = ρcVT; ΔE = E_in − E_out + E_air"
         }
       ]
     },
@@ -378,8 +392,8 @@
       "status": "COMPLETED",
       "equation": "∂A/∂t + ∂Q/∂x = ql;   ∂Q/∂t + ∂(Q²/A + gI₁)/∂x = Sgeom − g A Sf + Slat",
       "equationType": "existing-relationship",
-      "algorithmKo": "Saint-Venant / FV / HLLE / Backward Euler·TR-BDF2",
-      "algorithmEn": "Saint-Venant / FV / HLLE / Backward Euler·TR-BDF2",
+      "algorithmKo": "유한체적법 / HLLE / Backward Euler·TR-BDF2 / Newton 반복",
+      "algorithmEn": "Finite volume / HLLE / Backward Euler and TR-BDF2 / Newton iteration",
       "scopeKo": "섬진강 단기 동역학파·수온 결합 시험에서 계산 완료와 수치 보존을 확인했습니다. 관측 수위·유량 정확도 및 전체 유역 성능은 별도 평가합니다.",
       "scopeEn": "A bounded Seomjin dynamic-wave and temperature trial completed with numerical conservation checks. Observed stage/discharge accuracy and general basin performance require separate evaluation.",
       "subtopics": [
@@ -389,6 +403,13 @@
           "textKo": "유역 운동파와 선택 하천의 국부관성파·동역학파를 하천망에서 연결하고 수락 경계 교환을 전달합니다. 각 해법의 적용 구간을 구분합니다.",
           "textEn": "Connect basin kinematic routing with selected local-inertial/dynamic-wave river reaches and transfer accepted boundary exchange; distinguish solver domains.",
           "equation": null
+        },
+        {
+          "ko": "음해 시간적분과 비선형 수렴",
+          "en": "Implicit integration and nonlinear convergence",
+          "textKo": "후방 오일러법과 TR-BDF2의 각 단계에서 보존 잔차를 구성하고 Newton 반복으로 상태를 보정합니다. 잔차와 선형계 풀이의 수렴을 검사하며 시간간격 민감도와 관측 정확도는 별도입니다.",
+          "textEn": "Backward Euler and TR-BDF2 form conservation residuals at each stage and correct the state with Newton iterations. Residual and linear-solve convergence are checked separately from timestep sensitivity and observational accuracy.",
+          "equation": "J δX = −R(X)"
         }
       ]
     },
@@ -498,11 +519,26 @@
       "status": "COMPLETED / SELECTIVE",
       "equation": "∂U/∂t + ∂F(U)/∂x + ∂G(U)/∂y = S;   U = (h, hu, hv)ᵀ",
       "equationType": "existing-relationship",
-      "algorithmKo": "Full SWE / HLL",
-      "algorithmEn": "Full SWE / HLL",
+      "algorithmKo": "Full SWE / HLL·HLLC·HLLC-Hybrid / 보존형 경계 플럭스",
+      "algorithmEn": "Full SWE / HLL, HLLC and HLLC-Hybrid / conservative face fluxes",
       "scopeKo": "작은 격자와 빠른 유속은 시간간격을 제한합니다. 국부관성 결과와 비교할 때 입력·경계·해상도를 동일하게 놓습니다. 최신 1D 동역학파와 Full SWE 결합은 통합 검증이 완료되지 않았습니다.",
       "scopeEn": "Small cells and high velocities constrain the timestep. Compare against local inertia using matched inputs, boundaries and resolution. Integrated validation of the latest 1D dynamic-wave to Full SWE combination remains incomplete.",
-      "subtopics": []
+      "subtopics": [
+        {
+          "ko": "수평 방향별 질량·운동량 플럭스",
+          "en": "Directional mass and momentum fluxes",
+          "textKo": "수심과 두 방향 운동량을 보존변수로 사용합니다. 정수압과 이류 운동량을 각 방향 플럭스에 포함하고 지형·마찰·외부 소스를 별도로 처리합니다.",
+          "textEn": "Use depth and both horizontal momenta as conserved variables. Directional fluxes include hydrostatic pressure and advective momentum, with separate terrain, friction and external sources.",
+          "equation": "F = (hu, hu² + gh²/2, huv)ᵀ; G = (hv, huv, hv² + gh²/2)ᵀ"
+        },
+        {
+          "ko": "선택형 Riemann 경계 해법",
+          "en": "Selectable Riemann interface solvers",
+          "textKo": "HLL, HLLC 및 HLLC-Hybrid 계산 경로가 구현되어 있습니다. Hybrid는 면 상태에 따라 HLL 또는 HLLC를 선택합니다. 실제 지원 격자·경계·연계 조합은 별도 확인합니다.",
+          "textEn": "HLL, HLLC and HLLC-Hybrid flux paths are implemented. The hybrid selects HLL or HLLC according to interface conditions; supported grid, boundary and coupling combinations remain scoped.",
+          "equation": null
+        }
+      ]
     },
     {
       "id": "multires",
@@ -649,8 +685,8 @@
       "status": "IMPLEMENTED / RELEASE PLANNED",
       "equation": "d(VC)/dt = ΣF_in − ΣF_out + S_C",
       "equationType": "existing-relationship",
-      "algorithmKo": "fixed-z / 부분 셀 / 밀도 효과 / 보존 수송",
-      "algorithmEn": "fixed-z / partial cells / density effects / conservative transport",
+      "algorithmKo": "고정 표고·부분 셀 / EOS-80 / 선택형 FCT·Ri 혼합 / 분산 GMRES",
+      "algorithmEn": "Fixed-z partial cells / EOS-80 / selectable FCT and Ri mixing / distributed GMRES",
       "scopeKo": "최신 Core 소스에 통합되었으며 섬진강 순차 연계와 낙동강 하구 계산·재시작 시험을 수행했습니다. 관측 검보정, 장기 성능 및 최신 실행파일 배포는 별도입니다.",
       "scopeEn": "Integrated in the current Core source; bounded Seomjin sequential coupling and Nakdong estuary calculation/restart trials have been performed. Observation-based calibration, long-duration performance and distribution of the latest executable remain separate.",
       "subtopics": [
@@ -674,6 +710,34 @@
           "textKo": "고정 표고 부분 셀, 보존형 수송, 선택형 플럭스 보정과 반복 선형계 풀이를 적용할 수 있습니다. 실제 해법 선택 및 장기 성능을 구분합니다.",
           "textEn": "Fixed-elevation partial cells, conservative transport, selectable flux correction and iterative linear solves; distinguish actual solver choice and long-run performance.",
           "equation": null
+        },
+        {
+          "ko": "EOS-80 밀도와 경압력",
+          "en": "EOS-80 density and baroclinic pressure",
+          "textKo": "수온·염분을 이용하는 EOS-80 선택 경로와 다른 밀도 근사 경로가 존재합니다. 밀도 피드백을 활성화한 경우 정수압 적분과 밀도 차에 의한 압력경사를 수리계산에 연결합니다.",
+          "textEn": "An EOS-80 temperature/salinity density path and alternative density approximations exist. When density feedback is enabled, hydrostatic pressure integration and density-driven pressure gradients enter hydraulics.",
+          "equation": "ρ = ρ_EOS80(T,S); ∂p/∂z = −ρg"
+        },
+        {
+          "ko": "종·연직 수리 지배방정식",
+          "en": "Longitudinal–vertical governing relations",
+          "textKo": "폭평균 흐름의 대표식은 연속성과 종방향 운동량 보존, 연직 정수압 관계로 구성됩니다. 실제 계산에서는 단면 폭과 습윤 체적을 사용하는 부분 셀 및 계면 교환으로 이산화합니다.",
+          "textEn": "The representative width-averaged physical framework comprises continuity, longitudinal momentum and vertical hydrostatic balance. Actual discretization uses partial-cell wet volumes, section widths and interface exchange.",
+          "equation": "∂(Bu)/∂x + ∂(Bw)/∂z = 0; Du/Dt = −(1/ρ₀)∂p/∂x + mixing + friction"
+        },
+        {
+          "ko": "염분 FCT와 선택형 연직 혼합",
+          "en": "Salt FCT and selectable vertical mixing",
+          "textKo": "염분 수송의 선택형 FCT(Flux-Corrected Transport)는 저차 보존형 결과에 제한된 보정 플럭스를 적용하고 농도 범위·질량보존을 검사합니다. Richardson 수 기반 혼합 경로는 지원 조건에서 선택합니다.",
+          "textEn": "Optional salt FCT applies limited correction fluxes to a low-order conservative solution and checks concentration bounds and conservation. Richardson-number mixing is selectable within supported configurations.",
+          "equation": "Ri = −(g/ρ₀)(∂ρ/∂z)/(∂u/∂z)²"
+        },
+        {
+          "ko": "반음해 수위계산과 분산 GMRES",
+          "en": "Semi-implicit surface calculation and distributed GMRES",
+          "textKo": "선택형 반음해 자유수면 계산과 분산 GMRES(Generalized Minimal Residual) 선형계 풀이를 지원하는 계산 경로가 포함됩니다. Owned 방식은 영역별 상태를 유지하고 인접 영역 자료를 교환합니다. 출력·재시작 및 실제 장기 성능은 별도 검증합니다.",
+          "textEn": "Selectable semi-implicit free-surface and distributed GMRES (Generalized Minimal Residual) linear-solve paths are included. Owned execution retains domain-local state and exchanges neighboring-domain data. Output/restart and long-run performance remain separately evaluated.",
+          "equation": "Ax = b; r = b − Ax"
         }
       ]
     },
