@@ -237,3 +237,89 @@ E: 현열[J], ρ: 물 밀도[kg/m³], c: 비열[J/(kg·°C)], V: 물 체적[m³]
 Seomjin trials covered thermal ON/OFF, cool/warm forcing, a cold-to-warm transition and sunshine-duration scenarios. Generated-state and read-state runs also produced matching temperature outputs. Sunshine-duration cases test indirect hydrologic/ET effects, not direct radiative heating. Canonical Core v3.0.5.18 includes Seomjin 335-hour coupled-operation and restart evidence. The run completed with a reported 2.416% water-balance warning; observed soil/river-temperature accuracy and seasonal behavior remain unverified. Direct shortwave/longwave radiation, evaporation/sublimation latent heat, conductive riverbed exchange and freezing/river ice are excluded. Actual temperature rendering in the existing Viewer and inclusion in the MyWater release remain unverified.
 
 [K-DRUM soil and river temperature: scope and trial results (2026-11-05)](https://github.com/YoungTeckHUR/KDRUM-Public/blob/main/THERMAL_VALIDATION.md)
+
+## 14 · 기능별 적용 계산기법 / Per-capability numerical and processing methods
+
+대표 관계식은 물리적 원리 또는 보존·검증 관계의 설명입니다. 전체 내부 이산화와 계수의 공개를 의미하지 않습니다. / Representative relationships describe physical or conservation principles; they are not complete internal discretizations.
+
+| 기능 / Capability | 기법 / Method | 대표 관계 / Representative relation |
+|---|---|---|
+| 공간 강우 입력 / Spatial rainfall forcing | 시간구간 정렬 및 면적 적분 / Interval alignment and area integration | `Vₚ = Σᵢ (Pᵢ / 1000) Aᵢ` |
+| 강우 공간배분 (IDW) / Rainfall mapping (IDW) | Thiessen / IDW / Thiessen / IDW | `P(x) = Σⱼ wⱼ Pⱼ / Σⱼ wⱼ,   wⱼ = dⱼ⁻ᵖ` |
+| 강우 고도보정·품질점검 (QC) / Elevation correction & rainfall quality checks | 가중 회귀 + 잔차 IDW / Weighted regression + residual IDW | `P(x) = max(0, a + b z(x) + Σwⱼrⱼ/Σwⱼ)` |
+| 강우자료 완전성 점검 / Rainfall data completeness check | 시간축 대조·집계 / Timeline reconciliation and aggregation | `C = Nvalid / Nexpected × 100%` |
+| 입력자료 사전점검·정합성 / Input precheck & consistency | 규칙 기반 입력 검증 / Rule-based input validation | 지배방정식 비대상 / Not a governing-equation feature |
+| Green-Ampt 침투 / Green-Ampt infiltration | Green-Ampt 침투 및 수량 제한 / Green-Ampt infiltration and water availability | `f_c = Kₛ [1 + ψf (θₛ − θᵢ) / F]` |
+| 지표·지표하 유출 / Surface & subsurface runoff | 층별 저장·전달 및 비선형 유출 / Layer storage/transfer and nonlinear runoff | `ΔSₖ = Iₖ − Oₖ − ETₖ` |
+| 연속·장기모의 / Continuous / long-term simulation | 시간 단계별 상태 갱신 / Time-step state updates | `S(t + Δt) = S(t) + IΔt − OΔt` |
+| 증발산·토양수분 / Evapotranspiration & soil water | FAO-56 Penman–Monteith / FAO-56 Penman–Monteith | `ET₀ = [0.408 Δ(Rₙ−G) + γ Cₙ u₂(eₛ−eₐ)/(T+273)] / [Δ+γ(1+C_d u₂)]` |
+| 적설·융설 / Snow accumulation & melt | 기온 기반 강설 분리·경험 융설 / Temperature partition and empirical melt | `SWEⁿ⁺¹ = SWEⁿ + Psnow − M` |
+| 토양온도·하천수온 연계 모의 / Coupled soil & river temperature | 열전도·보존형 현열수송 / Heat conduction and conservative sensible-heat transport | `Cᵥ ∂T/∂t = ∂(kₜ ∂T/∂z)/∂z + Sₜ` |
+| 워밍업·초기상태 안정화 / Warm-up & initial-state stabilization | 목표유량 기반 초기상태 반복 조정 / Target-flow initialization | `eQ = Qinitial − Qtarget` |
+| 상태 저장·재시작 (HotStart) / State save & restart (HotStart) | 체크포인트 검증 및 복원 / Checkpoint validation and restoration | `Xrestart(t₀) = Xsaved(t₀)` |
+| D층 지하수 저장·장기유출 / D-layer groundwater storage & long-term runoff | 비선형 저장–복귀 관계 / Nonlinear storage–return relation | `qᵣ ∝ S_active (S_D/S_max)^m` |
+| 사면·하도 경사 개별 적용 / Separate hillslope & channel slopes | 경사 분리 및 연결 검사 / Separate slope assignment and connectivity checks | `S = Δz / L` |
+| 사면 운동파 추적 / Hillslope kinematic routing | 비선형 보존형 운동파 반복 풀이 / Nonlinear conservative kinematic-wave iteration | `∂A/∂t + ∂Q/∂x = ql,   Q = α Aᵐ` |
+| 하도 운동파 추적 / Channel kinematic routing | 운동파 및 Manning 관계 / Kinematic wave and Manning relation | `Q = (1/n) A R^(2/3) S₀^(1/2)` |
+| 하천 침투·심부저장 연계 / River infiltration to deeper storage | 가용량 제한 교환 / Availability-limited exchange | `Vexchange ≤ min(Vriver, Vinfiltration, Vcapacity)` |
+| 수리해석 지형·하상 보완(ChannelBed) / Hydraulic terrain & channel-bed representation (ChannelBed) | 단면·종단·DEM 정합 / Section/profile/DEM reconciliation | `η = zbed + h` |
+| 유역 물수지 분석 / Basin water-balance analysis | 통합 물수지 감사 / Integrated water-balance accounting | `εV = Vin − Vout − Vloss − (Sfinal − Sinitial)` |
+| 1D-2D 교환 물수지 / 1D-2D exchange water balance | 동일 교환체적 보존 / Shared exchange-volume conservation | `ΔV₁D = −Vex,   ΔV₂D = +Vex;   ΔV₁D + ΔV₂D = 0` |
+| 통합 실행 결과요약 / Unified run summary | 단계별 상태·시간 집계 / Stage/status/timing aggregation | 지배방정식 비대상 / Not a governing-equation feature |
+| 소유역 결과요약 / Subbasin result summary | 면적 가중 및 연결 집계 / Area-weighted and network aggregation | `P̄basin = Σᵢ Aᵢ Pᵢ / Σᵢ Aᵢ` |
+| 목표지점 매개변수 보정·최적화 / Target-point parameter calibration & optimization | 후보 탐색 및 적합도 평가 / Candidate search and fit evaluation | `NSE = 1 − Σ(Qsim − Qobs)² / Σ(Qobs − Q̄obs)²` |
+| 소유역·목표지점 평가 및 보정 / Subbasin & target-site evaluation and calibration | 지점별 적합도 평가 / Site-specific fit evaluation | `RMSE = √[Σ(Qsim−Qobs)²/N]` |
+| 출력 파일 무결성·생성상태 점검 / Output-file integrity & completion checks | 스키마·시간·값 검사 / Schema, time and value checks | 지배방정식 비대상 / Not a governing-equation feature |
+| 1D 하천망 수리 해석 / 1D river-network hydraulics | Saint-Venant / FV / HLLE / Backward Euler·TR-BDF2 / Saint-Venant / FV / HLLE / Backward Euler·TR-BDF2 | `∂A/∂t + ∂Q/∂x = ql;   ∂Q/∂t + ∂(Q²/A + gI₁)/∂x = Sgeom − g A Sf + Slat` |
+| 하천 분기·합류 수리해석 / Branch & confluence hydraulics | 하천망 접합부 보존 / Network junction conservation | `dVj/dt = Σ Qin − Σ Qout + Qexternal` |
+| 수리구조물 / Hydraulic structures | 위어·오리피스 수리 / Weir and orifice hydraulics | `Qweir ∝ L H³ᐟ²;   Qorifice ∝ Aopening √(2gΔH)` |
+| 댐·저수지 운영 / Dam & reservoir operation | 저수지 연속식·수위 역산 / Reservoir continuity and stage inversion | `dV/dt = Qin − Qrelease − Qloss,   H = H(V)` |
+| 예측 기반 사전방류·하류 제약 검토 / Forecast-based pre-release & downstream constraints | 예측 시나리오 평가·제약 확인 / Forecast scenario evaluation and constraints | `Vⁿ⁺¹ = Vⁿ + Δt(Qin−Qrelease−Qloss)` |
+| 다수 댐 운영 시나리오 비교 / Multi-reservoir operating scenarios | 다수 대안 비교 및 평가 / Multi-alternative comparison and evaluation | `s* = argminₛ J(s)` |
+| 양방향 1D-2D 연계 / Bidirectional 1D-2D coupling | 수위차 기반 교환 및 보존형 연계 / Head-based exchange and conservative coupling | `Vex = ∫ Qex dt;   ΔVriver = −Vex;   ΔVflood = +Vex` |
+| 2D 국부관성(Local Inertia) 범람 / 2D Local-Inertia floodplain analysis | 국부관성·반음해 마찰 / Local inertia and semi-implicit friction | `∂q/∂t + gh ∂η/∂x + g n² q|q|/h⁷ᐟ³ = 0` |
+| 2D 완전 천수방정식(Full SWE) / 2D full shallow-water equations (Full SWE) | Full SWE / HLL / Full SWE / HLL | `∂U/∂t + ∂F(U)/∂x + ∂G(U)/∂y = S;   U = (h, hu, hv)ᵀ` |
+| 다중해상도·관심영역(Patch) 2D / Multi-resolution & local-area (Patch) 2D | 다중해상도 저장·경계 교환 / Multiresolution storage and interface exchange | `Vcell(η) = Σk max(η − zk, 0) Ak` |
+| 2D 직접강우·배수·구조물·물질추적 / 2D rainfall, drainage, structures & material tracking | 소스·싱크 및 선택형 수송 / Sources/sinks and selectable transport | `∂h/∂t + ∂qx/∂x + ∂qy/∂y = rain − drainage + sources` |
+| 사면 유사·침식·퇴적 / Hillslope sediment, erosion & deposition | 기존 운동파 유사·운반능 / Legacy kinematic-wave sediment and transport capacity | `ΔMs = Detachment + Min − Mout − Deposition` |
+| 하천 유사이송 / River sediment transport | 기존 KW 유사 운반능·침강 / Legacy KW sediment capacity and settling | `dMₛ/dt = F_in − F_out + E − D` |
+| 보존성 물질·염료 추적 / Conservative material & dye tracking | 보존형 수량 기반 하천 질량수송 / Conservative water-volume-based river mass transport | `C = M/V;   ΔM = Min + Minjection − Mout` |
+| 수질 과정 모듈 / Water-quality process module | 비활성·별도 재개발 / Inactive; separate redevelopment | 지배방정식 비대상 / Not a governing-equation feature |
+| 단일·병렬계산(OpenMP·MPI) / Serial & parallel execution (OpenMP/MPI) | OpenMP / MPI / 영역 분할 / OpenMP / MPI / domain partition | `Speedup = T₁/Tp;   Efficiency = T₁/(p Tp)` |
+| NetCDF 통합 결과 출력 / Integrated NetCDF output | NetCDF 데이터 구조·시간축 검사 / NetCDF data model and time-axis checks | 지배방정식 비대상 / Not a governing-equation feature |
+| FloodViewer 결과 분석 / FloodViewer result analysis | 공간·시간 결과 연결 / Spatial and temporal result linking | 지배방정식 비대상 / Not a governing-equation feature |
+| InputStudio 입력자료 작성·점검 / InputStudio input authoring & checks | 입력·검사·실행 작업흐름 / Input/validation/run workflow | 지배방정식 비대상 / Not a governing-equation feature |
+| Estuary2DV 종·연직 2차원 하구 해석 / Estuary2DV longitudinal–vertical estuary hydraulics | fixed-z / 부분 셀 / 밀도 효과 / 보존 수송 / fixed-z / partial cells / density effects / conservative transport | `d(VC)/dt = ΣF_in − ΣF_out + S_C` |
+| 1D 하천수리 결과 분석 Viewer / 1D river-hydraulics results viewer | 단면·시각 동기화 조회 / Section/time synchronized visualization | 지배방정식 비대상 / Not a governing-equation feature |
+
+### 추가 세부 설명 / Additional technical subtopics
+
+**관측·예측강우 시간 연계 / Observed-to-forecast rainfall timing** — 관측·예측 구간을 모의 시간축에 연결하고 누락·중복을 검사합니다. / Link observed and forecast intervals to the simulation timeline and check gaps/overlaps.
+
+**수관 차단·지연 배수 / Canopy interception and delayed drainage** — 식생의 저장용량과 강우 공급량으로 차단량을 제한하고 차단수 증발을 계산합니다. 선택형 지연 배수는 보유량을 초과한 물을 시간에 따라 지표로 전달합니다. / Limit interception by canopy capacity and rainfall supply, evaporate intercepted water and optionally drain excess canopy storage over time.
+
+`ΔS_c = I_c − E_c − D_c`
+
+**지표 요지저류·불투수면 / Surface depression storage and impervious runoff** — 선택형 지표 요지저류와 투수·불투수 분리를 통해 침투 공급 및 지표유출을 구분합니다. 세부 활성 조건은 적용 설정에 따릅니다. / Selectable surface depression storage and pervious/impervious partition distinguish infiltration supply from surface runoff; applicability depends on settings.
+
+`P = P_pervious + P_impervious`
+
+**토양 열전도와 하천 현열수송 / Soil conduction and river sensible-heat transport** — 토양층 열전도와 수리계산의 물 이동에 따른 현열이동을 구분하고 대기 열교환을 적용합니다. / Separate soil-layer conduction from water-borne heat transport and atmospheric exchange.
+
+`E = ρ c V T`
+
+**혼합형 수문·수리 해석 / Mixed hydrologic–hydraulic routing** — 유역 운동파와 선택 하천의 국부관성파·동역학파를 하천망에서 연결하고 수락 경계 교환을 전달합니다. 각 해법의 적용 구간을 구분합니다. / Connect basin kinematic routing with selected local-inertial/dynamic-wave river reaches and transfer accepted boundary exchange; distinguish solver domains.
+
+**규칙 기반 방류·간략화 운영 계산 / Rule-based release and reduced-order operations** — 저수지 상태와 방류 후보에 대한 간략화 계산 경로를 포함합니다. 실제 운영 정책·최적화 가중치는 공개하지 않고 지원 범위와 검증은 별도로 판단합니다. / Reduced-order calculation paths evaluate reservoir states and release candidates. Operational policies and optimization weights are excluded from publication; support and validation are separate.
+
+**입자 추적 / Particle tracking** — Full SWE 계열의 선택형 입자 상태·이동 구현이 존재합니다. 활성 호출 경로 및 실유역 검증은 아직 별도 확인 대상이며 일반적인 지원 완료로 표시하지 않습니다. / Selectable particle-state and movement implementation exists in the Full SWE family; active dispatch and field validation require further confirmation.
+
+**밀도류·성층 및 연직 혼합 / Density currents, stratification and vertical mixing** — 수온·염분에 따른 밀도차와 경압력, 선택형 연직 혼합을 반영합니다. 밀도 관계와 정수압은 대표 물리식으로 설명합니다. / Account for temperature/salinity density differences, baroclinic pressure and selectable vertical mixing; equations represent the physical framework.
+
+`∂p/∂z = −ρg; ρ = ρ(T,S)`
+
+**층별 수문·측방 교환 / Layer-wise gate and lateral exchange** — 개구부와 습윤 층의 겹침에 따라 층별 유량 및 열·염분을 전달합니다. 실유역 운영 정확도는 별도 검증합니다. / Transfer layer-wise flow, heat and salinity through wet openings; operational field accuracy requires separate validation.
+
+`Q = ΣQₖ; F_C = ΣQₖCₖ`
+
+**공간·시간 수치기법 / Spatial and temporal methods** — 고정 표고 부분 셀, 보존형 수송, 선택형 플럭스 보정과 반복 선형계 풀이를 적용할 수 있습니다. 실제 해법 선택 및 장기 성능을 구분합니다. / Fixed-elevation partial cells, conservative transport, selectable flux correction and iterative linear solves; distinguish actual solver choice and long-run performance.
