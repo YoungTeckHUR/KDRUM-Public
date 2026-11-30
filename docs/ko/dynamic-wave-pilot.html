@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>K-DRUM 1D 동역학파 — 기술 설명 검토안</title>
+<style>
+:root{color-scheme:light;--ink:#173349;--muted:#516577;--line:#d7e4eb;--accent:#006b99;--bg:#f4f8fb}
+*{box-sizing:border-box}body{margin:0;font-family:"Malgun Gothic","Apple SD Gothic Neo",system-ui,sans-serif;color:var(--ink);line-height:1.75;background:#fff}main{max-width:1060px;margin:auto;padding:28px 24px 80px}.eyebrow{color:var(--accent);font-weight:700;font-size:.88rem}.lead{font-size:1.12rem;max-width:790px}.note{border-left:3px solid var(--accent);background:var(--bg);padding:12px 18px;margin:22px 0}.summary-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:24px 0}.tile{border:1px solid var(--line);border-radius:10px;padding:16px}.tile strong{display:block;margin-bottom:5px}.tile p{margin:0;color:var(--muted);font-size:.93rem}h1{line-height:1.35;font-size:clamp(1.8rem,4vw,2.5rem)}h2{margin:36px 0 12px;font-size:1.45rem}h3{font-size:1.1rem}.eq{padding:20px;border-radius:10px;background:var(--bg);overflow-x:auto;font-family:Georgia,serif;font-size:1.16rem;white-space:nowrap}.muted,small{color:var(--muted)}details{border:1px solid var(--line);border-radius:10px;margin:14px 0;padding:12px 18px}summary{cursor:pointer;font-weight:700}.figure-slot{border:1px dashed #9db5c4;border-radius:10px;padding:20px 22px;background:#f9fbfd}.figure-slot p{margin:.4rem 0}.tag{font-size:.8rem;font-weight:700;background:#eaf3f7;color:#145a73;padding:3px 9px;border-radius:20px}footer{margin-top:40px;border-top:1px solid var(--line);padding-top:20px;font-size:.87rem;color:var(--muted)}a{color:var(--accent)}@media(max-width:700px){main{padding:20px 16px 60px}.summary-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main>
+<p class="eyebrow">K-DRUM 기술설명 시범 페이지 · 내부 검토용</p>
+<h1>1차원 하천 동역학파 해석</h1>
+<p class="lead">하천의 수위와 유량은 경사와 마찰뿐 아니라 유속 변화, 하류 수위, 분기·합류 및 하천 단면 형상의 영향을 받습니다. K-DRUM의 1차원 동역학파 해석은 하천망에서 이러한 운동량 변화를 고려하여 수위와 유량을 계산합니다.</p>
+<p><span class="tag">기능 개발 완료</span> <span class="tag">실유역별 검증은 별도</span> <span class="tag">공식 배포본과 구분</span></p>
+<div class="summary-grid" aria-label="핵심 설명">
+<div class="tile"><strong>무엇을 계산하나?</strong><p>하천 단면별 수위·유량 및 하천망에서의 흐름 변화</p></div>
+<div class="tile"><strong>무엇이 다른가?</strong><p>운동파·국부관성파와 달리 이류 운동량을 포함하는 동역학파</p></div>
+<div class="tile"><strong>어떤 자료를 쓰나?</strong><p>실측 단면 형상, 하상고, 하천망 연결과 경계조건</p></div>
+</div>
+<section aria-labelledby="concept"><h2 id="concept">1. 물리 현상과 계산 영역</h2>
+<p>하류 수위가 상승하면 상류 구간의 수면경사와 유속에도 영향을 줄 수 있습니다. K-DRUM은 수위를 단면의 통수면적·수면폭·윤변·정수압 적분과 연결하며, 분기·합류 지점의 유입·유출 방향을 일관되게 처리합니다.</p>
+<div class="figure-slot" role="note"><strong>그림 1 · 물리 개념도 — 제작·검토 대기</strong><p>권장 장면: 실측 횡단면을 따라 변화하는 수면, 상·하류 수위 경계, 배수위 영향을 나란히 표현</p><small>이미지 ID: river-dw-concept · 승인된 이미지가 등록되기 전에는 공개 페이지에 이 빈 자리를 표시하지 않습니다.</small></div>
+</section>
+<section aria-labelledby="equations"><h2 id="equations">2. 지배방정식</h2>
+<p>1차원 Saint-Venant 방정식의 보존형 구조는 연속식과 운동량식으로 설명할 수 있습니다. 아래는 개념적인 하천 수리식이며, 실제 비등단면 계산에는 수위별 정수압 적분 및 지형 소스항이 적용됩니다.</p>
+<div class="eq" aria-label="연속방정식">∂A/∂t + ∂Q/∂x = qₗ</div>
+<div class="eq" aria-label="보존형 운동량방정식">∂Q/∂t + ∂(Q²/A + gI₁)/∂x = 수리경사·마찰·횡유입 관련 소스항</div>
+<p class="muted">A: 통수면적 [m²], Q: 유량 [m³/s], qₗ: 단위 하천길이당 측방 유입 [m²/s], g: 중력가속도 [m/s²], I₁: 단면별 정수압 적분 [m³].</p>
+<details><summary>단면 형상과 운동량식을 자세히 보기</summary>
+<p>원본 X–Z 단면의 상대 형상을 유지하고 종단 하상고에 맞게 배치합니다. 임의로 일정한 직사각형 단면을 가정하면 수위에 따른 통수면적·저장량·수면폭·통수능력 등이 달라질 수 있으므로 실제 단면 형상을 반영하는 수리량 계산이 중요합니다.</p>
+<p>유한체적법에서 인접 제어체적은 공통 경계 플럭스를 반대 부호로 공유합니다. 비등단면의 압력 및 지형항은 이 원칙과 별도로 일관되게 처리해야 합니다.</p>
+</details>
+</section>
+<section aria-labelledby="algorithm"><h2 id="algorithm">3. 수치해석 알고리즘</h2>
+<p>동역학파 경로는 <strong>유한체적 공간 이산화</strong>, HLLE 계열의 수치 플럭스 및 선택 가능한 재구성을 사용합니다. 음해 시간적분 경로에서는 <strong>Backward Euler</strong>와 <strong>TR-BDF2</strong> 및 비선형 반복을 구분합니다. 이러한 수치기법은 물리 방정식의 종류와 다릅니다.</p>
+<details><summary>수치해법 선택 및 검증 사항 자세히 보기</summary>
+<p>유한체적법은 셀 간 질량의 교환을 공통면 플럭스로 다룹니다. 후방 오일러법과 TR-BDF2는 시간적분 방식이며, 비선형 반복과 선형계 해석은 다음 시점 상태의 잔차를 줄이는 절차입니다. 수렴했다고 하여 시간 간격에 따른 첨두 수위와 도달시간 오차가 자동으로 사라지는 것은 아니므로 시간해상도 민감도를 별도로 검토해야 합니다.</p>
+<p>국부관성 해법은 이류 운동량을 생략하는 별개의 근사이며, 저장된 운동파 결과를 후속 1D 경계로 사용할 때는 계산 설정과 입력 출처를 함께 명시해야 합니다.</p>
+</details>
+<div class="figure-slot" role="note"><strong>그림 2 · 하천망·단면·계산 흐름 구조도 — 제작·검토 대기</strong><p>권장 구조: 횡단면 → 단면 수리량 → 공통면 플럭스 → 하천망 접합부 → 시간적분 → 출력</p><small>이미지 ID: river-dw-solver · SVG 권장</small></div>
+</section>
+<section aria-labelledby="evidence"><h2 id="evidence">4. 실유역 시험 및 결과</h2>
+<p>2026년 11월 30일 Core 누적 통합 검증에서 섬진강 vNext 1D 동역학파·수온 결합 시험은 6시간을 완료했습니다. 해당 시험에서 기록된 전체 실행 시간은 82.069초이며, 이는 해당 구성의 단기 실행 결과로서 다른 해법 또는 장기 실유역의 속도를 대표하지 않습니다.</p>
+<p>검증 기록은 계산 완료, 물수지·수치 보존, 관측 수위·유량과의 정확도 검증, 성능 목표 달성을 서로 다른 항목으로 구분합니다.</p>
+<div class="figure-slot" role="note"><strong>그림 3 · 실제 K-DRUM 계산 결과 — 승인 이미지 대기</strong><p>권장: 동일 시각 종단 수위·유량, 단면 수면 위치, 대표 지점 수위/유량 시계열, 하천망 Viewer 실제 캡처</p><small>이미지 ID: river-dw-seomjin-result · 검증된 원본 출력 및 캡처만 사용</small></div>
+<details><summary>결과의 해석 범위와 공개 전 확인사항</summary>
+<p>실행에 사용한 하천망·단면, 경계조건, 모형 버전, 실행파일, 시간 간격, 검증 대상 기간을 함께 확인해야 합니다. 실제 계산 결과가 공개 가능한지와 관측 정확도를 입증한 자료인지 별도로 검토합니다. 내부 실행 로그, 민감한 파일 경로, 미공개 입력자료는 공개하지 않습니다.</p>
+</details>
+</section>
+<section aria-labelledby="visual-policy"><h2 id="visual-policy">5. 그림 검토·교체 기준</h2>
+<p>이 시범 페이지는 본문과 상세 설명을 먼저 검토하기 위한 것입니다. 그림은 별도 원본과 등록 대장으로 관리합니다. 이미지 승인 전에는 공개용 본문에서 그림 자리 표시나 가상 계산 결과를 숨깁니다. 이미지를 교체할 때 해당 이미지의 설명·출처·검토 상태도 함께 확인합니다.</p></section>
+<div class="note"><strong>검토용 페이지 안내</strong><br>이 페이지는 GitHub 작업 브랜치의 기술 내용 초안입니다. 현재 GitHub Pages 공개 홈페이지의 일부가 아니며, 공개용 승인 이미지는 아직 등록하지 않았습니다.</div>
+<footer>근거: KDRUM-Core 2026-11-30 통합 기준, 공개 홈페이지 TECHNICAL_METHODS.md · DEVELOPMENT_STATUS.md. 정식 문구는 공개 정책 검토 후 확정합니다.</footer>
+</main>
+</body>
+</html>
