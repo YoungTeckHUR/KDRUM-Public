@@ -1,6 +1,6 @@
 # K-DRUM 기능·입력·계산·출력 / Capabilities, inputs, methods and outputs
 
-**검토일 / Reviewed: 2026-11-13**
+**검토일 / Reviewed: 2026-11-30 (selected functions / 선택 기능 갱신)**
 
 1D 하천망 수리, 분기·합류, 2D 국부관성 범람과 양방향 1D–2D 연계는 **개발 완료** 기능입니다. Full SWE는 지원하는 격자·경계·연계 조건에 맞춰 사용하는 **개발 완료·선택 적용** 기능입니다. 기능 개선이나 새로운 유역 검증이 계속된다는 이유로 완료된 기능을 개발 중으로 되돌리지 않습니다.
 
@@ -228,15 +228,15 @@ SWE·Psnow·M을 동일 구간의 물환산 깊이로 집계한 설명식이며,
 
 **구현 완료 · 정식 배포 예정 / Implemented · official distribution planned**
 
-격자별 토양온도는 수분에 따른 열물성, 대기와 토양 사이 및 토양층 사이의 열전도, 적설의 단열효과를 반영합니다. 융설수·유출수·토양수의 이동에 따른 현열을 하천 유입과 연결하고, 1D 하천에서는 수리계산에서 확정된 물의 이동량으로 열을 전달하며 대기와 선형 열교환을 계산합니다. 초기 온도는 대표 기상 또는 사전 기상을 이용해 생성하고, 시작시각·격자·수분·적설·초기 수리상태가 호환되면 저장한 상태를 재사용합니다.
+격자별 토양온도는 수분에 따른 열물성, 대기와 토양 사이 및 토양층 사이의 열전도, 적설의 단열효과를 반영합니다. 융설수·유출수·토양수의 이동에 따른 현열을 하천 유입과 연결하고, 1D 하천에서는 수리계산에서 확정된 물의 이동량으로 열을 전달하며 대기와 선형 열교환을 계산합니다. 초기 온도는 대표 기상 또는 사전 기상을 이용해 생성하고, 시작시각·격자·수분·적설·초기 수리상태가 호환되면 저장한 상태를 재사용합니다. 선택한 1D 결과의 유량·수위·수온을 연직 2DV 영역의 경계로 전달할 수 있습니다.
 
-Cell-based soil temperatures account for moisture-dependent thermal properties, atmospheric and interlayer conduction, and snow insulation. Sensible heat carried by meltwater, runoff and soil water supplies the river. The 1D river transports heat with accepted hydraulic water volumes and uses linear air–water heat exchange. Initial temperatures can be generated from representative or actual prestart meteorology and reused when start time, grid, moisture, snow and initial hydraulics are compatible.
+Cell-based soil temperatures account for moisture-dependent thermal properties, atmospheric and interlayer conduction, and snow insulation. Sensible heat carried by meltwater, runoff and soil water supplies the river. The 1D river transports heat with accepted hydraulic water volumes and uses linear air–water heat exchange. Initial temperatures can be generated from representative or actual prestart meteorology and reused when start time, grid, moisture, snow and initial hydraulics are compatible. Selected 1D discharge, stage and temperature results can supply boundaries for a longitudinal–vertical 2DV domain.
 
 입력 / Inputs: 기온 등 기상자료, A/B/C/D층의 두께·수분·적설 상태, 수리계산에서 확정된 하천 저장량·유량과 유입수 온도. 선택적으로 초기 온도 생성용 기상을 사용합니다. / Meteorological forcing including air temperature; A/B/C/D thickness, moisture and snow states; accepted hydraulic storage/fluxes and inflow temperatures. Optional meteorology supports thermal initialization.
 
 산출물 / Outputs: A/B/C/D층 토양온도와 1D 하천수온의 공간·시간별 NetCDF 결과, 초기 온도 상태의 생성·재사용. / Spatial and temporal NetCDF fields for A/B/C/D soil temperatures and 1D river temperature, plus generated and reusable thermal initial states.
 
-적용 조건 / Check: Core v3.0.5.18 정본에서 섬진강 335시간 결합운영과 재시작 시험을 확인했습니다. 실행은 완료되었지만 운영 보고서에는 물수지 경고(2.416%)가 남아 있으며 관측 지온·수온 정확도와 장기 계절 반응은 별도 검증이 필요합니다. 직접 단파·장파복사, 증발·승화 잠열, 하상전도와 동결·하천결빙은 포함하지 않습니다. 온도 NetCDF의 기존 Viewer 실제 표출과 MyWater 공식 배포본 포함 여부는 확인되지 않았습니다. / Canonical Core v3.0.5.18 includes Seomjin 335-hour coupled-operation and restart evidence. The run completed with a reported 2.416% water-balance warning; observed soil/river-temperature accuracy and seasonal behavior remain unverified. Direct shortwave/longwave radiation, evaporation/sublimation latent heat, conductive riverbed exchange and freezing/river ice are excluded. Actual temperature rendering in the existing Viewer and inclusion in the MyWater release remain unverified.
+적용 조건 / Check: Core v3.0.5.18 정본에서 섬진강 335시간 결합운영과 재시작 시험을 확인했습니다. 실행은 완료되었지만 운영 보고서에는 물수지 경고(2.416%)가 남아 있으며 관측 지온·수온 정확도와 장기 계절 반응은 별도 검증이 필요합니다. 직접 단파·장파복사, 증발·승화 잠열, 하상전도와 동결·하천결빙은 포함하지 않습니다. 온도 NetCDF의 기존 Viewer 실제 표출과 MyWater 공식 배포본 포함 여부는 확인되지 않았습니다. 이후 섬진강 1D→2DV 순차 수온 연계 단기 시험도 확인했습니다. / Canonical Core v3.0.5.18 includes Seomjin 335-hour coupled-operation and restart evidence. The run completed with a reported 2.416% water-balance warning; observed soil/river-temperature accuracy and seasonal behavior remain unverified. Direct shortwave/longwave radiation, evaporation/sublimation latent heat, conductive riverbed exchange and freezing/river ice are excluded. Actual temperature rendering in the existing Viewer and inclusion in the MyWater release remain unverified. A subsequent bounded Seomjin 1D-to-2DV temperature transfer trial was also checked.
 
 대표 관계식 / Representative relationship:
 
@@ -272,15 +272,15 @@ eQ [m³/s]는 초기유량 차이의 예시입니다. 종료 판단에는 실제
 
 **구현 완료 / Implemented**
 
-재시작은 저장 시점의 상태를 복원하여 이후 구간을 계산하는 기능입니다. 수문 준비상태만 재사용하는 캐시는 준비운전을 줄이지만 적설·댐·하천 등 모든 상태를 동일하게 이어받는 전체 재시작과 같지 않습니다. 복원 대상과 시작시각을 확인하고 불일치한 상태는 무리하게 혼용하지 않습니다.
+재시작은 저장 시점의 상태를 복원하여 이후 구간을 계산하는 기능입니다. 수문 준비상태만 재사용하는 캐시는 준비운전을 줄이지만 적설·댐·하천 등 모든 상태를 동일하게 이어받는 전체 재시작과 같지 않습니다. 복원 대상과 시작시각을 확인하고 불일치한 상태는 무리하게 혼용하지 않습니다. 연직 2DV는 수리·수온·염분 등 지원되는 상태를 자체 체크포인트로 복원합니다.
 
-Restart resumes from a saved state and time. A cache of hydrologic warm-up state can shorten initialization but is not equivalent to restoring every snow, reservoir and hydraulic variable. Check restored scope and time identity rather than combining incompatible states.
+Restart resumes from a saved state and time. A cache of hydrologic warm-up state can shorten initialization but is not equivalent to restoring every snow, reservoir and hydraulic variable. Check restored scope and time identity rather than combining incompatible states. The 2DV module restores supported hydraulic, temperature and salinity states from its own checkpoint.
 
 입력 / Inputs: 상태 파일, 격자·하천·시간 정보, 모형·상태 형식의 호환성. / Saved state, grid/network/time identity and model/state-format compatibility.
 
 산출물 / Outputs: 복원된 모의상태, 재시작 실행과 연속 계산 비교 결과. / Restored states and resumed results that can be compared with an uninterrupted run.
 
-적용 조건 / Check: 선택한 장시간 모의에서 분할 재시작과 연속 실행의 출력 일치를 확인했습니다. 저장 형식·초기상태·재개 시각을 맞춰 비교해야 하며 모든 모드·유역의 동일한 결과를 보장하지는 않습니다. / Selected long-duration runs matched resumed and uninterrupted outputs. Saved-state format, initialization and restart times must agree; the results do not establish equivalence for every mode or basin.
+적용 조건 / Check: 선택한 장시간 모의에서 분할 재시작과 연속 실행의 출력 일치를 확인했습니다. 저장 형식·초기상태·재개 시각을 맞춰 비교해야 하며 모든 모드·유역의 동일한 결과를 보장하지는 않습니다. 남강댐 단기 ST·OMP·MPI 재시작과 낙동강 2DV 분할 재시작 시험을 확인했습니다. / Selected long-duration runs matched resumed and uninterrupted outputs. Saved-state format, initialization and restart times must agree; the results do not establish equivalence for every mode or basin. Bounded Namgang serial/OpenMP/MPI restart and Nakdong 2DV split-restart trials have been checked.
 
 대표 관계식 / Representative relationship:
 
@@ -568,15 +568,15 @@ Tests required variables, dimensions, valid values and coverage rather than mere
 
 **개발 완료 / Development complete**
 
-1D 하천수리 기능은 개발 완료되었습니다. 국부관성 경로와 이류 운동량을 포함하는 동역학파 경로를 선택 목적에 맞춰 구분합니다. 동역학파는 단면 수리량과 공유 경계의 보존형 플럭스를 하천망에 연결하며, 현재 음해 계산 경로는 후방 오일러법(Backward Euler)·TR-BDF2와 비선형 반복을 사용합니다. 실측 단면의 상대 형상을 유지하면서 종단 하상고에 배치하므로 단순 직사각형 하도로 일괄 치환하는 방식과 다릅니다.
+1D 하천수리는 개발 완료된 기능입니다. 국부관성파는 국부가속도와 수면경사·마찰을 고려하며, 동역학파는 이류 운동량도 포함합니다. 실측 횡단면으로 통수면적·수면폭·윤변·정수압 적분을 산정하고, 유한체적법과 HLLE 계열의 경계 플럭스로 하천망의 수량·운동량을 계산합니다. 음해 시간적분 경로의 후방 오일러법(Backward Euler)과 TR-BDF2는 시간 해법이며 비선형 반복으로 상태를 갱신합니다.
 
-Development of the 1D hydraulic capability is complete. Local-inertial and dynamic-wave paths are distinguished by their treatment of advective momentum. The dynamic-wave network combines section metrics and conservative interface fluxes; its implicit path uses Backward Euler/TR-BDF2 and nonlinear iteration. Measured section shape is retained while being placed on longitudinal bed elevations rather than universally replaced by rectangles.
+The 1D hydraulic capability is development-complete. Local inertia retains local acceleration, surface slope and friction; dynamic waves additionally retain advective momentum. Measured sections supply wetted area, top width, wetted perimeter and hydrostatic integrals. Finite-volume spatial discretization and HLLE-family interface fluxes update mass and momentum across the network. Backward Euler and TR-BDF2 are implicit time-integration methods, with nonlinear iterations updating the solution.
 
 입력 / Inputs: 횡단면 X–Z, 종단 하상고·하천 연결, 조도, 상류·측방 유입과 하류 수위·구조물. / X–Z sections, longitudinal bed elevations/connectivity, roughness, upstream/lateral flows and downstream stage/structures.
 
 산출물 / Outputs: 하천망 수위·유량·유속, 종단·횡단 수리상태와 저장량. / Network stage, discharge, velocity, section profiles and hydraulic storage.
 
-적용 조건 / Check: 배수위·역류·급변류의 표현은 선택한 방정식과 경계조건에 달려 있습니다. 실제 유역 적용은 단면·표고 기준과 관측수위·유량으로 확인합니다. / Backwater, reversal and rapidly varying flow depend on selected equations/boundaries. Assess real-basin application using section/datum consistency and observed stage/flow.
+적용 조건 / Check: 섬진강 단기 동역학파·수온 결합 시험에서 계산 완료와 수치 보존을 확인했습니다. 관측 수위·유량 정확도 및 전체 유역 성능은 별도 평가합니다. / A bounded Seomjin dynamic-wave and temperature trial completed with numerical conservation checks. Observed stage/discharge accuracy and general basin performance require separate evaluation.
 
 대표 관계식 / Representative relationship:
 
@@ -690,15 +690,15 @@ For each operating alternative, reservoir states and releases are routed downstr
 
 **개발 완료 / Development complete**
 
-양방향 연계 기능은 개발 완료되었습니다. 같은 교환경계에서 하천과 범람원 수위를 비교하고 교환체적을 1D와 2D에 반대 부호로 적용합니다. 결합 반복은 동일한 구간 시작상태에서 수행하며 확정된 교환만 채택합니다. 현행 동역학파–국부관성 경로와 단방향 후처리, 다른 계산기 조합은 구분해야 합니다.
+양방향 연계 기능은 개발 완료되었습니다. 같은 교환경계에서 하천과 범람원 수위를 비교하고 교환체적을 1D와 2D에 반대 부호로 적용합니다. 결합 반복은 동일한 구간 시작상태에서 수행하며 확정된 교환만 채택합니다. 현행 동역학파–국부관성 경로와 단방향 후처리, 다른 계산기 조합은 구분해야 합니다. 수평 2D 국부관성 연계의 지원 범위와 Full SWE의 선택형 해석 경로는 구분합니다.
 
-Development of bidirectional coupling is complete. River and floodplain heads determine exchange at a common interface, with equal/opposite volume changes. Coupling trials restart from the same interval-start states, and only accepted exchange is committed. The current dynamic-wave/local-inertial route is distinguished from one-way postprocessing and other solver combinations.
+Development of bidirectional coupling is complete. River and floodplain heads determine exchange at a common interface, with equal/opposite volume changes. Coupling trials restart from the same interval-start states, and only accepted exchange is committed. The current dynamic-wave/local-inertial route is distinguished from one-way postprocessing and other solver combinations. Supported horizontal local-inertial exchange is distinct from the selectable Full SWE route.
 
 입력 / Inputs: 1D 하천 수리상태, 2D 지형·수심, 제방·연결경계, 교환 시간구간. / 1D hydraulic state, 2D terrain/depth, banks/interface geometry and exchange interval.
 
 산출물 / Outputs: 월류·복귀유량, 하천 수위 피드백, 범람 전개와 교환 물수지. / Overflow/return discharge, river-stage feedback, inundation development and exchange balance.
 
-적용 조건 / Check: 연결 위치·제방고·단면·DEM 수직기준이 맞아야 합니다. 같은 물의 양이 교환되는 것과 두 영역의 운동량을 완전 보존하는 것은 다릅니다. / Match interface location, crest and section/DEM datums. Equal exchanged water volume does not imply complete coupled momentum conservation.
+적용 조건 / Check: 연결 위치·제방고·단면·DEM 수직기준이 맞아야 합니다. 같은 물의 양이 교환되는 것과 두 영역의 운동량을 완전 보존하는 것은 다릅니다. 최신 1D 동역학파와 Full SWE의 결합은 통합 검증이 완료되지 않았습니다. / Match interface location, crest and section/DEM datums. Equal exchanged water volume does not imply complete coupled momentum conservation. Integrated validation of the latest 1D dynamic-wave to Full SWE combination remains incomplete.
 
 대표 관계식 / Representative relationship:
 
@@ -742,7 +742,7 @@ Full SWE stands for Full Shallow Water Equations. The Full SWE path conservative
 
 산출물 / Outputs: 수심·유속벡터·운동량 변화, 급격한 흐름 전이와 침수 결과. / Depth, velocity vectors, momentum response, flow transitions and inundation.
 
-적용 조건 / Check: 작은 격자와 빠른 유속은 시간간격을 제한합니다. 국부관성 결과와 비교할 때 입력·경계·해상도를 동일하게 놓습니다. / Small cells and high velocities constrain the timestep. Compare against local inertia using matched inputs, boundaries and resolution.
+적용 조건 / Check: 작은 격자와 빠른 유속은 시간간격을 제한합니다. 국부관성 결과와 비교할 때 입력·경계·해상도를 동일하게 놓습니다. 최신 1D 동역학파와 Full SWE 결합은 통합 검증이 완료되지 않았습니다. / Small cells and high velocities constrain the timestep. Compare against local inertia using matched inputs, boundaries and resolution. Integrated validation of the latest 1D dynamic-wave to Full SWE combination remains incomplete.
 
 대표 관계식 / Representative relationship:
 
@@ -800,17 +800,17 @@ h [m], q [m²/s], 우변 [m/s]로 환산한 수심 연속식입니다. / Depth h
 
 ### 사면 유사·침식·퇴적 / Hillslope sediment, erosion & deposition
 
-**연구 기능 / Research function**
+**구현 완료 / Implemented**
 
-사면에서 생성된 유사와 물의 운반능을 비교하여 이동·퇴적을 계산하는 연구 기능입니다. 강우유출량이 같아도 토양 침식특성과 경사에 따라 유사량은 달라집니다. 유출량을 바로 유사량으로 바꾸는 것이 아니며 입경·침식식 등 선택한 조건에 맞는 관측자료로 적용성을 평가해야 합니다.
+사면에서 생성된 유사와 물의 운반능을 비교하여 이동·퇴적을 계산합니다. 강우유출량이 같아도 토양 침식특성과 경사에 따라 유사량은 달라집니다. 유출량을 바로 유사량으로 바꾸는 것이 아니며 입경·침식식 등 선택한 조건에 맞는 관측자료로 적용성을 평가합니다.
 
-This research function relates sediment supply to hydraulic transport capacity to calculate movement/deposition. Equal runoff need not imply equal sediment yield because soil and slope differ. Sediment is not a direct conversion of runoff; application requires data consistent with the selected erosion/particle assumptions.
+Calculates sediment movement and deposition by comparing hillslope supply with hydraulic transport capacity. Equal runoff need not imply equal sediment yield because soil and slope differ. Application requires observation data consistent with erosion and particle assumptions.
 
 입력 / Inputs: 토양 침식특성, 경사, 유출량·유속, 유사 공급·저장. / Soil erodibility, slope, runoff/velocity and sediment supply/storage.
 
 산출물 / Outputs: 사면 유사 발생·이동·퇴적과 하천으로 전달되는 유사. / Hillslope sediment generation, transport, deposition and delivery to channels.
 
-적용 조건 / Check: 유사 질량·농도·체적의 단위를 구분하고 관측 유사량을 이용해 물수지와 별도의 질량수지를 평가합니다. / Distinguish mass, concentration and volume units and evaluate sediment balance separately from water balance.
+적용 조건 / Check: 남강댐 유역의 선택형 유사 모의 실행 및 출력을 확인했습니다. 독립 유사 질량수지 폐합과 관측 검보정은 별도입니다. / A selected sediment run and output were checked in the Namgang Dam basin. Independent sediment mass closure and observation-based calibration remain separate.
 
 대표 관계식 / Representative relationship:
 
@@ -822,33 +822,33 @@ This research function relates sediment supply to hydraulic transport capacity t
 
 ### 하천 유사이송 / River sediment transport
 
-**연구 기능 / Research function**
+**구현 완료 / Implemented**
 
-상류에서 들어온 유사와 사면 기여를 하천의 운반능과 비교하여 하류 이송과 퇴적에 배분합니다. 물의 이동과 유사의 공급제한은 다르므로 유량만 맞아도 유사 농도가 맞는 것은 아닙니다. 하상 형태변화의 상세 해석까지 가능한지는 해당 연구 경로의 상태변수와 출력 범위를 별도로 확인합니다.
+상류와 사면의 유사 공급을 하천 운반능과 비교해 하류 이송과 퇴적에 배분합니다. 물의 이동과 유사의 공급제한은 다르므로 유량 재현만으로 유사 농도 정확도를 판단하지 않습니다. 완전한 하상변동 해석과는 적용 범위를 구분합니다.
 
-Upstream and hillslope sediment inputs are compared with channel transport capacity to partition downstream transport and deposition. Sediment supply limitation differs from water transport, so accurate flow alone does not establish concentration accuracy. Detailed morphodynamic interpretation depends on the research path’s actual states and outputs.
+Partitions upstream and hillslope sediment supply into downstream transport and deposition according to channel transport capacity. Accurate flow alone does not establish concentration accuracy. Distinguish this scope from a complete morphodynamic model.
 
 입력 / Inputs: 상류·측방 유사 공급, 유량·단면·경사, 운반 특성과 저장량. / Upstream/lateral sediment supply, flow, section, slope and transport/storage properties.
 
 산출물 / Outputs: 구간별 유사 이송·퇴적, 유출 유사량과 질량 변화. / Reach transport/deposition, sediment export and mass change.
 
-적용 조건 / Check: 입경·단면·공급 유사량을 일치시켜 검토하고 유사이송 기능을 완전한 하상변동모형으로 확대 해석하지 않습니다. / Match grain-size, section and supply assumptions and do not equate transport functionality with a complete morphodynamic model.
+적용 조건 / Check: 선택형 유사 계산의 실행 및 출력을 확인했습니다. 하도별 유사 질량수지, 입경 및 관측 유사량 검증은 별도입니다. / Selected sediment execution and output were checked. Reach-scale sediment balance, grain-size assumptions and observations require separate verification.
 
 [K-DRUM: current capability status and scope](https://github.com/YoungTeckHUR/KDRUM-Public/blob/main/DEVELOPMENT_STATUS.md)
 
 ### 보존성 물질·염료 추적 / Conservative material & dye tracking
 
-**연구 기능 / Research function**
+**구현 완료 / Implemented**
 
-물에 포함된 질량을 유입·유출과 함께 갱신하고 가용 물의 체적으로 나누어 농도를 계산합니다. 농도 변화는 유입 질량뿐 아니라 희석·저장 변화에도 영향을 받습니다. 보존성 추적은 생화학적 반응이나 오염물질 분해를 자동 포함하지 않으므로 비활성 수질 과정 모듈과 구분합니다.
+물과 함께 이동하는 보존성 물질의 질량을 갱신하고 가용 물의 체적으로 나누어 농도를 계산합니다. 유입 질량·희석·저장 변화에 따른 농도 변화를 추적하며 반응성 수질 과정과는 구분합니다.
 
-Solute mass is updated with inflow/outflow and divided by water volume to obtain concentration. Concentration reflects dilution and changing storage as well as mass loading. Conservative tracking does not automatically include biochemical reactions or degradation and is distinct from the disabled water-quality process module.
+Updates conservative constituent mass carried by water and divides by available water volume to obtain concentration. Tracks loading, dilution and storage changes; distinct from reactive water quality.
 
 입력 / Inputs: 주입 위치·시각·질량, 하천 저장량·상하류 유량, 초기 농도. / Injection location/time/mass, river storage, connecting flow and initial concentration.
 
 산출물 / Outputs: 농도 시계열, 질량 유출입과 잔존 질량. / Concentration series, transported mass and remaining mass.
 
-적용 조건 / Check: 선택한 335시간 하천 결합운영에서 보존성 Dye 수송과 재시작을 확인했습니다. 주입·유출·저장 질량을 대조하되 이를 사면·토양 전체 물질이동, 반응성 수질 또는 완전한 하상변동 검증으로 확대 해석하지 않습니다. / Selected 335-hour coupled river operation and restart exercised conservative Dye transport. Reconcile injected, exported and stored mass; do not infer complete soil/slope transport, reactive water quality or sediment morphodynamic validation.
+적용 조건 / Check: 섬진강 장시간 하천 결합운영 및 재시작, 남강댐 선택형 추적자 출력 시험을 확인했습니다. 전체 추적자 질량수지와 관측 농도 정확도는 별도 평가합니다. / Selected long Seomjin coupled operation/restart and Namgang tracer-output trials were checked. Full tracer mass closure and observed concentration accuracy require separate assessment.
 
 대표 관계식 / Representative relationship:
 
@@ -874,19 +874,25 @@ Reactive quality requires sources, sinks, reaction kinetics and loading beyond t
 
 [K-DRUM: current capability status and scope](https://github.com/YoungTeckHUR/KDRUM-Public/blob/main/DEVELOPMENT_STATUS.md)
 
-### Estuary2DV 하구 연구모형 / Estuary2DV estuary research model
+### Estuary2DV 종·연직 2차원 하구 해석 / Estuary2DV longitudinal–vertical estuary hydraulics
 
-**실험 연구모형 / Experimental research model**
+**구현 완료 · 정식 배포 예정 / Implemented · official distribution planned**
 
-평면 x–y 범람과 달리 종·연직 x–z 단면에서 수직 방향 염분·흐름 차이를 다룹니다. 폭평균·정수압 가정과 해당 버전의 수송·혼합 표현을 사용하며 Core의 기본 1D·2D 홍수 기능과 구분됩니다. 염수 침입과 성층 해석에는 조위·염분·형상·혼합 자료가 필요합니다.
+종·연직(x–z) 해석은 수평(x–y) 범람과 다릅니다. 실측 횡단면의 폭을 반영하는 고정 표고 격자와 부분 셀을 사용하고, 정수압·Boussinesq 근사 아래 수온·염분의 밀도 효과와 수직 혼합을 고려합니다. 수리계산에서 확정된 물의 이동량을 바탕으로 열·염분을 보존형으로 수송합니다. 전체 1D 하천망을 먼저 계산한 뒤 선택한 2DV 영역을 순차 계산하며, 2DV 결과를 1D에 되돌리는 양방향 결합은 아닙니다.
 
-Unlike plan-view x–y inundation, this model examines vertical salinity/flow structure on an x–z section. Width-averaged/hydrostatic assumptions and version-specific transport/mixing make it distinct from the completed Core river/flood solvers. Salt intrusion and stratification require tidal, salinity, geometry and mixing information.
+Longitudinal–vertical (x–z) analysis differs from horizontal (x–y) inundation. Fixed-elevation layers and partial cells represent measured section widths. Hydrostatic and Boussinesq approximations account for temperature/salinity density effects and vertical mixing. Heat and salt are transported conservatively using accepted hydraulic water volumes. The connected 1D network is solved first, then selected 2DV domains are calculated sequentially; this is not two-way feedback to 1D.
 
-입력 / Inputs: 하구 종단·수심·수직층, 상류 유입, 조위·염분 경계와 초기 상태. / Estuary profile, depth/layers, upstream flow, tidal/salinity boundaries and initial state.
+입력 / Inputs: 실측 횡단면·종단 위치·고정 표고층, 상류 유량·수위·수온, 하류 조위·염분 및 초기 상태. / Measured sections and fixed-elevation layers, upstream flow/stage/temperature, downstream tide/salinity, and initial states.
 
-산출물 / Outputs: 실험적 종·연직 흐름·염분 분포와 성층 변화. / Experimental x–z flow/salinity fields and stratification changes.
+산출물 / Outputs: 종·연직 수위·유속·수온·염분·밀도, 성층 및 보존수지. / Longitudinal–vertical stage, velocity, temperature, salinity, density, stratification and conservation balances.
 
-적용 조건 / Check: Estuary2DV v0.1.1 연구 소스는 2026-11-10 정본에 반영되었습니다. 실행파일 등록, 사용자 유역 정확도 검증 및 일반 Core 모의에 대한 포괄적 지원은 별도 확인 대상입니다. / Estuary2DV v0.1.1 research source was promoted on 10 November 2026. Executable registration, user-basin accuracy and general Core production support remain separate checks.
+적용 조건 / Check: 최신 Core 소스에 통합되었으며 섬진강 순차 연계와 낙동강 하구 계산·재시작 시험을 수행했습니다. 관측 검보정, 장기 성능 및 최신 실행파일 배포는 별도입니다. / Integrated in the current Core source; bounded Seomjin sequential coupling and Nakdong estuary calculation/restart trials have been performed. Observation-based calibration, long-duration performance and distribution of the latest executable remain separate.
+
+대표 관계식 / Representative relationship:
+
+`d(VC)/dt = ΣF_in − ΣF_out + S_C`
+
+V: 습윤 체적, C: 수송 상태량, F: 계면 수송, S: 외부 소스. / V: wet volume, C: transported state, F: interface transport, S: external source.
 
 [K-DRUM: current capability status and scope](https://github.com/YoungTeckHUR/KDRUM-Public/blob/main/DEVELOPMENT_STATUS.md)
 
@@ -896,15 +902,15 @@ Unlike plan-view x–y inundation, this model examines vertical salinity/flow st
 
 **구현 · 성능 개선 / Implemented · performance refinement**
 
-OpenMP는 공유메모리 스레드, MPI는 프로세스 간 분할을 사용합니다. 흐름방향의 선후관계나 하천망 연결 때문에 모든 작업을 독립적으로 나눌 수는 없습니다. 현재 점검한 소스 패키지는 OMP 중심이며, 과거 MPI 연구 성과와 실행파일별 지원 방식은 구분해야 합니다. 스레드를 늘릴 때는 계산 이득뿐 아니라 대기·동기화·입출력 비용도 평가합니다.
+OpenMP는 공유메모리 스레드, MPI는 프로세스 간 영역 분할을 사용합니다. 유역의 상하류 의존성과 하천망 연결, 경계 교환 및 입출력 비용을 고려해야 합니다. 최신 통합 소스에서는 단일·OpenMP·MPI 빌드와 연직 2DV MPI/OpenMP 선택형 병렬계산을 시험했습니다. 실행파일별 지원 범위와 실제 CPU 배치를 구분합니다.
 
-OpenMP uses shared-memory threads and MPI distributes work across processes. Routing dependencies and network connectivity limit independent work. The source package reviewed here is OMP-focused; historical MPI evidence is distinguished from support in a particular executable. More threads require evaluating synchronization, waiting and I/O costs as well as arithmetic gains.
+OpenMP uses shared-memory threads and MPI partitions work among processes. Routing dependencies, network connections, interface exchange and I/O costs constrain parallelism. The integrated source has exercised serial/OpenMP/MPI builds and selectable MPI/OpenMP parallel execution for 2DV. Support and CPU placement depend on the executable.
 
 입력 / Inputs: 유역 규모·흐름 연결, 실행파일 종류, CPU·메모리와 병렬 설정. / Domain size/connectivity, executable type, CPU/memory and parallel settings.
 
 산출물 / Outputs: 계산시간·병렬 효율, 실행방식별 유량·저장·물수지 비교. / Timing, parallel efficiency and comparisons of flow, storage and balance between modes.
 
-적용 조건 / Check: 동일 장비·4개 성능 코어·6시간 섬진강 통제 시험에서 v3.0.5.18의 총 경과시간 중앙값이 이전 버전보다 30.7% 짧았습니다. 입력·장비·모드별 결과는 달라지며 스레드 수에 따른 성능 향상을 일반화하지 않습니다. / A controlled six-hour Seomjin comparison on four performance cores recorded 30.7% lower median elapsed time with v3.0.5.18 than with its predecessor. Results vary by inputs, hardware and execution mode; more threads do not guarantee a similar gain.
+적용 조건 / Check: 동일 조건에서 계산시간과 물리량 재현성을 비교합니다. 짧은 시험 결과를 장기 모의 성능으로 환산하지 않습니다. / Compare runtime and physical-field reproducibility under matched conditions; do not extrapolate short tests to long-duration performance.
 
 대표 관계식 / Representative relationship:
 
