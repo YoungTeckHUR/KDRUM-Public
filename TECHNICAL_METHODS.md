@@ -253,13 +253,13 @@ Seomjin trials covered thermal ON/OFF, cool/warm forcing, a cold-to-warm transit
 | 지표·지표하 유출 / Surface & subsurface runoff | 층별 저장·전달 및 비선형 유출 / Layer storage/transfer and nonlinear runoff | `ΔSₖ = Iₖ − Oₖ − ETₖ` |
 | 연속·장기모의 / Continuous / long-term simulation | 시간 단계별 상태 갱신 / Time-step state updates | `S(t + Δt) = S(t) + IΔt − OΔt` |
 | 증발산·토양수분 / Evapotranspiration & soil water | FAO-56 Penman–Monteith / FAO-56 Penman–Monteith | `ET₀ = [0.408 Δ(Rₙ−G) + γ Cₙ u₂(eₛ−eₐ)/(T+273)] / [Δ+γ(1+C_d u₂)]` |
-| 적설·융설 / Snow accumulation & melt | 기온 기반 강설 분리·경험 융설 / Temperature partition and empirical melt | `SWEⁿ⁺¹ = SWEⁿ + Psnow − M` |
+| 적설·융설 / Snow accumulation & melt | 기온 지수법·계절 보정·강우에 의한 융설 증가 / Temperature-index melt with seasonal and rain-on-snow enhancement | `M = min(SWE, max(0, (D_eff + c_r P_liquid)(T−T_m)))` |
 | 토양온도·하천수온 연계 모의 / Coupled soil & river temperature | 열전도·보존형 현열수송 / Heat conduction and conservative sensible-heat transport | `Cᵥ ∂T/∂t = ∂(kₜ ∂T/∂z)/∂z + Sₜ` |
 | 워밍업·초기상태 안정화 / Warm-up & initial-state stabilization | 목표유량 기반 초기상태 반복 조정 / Target-flow initialization | `eQ = Qinitial − Qtarget` |
 | 상태 저장·재시작 (HotStart) / State save & restart (HotStart) | 체크포인트 검증 및 복원 / Checkpoint validation and restoration | `Xrestart(t₀) = Xsaved(t₀)` |
-| D층 지하수 저장·장기유출 / D-layer groundwater storage & long-term runoff | 비선형 저장–복귀 관계 / Nonlinear storage–return relation | `qᵣ ∝ S_active (S_D/S_max)^m` |
+| D층 지하수 저장·장기유출 / D-layer groundwater storage & long-term runoff | 활성 저장량·저장비 기반 비선형 복귀 / Nonlinear active-storage and storage-ratio return | `q_r = k_eff S_active (S_D/S_max)^m` |
 | 사면·하도 경사 개별 적용 / Separate hillslope & channel slopes | 경사 분리 및 연결 검사 / Separate slope assignment and connectivity checks | `S = Δz / L` |
-| 사면 운동파 추적 / Hillslope kinematic routing | 비선형 보존형 운동파 반복 풀이 / Nonlinear conservative kinematic-wave iteration | `∂A/∂t + ∂Q/∂x = ql,   Q = α Aᵐ` |
+| 사면 운동파 추적 / Hillslope kinematic routing | 비선형 보존 잔차·Newton 보정 및 구간 제한 반복 / Nonlinear conservation residual with safeguarded Newton iteration | `hⁿ⁺¹ − hⁿ + Δt/Δx [q(hⁿ⁺¹) − q_up] − Δt r = 0` |
 | 하도 운동파 추적 / Channel kinematic routing | 운동파 및 Manning 관계 / Kinematic wave and Manning relation | `Q = (1/n) A R^(2/3) S₀^(1/2)` |
 | 하천 침투·심부저장 연계 / River infiltration to deeper storage | 가용량 제한 교환 / Availability-limited exchange | `Vexchange ≤ min(Vriver, Vinfiltration, Vcapacity)` |
 | 수리해석 지형·하상 보완(ChannelBed) / Hydraulic terrain & channel-bed representation (ChannelBed) | 단면·종단·DEM 정합 / Section/profile/DEM reconciliation | `η = zbed + h` |
@@ -281,8 +281,8 @@ Seomjin trials covered thermal ON/OFF, cool/warm forcing, a cold-to-warm transit
 | 2D 완전 천수방정식(Full SWE) / 2D full shallow-water equations (Full SWE) | Full SWE / HLL / Full SWE / HLL | `∂U/∂t + ∂F(U)/∂x + ∂G(U)/∂y = S;   U = (h, hu, hv)ᵀ` |
 | 다중해상도·관심영역(Patch) 2D / Multi-resolution & local-area (Patch) 2D | 다중해상도 저장·경계 교환 / Multiresolution storage and interface exchange | `Vcell(η) = Σk max(η − zk, 0) Ak` |
 | 2D 직접강우·배수·구조물·물질추적 / 2D rainfall, drainage, structures & material tracking | 소스·싱크 및 선택형 수송 / Sources/sinks and selectable transport | `∂h/∂t + ∂qx/∂x + ∂qy/∂y = rain − drainage + sources` |
-| 사면 유사·침식·퇴적 / Hillslope sediment, erosion & deposition | 기존 운동파 유사·운반능 / Legacy kinematic-wave sediment and transport capacity | `ΔMs = Detachment + Min − Mout − Deposition` |
-| 하천 유사이송 / River sediment transport | 기존 KW 유사 운반능·침강 / Legacy KW sediment capacity and settling | `dMₛ/dt = F_in − F_out + E − D` |
+| 사면 유사·침식·퇴적 / Hillslope sediment, erosion & deposition | Govers·Everaert 계열 운반능 및 침강 / Govers/Everaert-family capacity and settling | `C_cap = α (ω−ω_c)^β (ω > ω_c)` |
+| 하천 유사이송 / River sediment transport | 기존 운동파 하도 유사·Govers 계열 운반능 / Legacy kinematic-wave channel sediment and Govers-family capacity | `dM_s/dt = F_in − F_out + E − D` |
 | 보존성 물질·염료 추적 / Conservative material & dye tracking | 보존형 수량 기반 하천 질량수송 / Conservative water-volume-based river mass transport | `C = M/V;   ΔM = Min + Minjection − Mout` |
 | 수질 과정 모듈 / Water-quality process module | 비활성·별도 재개발 / Inactive; separate redevelopment | 지배방정식 비대상 / Not a governing-equation feature |
 | 단일·병렬계산(OpenMP·MPI) / Serial & parallel execution (OpenMP/MPI) | OpenMP / MPI / 영역 분할 / OpenMP / MPI / domain partition | `Speedup = T₁/Tp;   Efficiency = T₁/(p Tp)` |
