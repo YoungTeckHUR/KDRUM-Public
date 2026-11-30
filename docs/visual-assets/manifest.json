@@ -1,0 +1,55 @@
+{
+  "schema": "KDRUM_PUBLIC_VISUAL_REVIEW_V1",
+  "updated": "2026-11-30",
+  "policy": "No unpublished image, placeholder, private output, or unverified screenshot is presented as a public numerical result.",
+  "items": [
+    {
+      "id": "river-dw-concept",
+      "feature": "dwnet",
+      "kind": "physical-concept",
+      "format": "svg-or-png",
+      "status": "awaiting-design-and-review",
+      "public": false,
+      "alt_ko": "실측 횡단면과 상·하류 수위 영향의 물리 개념도",
+      "caption_ko": "개념 설명용 그림(실제 계산 결과 아님)",
+      "source": null,
+      "asset_path": null
+    },
+    {
+      "id": "river-dw-solver",
+      "feature": "dwnet",
+      "kind": "numerical-architecture",
+      "format": "svg",
+      "status": "awaiting-design-and-review",
+      "public": false,
+      "alt_ko": "단면 수리량·플럭스·접합부·시간적분을 연결한 계산 흐름",
+      "caption_ko": "수치해석 구성 설명용 개념도",
+      "source": null,
+      "asset_path": null
+    },
+    {
+      "id": "river-dw-seomjin-result",
+      "feature": "dwnet",
+      "kind": "verified-simulation-output",
+      "format": "png",
+      "status": "awaiting-source-clearance",
+      "public": false,
+      "alt_ko": "섬진강 1D 동역학파 실제 수위 및 유량 계산 결과",
+      "caption_ko": "실제 모의 결과: 계산 설정·검증 범위를 명시",
+      "source": null,
+      "asset_path": null
+    },
+    {
+      "id": "river-dw-viewer",
+      "feature": "river-viewer",
+      "kind": "verified-software-screenshot",
+      "format": "png",
+      "status": "awaiting-source-clearance",
+      "public": false,
+      "alt_ko": "K-DRUM 1차원 하천 Viewer 실제 화면",
+      "caption_ko": "실제 프로그램 화면",
+      "source": null,
+      "asset_path": null
+    }
+  ]
+}
