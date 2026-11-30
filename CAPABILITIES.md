@@ -1,10 +1,10 @@
 # K-DRUM 기능·입력·계산·출력 / Capabilities, inputs, methods and outputs
 
-**검토일 / Reviewed: 2026-11-30 (selected functions / 선택 기능 갱신)**
+**검토일 / Reviewed: 2026-11-30**
 
-1D 하천망 수리, 분기·합류, 2D 국부관성 범람과 양방향 1D–2D 연계는 **개발 완료** 기능입니다. Full SWE는 지원하는 격자·경계·연계 조건에 맞춰 사용하는 **개발 완료·선택 적용** 기능입니다. 기능 개선이나 새로운 유역 검증이 계속된다는 이유로 완료된 기능을 개발 중으로 되돌리지 않습니다.
+1D 하천망 수리, 분기·합류, 2D 국부관성 범람과 양방향 1D–2D 연계는 **개발 완료** 기능입니다. Full SWE는 독립·선택형 경로의 격자·경계 조건에 맞춰 사용하는 **개발 완료·선택 적용** 기능입니다. 기능 개선이나 새로운 유역 검증이 계속된다는 이유로 완료된 기능을 개발 중으로 되돌리지 않습니다.
 
-**1D river-network hydraulics, junctions, 2D local-inertial inundation and two-way 1D–2D exchange are development-complete.** Full SWE is complete for supported configurations. Continued refinement and basin-specific evaluation do not change implementation completion into an unfinished capability.
+**1D river-network hydraulics, junctions, 2D local-inertial inundation and two-way 1D–2D exchange are development-complete.** Full SWE is complete for supported standalone/selectable configurations; latest 1D–Full SWE bilateral coupling remains a future extension. Continued refinement and basin-specific evaluation do not change implementation completion into an unfinished capability.
 
 구현 완료, 유역별 적용·관측 검증, 공식 배포는 별개의 정보입니다. 개발 완료는 모든 유역의 무조건적 정확도 인증이나 모든 공식 배포본에 포함되었다는 뜻이 아닙니다. 공식 설치파일·이용조건은 [MyWater K-Series](https://www.water.or.kr/kor/board/index.do?bid=BD_00026&menuId=15_126_128&mode=list)에서 확인합니다.
 
@@ -22,8 +22,6 @@ Implementation completion, application/observation-based validation and official
 
 Align observed/forecast rainfall with simulation intervals and map accumulated depths to cells. Match timestamp and accumulation conventions to avoid omissions or duplication. Link observed and forecast intervals to the simulation timeline and check gaps/overlaps.
 
-적용 계산기법 / Implemented method: 시간구간 정렬 및 면적 적분 / Interval alignment and area integration
-
 입력 / Inputs: 강우 시계열 또는 강우장, 관측 위치·좌표계, 계산격자, 시간 간격과 결측 표시. / Rainfall time series or fields, station positions and coordinate reference, model cells, timestamps and missing-data flags.
 
 산출물 / Outputs: 격자별 강우 시계열, 유역·소유역 강우량과 누적 강우체적. / Cell rainfall series, basin/subbasin rainfall and accumulated rainfall volume.
@@ -34,7 +32,7 @@ Align observed/forecast rainfall with simulation intervals and map accumulated d
 
 `Vₚ = Σᵢ (Pᵢ / 1000) Aᵢ`
 
-Pᵢ: 구간 강우량[mm], Aᵢ: 격자면적[m²], Vₚ: 강우체적[m³]. 강우량을 체적으로 바꾸는 집계식입니다. / Pᵢ: interval rainfall [mm]; Aᵢ: cell area [m²]; Vₚ: rainfall volume [m³]. This is the aggregation definition.
+Vₚ: 강우체적 [m³], Pᵢ: 구간 강우깊이 [mm], Aᵢ: 격자면적 [m²]. / Vₚ: rainfall volume [m³]; Pᵢ: interval rainfall depth [mm]; Aᵢ: cell area [m²].
 
 [K-DRUM: radar rainfall and GIS-based runoff (2012)](https://doi.org/10.1016/j.jher.2011.05.005)
 
@@ -46,8 +44,6 @@ Pᵢ: 구간 강우량[mm], Aᵢ: 격자면적[m²], Vₚ: 강우체적[m³]. �
 
 Selectable station mapping includes Thiessen, IDW and elevation-corrected IDW. Normalize weights of valid stations and handle coincident grid/station locations separately.
 
-적용 계산기법 / Implemented method: Thiessen / IDW / Thiessen / IDW
-
 입력 / Inputs: 유효 관측소 강우, 관측소와 격자의 거리, 거리 가중 설정. / Valid station rainfall, station-to-cell distances and distance-weight settings.
 
 산출물 / Outputs: 계산격자별 강우와 공간적인 강우 집중 분포. / Cell rainfall and the spatial pattern of rainfall concentration.
@@ -58,7 +54,7 @@ Selectable station mapping includes Thiessen, IDW and elevation-corrected IDW. N
 
 `P(x) = Σⱼ wⱼ Pⱼ / Σⱼ wⱼ,   wⱼ = dⱼ⁻ᵖ`
 
-Pⱼ: 관측소 강우, dⱼ: 거리, p: 거리 가중 지수. 동일한 단위의 강우자료를 사용합니다. / Pⱼ: station rainfall; dⱼ: distance; p: weighting exponent. All rainfall values must use the same units.
+P: 동일 시간구간 강우깊이 [mm], d: 거리 [m], p: 거리 지수 [무차원]. 정규화한 가중치의 합은 1입니다. / P: rainfall depth for a common interval [mm]; d: distance [m]; p: dimensionless exponent. Normalized weights sum to one.
 
 [K-DRUM: radar rainfall and GIS-based runoff (2012)](https://doi.org/10.1016/j.jher.2011.05.005)
 
@@ -70,15 +66,17 @@ Pⱼ: 관측소 강우, dⱼ: 거리, p: 거리 가중 지수. 동일한 단위�
 
 Fit nearby rainfall and elevation using distance-weighted linear regression, then interpolate residuals using IDW. Revert to ordinary IDW when valid stations or elevation variation are insufficient, or the regression is ill-conditioned.
 
-적용 계산기법 / Implemented method: 가중 회귀 + 잔차 IDW / Weighted regression + residual IDW
-
 입력 / Inputs: 관측소·격자 표고, 원강우, 결측·이상값 규칙, 고도보정 설정. / Station/cell elevations, source rainfall, missing/outlier rules and elevation-adjustment settings.
 
 산출물 / Outputs: 보정된 강우 입력, 결측·이상 여부와 입력 품질 정보. / Adjusted rainfall and input-quality information, including missing or suspect values.
 
-보완 관계식 / Representative relationship: `P(x) = max(0, a + b z(x) + Σwⱼrⱼ/Σwⱼ)`
-
 적용 조건 / Check: 고도보정으로 결측이 자동 해소되지는 않습니다. 적용 유역의 관측 특성과 보정 전후 유역 총량을 함께 확인합니다. / Elevation adjustment does not repair missing data automatically. Check local observations and basin totals before and after adjustment.
+
+대표 관계식 / Representative relationship:
+
+`P(x) = max(0, a + b z(x) + Σwⱼrⱼ/Σwⱼ)`
+
+P·a·r: 강우깊이 [mm], z: 표고 [m], b: 고도 회귀기울기 [mm/m], w: 거리 가중치. / P/a/r: rainfall depths [mm]; z: elevation [m]; b: regression slope [mm/m]; w: distance weight.
 
 [K-DRUM: radar rainfall and GIS-based runoff (2012)](https://doi.org/10.1016/j.jher.2011.05.005)
 
@@ -90,8 +88,6 @@ Fit nearby rainfall and elevation using distance-weighted linear regression, the
 
 Count valid, missing, observed and forecast records against the expected timeline; distinguish missing records from valid zero rainfall.
 
-적용 계산기법 / Implemented method: 시간축 대조·집계 / Timeline reconciliation and aggregation
-
 입력 / Inputs: 모의 시작·종료 시각, 자료 종류, 시계열 간격과 유효 여부. / Simulation start/end times, record type, cadence and validity.
 
 산출물 / Outputs: 자료 종류별 사용 구간, 누락 시간과 완전성 요약. / Coverage by data type, missing periods and completeness summaries.
@@ -102,7 +98,7 @@ Count valid, missing, observed and forecast records against the expected timelin
 
 `C = Nvalid / Nexpected × 100%`
 
-C: 완전성의 설명 지표[%]. 실제 결과요약의 관측·예측 분류와 함께 읽습니다. / C: an illustrative completeness percentage, interpreted with the actual report categories.
+C: 자료 완전성 [%], Nvalid·Nexpected: 유효·기대 기록 수 [개]. 완전성은 강우 정확도가 아닙니다. / C: completeness [%]; Nvalid/Nexpected: valid/expected record counts. Completeness is not rainfall accuracy.
 
 [K-DRUM: current capability status and scope](https://github.com/YoungTeckHUR/KDRUM-Public/blob/main/DEVELOPMENT_STATUS.md)
 
@@ -113,8 +109,6 @@ C: 완전성의 설명 지표[%]. 실제 결과요약의 관측·예측 분류�
 격자 크기·좌표·식별자·시간 범위·필수 입력을 단계적으로 검사합니다. 물리적 타당성 평가와 파일 형식 검사를 구분합니다.
 
 Check grid dimensions, coordinates, identifiers, time coverage and required inputs in stages; distinguish file validity from physical plausibility.
-
-적용 계산기법 / Implemented method: 규칙 기반 입력 검증 / Rule-based input validation
 
 입력 / Inputs: 격자·하천망·단면·경계·구조물, 제어자료, 강우·기상 시계열. / Grid, river network, cross sections, boundaries, structures, controls and forcing series.
 
@@ -134,8 +128,6 @@ Check grid dimensions, coordinates, identifiers, time coverage and required inpu
 
 Compute infiltration capacity from wetting-front suction and saturated conductivity; limit actual infiltration by available water and soil storage. Distinguish optional event-based and legacy paths.
 
-적용 계산기법 / Implemented method: Green-Ampt 침투 및 수량 제한 / Green-Ampt infiltration and water availability
-
 입력 / Inputs: 투수계수, 습윤전선 흡인수두, 초기·포화 함수율, 강우와 지표 가용수. / Hydraulic conductivity, wetting-front suction, initial/saturated water content, rainfall and available surface water.
 
 산출물 / Outputs: 구간 침투량·누적침투량, 지표 초과강우와 토양 저장 변화. / Interval/cumulative infiltration, surface excess and soil-storage change.
@@ -146,7 +138,7 @@ Compute infiltration capacity from wetting-front suction and saturated conductiv
 
 `f_c = Kₛ [1 + ψf (θₛ − θᵢ) / F]`
 
-단순 담수조건 설명식: f_c·Kₛ [길이/시간], ψf·F [길이], θ [체적함수율]. 실제 계산은 가용수·초기조건을 함께 처리합니다. / Simplified ponded capacity: f_c and Kₛ [length/time]; ψf and F [length]; θ [volumetric water content]. Available water and initialization also enter the implementation.
+f_c·Kₛ: 침투능·포화투수계수 [m/s], ψf·F: 흡인수두·누적 침투깊이 [m], θ: 체적 함수율 [m³/m³]. / f_c/Kₛ: capacity/conductivity [m/s]; ψf/F: suction head/cumulative infiltration [m]; θ: volumetric water content [m³/m³].
 
 [USACE HEC-HMS: Green and Ampt loss model](https://www.hec.usace.army.mil/confluence/hmsdocs/hmstrm/canopy-surface-infiltration-and-runoff-volume/infiltration/green-and-ampt-loss-model) · [K-DRUM: radar rainfall and GIS-based runoff (2012)](https://doi.org/10.1016/j.jher.2011.05.005)
 
@@ -158,8 +150,6 @@ A/B/C/D층의 저장량과 층간 전달을 연결합니다. B/C층은 저장 �
 
 Connect A/B/C/D-layer storage and transfers. B/C layers account for storage-dependent transfer and capacity overflow; hillslope saturated and surface flows use nonlinear discharge relations. Limit interception by canopy capacity and rainfall supply, evaporate intercepted water and optionally drain excess canopy storage over time. Selectable surface depression storage and pervious/impervious partition distinguish infiltration supply from surface runoff; applicability depends on settings.
 
-적용 계산기법 / Implemented method: 층별 저장·전달 및 비선형 유출 / Layer storage/transfer and nonlinear runoff
-
 입력 / Inputs: 침투·강우·융설수, A/B/C/D층 상태, 토양·토심·경사 및 유출 연결. / Infiltration, rainfall/melt, A/B/C/D states, soil properties/depth, slope and drainage connectivity.
 
 산출물 / Outputs: 지표·지표하 유출, 층별 저장상태, 하천으로 전달되는 유입. / Surface/subsurface runoff, layer storage and contributions routed to rivers.
@@ -170,7 +160,7 @@ Connect A/B/C/D-layer storage and transfers. B/C layers account for storage-depe
 
 `ΔSₖ = Iₖ − Oₖ − ETₖ`
 
-같은 구간·체적 단위의 층별 보존식. Iₖ와 Oₖ에는 층간·측방 이동이 포함됩니다. / Layer budget using interval volumes; Iₖ and Oₖ include vertical and lateral transfers.
+Sₖ·Iₖ·Oₖ·ETₖ: 한 단계의 저장·유입·유출·증발산 깊이 [m]. 유량률은 먼저 시간 적분합니다. / Sₖ/Iₖ/Oₖ/ETₖ: storage/input/output/ET depths per step [m]. Integrate rates over the step first.
 
 [K-DRUM: radar rainfall and GIS-based runoff (2012)](https://doi.org/10.1016/j.jher.2011.05.005)
 
@@ -182,8 +172,6 @@ Connect A/B/C/D-layer storage and transfers. B/C layers account for storage-depe
 
 Advance rainfall, melt, ET, runoff and storage through consecutive intervals; distinguish initialization, checkpointing and continuous simulation.
 
-적용 계산기법 / Implemented method: 시간 단계별 상태 갱신 / Time-step state updates
-
 입력 / Inputs: 연속 강우·기상 자료, 초기 저장, 토양·식생 조건, 모의기간. / Continuous rainfall/meteorology, initial storage, soil/vegetation properties and simulation period.
 
 산출물 / Outputs: 장기 유량·수문상태 시계열, 기간별 물수지와 저장 변화. / Long-term flow/state series, period balances and storage changes.
@@ -194,7 +182,7 @@ Advance rainfall, melt, ET, runoff and storage through consecutive intervals; di
 
 `S(t + Δt) = S(t) + IΔt − OΔt`
 
-저장상태를 다음 시점으로 전달하는 연속모의의 보존 개념입니다. / Conservation concept for carrying storage to the next computational time.
+S: 저장깊이 [m], I·O: 유입·유출률 [m/s], t·Δt: 시간·간격 [s]. / S: storage depth [m]; I/O: input/output rates [m/s]; t/Δt: time/step [s].
 
 [K-DRUM: long-term snowmelt application (2013)](https://doi.org/10.12652/Ksce.2013.33.6.2237)
 
@@ -206,21 +194,17 @@ Advance rainfall, melt, ET, runoff and storage through consecutive intervals; di
 
 Map meteorological inputs, account for elevation effects on temperature and use the FAO-56 Penman–Monteith calculation path. Distinguish hourly/daily demand from water-limited actual ET.
 
-적용 계산기법 / Implemented method: FAO-56 Penman–Monteith / FAO-56 Penman–Monteith
-
 입력 / Inputs: 기상자료, 토지피복·계절별 LAI, 뿌리 깊이와 층별 수분상태. / Meteorology, land cover/seasonal LAI, root depth and layer water availability.
 
 산출물 / Outputs: 실제 증발산, 층별 수분 감소와 연속모의 토양수분. / Actual ET, layer depletion and continuous soil-water states.
-
-보완 관계식 / Representative relationship: `ET₀ = [0.408 Δ(Rₙ−G) + γ Cₙ u₂(eₛ−eₐ)/(T+273)] / [Δ+γ(1+C_d u₂)]`
 
 적용 조건 / Check: 기상 수요식과 실제 수분 제한을 구분합니다. 물이 없는 층에서 증발산을 무제한 차감하지 않는지 물수지로 확인합니다. / Distinguish the demand calculation from moisture limitation and check that extraction is consistent with layer water availability.
 
 대표 관계식 / Representative relationship:
 
-`0 ≤ ETₐ Δt ≤ min(ETd Δt, Wavailable)`
+`ET₀ = [0.408 Δ(Rₙ−G) + γ Cₙ u₂(eₛ−eₐ)/(T+273)] / [Δ+γ(1+C_d u₂)]`
 
-가용수 제한의 설명식. ETₐ: 실제 증발산률, ETd: 수요, Wavailable: 같은 면적 기준의 가용 수량. / Illustrative water-availability bound: ETₐ actual rate, ETd demand, Wavailable water on a consistent area basis.
+ET₀: 기준 증발산 [mm/계산기간], Rₙ·G: 순복사·토양열 [MJ/m²/계산기간], T [°C], u₂ [m/s], eₛ·eₐ [kPa], Δ·γ [kPa/°C]. Cₙ·C_d와 복사 단위는 시간별·일별 경로에 맞춥니다. / ET₀: reference ET [mm/period]; Rₙ/G: radiation/soil heat [MJ/m²/period]; T [°C]; u₂ [m/s]; eₛ/eₐ [kPa]; Δ/γ [kPa/°C]. Cₙ/C_d and radiation units depend on hourly/daily mode.
 
 [FAO-56: evaporative demand and crop evapotranspiration](https://www.fao.org/4/x0490e/x0490e06.htm) · [K-DRUM: long-term snowmelt application (2013)](https://doi.org/10.12652/Ksce.2013.33.6.2237)
 
@@ -232,8 +216,6 @@ Map meteorological inputs, account for elevation effects on temperature and use 
 
 The current path applies seasonal and interval adjustment of the temperature-index coefficient and empirical rain-on-snow enhancement. Wind speed is not multiplied directly; melt is limited by available SWE.
 
-적용 계산기법 / Implemented method: 기온 지수법·계절 보정·강우에 의한 융설 증가 / Temperature-index melt with seasonal and rain-on-snow enhancement
-
 입력 / Inputs: 기온·표고·강우·풍속, 경사·D8 방향, 시간대와 적설수량. / Temperature/elevation, rainfall/wind, slope/D8 direction, time of day and snow-water equivalent.
 
 산출물 / Outputs: 적설수량, 융설수 공급량과 계절별 유출 기여. / Snow-water equivalent, meltwater supply and seasonal runoff contribution.
@@ -242,9 +224,9 @@ The current path applies seasonal and interval adjustment of the temperature-ind
 
 대표 관계식 / Representative relationship:
 
-`SWEⁿ⁺¹ = SWEⁿ + Psnow − M`
+`M = min(SWE, max(0, (D_eff + c_r P_liquid)(T−T_m)))`
 
-SWE·Psnow·M을 동일 구간의 물환산 깊이로 집계한 설명식이며, M의 실제 경험식과 구분합니다. / Interval water-equivalent snow budget; this expression is distinct from the empirical calculation of M.
+M·SWE·P_liquid: 단계별 융설·적설수량·액체강수 깊이 [mm], T·T_m [°C]. D_eff·c_r는 해당 계산기간의 단위에 맞춘 계수입니다. / M/SWE/P_liquid: melt, snow-water and liquid-rain depths per step [mm]; T/T_m [°C]. D_eff/c_r must match the calculation interval.
 
 [K-DRUM: long-term snowmelt application (2013)](https://doi.org/10.12652/Ksce.2013.33.6.2237)
 
@@ -252,25 +234,21 @@ SWE·Psnow·M을 동일 구간의 물환산 깊이로 집계한 설명식이며,
 
 **구현 완료 · 정식 배포 예정 / Implemented · official distribution planned**
 
-토양의 열전도와 하천의 수량 기반 현열수송을 구분합니다. 기상·수분·적설 조건과 대기 열교환을 반영하며 선택한 1D 결과는 2DV 경계로 전달할 수 있습니다. 토양층 열전도와 수리계산의 물 이동에 따른 현열이동을 구분하고 대기 열교환을 적용합니다.
+토양의 열전도와 하천의 수량 기반 현열수송을 구분합니다. 기상·수분·적설 조건과 대기 열교환을 반영하며 선택한 1D 결과는 2DV 경계로 전달할 수 있습니다. 토양층 열전도와 수리계산의 물 이동에 따른 현열이동을 구분하고 대기 열교환을 적용합니다. 토양층의 수분 상태에 따른 열물성을 사용하고 적설층 및 토양층의 열저항을 연결하여 대기–토양 경계의 열전달을 계산합니다. 운동파·국부관성파·동역학파의 수락된 물 이동량을 이용해 현열 재고와 유입·유출을 연결합니다. 대기와의 선형 열교환을 포함하며 완전한 복사·잠열 수지와 구분합니다.
 
-Distinguish soil heat conduction from accepted-water-volume river heat transport. Account for meteorology, moisture, snow and atmospheric exchange; selected 1D results can drive 2DV boundaries. Separate soil-layer conduction from water-borne heat transport and atmospheric exchange.
-
-적용 계산기법 / Implemented method: 열전도·보존형 현열수송 / Heat conduction and conservative sensible-heat transport
+Distinguish soil heat conduction from accepted-water-volume river heat transport. Account for meteorology, moisture, snow and atmospheric exchange; selected 1D results can drive 2DV boundaries. Separate soil-layer conduction from water-borne heat transport and atmospheric exchange. Moisture-dependent thermal properties and combined snow/soil thermal resistances determine atmospheric–soil heat transfer. Accepted water transfers from kinematic, local-inertial and dynamic-wave routes link sensible-heat inventories to inflows/outflows. Linear atmospheric exchange is distinct from a complete radiative/latent heat budget.
 
 입력 / Inputs: 기온 등 기상자료, A/B/C/D층의 두께·수분·적설 상태, 수리계산에서 확정된 하천 저장량·유량과 유입수 온도. 선택적으로 초기 온도 생성용 기상을 사용합니다. / Meteorological forcing including air temperature; A/B/C/D thickness, moisture and snow states; accepted hydraulic storage/fluxes and inflow temperatures. Optional meteorology supports thermal initialization.
 
 산출물 / Outputs: A/B/C/D층 토양온도와 1D 하천수온의 공간·시간별 NetCDF 결과, 초기 온도 상태의 생성·재사용. / Spatial and temporal NetCDF fields for A/B/C/D soil temperatures and 1D river temperature, plus generated and reusable thermal initial states.
 
-보완 관계식 / Representative relationship: `Cᵥ ∂T/∂t = ∂(kₜ ∂T/∂z)/∂z + Sₜ`
-
 적용 조건 / Check: Core v3.0.5.18 정본에서 섬진강 335시간 결합운영과 재시작 시험을 확인했습니다. 실행은 완료되었지만 운영 보고서에는 물수지 경고(2.416%)가 남아 있으며 관측 지온·수온 정확도와 장기 계절 반응은 별도 검증이 필요합니다. 직접 단파·장파복사, 증발·승화 잠열, 하상전도와 동결·하천결빙은 포함하지 않습니다. 온도 NetCDF의 기존 Viewer 실제 표출과 MyWater 공식 배포본 포함 여부는 확인되지 않았습니다. 이후 섬진강 1D→2DV 순차 수온 연계 단기 시험도 확인했습니다. / Canonical Core v3.0.5.18 includes Seomjin 335-hour coupled-operation and restart evidence. The run completed with a reported 2.416% water-balance warning; observed soil/river-temperature accuracy and seasonal behavior remain unverified. Direct shortwave/longwave radiation, evaporation/sublimation latent heat, conductive riverbed exchange and freezing/river ice are excluded. Actual temperature rendering in the existing Viewer and inclusion in the MyWater release remain unverified. A subsequent bounded Seomjin 1D-to-2DV temperature transfer trial was also checked.
 
 대표 관계식 / Representative relationship:
 
-`E = ρ c V T;  ΔE = heat in − heat out + atmospheric exchange`
+`Cᵥ ∂T/∂t = ∂(kₜ ∂T/∂z)/∂z + Sₜ`
 
-E: 현열[J], ρ: 물 밀도[kg/m³], c: 비열[J/(kg·°C)], V: 물 체적[m³], T: 온도[°C]. 식은 공통 기준온도에 대한 열 저장 개념식입니다. / E: sensible heat [J], ρ: water density [kg/m³], c: specific heat [J/(kg·°C)], V: volume [m³], T: temperature [°C]. Conceptual storage relative to a common temperature datum.
+Cᵥ: 체적 열용량 [J/(m³·K)], kₜ: 열전도율 [W/(m·K)], T [°C], z [m], t [s], Sₜ [W/m³]. 비동결 현열 모형의 대표 물리식이며 실제 층별 저장·저항 풀이와 구분합니다. / Cᵥ: volumetric heat capacity [J/(m³·K)]; kₜ: conductivity [W/(m·K)]; T [°C]; z [m]; t [s]; Sₜ [W/m³]. Representative non-freezing sensible-heat physics; distinguish actual layer storage/resistance solves.
 
 [K-DRUM soil and river temperature: scope and trial results (2026-11-05)](https://github.com/YoungTeckHUR/KDRUM-Public/blob/main/THERMAL_VALIDATION.md)
 
@@ -282,8 +260,6 @@ E: 현열[J], ρ: 물 밀도[kg/m³], c: 비열[J/(kg·°C)], V: 물 체적[m³]
 
 Adjust initial storage using target versus simulated discharge; check iteration limits and convergence conditions.
 
-적용 계산기법 / Implemented method: 목표유량 기반 초기상태 반복 조정 / Target-flow initialization
-
 입력 / Inputs: 초기 저장·유량, 목표지점 유량, 반복·종료 조건. / Initial storage/flow, target-site flow and iteration/stopping conditions.
 
 산출물 / Outputs: 조정된 시작 상태, 반복 이력과 목표유량 오차. / Adjusted initial states, iteration history and target-flow residuals.
@@ -294,7 +270,7 @@ Adjust initial storage using target versus simulated discharge; check iteration 
 
 `eQ = Qinitial − Qtarget`
 
-eQ [m³/s]는 초기유량 차이의 예시입니다. 종료 판단에는 실제 설정의 절대·상대 기준을 사용합니다. / eQ [m³/s] illustrates initial-flow mismatch; use the configured absolute/relative stopping criteria.
+eQ·Qinitial·Qtarget: 초기유량 오차·모의유량·목표유량 [m³/s]. / eQ/Qinitial/Qtarget: initial-flow error, simulated flow and target [m³/s].
 
 [K-DRUM: current capability status and scope](https://github.com/YoungTeckHUR/KDRUM-Public/blob/main/DEVELOPMENT_STATUS.md)
 
@@ -306,8 +282,6 @@ eQ [m³/s]는 초기유량 차이의 예시입니다. 종료 판단에는 실제
 
 Check time, grid, network, solver and state-format compatibility before restoring supported hydrologic, hydraulic and thermohaline states.
 
-적용 계산기법 / Implemented method: 체크포인트 검증 및 복원 / Checkpoint validation and restoration
-
 입력 / Inputs: 상태 파일, 격자·하천·시간 정보, 모형·상태 형식의 호환성. / Saved state, grid/network/time identity and model/state-format compatibility.
 
 산출물 / Outputs: 복원된 모의상태, 재시작 실행과 연속 계산 비교 결과. / Restored states and resumed results that can be compared with an uninterrupted run.
@@ -318,7 +292,7 @@ Check time, grid, network, solver and state-format compatibility before restorin
 
 `Xrestart(t₀) = Xsaved(t₀)`
 
-X는 해당 형식이 저장·복원하는 상태 묶음입니다. 저장하지 않은 변수를 복원했다고 가정하지 않습니다. / X denotes the state covered by the selected format; variables outside that coverage are not implied to be restored.
+X: 저장된 상태 벡터(항목별 단위), t₀: 재시작 시각. 방정식 풀이가 아닌 상태 동일성 조건입니다. / X: saved state vector (units per variable); t₀: restart time. A state-identity condition, not a numerical solver.
 
 [K-DRUM: current capability status and scope](https://github.com/YoungTeckHUR/KDRUM-Public/blob/main/DEVELOPMENT_STATUS.md)
 
@@ -330,21 +304,17 @@ X는 해당 형식이 저장·복원하는 상태 묶음입니다. 저장하지 
 
 Compute return using effective rate k_eff, active storage and storage ratio, then limit per-step return. Distinguish optional deep loss.
 
-적용 계산기법 / Implemented method: 활성 저장량·저장비 기반 비선형 복귀 / Nonlinear active-storage and storage-ratio return
-
 입력 / Inputs: D층 저장, 상부층 유입, 지연 복귀·심부손실 설정, 하류 수위 조건. / D-layer storage, inflow from upper layers, delayed-return/deep-loss settings and downstream-stage conditions.
 
 산출물 / Outputs: 심부 저장 변화, 지연 복귀량·기저유출 기여, 심부손실. / Deep-storage change, delayed return/baseflow contribution and deep loss.
-
-보완 관계식 / Representative relationship: `q_r = k_eff S_active (S_D/S_max)^m`
 
 적용 조건 / Check: 기존 D층을 새로 추가한 기능으로 설명하지 않습니다. 감수곡선과 장기 물수지를 함께 사용해 유역별 계수를 검토합니다. / Do not treat the D layer itself as newly introduced. Assess basin-specific response using recession curves and long-term balance.
 
 대표 관계식 / Representative relationship:
 
-`ΔSD = Recharge − Return − DeepLoss − LateralOut`
+`q_r = k_eff S_active (S_D/S_max)^m`
 
-D층의 구간 체적 수지 설명식. 내부 복귀량을 유역 외부 유출과 중복 집계하지 않습니다. / Illustrative D-layer interval-volume balance; internal return must not be counted twice as external outflow.
+q_r [m/s], k_eff [1/s], S_active·S_D·S_max [m], m [무차원]. 시간당 계수를 사용할 때 초 단위로 환산합니다. / q_r [m/s]; k_eff [1/s]; S_active/S_D/S_max [m]; m dimensionless. Convert hourly coefficients to seconds.
 
 [K-DRUM: long-term snowmelt application (2013)](https://doi.org/10.12652/Ksce.2013.33.6.2237)
 
@@ -358,8 +328,6 @@ D층의 구간 체적 수지 설명식. 내부 복귀량을 유역 외부 유출
 
 Use separate terrain and channel-bed slopes in the corresponding routing calculations.
 
-적용 계산기법 / Implemented method: 경사 분리 및 연결 검사 / Separate slope assignment and connectivity checks
-
 입력 / Inputs: 사면 경사, 하도 종단경사, 흐름방향과 하도 길이. / Hillslope gradient, longitudinal channel slope, flow direction and reach length.
 
 산출물 / Outputs: 영역별 경사 입력, 유출 속도와 하도 전달 반응. / Domain-specific slopes and corresponding routing responses.
@@ -370,7 +338,7 @@ Use separate terrain and channel-bed slopes in the corresponding routing calcula
 
 `S = Δz / L`
 
-Δz·L [m], S [m/m]. 사면과 하도에 각각 해당 기하를 사용합니다. / Δz and L [m]; S [m/m]. Use the geometry of the appropriate domain.
+S: 경사 [m/m], Δz: 표고차 [m], L: 경로 길이 [m]. / S: slope [m/m]; Δz: elevation difference [m]; L: path length [m].
 
 [USACE HEC-HMS: Kinematic-wave channel routing](https://www.hec.usace.army.mil/confluence/hmsdocs/hmstrm/channel-flow/kinematic-wave-channel-routing-model)
 
@@ -382,8 +350,6 @@ Use separate terrain and channel-bed slopes in the corresponding routing calcula
 
 Form a storage-depth residual from unit-width flow q and supply rate r. Iterate with nonnegative depth and bracket safeguards.
 
-적용 계산기법 / Implemented method: 비선형 보존 잔차·Newton 보정 및 구간 제한 반복 / Nonlinear conservation residual with safeguarded Newton iteration
-
 입력 / Inputs: 사면 유출, 격자 연결, 경사·길이·조도와 저장상태. / Generated runoff, connectivity, slope, length, roughness and storage.
 
 산출물 / Outputs: 격자별 사면 유출·저장과 하천 측방유입. / Cell hillslope outflow/storage and lateral river contributions.
@@ -392,9 +358,9 @@ Form a storage-depth residual from unit-width flow q and supply rate r. Iterate 
 
 대표 관계식 / Representative relationship:
 
-`∂A/∂t + ∂Q/∂x = ql,   Q = α Aᵐ`
+`hⁿ⁺¹ − hⁿ + Δt/Δx [q(hⁿ⁺¹) − q_up] − Δt r = 0`
 
-운동파의 대표 연속식·폐합관계. A [m²], Q [m³/s], ql [m²/s]; α,m은 형상·조도 조건을 나타냅니다. / Representative continuity and closure: A [m²], Q [m³/s], ql [m²/s]; α,m represent geometry and roughness.
+h [m], q·q_up: 단위폭 유량 [m²/s], r: 공급률 [m/s], Δx [m], Δt [s]. / h [m]; q/q_up: unit-width discharge [m²/s]; r: supply rate [m/s]; Δx [m]; Δt [s].
 
 [USACE HEC-HMS: Kinematic-wave channel routing](https://www.hec.usace.army.mil/confluence/hmsdocs/hmstrm/channel-flow/kinematic-wave-channel-routing-model) · [K-DRUM: radar rainfall and GIS-based runoff (2012)](https://doi.org/10.1016/j.jher.2011.05.005)
 
@@ -406,21 +372,17 @@ Form a storage-depth residual from unit-width flow q and supply rate r. Iterate 
 
 Channel kinematic-wave routing couples continuity to a gravity/friction discharge–area relation and routes upstream/lateral inputs along the network.
 
-적용 계산기법 / Implemented method: 운동파 및 Manning 관계 / Kinematic wave and Manning relation
-
 입력 / Inputs: 상류 유량·측방유입, 하도 폭·길이·경사·조도, 흐름방향. / Upstream/lateral inflows, channel width, length, slope, roughness and routing direction.
 
 산출물 / Outputs: 하도 유량과 저장, 유역 출구·소유역 지점의 수문곡선. / Channel flow/storage and outlet or subbasin hydrographs.
-
-보완 관계식 / Representative relationship: `Q = (1/n) A R^(2/3) S₀^(1/2)`
 
 적용 조건 / Check: 같은 유량에 서로 다른 수위가 가능한 배수 영향 구간은 단일 운동파 수위 관계로 설명하지 않습니다. / Do not use a single kinematic rating to explain backwater reaches where the same discharge can occur at different stages.
 
 대표 관계식 / Representative relationship:
 
-`Vⁿ⁺¹ − Vⁿ = Δt (Qup + Qlat − Qdown)`
+`Q = (1/n) A R^(2/3) S₀^(1/2)`
 
-구간 저장체적 V [m³], 유량 Q [m³/s]. 하류로 전달되는 물을 단계 간에 중복 소비하지 않습니다. / Reach volume V [m³], discharge Q [m³/s]. Transfers must not be consumed twice across routing stages.
+Q [m³/s], A [m²], R: 경심 [m], n: Manning 조도 [s/m^(1/3)], S₀ [m/m]. / Q [m³/s]; A [m²]; R: hydraulic radius [m]; n: Manning roughness [s/m^(1/3)]; S₀ [m/m].
 
 [USACE HEC-HMS: Kinematic-wave channel routing](https://www.hec.usace.army.mil/confluence/hmsdocs/hmstrm/channel-flow/kinematic-wave-channel-routing-model) · [K-DRUM: radar rainfall and GIS-based runoff (2012)](https://doi.org/10.1016/j.jher.2011.05.005)
 
@@ -432,8 +394,6 @@ Channel kinematic-wave routing couples continuity to a gravity/friction discharg
 
 Limit exchange by river-water availability, infiltration capacity and deep-storage capacity, accounting for internal transfer in the water balance.
 
-적용 계산기법 / Implemented method: 가용량 제한 교환 / Availability-limited exchange
-
 입력 / Inputs: 하천 수량·하상 침투특성, D층 상태와 저장여유, 시간간격. / River water, bed infiltration properties, D-layer storage capacity and timestep.
 
 산출물 / Outputs: 하천 침투량, D층 저장 증가와 교환 물수지. / River infiltration, D-layer storage gain and transfer balance.
@@ -444,19 +404,17 @@ Limit exchange by river-water availability, infiltration capacity and deep-stora
 
 `Vexchange ≤ min(Vriver, Vinfiltration, Vcapacity)`
 
-모두 같은 계산구간의 체적[m³]으로 비교한 제한 개념입니다. / All terms are interval volumes [m³]; this expresses the transfer bound.
+각 V: 동일 단계의 교환·하천 가용량·침투 가능량·저장여유 [m³]. / Each V: exchange, river availability, infiltration capacity or storage headroom for one step [m³].
 
 [K-DRUM: current capability status and scope](https://github.com/YoungTeckHUR/KDRUM-Public/blob/main/DEVELOPMENT_STATUS.md)
 
 ### 수리해석 지형·하상 보완(ChannelBed) / Hydraulic terrain & channel-bed representation (ChannelBed)
 
-**구현 완료 · 선택 적용 / Implemented · selected configurations**
+**구현 · 조건부 적용 / Implemented · conditional use**
 
 실측 단면과 종단 하상고, 주변 DEM을 정합시키는 지형 보완입니다. 관측되지 않은 하상 형상을 자동으로 사실화하지 않습니다.
 
 Reconcile measured sections, longitudinal bed elevations and surrounding DEM; do not treat inferred bathymetry as observation.
-
-적용 계산기법 / Implemented method: 단면·종단·DEM 정합 / Section/profile/DEM reconciliation
 
 입력 / Inputs: DEM, 하천 중심선, 실측·설계 횡단면, 하상고·좌우안 위치·표고 기준. / DEM, centerline, measured/design sections, bed elevations, bank positions and vertical datum.
 
@@ -468,7 +426,7 @@ Reconcile measured sections, longitudinal bed elevations and surrounding DEM; do
 
 `η = zbed + h`
 
-η: 수면표고[m], zbed: 하상고[m], h: 수심[m]. 서로 다른 수직기준을 혼용하지 않습니다. / η water-surface elevation, zbed bed elevation and h depth [m] must share a datum.
+η: 수위, zbed: 하상고, h: 수심 [모두 m]. 수위와 하상고의 수직기준을 맞춥니다. / η: stage; zbed: bed elevation; h: depth [all m]. Match stage and bed vertical datums.
 
 [USACE: 1D unsteady-flow hydrodynamics](https://www.hec.usace.army.mil/confluence/rasdocs/ras1dtechref/6.5/theoretical-basis-for-one-dimensional-and-two-dimensional-hydrodynamic-calculations/1d-unsteady-flow-hydrodynamics)
 
@@ -482,8 +440,6 @@ Reconcile measured sections, longitudinal bed elevations and surrounding DEM; do
 
 Calculate basin residual from external fluxes and storage change; prevent double counting internal exchange.
 
-적용 계산기법 / Implemented method: 통합 물수지 감사 / Integrated water-balance accounting
-
 입력 / Inputs: 강우·외부유입·출구유출·증발산·심부손실, 초기·최종 저장. / Rainfall, external inflow, outlet flow, ET, deep loss and initial/final storage.
 
 산출물 / Outputs: 체적·등가수심별 수지항, 잔차와 상대오차, 내부 이동 설명. / Balance terms in volume/equivalent depth, residuals, relative error and internal-transfer interpretation.
@@ -494,7 +450,7 @@ Calculate basin residual from external fluxes and storage change; prevent double
 
 `εV = Vin − Vout − Vloss − (Sfinal − Sinitial)`
 
-모든 항 [m³]. 내부 교환은 전체 영역 합계에서 상쇄됩니다. / All terms [m³]; internal transfers cancel over the combined domain.
+εV·V·S: 같은 영역·기간의 잔차·누적 체적·저장량 [m³]. / εV/V/S: residual, cumulative volume and storage for one domain/period [m³].
 
 [Hodges (2019): conservative finite-volume Saint-Venant forms](https://hess.copernicus.org/articles/23/1281/2019/)
 
@@ -505,8 +461,6 @@ Calculate basin residual from external fluxes and storage change; prevent double
 동일 경계에서 수락한 교환 체적을 반대 부호로 기록하고 시험 교환과 최종 반영을 분리합니다.
 
 Record accepted interface volumes with opposite signs and distinguish trial exchange from committed exchange.
-
-적용 계산기법 / Implemented method: 동일 교환체적 보존 / Shared exchange-volume conservation
 
 입력 / Inputs: 확정된 계산구간의 교환유량·체적, 하천·범람원 저장, 교환 연결정보. / Accepted-interval exchange fluxes/volumes, domain storage and interface mapping.
 
@@ -530,8 +484,6 @@ Record accepted interface volumes with opposite signs and distinguish trial exch
 
 Aggregate status, elapsed time and warnings for input checks, initialization, computation and output; determine completion.
 
-적용 계산기법 / Implemented method: 단계별 상태·시간 집계 / Stage/status/timing aggregation
-
 입력 / Inputs: 실행 모드·버전, 모의기간, 자료점검·초기화·계산·출력 상태. / Run mode/version, period, input checks, initialization, solver and output status.
 
 산출물 / Outputs: 실행 요약, 물수지·자료 품질·출력상태·시간 정보. / Run summaries combining balance, input quality, output state and timing.
@@ -548,8 +500,6 @@ Aggregate status, elapsed time and warnings for input checks, initialization, co
 
 Distinguish area-weighted local basin statistics from cumulative network outlet discharge.
 
-적용 계산기법 / Implemented method: 면적 가중 및 연결 집계 / Area-weighted and network aggregation
-
 입력 / Inputs: 소유역 구분·연결, 평가 지점, 강우·유출·저장 등 집계 결과. / Subbasin delineation/connectivity, target sites and rainfall/runoff/storage outputs.
 
 산출물 / Outputs: 소유역별 요약, 목표지점 수문곡선과 기여량 비교. / Subbasin summaries, target-site hydrographs and contribution comparisons.
@@ -560,19 +510,17 @@ Distinguish area-weighted local basin statistics from cumulative network outlet 
 
 `P̄basin = Σᵢ Aᵢ Pᵢ / Σᵢ Aᵢ`
 
-면적 가중 평균의 예시입니다. 유량 누적은 별도의 하천 연결관계를 따릅니다. / Example of area weighting; accumulated discharge follows network connectivity separately.
+P̄basin·Pᵢ: 같은 기간의 강우깊이 [mm], Aᵢ [m²]. / P̄basin/Pᵢ: rainfall depths for the same interval [mm]; Aᵢ [m²].
 
 [K-DRUM: radar rainfall and GIS-based runoff (2012)](https://doi.org/10.1016/j.jher.2011.05.005)
 
 ### 목표지점 매개변수 보정·최적화 / Target-point parameter calibration & optimization
 
-**구현 완료 · 선택 적용 / Implemented · selected configurations**
+**구현 · 조건부 적용 / Implemented · conditional use**
 
 후보 매개변수 조합을 모의하고 관측 유량과 비교합니다. NSE 등 평가 지표는 목적에 따라 구분하며 보정기간과 검증기간을 분리합니다.
 
 Simulate candidate parameter sets and compare with observations. Use metrics such as NSE according to purpose; separate calibration and verification periods.
-
-적용 계산기법 / Implemented method: 후보 탐색 및 적합도 평가 / Candidate search and fit evaluation
 
 입력 / Inputs: 관측 유량·수위, 평가기간, 조정 매개변수 범위·조합, 목적지표. / Observed flow/stage, evaluation period, parameter ranges/combinations and objectives.
 
@@ -584,27 +532,29 @@ Simulate candidate parameter sets and compare with observations. Use metrics suc
 
 `NSE = 1 − Σ(Qsim − Qobs)² / Σ(Qobs − Q̄obs)²`
 
-NSE는 무차원이며 관측 분산이 0이면 정의되지 않습니다. 결측 제외와 시간 정렬을 먼저 수행합니다. / NSE is dimensionless and undefined for zero observed variance; align times and handle missing values first.
+Qsim·Qobs·Q̄obs [m³/s], NSE [무차원]. 관측 분산이 0인 구간에서는 정의되지 않습니다. / Qsim/Qobs/Q̄obs [m³/s]; NSE dimensionless. Undefined when observed variance is zero.
 
 [Nash & Sutcliffe (1970): river-flow forecasting and model evaluation](https://www.sciencedirect.com/science/article/pii/0022169470902556)
 
 ### 소유역·목표지점 평가 및 보정 / Subbasin & target-site evaluation and calibration
 
-**구현 완료 · 선택 적용 / Implemented · selected configurations**
+**구현 · 조건부 적용 / Implemented · conditional use**
 
 소유역·목표지점별 관측과 모의 반응을 비교해 후보 매개변수의 적용 영역과 연결 영향을 평가합니다.
 
 Compare observed and simulated responses at subbasins/targets, accounting for parameter regions and network dependencies.
 
-적용 계산기법 / Implemented method: 지점별 적합도 평가 / Site-specific fit evaluation
-
 입력 / Inputs: 소유역·목표지점 연결, 관측자료, 후보 매개변수와 지역별 결과. / Subbasin/target-site mapping, observations, parameter candidates and spatial diagnostics.
 
 산출물 / Outputs: 지점별 성능, 보정 전후의 지역 반응과 적용 매개변수 범위. / Site-wise performance, spatial response before/after calibration and parameter application scope.
 
-보완 관계식 / Representative relationship: `RMSE = √[Σ(Qsim−Qobs)²/N]`
-
 적용 조건 / Check: 소유역 결과 보고, 선택 지점 보정, 모든 지점 동시 최적화는 서로 다른 기능입니다. / Subbasin reporting, selected-site calibration and simultaneous all-site optimization are different capabilities.
+
+대표 관계식 / Representative relationship:
+
+`RMSE = √[Σ(Qsim−Qobs)²/N]`
+
+Qsim·Qobs·RMSE [m³/s], N: 유효 비교 쌍 수. / Qsim/Qobs/RMSE [m³/s]; N: number of valid paired observations.
 
 [Nash & Sutcliffe (1970): river-flow forecasting and model evaluation](https://www.sciencedirect.com/science/article/pii/0022169470902556)
 
@@ -615,8 +565,6 @@ Compare observed and simulated responses at subbasins/targets, accounting for pa
 필수 변수·차원·시간 범위·유효값·완료 상태를 확인합니다. 파일 생성 여부만으로 정상 완료를 판정하지 않습니다.
 
 Check required variables, dimensions, time coverage, valid values and completion state; file existence alone is insufficient.
-
-적용 계산기법 / Implemented method: 스키마·시간·값 검사 / Schema, time and value checks
 
 입력 / Inputs: 출력 파일·메타데이터, 요구 변수, 마지막 저장시각과 종료상태. / Output files/metadata, required variables, last stored timestamp and completion state.
 
@@ -632,11 +580,9 @@ Check required variables, dimensions, time coverage, valid values and completion
 
 **개발 완료 / Development complete**
 
-실측 단면에서 수리량을 구하고, 동역학파는 이류 운동량까지 포함한 유한체적 공간해법과 HLLE 계열 플럭스를 사용합니다. 선택형 음해 시간적분과 비선형 반복을 구분합니다. 유역 운동파와 선택 하천의 국부관성파·동역학파를 하천망에서 연결하고 수락 경계 교환을 전달합니다. 각 해법의 적용 구간을 구분합니다.
+실측 단면에서 수리량을 구하고, 동역학파는 이류 운동량까지 포함한 유한체적 공간해법과 HLLE 계열 플럭스를 사용합니다. 선택형 음해 시간적분과 비선형 반복을 구분합니다. 유역 운동파와 선택 하천의 국부관성파·동역학파를 하천망에서 연결하고 수락 경계 교환을 전달합니다. 각 해법의 적용 구간을 구분합니다. 후방 오일러법과 TR-BDF2의 각 단계에서 보존 잔차를 구성하고 Newton 반복으로 상태를 보정합니다. 잔차와 선형계 풀이의 수렴을 검사하며 시간간격 민감도와 관측 정확도는 별도입니다.
 
-Derive hydraulic metrics from measured sections; dynamic waves retain advective momentum, using finite-volume spatial discretization and HLLE-family fluxes. Distinguish selectable implicit time integration and nonlinear iteration. Connect basin kinematic routing with selected local-inertial/dynamic-wave river reaches and transfer accepted boundary exchange; distinguish solver domains.
-
-적용 계산기법 / Implemented method: Saint-Venant / FV / HLLE / Backward Euler·TR-BDF2 / Saint-Venant / FV / HLLE / Backward Euler·TR-BDF2
+Derive hydraulic metrics from measured sections; dynamic waves retain advective momentum, using finite-volume spatial discretization and HLLE-family fluxes. Distinguish selectable implicit time integration and nonlinear iteration. Connect basin kinematic routing with selected local-inertial/dynamic-wave river reaches and transfer accepted boundary exchange; distinguish solver domains. Backward Euler and TR-BDF2 form conservation residuals at each stage and correct the state with Newton iterations. Residual and linear-solve convergence are checked separately from timestep sensitivity and observational accuracy.
 
 입력 / Inputs: 횡단면 X–Z, 종단 하상고·하천 연결, 조도, 상류·측방 유입과 하류 수위·구조물. / X–Z sections, longitudinal bed elevations/connectivity, roughness, upstream/lateral flows and downstream stage/structures.
 
@@ -648,7 +594,7 @@ Derive hydraulic metrics from measured sections; dynamic waves retain advective 
 
 `∂A/∂t + ∂Q/∂x = ql;   ∂Q/∂t + ∂(Q²/A + gI₁)/∂x = Sgeom − g A Sf + Slat`
 
-A [m²], Q [m³/s], I₁: 단면 정수압 적분[m³], ql [m²/s]. 두 번째 식은 비등단면·마찰·측방항을 묶어 쓴 보존형 개요입니다. Sf는 무차원 마찰경사이며 Sgeom·Slat는 단위 길이당 운동량 소스입니다. / A [m²], Q [m³/s], I₁ hydrostatic section integral [m³], ql [m²/s]. Geometry, friction and lateral terms are grouped schematically. Sf is dimensionless friction slope; Sgeom and Slat are momentum sources per unit length.
+A [m²], Q [m³/s], ql [m²/s], I₁: 정수압 단면 모멘트 [m³], g [m/s²], Sf [m/m], Sgeom·Slat [m³/s²], x [m], t [s]. 대표 보존식이며 실제 기하·경계 소스는 해법별로 구분합니다. / A [m²]; Q [m³/s]; ql [m²/s]; I₁: hydrostatic section moment [m³]; g [m/s²]; Sf [m/m]; Sgeom/Slat [m³/s²]; x [m]; t [s]. Representative conservation; geometric/boundary sources are solver dependent.
 
 [USACE: 1D unsteady-flow hydrodynamics](https://www.hec.usace.army.mil/confluence/rasdocs/ras1dtechref/6.5/theoretical-basis-for-one-dimensional-and-two-dimensional-hydrodynamic-calculations/1d-unsteady-flow-hydrodynamics) · [Hodges (2019): conservative finite-volume Saint-Venant forms](https://hess.copernicus.org/articles/23/1281/2019/)
 
@@ -660,8 +606,6 @@ A [m²], Q [m³/s], I₁: 단면 정수압 적분[m³], ql [m²/s]. 두 번째 �
 
 Reconcile junction flow directions, storage and shared interface fluxes; distinguish solver-specific momentum from simple discharge summation.
 
-적용 계산기법 / Implemented method: 하천망 접합부 보존 / Network junction conservation
-
 입력 / Inputs: 하천망 위상, 접합부 연결·기하, 연결 하도의 수위·유량과 외부 유입. / Network topology, junction connections/geometry, adjoining states and external inflow.
 
 산출물 / Outputs: 접합부 수위·저장, 분기·합류 유량 및 연결 구간의 수리 반응. / Junction stage/storage, branch flows and connected-reach hydraulic response.
@@ -672,7 +616,7 @@ Reconcile junction flow directions, storage and shared interface fluxes; disting
 
 `dVj/dt = Σ Qin − Σ Qout + Qexternal`
 
-Vj [m³], Q [m³/s]. 접합부 질량보존식이며 운동량 조건은 선택한 수리 경로가 추가로 처리합니다. / Vj [m³], Q [m³/s]. Junction mass balance; momentum conditions are handled by the selected hydraulic path.
+Vj: 접합부 저장 [m³], Q [m³/s], t [s]. 저장 접합부의 대표 관계이며 모든 접합부가 같은 저장모형은 아닙니다. / Vj: junction storage [m³]; Q [m³/s]; t [s]. Representative storage-junction relation, not one storage model for every junction.
 
 [USACE: 1D unsteady-flow hydrodynamics](https://www.hec.usace.army.mil/confluence/rasdocs/ras1dtechref/6.5/theoretical-basis-for-one-dimensional-and-two-dimensional-hydrodynamic-calculations/1d-unsteady-flow-hydrodynamics) · [Hodges (2019): conservative finite-volume Saint-Venant forms](https://hess.copernicus.org/articles/23/1281/2019/)
 
@@ -684,8 +628,6 @@ Vj [m³], Q [m³/s]. 접합부 질량보존식이며 운동량 조건은 선택�
 
 Distinguish weir/orifice head laws, submerged/reverse-flow conditions and hydraulic evaluation from operating rules.
 
-적용 계산기법 / Implemented method: 위어·오리피스 수리 / Weir and orifice hydraulics
-
 입력 / Inputs: 구조물 위치·형상·마루고·개구, 상하류 수위와 방류 관계. / Structure location, geometry, crest/opening, upstream/downstream stage and discharge relationships.
 
 산출물 / Outputs: 구조물 통과유량, 상하류 수위 반응과 수지항. / Structure discharge, upstream/downstream response and corresponding balance terms.
@@ -696,7 +638,7 @@ Distinguish weir/orifice head laws, submerged/reverse-flow conditions and hydrau
 
 `Qweir ∝ L H³ᐟ²;   Qorifice ∝ Aopening √(2gΔH)`
 
-월류와 개구부의 대표 수리 관계이며 실제 계수·잠수 보정·개구 규칙은 구조물 설정에 따릅니다. / Representative weir/orifice relations; coefficients, submergence corrections and opening rules follow structure configuration.
+Q [m³/s], L·H·ΔH [m], Aopening [m²], g [m/s²]. 비례식은 일반 수리 관계이며 계수 정의·잠수보정·역류 허용은 경로별로 다릅니다. / Q [m³/s]; L/H/ΔH [m]; Aopening [m²]; g [m/s²]. General proportional relationships; coefficient definitions, submergence and reverse-flow support vary by path.
 
 [USACE: hydraulic structures and flow equations](https://www.hec.usace.army.mil/confluence/rasdocs/ras1dtechref/6.5)
 
@@ -704,11 +646,9 @@ Distinguish weir/orifice head laws, submerged/reverse-flow conditions and hydrau
 
 **구현 완료 / Implemented**
 
-저수량을 유입·방류로 갱신한 뒤 수위–저수량 관계로 변환하며 방류능력 및 운영 제약을 반영합니다.
+유입·방류로 저수량을 갱신하고 설정된 수위–저수량 관계를 역산합니다. 수문 수·개도·개폐속도와 방류능력을 반영하고 환경유량, 하류 허용유량 및 방류 변화율을 선택적으로 적용합니다. 비상 수위 조건은 일반 방류 제한과 적용 우선순위가 다르므로 모든 제약이 항상 동시에 충족된다고 해석하지 않습니다.
 
-Advance reservoir storage using inflow and release, invert the storage–stage relation and apply release capacity and operational constraints.
-
-적용 계산기법 / Implemented method: 저수지 연속식·수위 역산 / Reservoir continuity and stage inversion
+Update storage from inflow/release and invert the configured storage–stage relation. Account for gate count, opening, movement rate and release capacity, with selectable environmental-flow, downstream-flow and ramp constraints. Emergency-stage handling has a different priority from ordinary release limits; simultaneous satisfaction of every constraint is not guaranteed.
 
 입력 / Inputs: 유입량, 초기 수위·저류량, H–V 관계, 방류능력·운영규칙·환경유량. / Inflow, initial stage/storage, H–V relationship, release capacity/rules and minimum flows.
 
@@ -726,41 +666,45 @@ V [m³], Q [m³/s], H [m]. 초기 수위와 초기 저장량의 대응이 물수
 
 ### 예측 기반 사전방류·하류 제약 검토 / Forecast-based pre-release & downstream constraints
 
-**구현 완료 · 선택 적용 / Implemented · selected configurations**
+**구현 · 조건부 적용 / Implemented · conditional use**
 
-예측 유입과 후보 방류 계획을 비교하고 저수량·수위 및 하류 영향을 평가합니다. 실제 운영 결정과 계산 후보 추천은 구분합니다. 저수지 상태와 방류 후보에 대한 간략화 계산 경로를 포함합니다. 실제 운영 정책·최적화 가중치는 공개하지 않고 지원 범위와 검증은 별도로 판단합니다.
+누적된 유입의 이동 구간을 이용하는 rolling 경로와 사전 계산한 미래 유입을 읽는 prepass 경로를 구분합니다. 목표 저류량과 계획 기간으로 방류 후보를 계산하고 수위 규칙·준비시간·방류 변화율을 반영합니다. 미래 유입이 없는 rolling 계산을 완전한 미래예측 최적화로 설명하지 않습니다.
 
-Evaluate forecast inflow and candidate releases against storage, stage and downstream effects; distinguish candidate recommendations from operational decisions. Reduced-order calculation paths evaluate reservoir states and release candidates. Operational policies and optimization weights are excluded from publication; support and validation are separate.
-
-적용 계산기법 / Implemented method: 예측 시나리오 평가·제약 확인 / Forecast scenario evaluation and constraints
+Distinguish rolling estimates from accumulated inflow and prepass estimates using previously calculated future inflows. Form release candidates from target storage and planning horizon, then apply level rules, lead time and ramp constraints. Rolling calculations without future inflows are not a full forecast optimization.
 
 입력 / Inputs: 현재 저수상태, 예측 유입기간, 방류능력·목표수위, 하류 허용조건. / Current reservoir state, forecast horizon/inflow, release capacity/targets and downstream limits.
 
 산출물 / Outputs: 사전방류 후보와 저수위·하류 유량 변화, 제약 평가. / Pre-release candidates, reservoir/downstream response and constraint evaluations.
 
-보완 관계식 / Representative relationship: `Vⁿ⁺¹ = Vⁿ + Δt(Qin−Qrelease−Qloss)`
-
 적용 조건 / Check: 동일 초기상태·예측기간으로 대안을 비교하고 예측 수정 시 판단도 다시 수행합니다. / Compare alternatives from the same initial state/horizon and reassess when forecasts change.
+
+대표 관계식 / Representative relationship:
+
+`Vⁿ⁺¹ = Vⁿ + Δt(Qin−Qrelease−Qloss)`
+
+V [m³], Q [m³/s], Δt [s]. 대표 저장량 수지이며 내부 저장 단위 변환과 실제 운영 제약을 구분합니다. / V [m³]; Q [m³/s]; Δt [s]. Representative storage balance; distinguish internal unit conversions and actual operating constraints.
 
 [USACE HEC-HMS: reservoir routing](https://www.hec.usace.army.mil/confluence/hmsdocs/hmstrm/reservoir-modeling/reservoir-modeling-concepts-and-equations)
 
 ### 다수 댐 운영 시나리오 비교 / Multi-reservoir operating scenarios
 
-**구현 완료 · 선택 적용 / Implemented · selected configurations**
+**구현 · 조건부 적용 / Implemented · conditional use**
 
-동일 입력·초기조건의 복수 방류 대안을 하천망과 연계해 비교하며 하류 제약 및 누적 평가량을 사용합니다.
+댐·합류·하류 관리지점을 네트워크로 구성해 복수 방류 대안을 추적합니다. 도달시간·감쇠·저류 변화와 하류 유량을 평가하며 후보별 초과량, 방류 변화 및 저류 관련 평가량을 비교합니다. 이는 선택된 추적 경로에 따른 시나리오 평가이며 모든 대안을 완전 동역학파로 재계산하거나 전역 최적해를 보장하는 것은 아닙니다. 실제 운영규칙·목적함수 가중치는 공개 대상이 아닙니다.
 
-Compare multiple release alternatives with the same inputs and initial state, using network routing and downstream constraints/aggregate criteria.
-
-적용 계산기법 / Implemented method: 다수 대안 비교 및 평가 / Multi-alternative comparison and evaluation
+Represent dams, junctions and downstream control points as a network and route alternative releases. Evaluate travel time, attenuation, storage change and downstream flow, and compare exceedance, release-change and storage-related metrics. This is scenario evaluation under the selected routing path, not necessarily full dynamic-wave reruns of every alternative or a global optimum. Actual operating rules and objective weights are outside public scope.
 
 입력 / Inputs: 댐 네트워크, 기준·대안 운영규칙, 초기 저장, 유입과 평가 지점. / Reservoir network, baseline/alternative rules, initial storage, inflow and target sites.
 
 산출물 / Outputs: 대안별 방류·저수위·목표지점 유량, 제약 및 비교 지표. / Scenario releases, stages, target flows, constraints and comparison metrics.
 
-보완 관계식 / Representative relationship: `s* = argminₛ J(s)`
-
 적용 조건 / Check: 기준안과 시나리오의 파일·입력·평가기간을 구분하고 운영 대안이 원본 결과를 덮어쓰지 않도록 합니다. / Keep baseline/scenario inputs, files and periods distinct so alternatives do not overwrite source results.
+
+대표 관계식 / Representative relationship:
+
+`s* = argminₛ J(s)`
+
+대안 비교의 일반 개념식입니다. J의 실제 운영 가중치·제약은 공개하지 않으며 전역 최적해 보장은 아닙니다. / General scenario-selection concept; actual operational weights/constraints are not disclosed and global optimality is not implied.
 
 [USACE HEC-HMS: reservoir routing](https://www.hec.usace.army.mil/confluence/hmsdocs/hmstrm/reservoir-modeling/reservoir-modeling-concepts-and-equations) · [USACE HEC-HMS: Kinematic-wave channel routing](https://www.hec.usace.army.mil/confluence/hmsdocs/hmstrm/channel-flow/kinematic-wave-channel-routing-model)
 
@@ -770,17 +714,15 @@ Compare multiple release alternatives with the same inputs and initial state, us
 
 **개발 완료 / Development complete**
 
-하천과 범람원의 수위차에 따른 교환을 계산하고 수락 체적을 양쪽에 반대 부호로 반영합니다. 최신 Full SWE 결합의 미검증 범위를 구분합니다.
+지원되는 1D 하천–수평 2D 국부관성파 조합에서 수위차에 따른 월류·복귀를 계산하고 수락 교환체적을 양쪽에 반대 부호로 반영합니다. 최신 1D 동역학파–Full SWE 양방향 연계는 현행 승인 기준의 지원 조합에 포함하지 않습니다.
 
-Evaluate exchange from river/floodplain head differences and apply accepted volumes with opposite signs. Distinguish unverified latest Full SWE coupling.
-
-적용 계산기법 / Implemented method: 수위차 기반 교환 및 보존형 연계 / Head-based exchange and conservative coupling
+For supported 1D river–horizontal 2D local-inertial combinations, evaluate overflow/return from head differences and apply the accepted volume with opposite signs. Latest 1D dynamic-wave–Full SWE bilateral coupling is outside the currently approved supported combinations.
 
 입력 / Inputs: 1D 하천 수리상태, 2D 지형·수심, 제방·연결경계, 교환 시간구간. / 1D hydraulic state, 2D terrain/depth, banks/interface geometry and exchange interval.
 
 산출물 / Outputs: 월류·복귀유량, 하천 수위 피드백, 범람 전개와 교환 물수지. / Overflow/return discharge, river-stage feedback, inundation development and exchange balance.
 
-적용 조건 / Check: 연결 위치·제방고·단면·DEM 수직기준이 맞아야 합니다. 같은 물의 양이 교환되는 것과 두 영역의 운동량을 완전 보존하는 것은 다릅니다. 최신 1D 동역학파와 Full SWE의 결합은 통합 검증이 완료되지 않았습니다. / Match interface location, crest and section/DEM datums. Equal exchanged water volume does not imply complete coupled momentum conservation. Integrated validation of the latest 1D dynamic-wave to Full SWE combination remains incomplete.
+적용 조건 / Check: 연결 위치·제방고·단면·DEM 수직기준이 맞아야 합니다. 같은 물의 양이 교환되는 것과 두 영역의 운동량을 완전 보존하는 것은 다릅니다. 최신 1D 동역학파–Full SWE 양방향 연계는 향후 확장 범위입니다. / Match interface location, crest and section/DEM datums. Equal exchanged water volume does not imply complete coupled momentum conservation. Latest 1D dynamic-wave–Full SWE bilateral coupling remains a future extension.
 
 대표 관계식 / Representative relationship:
 
@@ -798,8 +740,6 @@ Qex [m³/s], Vex [m³]. 월류를 양, 복귀를 음으로 둔 예시입니다. 
 
 Retain local acceleration, surface slope and friction but omit advective momentum. Update face flow with semi-implicit friction and conserve storage.
 
-적용 계산기법 / Implemented method: 국부관성·반음해 마찰 / Local inertia and semi-implicit friction
-
 입력 / Inputs: 수리 지형·격자, 조도, 초기 수심, 경계·교환유입·강우·배수. / Hydraulic terrain/grid, roughness, initial depth, boundary/exchange inflows, rainfall and drainage.
 
 산출물 / Outputs: 수심·수면표고·유속, 침수영역과 시간 변화·최대값. / Depth, water-surface elevation, velocity, inundation evolution and maxima.
@@ -810,7 +750,7 @@ Retain local acceleration, surface slope and friction but omit advective momentu
 
 `∂q/∂t + gh ∂η/∂x + g n² q|q|/h⁷ᐟ³ = 0`
 
-한 방향 국부관성 설명식: q [m²/s], h·η [m], n: Manning 조도. 2D에서는 x·y 경계 흐름을 수심 연속식으로 연결합니다. / One-direction local-inertial form: q [m²/s], h and η [m], n Manning roughness. The 2D mass equation connects x/y face fluxes.
+q [m²/s], h·η·x [m], t [s], g [m/s²], n [s/m^(1/3)]. h=0에 이 식을 그대로 적용하지 않습니다. / q [m²/s]; h/η/x [m]; t [s]; g [m/s²]; n [s/m^(1/3)]. Do not apply the expression directly at h=0.
 
 [Bates, Horritt & Fewtrell (2010): local-inertial formulation](https://doi.org/10.1016/j.jhydrol.2010.03.027)
 
@@ -818,17 +758,15 @@ Retain local acceleration, surface slope and friction but omit advective momentu
 
 **개발 완료 · 선택 적용 / Complete · selected configurations**
 
-수심과 두 방향 운동량을 보존형으로 갱신하며 HLL 계열 플럭스, 지형·마찰 소스, 마름·젖음과 선택형 공간/시간 기법을 사용합니다.
+수심과 두 방향 운동량을 보존형으로 갱신하며 HLL 계열 플럭스, 지형·마찰 소스, 마름·젖음과 선택형 공간/시간 기법을 사용합니다. 수심과 두 방향 운동량을 보존변수로 사용합니다. 정수압과 이류 운동량을 각 방향 플럭스에 포함하고 지형·마찰·외부 소스를 별도로 처리합니다. HLL, HLLC 및 HLLC-Hybrid 계산 경로가 구현되어 있습니다. Hybrid는 면 상태에 따라 HLL 또는 HLLC를 선택합니다. 실제 지원 격자·경계·연계 조합은 별도 확인합니다.
 
-Conservatively advance depth and both momentum components using HLL-family fluxes, terrain/friction sources, wet/dry treatment and selectable space/time methods.
-
-적용 계산기법 / Implemented method: Full SWE / HLL / Full SWE / HLL
+Conservatively advance depth and both momentum components using HLL-family fluxes, terrain/friction sources, wet/dry treatment and selectable space/time methods. Use depth and both horizontal momenta as conserved variables. Directional fluxes include hydrostatic pressure and advective momentum, with separate terrain, friction and external sources. HLL, HLLC and HLLC-Hybrid flux paths are implemented. The hybrid selects HLL or HLLC according to interface conditions; supported grid, boundary and coupling combinations remain scoped.
 
 입력 / Inputs: 지원되는 수리격자·지형, 수심·두 방향 유량, 조도, 경계·소스. / Supported hydraulic grid/terrain, depth and directional discharge, roughness, boundaries and sources.
 
 산출물 / Outputs: 수심·유속벡터·운동량 변화, 급격한 흐름 전이와 침수 결과. / Depth, velocity vectors, momentum response, flow transitions and inundation.
 
-적용 조건 / Check: 작은 격자와 빠른 유속은 시간간격을 제한합니다. 국부관성 결과와 비교할 때 입력·경계·해상도를 동일하게 놓습니다. 최신 1D 동역학파와 Full SWE 결합은 통합 검증이 완료되지 않았습니다. / Small cells and high velocities constrain the timestep. Compare against local inertia using matched inputs, boundaries and resolution. Integrated validation of the latest 1D dynamic-wave to Full SWE combination remains incomplete.
+적용 조건 / Check: 작은 격자와 빠른 유속은 시간간격을 제한합니다. 국부관성 결과와 비교할 때 입력·경계·해상도를 동일하게 놓습니다. 최신 1D 동역학파–Full SWE 양방향 연계는 향후 확장 범위입니다. / Small cells and high velocities constrain the timestep. Compare against local inertia using matched inputs, boundaries and resolution. Latest 1D dynamic-wave–Full SWE bilateral coupling remains a future extension.
 
 대표 관계식 / Representative relationship:
 
@@ -840,13 +778,11 @@ h [m], u·v [m/s]. F·G는 질량·운동량 플럭스, S는 지형·마찰·외
 
 ### 다중해상도·관심영역(Patch) 2D / Multi-resolution & local-area (Patch) 2D
 
-**구현 완료 · 선택 적용 / Implemented · selected configurations**
+**구현 · 조건부 적용 / Implemented · conditional use**
 
 배경 격자와 세밀한 관심영역의 수위–저장 관계 및 공유 경계 교환을 연결합니다. 해법별 지원 구성을 확인합니다.
 
 Connect stage–storage relationships and shared interface volumes across background and fine patches; verify supported solver configurations.
-
-적용 계산기법 / Implemented method: 다중해상도 저장·경계 교환 / Multiresolution storage and interface exchange
 
 입력 / Inputs: 원지형 격자, 관심영역 지정·추천, 병합 규칙과 수리 연결. / Source terrain, selected/recommended patches, aggregation rules and hydraulic connectivity.
 
@@ -858,19 +794,17 @@ Connect stage–storage relationships and shared interface volumes across backgr
 
 `Vcell(η) = Σk max(η − zk, 0) Ak`
 
-소격자의 표고 zk·면적 Ak로 구성하는 저장–수위 관계의 설명식입니다. / Illustrative storage–elevation relation constructed from subcell elevations zk and areas Ak.
+Vcell [m³], η·zk [m], Ak: 세부 영역 면적 [m²]. / Vcell [m³]; η/zk [m]; Ak: subarea [m²].
 
 [Hodges (2019): conservative finite-volume Saint-Venant forms](https://hess.copernicus.org/articles/23/1281/2019/)
 
 ### 2D 직접강우·배수·구조물·물질추적 / 2D rainfall, drainage, structures & material tracking
 
-**구현 완료 · 선택 적용 / Implemented · selected configurations**
+**구현 · 조건부 적용 / Implemented · conditional use**
 
-직접강우·배수·수리구조물과 지원되는 추적 계산을 수평 2D 수량 및 수송 경로에 연결합니다. 입자추적은 농도 기반 물질수송과 구별하며 지원 해법을 확인합니다. Full SWE 계열의 선택형 입자 상태·이동 구현이 존재합니다. 활성 호출 경로 및 실유역 검증은 아직 별도 확인 대상이며 일반적인 지원 완료로 표시하지 않습니다.
+선택한 2D 경로에 직접강우·배수·구조물·추적자를 연결합니다. Full SWE 계산 루프에는 입자 시간간격 제한, 이동 및 출력 호출이 존재합니다. 다만 현재 온라인 연계 호출 전체에서 입자 상태가 전달되는 것으로 확인되지 않아 일반적인 통합 실행 지원과 구분합니다. 입자 위치·개수는 반응성 수질농도가 아닙니다.
 
-Connect direct rainfall, drainage, structures and supported tracking paths to horizontal 2D flow/transport. Distinguish particles from concentration-based transport and check solver support. Selectable particle-state and movement implementation exists in the Full SWE family; active dispatch and field validation require further confirmation.
-
-적용 계산기법 / Implemented method: 소스·싱크 및 선택형 수송 / Sources/sinks and selectable transport
+Connect direct rainfall, drainage, structures and tracers to the selected 2D path. The Full SWE loop contains particle timestep limiting, advancement and output calls. Particle state is not confirmed as passed through all current online coupling callers, so this is distinct from general integrated-run support. Particle locations/counts are not reactive water-quality concentrations.
 
 입력 / Inputs: 직접강우·배수조건, 구조물 형상·개구, 추적자 주입·입자 초기 위치. / Direct rainfall/drainage, structure geometry/opening, tracer injection and particle starting positions.
 
@@ -886,17 +820,15 @@ h [m], q [m²/s], 우변 [m/s]로 환산한 수심 연속식입니다. / Depth h
 
 [Clawpack Riemann book: shallow-water equations](https://www.clawpack.org/riemann_book/html/Shallow_water.html) · [Unidata: NetCDF data model](https://docs.unidata.ucar.edu/netcdf-c/current/netcdf_data_model.html)
 
-## 연구·확장 기능 / Research & extensions
+## 물질이동·하구 해석 / Transport & estuary hydraulics
 
 ### 사면 유사·침식·퇴적 / Hillslope sediment, erosion & deposition
 
-**구현 완료 · 선택 적용 / Implemented · selected configurations**
+**구현 · 조건부 적용 / Implemented · conditional use**
 
 Govers 계열의 대표 운반능 관계입니다. Everaert 계열의 별도 경로와 침강 계산도 존재합니다. 입경·단위·적용 조건을 구분하며 기존 운동파 유사 범위로 한정합니다.
 
 Representative Govers-family capacity relation; a separate Everaert-family path and settling calculation also exist. Distinguish grain-size units and applicability; limited to legacy kinematic-wave sediment.
-
-적용 계산기법 / Implemented method: Govers·Everaert 계열 운반능 및 침강 / Govers/Everaert-family capacity and settling
 
 입력 / Inputs: 토양 침식특성, 경사, 유출량·유속, 유사 공급·저장. / Soil erodibility, slope, runoff/velocity and sediment supply/storage.
 
@@ -906,29 +838,31 @@ Representative Govers-family capacity relation; a separate Everaert-family path 
 
 대표 관계식 / Representative relationship:
 
-`ΔMs = Detachment + Min − Mout − Deposition`
+`C_cap = α (ω−ω_c)^β (ω > ω_c)`
 
-유사 질량 보존의 개념식이며 특정 침식 경험식의 계수나 적용성을 대신하지 않습니다. / Conceptual sediment mass budget, not a substitute for an erosion law and its applicability.
+ω·ω_c: 단위수류력과 임계값(계산 경로의 단위계), α·β: 입경 등에 의존하는 경험계수. C_cap 단위는 선택식에 따르므로 SI식으로 임의 혼용하지 않습니다. / ω/ω_c: unit stream power and threshold in the selected law’s units; α/β: empirical grain-dependent coefficients. C_cap units follow that law; do not mix legacy and SI conventions.
 
 [K-DRUM: current capability status and scope](https://github.com/YoungTeckHUR/KDRUM-Public/blob/main/DEVELOPMENT_STATUS.md)
 
 ### 하천 유사이송 / River sediment transport
 
-**구현 완료 · 선택 적용 / Implemented · selected configurations**
+**구현 · 조건부 적용 / Implemented · conditional use**
 
 하도 유사 경로는 유속·경사·입경에 의한 운반능과 유사 공급·퇴적을 연결합니다. LI/DW native 유사는 지원 완료로 안내하지 않습니다.
 
 Channel sediment links velocity/slope/grain-size-dependent capacity to supply and deposition. Native LI/DW sediment is not advertised as completed.
 
-적용 계산기법 / Implemented method: 기존 운동파 하도 유사·Govers 계열 운반능 / Legacy kinematic-wave channel sediment and Govers-family capacity
-
 입력 / Inputs: 상류·측방 유사 공급, 유량·단면·경사, 운반 특성과 저장량. / Upstream/lateral sediment supply, flow, section, slope and transport/storage properties.
 
 산출물 / Outputs: 구간별 유사 이송·퇴적, 유출 유사량과 질량 변화. / Reach transport/deposition, sediment export and mass change.
 
-보완 관계식 / Representative relationship: `dM_s/dt = F_in − F_out + E − D`
-
 적용 조건 / Check: 기존 운동파 유사 계산의 지원 범위입니다. 최신 LI/DW native 유사 및 완전한 하상변동은 지원 완료로 안내하지 않으며, 관측 검보정과 독립 유사 질량수지 검증은 별도입니다. / Supported legacy kinematic-wave sediment scope. Native LI/DW sediment and complete morphodynamics are not advertised as completed; observation calibration and independent sediment mass balance remain separate.
+
+대표 관계식 / Representative relationship:
+
+`dM_s/dt = F_in − F_out + E − D`
+
+M_s: 유사질량 [kg], F_in·F_out·E·D: 유입·유출·발생·퇴적률 [kg/s], t [s]. 일반 수지식이며 native LI/DW 유사 지원을 뜻하지 않습니다. / M_s: sediment mass [kg]; F_in/F_out/E/D: input/output/entrainment/deposition rates [kg/s]; t [s]. General balance, not a claim of native LI/DW sediment support.
 
 [K-DRUM: current capability status and scope](https://github.com/YoungTeckHUR/KDRUM-Public/blob/main/DEVELOPMENT_STATUS.md)
 
@@ -940,8 +874,6 @@ Channel sediment links velocity/slope/grain-size-dependent capacity to supply an
 
 Transport conservative mass using accepted river water transfers to compute concentration; distinguish full soil/slope transport, reactive water quality and multi-size sediment.
 
-적용 계산기법 / Implemented method: 보존형 수량 기반 하천 질량수송 / Conservative water-volume-based river mass transport
-
 입력 / Inputs: 주입 위치·시각·질량, 하천 저장량·상하류 유량, 초기 농도. / Injection location/time/mass, river storage, connecting flow and initial concentration.
 
 산출물 / Outputs: 농도 시계열, 질량 유출입과 잔존 질량. / Concentration series, transported mass and remaining mass.
@@ -952,7 +884,7 @@ Transport conservative mass using accepted river water transfers to compute conc
 
 `C = M/V;   ΔM = Min + Minjection − Mout`
 
-M [kg], V [m³], C [kg/m³]의 보존성 혼합 설명식입니다. / Conservative mixing with M [kg], V [m³] and C [kg/m³].
+M·ΔM [kg], V [m³], C [kg/m³]로 설명한 보존성 질량수지. 실제 입력 농도의 단위 변환을 확인합니다. / Conservative mass balance illustrated with M/ΔM [kg], V [m³], C [kg/m³]. Check actual input concentration conversions.
 
 [Clawpack Riemann book: shallow-water equations](https://www.clawpack.org/riemann_book/html/Shallow_water.html)
 
@@ -963,8 +895,6 @@ M [kg], V [m³], C [kg/m³]의 보존성 혼합 설명식입니다. / Conservati
 기존 반응성 수질 경로는 현재 활성 지원 기능으로 안내하지 않습니다. 보존성 Dye 및 수온·염분 수송과 구별합니다.
 
 Legacy reactive water quality is not advertised as active supported functionality; distinguish it from conservative Dye and thermohaline transport.
-
-적용 계산기법 / Implemented method: 비활성·별도 재개발 / Inactive; separate redevelopment
 
 입력 / Inputs: 재개발 시 필요한 수질 경계·반응계수·수온 등 자료와 과거 구현. / Historical implementations and, for redevelopment, water-quality boundaries, reaction parameters and temperature.
 
@@ -978,15 +908,13 @@ Legacy reactive water quality is not advertised as active supported functionalit
 
 **구현 완료 · 정식 배포 예정 / Implemented · official distribution planned**
 
-실측 단면의 폭과 고정 표고층으로 습윤 체적·부분 셀을 구성하고, 정수압·Boussinesq 근사로 밀도 효과를 다룹니다. 수리와 보존형 열·염분 이송을 연계하며 1D 결과를 경계로 하는 순차 해석입니다. 수온·염분에 따른 밀도차와 경압력, 선택형 연직 혼합을 반영합니다. 밀도 관계와 정수압은 대표 물리식으로 설명합니다. 개구부와 습윤 층의 겹침에 따라 층별 유량 및 열·염분을 전달합니다. 실유역 운영 정확도는 별도 검증합니다. 고정 표고 부분 셀, 보존형 수송, 선택형 플럭스 보정과 반복 선형계 풀이를 적용할 수 있습니다. 실제 해법 선택 및 장기 성능을 구분합니다.
+실측 단면 폭과 고정 표고층의 부분 셀로 습윤 체적을 계산합니다. 정수압·Boussinesq 근사, 선택형 EOS-80 밀도와 경압력, 보존형 열·염분 수송을 사용합니다. 선택형 염분 FCT는 보정 플럭스를 제한하며 Richardson 수 기반 혼합은 지원 조건에서 적용합니다. 반음해 자유수면 및 분산 GMRES 경로를 구분하고 실행 방식에 맞는 출력·재시작을 사용합니다. 1D 완료 결과를 경계로 읽는 순차 해석이며 결과를 Core로 되돌리지 않습니다.
 
-Construct wet volumes and partial cells from measured section widths and fixed-elevation layers, with hydrostatic/Boussinesq density effects. Couple hydraulics with conservative heat/salt transport in sequential 1D-driven domains. Account for temperature/salinity density differences, baroclinic pressure and selectable vertical mixing; equations represent the physical framework. Transfer layer-wise flow, heat and salinity through wet openings; operational field accuracy requires separate validation. Fixed-elevation partial cells, conservative transport, selectable flux correction and iterative linear solves; distinguish actual solver choice and long-run performance.
+Compute wet volumes using measured section widths and fixed-elevation partial cells. Use hydrostatic/Boussinesq assumptions, selectable EOS-80 density/baroclinic pressure and conservative heat/salt transport. Optional salt FCT limits correction fluxes; Richardson-number mixing is configuration dependent. Distinguish semi-implicit free-surface and distributed GMRES paths and use matching output/restart support. Sequential domains read completed 1D results as boundaries without returning results to Core.
 
-적용 계산기법 / Implemented method: fixed-z / 부분 셀 / 밀도 효과 / 보존 수송 / fixed-z / partial cells / density effects / conservative transport
+입력 / Inputs: 실측 횡단면, 고정 표고층, 상류 유량·수위·수온, 하류 조위·염분 및 초기상태. / Measured sections, fixed-elevation layers, upstream flow/stage/temperature, downstream tide/salinity and initial state.
 
-입력 / Inputs: 실측 횡단면·종단 위치·고정 표고층, 상류 유량·수위·수온, 하류 조위·염분 및 초기 상태. / Measured sections and fixed-elevation layers, upstream flow/stage/temperature, downstream tide/salinity, and initial states.
-
-산출물 / Outputs: 종·연직 수위·유속·수온·염분·밀도, 성층 및 보존수지. / Longitudinal–vertical stage, velocity, temperature, salinity, density, stratification and conservation balances.
+산출물 / Outputs: 종·연직 수위·유속·수온·염분·밀도와 성층·보존수지. / Longitudinal–vertical stage, velocity, temperature, salinity, density, stratification and conservation balances.
 
 적용 조건 / Check: 최신 Core 소스에 통합되었으며 섬진강 순차 연계와 낙동강 하구 계산·재시작 시험을 수행했습니다. 관측 검보정, 장기 성능 및 최신 실행파일 배포는 별도입니다. / Integrated in the current Core source; bounded Seomjin sequential coupling and Nakdong estuary calculation/restart trials have been performed. Observation-based calibration, long-duration performance and distribution of the latest executable remain separate.
 
@@ -994,7 +922,7 @@ Construct wet volumes and partial cells from measured section widths and fixed-e
 
 `d(VC)/dt = ΣF_in − ΣF_out + S_C`
 
-V: 습윤 체적, C: 수송 상태량, F: 계면 수송, S: 외부 소스. / V: wet volume, C: transported state, F: interface transport, S: external source.
+V [m³], C: 수온 또는 염분 등 상태량, F: 체적유량×공여측 상태량 [m³·C/s], S_C: 같은 단위의 소스. 열량은 ρc 환산을 별도로 적용합니다. / V [m³]; C: temperature, salinity or another state; F: volume flow × donor state [m³·C/s]; S_C: matching source units. Heat requires separate ρc conversion.
 
 [K-DRUM: current capability status and scope](https://github.com/YoungTeckHUR/KDRUM-Public/blob/main/DEVELOPMENT_STATUS.md)
 
@@ -1008,8 +936,6 @@ V: 습윤 체적, C: 수송 상태량, F: 계면 수송, S: 외부 소스. / V: 
 
 Account for routing dependencies, interface synchronization and output aggregation under shared-memory OpenMP and distributed MPI. Compare timing/reproducibility under matched conditions.
 
-적용 계산기법 / Implemented method: OpenMP / MPI / 영역 분할 / OpenMP / MPI / domain partition
-
 입력 / Inputs: 유역 규모·흐름 연결, 실행파일 종류, CPU·메모리와 병렬 설정. / Domain size/connectivity, executable type, CPU/memory and parallel settings.
 
 산출물 / Outputs: 계산시간·병렬 효율, 실행방식별 유량·저장·물수지 비교. / Timing, parallel efficiency and comparisons of flow, storage and balance between modes.
@@ -1020,7 +946,7 @@ Account for routing dependencies, interface synchronization and output aggregati
 
 `Speedup = T₁/Tp;   Efficiency = T₁/(p Tp)`
 
-T₁·Tp: 동일 작업의 경과시간, p: 병렬 작업자 수. 측정값이 있어야 계산할 수 있습니다. / T₁/Tp are elapsed times for the same workload and p is worker count; measurement is required.
+T₁·Tp: 동일 작업의 단일·p개 처리자 경과시간 [s], p: 처리자 수. 두 지표는 무차원이며 성능 측정 정의입니다. / T₁/Tp: elapsed time for the same workload with one/p workers [s]; p: worker count. Dimensionless measurement definitions.
 
 [K-DRUM: MPI distributed rainfall–runoff (2011)](https://doi.org/10.1007/s12205-011-1194-9) · [OpenMP: specifications](https://www.openmp.org/specifications/)
 
@@ -1031,8 +957,6 @@ T₁·Tp: 동일 작업의 경과시간, p: 병렬 작업자 수. 측정값이 �
 격자·시간·변수·단위·결측값의 의미를 명시하고 계산 결과와 후처리의 좌표·시간 연결을 검사합니다.
 
 Define grid, time, variables, units and missing values; check coordinate/time correspondence between engine output and postprocessing.
-
-적용 계산기법 / Implemented method: NetCDF 데이터 구조·시간축 검사 / NetCDF data model and time-axis checks
 
 입력 / Inputs: 계산된 격자·하천·범람 상태, 저장 변수·간격, 좌표·시간 기준. / Computed cell/river/flood states, selected variables/intervals and spatial/time reference.
 
@@ -1050,8 +974,6 @@ Define grid, time, variables, units and missing values; check coordinate/time co
 
 Analyze horizontal hydraulic outputs through spatial fields, inundation depth and synchronized time-series views; visualization is not a solver.
 
-적용 계산기법 / Implemented method: 공간·시간 결과 연결 / Spatial and temporal result linking
-
 입력 / Inputs: 지원 결과파일, 공간좌표·시간축·변수, 관심지점·영역. / Supported results, coordinates, time axis, variables and selected points/areas.
 
 산출물 / Outputs: 지도·시계열·최대값과 관심지점 변화 비교. / Maps, series, maxima and selected-location comparisons.
@@ -1068,8 +990,6 @@ Analyze horizontal hydraulic outputs through spatial fields, inundation depth an
 
 Separate tool for input browsing, editing, validation, run launch and result linkage; distinguish official release and tested integration.
 
-적용 계산기법 / Implemented method: 입력·검사·실행 작업흐름 / Input/validation/run workflow
-
 입력 / Inputs: DEM·토지피복·토양·토심, 강우·기상, 하천·단면·구조물·경계. / Terrain, land cover, soil/depth, forcing, rivers, sections, structures and boundaries.
 
 산출물 / Outputs: 입력 프로젝트, 검사 결과와 엔진용 입력자료. / Authored projects, diagnostics and engine-compatible inputs.
@@ -1085,8 +1005,6 @@ Separate tool for input browsing, editing, validation, run launch and result lin
 종단·횡단·시계열을 단면 식별자와 계산 시각으로 연결하여 1D 결과를 확인합니다. 지원되는 연직 결과 형식과 배포 범위는 별도로 확인합니다.
 
 Link longitudinal, cross-section and time-series views by section identity and simulation time; verify supported vertical-output formats and distribution separately.
-
-적용 계산기법 / Implemented method: 단면·시각 동기화 조회 / Section/time synchronized visualization
 
 입력 / Inputs: 1D 하천망·단면 결과, 수위·유량 시계열, 관측자료와 표시 설정. / 1D network/section results, stage/flow series, observations and display settings.
 

@@ -1,0 +1,234 @@
+[
+  {
+    "lang": "ko",
+    "width": 1440,
+    "mode": "navigation",
+    "status": "PASS",
+    "homeHeight": 977.28125,
+    "contrast": [
+      {
+        "selector": ".workspace-nav a[aria-current]",
+        "ratio": 8.095436310409495
+      },
+      {
+        "selector": ".hero .support",
+        "ratio": 6.51390615265444
+      },
+      {
+        "selector": ".button.primary",
+        "ratio": 5.595693053217032
+      },
+      {
+        "selector": ".site-footer p",
+        "ratio": 9.038317654034977
+      },
+      {
+        "selector": ".site-footer a",
+        "ratio": 11.50635536835853
+      }
+    ]
+  },
+  {
+    "lang": "ko",
+    "width": 768,
+    "mode": "navigation",
+    "status": "PASS",
+    "homeHeight": 2193.265625,
+    "contrast": [
+      {
+        "selector": ".workspace-nav a[aria-current]",
+        "ratio": 8.095436310409495
+      },
+      {
+        "selector": ".hero .support",
+        "ratio": 6.51390615265444
+      },
+      {
+        "selector": ".button.primary",
+        "ratio": 5.595693053217032
+      },
+      {
+        "selector": ".site-footer p",
+        "ratio": 9.038317654034977
+      },
+      {
+        "selector": ".site-footer a",
+        "ratio": 11.50635536835853
+      }
+    ]
+  },
+  {
+    "lang": "ko",
+    "width": 390,
+    "mode": "navigation",
+    "status": "PASS",
+    "homeHeight": 2288.078125,
+    "contrast": [
+      {
+        "selector": ".workspace-nav a[aria-current]",
+        "ratio": 8.095436310409495
+      },
+      {
+        "selector": ".hero .support",
+        "ratio": 6.51390615265444
+      },
+      {
+        "selector": ".button.primary",
+        "ratio": 5.595693053217032
+      },
+      {
+        "selector": ".site-footer p",
+        "ratio": 9.038317654034977
+      },
+      {
+        "selector": ".site-footer a",
+        "ratio": 11.50635536835853
+      }
+    ]
+  },
+  {
+    "lang": "ko",
+    "width": 320,
+    "mode": "navigation",
+    "status": "PASS",
+    "homeHeight": 2360.125,
+    "contrast": [
+      {
+        "selector": ".workspace-nav a[aria-current]",
+        "ratio": 8.095436310409495
+      },
+      {
+        "selector": ".hero .support",
+        "ratio": 6.51390615265444
+      },
+      {
+        "selector": ".button.primary",
+        "ratio": 5.595693053217032
+      },
+      {
+        "selector": ".site-footer p",
+        "ratio": 9.038317654034977
+      },
+      {
+        "selector": ".site-footer a",
+        "ratio": 11.50635536835853
+      }
+    ]
+  },
+  {
+    "lang": "en",
+    "width": 1440,
+    "mode": "navigation",
+    "status": "PASS",
+    "homeHeight": 1033.734375,
+    "contrast": [
+      {
+        "selector": ".workspace-nav a[aria-current]",
+        "ratio": 8.095436310409495
+      },
+      {
+        "selector": ".hero .support",
+        "ratio": 6.51390615265444
+      },
+      {
+        "selector": ".button.primary",
+        "ratio": 5.595693053217032
+      },
+      {
+        "selector": ".site-footer p",
+        "ratio": 9.038317654034977
+      },
+      {
+        "selector": ".site-footer a",
+        "ratio": 11.50635536835853
+      }
+    ]
+  },
+  {
+    "lang": "en",
+    "width": 768,
+    "mode": "navigation",
+    "status": "PASS",
+    "homeHeight": 2219.65625,
+    "contrast": [
+      {
+        "selector": ".workspace-nav a[aria-current]",
+        "ratio": 8.095436310409495
+      },
+      {
+        "selector": ".hero .support",
+        "ratio": 6.51390615265444
+      },
+      {
+        "selector": ".button.primary",
+        "ratio": 5.595693053217032
+      },
+      {
+        "selector": ".site-footer p",
+        "ratio": 9.038317654034977
+      },
+      {
+        "selector": ".site-footer a",
+        "ratio": 11.50635536835853
+      }
+    ]
+  },
+  {
+    "lang": "en",
+    "width": 390,
+    "mode": "navigation",
+    "status": "PASS",
+    "homeHeight": 2395.53125,
+    "contrast": [
+      {
+        "selector": ".workspace-nav a[aria-current]",
+        "ratio": 8.095436310409495
+      },
+      {
+        "selector": ".hero .support",
+        "ratio": 6.51390615265444
+      },
+      {
+        "selector": ".button.primary",
+        "ratio": 5.595693053217032
+      },
+      {
+        "selector": ".site-footer p",
+        "ratio": 9.038317654034977
+      },
+      {
+        "selector": ".site-footer a",
+        "ratio": 11.50635536835853
+      }
+    ]
+  },
+  {
+    "lang": "en",
+    "width": 320,
+    "mode": "navigation",
+    "status": "PASS",
+    "homeHeight": 2546.21875,
+    "contrast": [
+      {
+        "selector": ".workspace-nav a[aria-current]",
+        "ratio": 8.095436310409495
+      },
+      {
+        "selector": ".hero .support",
+        "ratio": 6.51390615265444
+      },
+      {
+        "selector": ".button.primary",
+        "ratio": 5.595693053217032
+      },
+      {
+        "selector": ".site-footer p",
+        "ratio": 9.038317654034977
+      },
+      {
+        "selector": ".site-footer a",
+        "ratio": 11.50635536835853
+      }
+    ]
+  }
+]

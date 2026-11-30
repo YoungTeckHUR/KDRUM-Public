@@ -1,0 +1,3956 @@
+{
+  "generated": "2026-11-30T12:20:12.552Z",
+  "viewports": [
+    1440,
+    768,
+    390
+  ],
+  "deviceScaleFactor": 2,
+  "metrics": [
+    {
+      "label": "after-ko-desktop-home",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 66,
+        "loadMs": 167,
+        "transferBytes": 430519
+      }
+    },
+    {
+      "label": "after-ko-desktop-overview",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 66,
+        "loadMs": 167,
+        "transferBytes": 430519
+      }
+    },
+    {
+      "label": "after-ko-desktop-programs",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 66,
+        "loadMs": 167,
+        "transferBytes": 430519
+      }
+    },
+    {
+      "label": "after-ko-desktop-research",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 66,
+        "loadMs": 167,
+        "transferBytes": 430519
+      }
+    },
+    {
+      "label": "after-ko-desktop-download",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 66,
+        "loadMs": 167,
+        "transferBytes": 430519
+      }
+    },
+    {
+      "label": "after-ko-desktop-community",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 66,
+        "loadMs": 167,
+        "transferBytes": 430519
+      }
+    },
+    {
+      "label": "after-ko-desktop-numerical-methods",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 66,
+        "loadMs": 167,
+        "transferBytes": 430519
+      }
+    },
+    {
+      "label": "after-ko-desktop-runoff",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 66,
+        "loadMs": 167,
+        "transferBytes": 430519
+      }
+    },
+    {
+      "label": "after-ko-desktop-dwnet",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 66,
+        "loadMs": 167,
+        "transferBytes": 430519
+      }
+    },
+    {
+      "label": "after-ko-desktop-structures",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 66,
+        "loadMs": 167,
+        "transferBytes": 430519
+      }
+    },
+    {
+      "label": "after-ko-desktop-dam-operation",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 66,
+        "loadMs": 167,
+        "transferBytes": 430519
+      }
+    },
+    {
+      "label": "after-ko-desktop-dam-forecast",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 66,
+        "loadMs": 167,
+        "transferBytes": 430519
+      }
+    },
+    {
+      "label": "after-ko-desktop-dam-scenario",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 66,
+        "loadMs": 167,
+        "transferBytes": 430519
+      }
+    },
+    {
+      "label": "after-ko-desktop-coupling",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 66,
+        "loadMs": 167,
+        "transferBytes": 430519
+      }
+    },
+    {
+      "label": "after-ko-desktop-fullswe",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 66,
+        "loadMs": 167,
+        "transferBytes": 430519
+      }
+    },
+    {
+      "label": "after-ko-desktop-temperature",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 66,
+        "loadMs": 167,
+        "transferBytes": 430519
+      }
+    },
+    {
+      "label": "after-ko-desktop-estuary",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 66,
+        "loadMs": 167,
+        "transferBytes": 430519
+      }
+    },
+    {
+      "label": "after-ko-desktop-flood-extras",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 66,
+        "loadMs": 167,
+        "transferBytes": 430519
+      }
+    },
+    {
+      "label": "ko-desktop-media.html?lang=ko",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 0,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 24,
+        "loadMs": 114,
+        "transferBytes": 47398
+      }
+    },
+    {
+      "label": "ko-desktop-seo-kdrum.html",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 0,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 48,
+        "loadMs": 58,
+        "transferBytes": 12239
+      }
+    },
+    {
+      "label": "ko-desktop-ko/dynamic-wave-pilot.html",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 2,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 12,
+        "loadMs": 13,
+        "transferBytes": 11991
+      }
+    },
+    {
+      "label": "after-ko-tablet-home",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 65,
+        "loadMs": 201,
+        "transferBytes": 430519
+      }
+    },
+    {
+      "label": "after-ko-tablet-overview",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 65,
+        "loadMs": 201,
+        "transferBytes": 430519
+      }
+    },
+    {
+      "label": "after-ko-tablet-programs",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 65,
+        "loadMs": 201,
+        "transferBytes": 430519
+      }
+    },
+    {
+      "label": "after-ko-tablet-research",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 65,
+        "loadMs": 201,
+        "transferBytes": 430519
+      }
+    },
+    {
+      "label": "after-ko-tablet-download",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 65,
+        "loadMs": 201,
+        "transferBytes": 430519
+      }
+    },
+    {
+      "label": "after-ko-tablet-community",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 65,
+        "loadMs": 201,
+        "transferBytes": 430519
+      }
+    },
+    {
+      "label": "after-ko-tablet-numerical-methods",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 65,
+        "loadMs": 201,
+        "transferBytes": 430519
+      }
+    },
+    {
+      "label": "after-ko-tablet-runoff",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 65,
+        "loadMs": 201,
+        "transferBytes": 430519
+      }
+    },
+    {
+      "label": "after-ko-tablet-dwnet",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 65,
+        "loadMs": 201,
+        "transferBytes": 430519
+      }
+    },
+    {
+      "label": "after-ko-tablet-structures",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 65,
+        "loadMs": 201,
+        "transferBytes": 430519
+      }
+    },
+    {
+      "label": "after-ko-tablet-dam-operation",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 65,
+        "loadMs": 201,
+        "transferBytes": 430519
+      }
+    },
+    {
+      "label": "after-ko-tablet-dam-forecast",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 65,
+        "loadMs": 201,
+        "transferBytes": 430519
+      }
+    },
+    {
+      "label": "after-ko-tablet-dam-scenario",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 65,
+        "loadMs": 201,
+        "transferBytes": 430519
+      }
+    },
+    {
+      "label": "after-ko-tablet-coupling",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 65,
+        "loadMs": 201,
+        "transferBytes": 430519
+      }
+    },
+    {
+      "label": "after-ko-tablet-fullswe",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 65,
+        "loadMs": 201,
+        "transferBytes": 430519
+      }
+    },
+    {
+      "label": "after-ko-tablet-temperature",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 65,
+        "loadMs": 201,
+        "transferBytes": 430519
+      }
+    },
+    {
+      "label": "after-ko-tablet-estuary",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 65,
+        "loadMs": 201,
+        "transferBytes": 430519
+      }
+    },
+    {
+      "label": "after-ko-tablet-flood-extras",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 65,
+        "loadMs": 201,
+        "transferBytes": 430519
+      }
+    },
+    {
+      "label": "ko-tablet-media.html?lang=ko",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 0,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 22,
+        "loadMs": 126,
+        "transferBytes": 47398
+      }
+    },
+    {
+      "label": "ko-tablet-seo-kdrum.html",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 0,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 46,
+        "loadMs": 55,
+        "transferBytes": 12239
+      }
+    },
+    {
+      "label": "ko-tablet-ko/dynamic-wave-pilot.html",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 2,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 54,
+        "loadMs": 54,
+        "transferBytes": 11991
+      }
+    },
+    {
+      "label": "after-ko-mobile-home",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 57,
+        "loadMs": 109,
+        "transferBytes": 430519
+      }
+    },
+    {
+      "label": "after-ko-mobile-overview",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 57,
+        "loadMs": 109,
+        "transferBytes": 430519
+      }
+    },
+    {
+      "label": "after-ko-mobile-programs",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 57,
+        "loadMs": 109,
+        "transferBytes": 430519
+      }
+    },
+    {
+      "label": "after-ko-mobile-research",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 57,
+        "loadMs": 109,
+        "transferBytes": 430519
+      }
+    },
+    {
+      "label": "after-ko-mobile-download",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 57,
+        "loadMs": 109,
+        "transferBytes": 430519
+      }
+    },
+    {
+      "label": "after-ko-mobile-community",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 57,
+        "loadMs": 109,
+        "transferBytes": 430519
+      }
+    },
+    {
+      "label": "after-ko-mobile-numerical-methods",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 57,
+        "loadMs": 109,
+        "transferBytes": 430519
+      }
+    },
+    {
+      "label": "after-ko-mobile-runoff",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 57,
+        "loadMs": 109,
+        "transferBytes": 430519
+      }
+    },
+    {
+      "label": "after-ko-mobile-dwnet",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 57,
+        "loadMs": 109,
+        "transferBytes": 430519
+      }
+    },
+    {
+      "label": "after-ko-mobile-structures",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 57,
+        "loadMs": 109,
+        "transferBytes": 430519
+      }
+    },
+    {
+      "label": "after-ko-mobile-dam-operation",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 57,
+        "loadMs": 109,
+        "transferBytes": 430519
+      }
+    },
+    {
+      "label": "after-ko-mobile-dam-forecast",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 57,
+        "loadMs": 109,
+        "transferBytes": 430519
+      }
+    },
+    {
+      "label": "after-ko-mobile-dam-scenario",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 57,
+        "loadMs": 109,
+        "transferBytes": 430519
+      }
+    },
+    {
+      "label": "after-ko-mobile-coupling",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 57,
+        "loadMs": 109,
+        "transferBytes": 430519
+      }
+    },
+    {
+      "label": "after-ko-mobile-fullswe",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 57,
+        "loadMs": 109,
+        "transferBytes": 430519
+      }
+    },
+    {
+      "label": "after-ko-mobile-temperature",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 57,
+        "loadMs": 109,
+        "transferBytes": 430519
+      }
+    },
+    {
+      "label": "after-ko-mobile-estuary",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 57,
+        "loadMs": 109,
+        "transferBytes": 430519
+      }
+    },
+    {
+      "label": "after-ko-mobile-flood-extras",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 57,
+        "loadMs": 109,
+        "transferBytes": 430519
+      }
+    },
+    {
+      "label": "ko-mobile-media.html?lang=ko",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 0,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 23,
+        "loadMs": 105,
+        "transferBytes": 47398
+      }
+    },
+    {
+      "label": "ko-mobile-seo-kdrum.html",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 0,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 14,
+        "loadMs": 22,
+        "transferBytes": 12239
+      }
+    },
+    {
+      "label": "ko-mobile-ko/dynamic-wave-pilot.html",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 2,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 12,
+        "loadMs": 15,
+        "transferBytes": 11991
+      }
+    },
+    {
+      "label": "after-en-desktop-home",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 56,
+        "loadMs": 123,
+        "transferBytes": 414240
+      }
+    },
+    {
+      "label": "after-en-desktop-overview",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 56,
+        "loadMs": 123,
+        "transferBytes": 414240
+      }
+    },
+    {
+      "label": "after-en-desktop-programs",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 56,
+        "loadMs": 123,
+        "transferBytes": 414240
+      }
+    },
+    {
+      "label": "after-en-desktop-research",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 56,
+        "loadMs": 123,
+        "transferBytes": 414240
+      }
+    },
+    {
+      "label": "after-en-desktop-download",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 56,
+        "loadMs": 123,
+        "transferBytes": 414240
+      }
+    },
+    {
+      "label": "after-en-desktop-community",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 56,
+        "loadMs": 123,
+        "transferBytes": 414240
+      }
+    },
+    {
+      "label": "after-en-desktop-numerical-methods",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 56,
+        "loadMs": 123,
+        "transferBytes": 414240
+      }
+    },
+    {
+      "label": "after-en-desktop-runoff",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 56,
+        "loadMs": 123,
+        "transferBytes": 414240
+      }
+    },
+    {
+      "label": "after-en-desktop-dwnet",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 56,
+        "loadMs": 123,
+        "transferBytes": 414240
+      }
+    },
+    {
+      "label": "after-en-desktop-structures",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 56,
+        "loadMs": 123,
+        "transferBytes": 414240
+      }
+    },
+    {
+      "label": "after-en-desktop-dam-operation",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 56,
+        "loadMs": 123,
+        "transferBytes": 414240
+      }
+    },
+    {
+      "label": "after-en-desktop-dam-forecast",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 56,
+        "loadMs": 123,
+        "transferBytes": 414240
+      }
+    },
+    {
+      "label": "after-en-desktop-dam-scenario",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 56,
+        "loadMs": 123,
+        "transferBytes": 414240
+      }
+    },
+    {
+      "label": "after-en-desktop-coupling",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 56,
+        "loadMs": 123,
+        "transferBytes": 414240
+      }
+    },
+    {
+      "label": "after-en-desktop-fullswe",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 56,
+        "loadMs": 123,
+        "transferBytes": 414240
+      }
+    },
+    {
+      "label": "after-en-desktop-temperature",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 56,
+        "loadMs": 123,
+        "transferBytes": 414240
+      }
+    },
+    {
+      "label": "after-en-desktop-estuary",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 56,
+        "loadMs": 123,
+        "transferBytes": 414240
+      }
+    },
+    {
+      "label": "after-en-desktop-flood-extras",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 56,
+        "loadMs": 123,
+        "transferBytes": 414240
+      }
+    },
+    {
+      "label": "en-desktop-media.html?lang=en",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 0,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 23,
+        "loadMs": 114,
+        "transferBytes": 47398
+      }
+    },
+    {
+      "label": "en-desktop-seo-kdrum.html",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 0,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 55,
+        "loadMs": 65,
+        "transferBytes": 12239
+      }
+    },
+    {
+      "label": "en-desktop-dynamic-wave-pilot.html",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 2,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 33,
+        "loadMs": 33,
+        "transferBytes": 9490
+      }
+    },
+    {
+      "label": "after-en-tablet-home",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 59,
+        "loadMs": 118,
+        "transferBytes": 414240
+      }
+    },
+    {
+      "label": "after-en-tablet-overview",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 59,
+        "loadMs": 118,
+        "transferBytes": 414240
+      }
+    },
+    {
+      "label": "after-en-tablet-programs",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 59,
+        "loadMs": 118,
+        "transferBytes": 414240
+      }
+    },
+    {
+      "label": "after-en-tablet-research",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 59,
+        "loadMs": 118,
+        "transferBytes": 414240
+      }
+    },
+    {
+      "label": "after-en-tablet-download",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 59,
+        "loadMs": 118,
+        "transferBytes": 414240
+      }
+    },
+    {
+      "label": "after-en-tablet-community",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 59,
+        "loadMs": 118,
+        "transferBytes": 414240
+      }
+    },
+    {
+      "label": "after-en-tablet-numerical-methods",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 59,
+        "loadMs": 118,
+        "transferBytes": 414240
+      }
+    },
+    {
+      "label": "after-en-tablet-runoff",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 59,
+        "loadMs": 118,
+        "transferBytes": 414240
+      }
+    },
+    {
+      "label": "after-en-tablet-dwnet",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 59,
+        "loadMs": 118,
+        "transferBytes": 414240
+      }
+    },
+    {
+      "label": "after-en-tablet-structures",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 59,
+        "loadMs": 118,
+        "transferBytes": 414240
+      }
+    },
+    {
+      "label": "after-en-tablet-dam-operation",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 59,
+        "loadMs": 118,
+        "transferBytes": 414240
+      }
+    },
+    {
+      "label": "after-en-tablet-dam-forecast",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 59,
+        "loadMs": 118,
+        "transferBytes": 414240
+      }
+    },
+    {
+      "label": "after-en-tablet-dam-scenario",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 59,
+        "loadMs": 118,
+        "transferBytes": 414240
+      }
+    },
+    {
+      "label": "after-en-tablet-coupling",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 59,
+        "loadMs": 118,
+        "transferBytes": 414240
+      }
+    },
+    {
+      "label": "after-en-tablet-fullswe",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 59,
+        "loadMs": 118,
+        "transferBytes": 414240
+      }
+    },
+    {
+      "label": "after-en-tablet-temperature",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 59,
+        "loadMs": 118,
+        "transferBytes": 414240
+      }
+    },
+    {
+      "label": "after-en-tablet-estuary",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 59,
+        "loadMs": 118,
+        "transferBytes": 414240
+      }
+    },
+    {
+      "label": "after-en-tablet-flood-extras",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 59,
+        "loadMs": 118,
+        "transferBytes": 414240
+      }
+    },
+    {
+      "label": "en-tablet-media.html?lang=en",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 0,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 26,
+        "loadMs": 97,
+        "transferBytes": 47398
+      }
+    },
+    {
+      "label": "en-tablet-seo-kdrum.html",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 0,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 14,
+        "loadMs": 61,
+        "transferBytes": 12239
+      }
+    },
+    {
+      "label": "en-tablet-dynamic-wave-pilot.html",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 2,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 37,
+        "loadMs": 37,
+        "transferBytes": 9490
+      }
+    },
+    {
+      "label": "after-en-mobile-home",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 52,
+        "loadMs": 96,
+        "transferBytes": 414240
+      }
+    },
+    {
+      "label": "after-en-mobile-overview",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 52,
+        "loadMs": 96,
+        "transferBytes": 414240
+      }
+    },
+    {
+      "label": "after-en-mobile-programs",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 52,
+        "loadMs": 96,
+        "transferBytes": 414240
+      }
+    },
+    {
+      "label": "after-en-mobile-research",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 52,
+        "loadMs": 96,
+        "transferBytes": 414240
+      }
+    },
+    {
+      "label": "after-en-mobile-download",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 52,
+        "loadMs": 96,
+        "transferBytes": 414240
+      }
+    },
+    {
+      "label": "after-en-mobile-community",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 52,
+        "loadMs": 96,
+        "transferBytes": 414240
+      }
+    },
+    {
+      "label": "after-en-mobile-numerical-methods",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 52,
+        "loadMs": 96,
+        "transferBytes": 414240
+      }
+    },
+    {
+      "label": "after-en-mobile-runoff",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 52,
+        "loadMs": 96,
+        "transferBytes": 414240
+      }
+    },
+    {
+      "label": "after-en-mobile-dwnet",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 52,
+        "loadMs": 96,
+        "transferBytes": 414240
+      }
+    },
+    {
+      "label": "after-en-mobile-structures",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 52,
+        "loadMs": 96,
+        "transferBytes": 414240
+      }
+    },
+    {
+      "label": "after-en-mobile-dam-operation",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 52,
+        "loadMs": 96,
+        "transferBytes": 414240
+      }
+    },
+    {
+      "label": "after-en-mobile-dam-forecast",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 52,
+        "loadMs": 96,
+        "transferBytes": 414240
+      }
+    },
+    {
+      "label": "after-en-mobile-dam-scenario",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 52,
+        "loadMs": 96,
+        "transferBytes": 414240
+      }
+    },
+    {
+      "label": "after-en-mobile-coupling",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 52,
+        "loadMs": 96,
+        "transferBytes": 414240
+      }
+    },
+    {
+      "label": "after-en-mobile-fullswe",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 52,
+        "loadMs": 96,
+        "transferBytes": 414240
+      }
+    },
+    {
+      "label": "after-en-mobile-temperature",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 52,
+        "loadMs": 96,
+        "transferBytes": 414240
+      }
+    },
+    {
+      "label": "after-en-mobile-estuary",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 52,
+        "loadMs": 96,
+        "transferBytes": 414240
+      }
+    },
+    {
+      "label": "after-en-mobile-flood-extras",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 84,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 52,
+        "loadMs": 96,
+        "transferBytes": 414240
+      }
+    },
+    {
+      "label": "en-mobile-media.html?lang=en",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 0,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 23,
+        "loadMs": 72,
+        "transferBytes": 47398
+      }
+    },
+    {
+      "label": "en-mobile-seo-kdrum.html",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 0,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 64,
+        "loadMs": 73,
+        "transferBytes": 12239
+      }
+    },
+    {
+      "label": "en-mobile-dynamic-wave-pilot.html",
+      "overflow": false,
+      "brokenImages": [],
+      "math": 2,
+      "untypeset": [],
+      "timing": {
+        "domContentLoadedMs": 10,
+        "loadMs": 13,
+        "transferBytes": 9490
+      }
+    }
+  ],
+  "captures": [
+    {
+      "version": "before",
+      "lang": "ko",
+      "size": "desktop",
+      "name": "home",
+      "file": "before-ko-desktop-home.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/ko/#home",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "ko",
+      "size": "desktop",
+      "name": "overview",
+      "file": "before-ko-desktop-overview.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/ko/#overview",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "ko",
+      "size": "desktop",
+      "name": "programs",
+      "file": "before-ko-desktop-programs.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/ko/#programs",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "ko",
+      "size": "desktop",
+      "name": "research",
+      "file": "before-ko-desktop-research.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/ko/#research",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "ko",
+      "size": "desktop",
+      "name": "download",
+      "file": "before-ko-desktop-download.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/ko/#download",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "ko",
+      "size": "desktop",
+      "name": "community",
+      "file": "before-ko-desktop-community.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/ko/#community",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "ko",
+      "size": "desktop",
+      "name": "numerical-methods",
+      "file": "before-ko-desktop-numerical-methods.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/ko/#numerical-methods",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "ko",
+      "size": "desktop",
+      "name": "runoff",
+      "file": "before-ko-desktop-runoff.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/ko/#cap-runoff",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "ko",
+      "size": "desktop",
+      "name": "dwnet",
+      "file": "before-ko-desktop-dwnet.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/ko/#cap-dwnet",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "ko",
+      "size": "desktop",
+      "name": "structures",
+      "file": "before-ko-desktop-structures.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/ko/#cap-structures",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "ko",
+      "size": "desktop",
+      "name": "dam-operation",
+      "file": "before-ko-desktop-dam-operation.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/ko/#cap-dam-operation",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "ko",
+      "size": "desktop",
+      "name": "dam-forecast",
+      "file": "before-ko-desktop-dam-forecast.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/ko/#cap-dam-forecast",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "ko",
+      "size": "desktop",
+      "name": "dam-scenario",
+      "file": "before-ko-desktop-dam-scenario.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/ko/#cap-dam-scenario",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "ko",
+      "size": "desktop",
+      "name": "coupling",
+      "file": "before-ko-desktop-coupling.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/ko/#cap-coupling",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "ko",
+      "size": "desktop",
+      "name": "fullswe",
+      "file": "before-ko-desktop-fullswe.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/ko/#cap-fullswe",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "ko",
+      "size": "desktop",
+      "name": "temperature",
+      "file": "before-ko-desktop-temperature.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/ko/#cap-temperature",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "ko",
+      "size": "desktop",
+      "name": "estuary",
+      "file": "before-ko-desktop-estuary.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/ko/#cap-estuary",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "ko",
+      "size": "desktop",
+      "name": "flood-extras",
+      "file": "before-ko-desktop-flood-extras.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/ko/#cap-flood-extras",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "ko",
+      "size": "desktop",
+      "name": "image-popup",
+      "file": "before-ko-desktop-image-popup.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/ko/#cap-dwnet",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "ko",
+      "size": "tablet",
+      "name": "home",
+      "file": "before-ko-tablet-home.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/ko/#home",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "ko",
+      "size": "tablet",
+      "name": "overview",
+      "file": "before-ko-tablet-overview.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/ko/#overview",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "ko",
+      "size": "tablet",
+      "name": "programs",
+      "file": "before-ko-tablet-programs.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/ko/#programs",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "ko",
+      "size": "tablet",
+      "name": "research",
+      "file": "before-ko-tablet-research.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/ko/#research",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "ko",
+      "size": "tablet",
+      "name": "download",
+      "file": "before-ko-tablet-download.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/ko/#download",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "ko",
+      "size": "tablet",
+      "name": "community",
+      "file": "before-ko-tablet-community.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/ko/#community",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "ko",
+      "size": "tablet",
+      "name": "numerical-methods",
+      "file": "before-ko-tablet-numerical-methods.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/ko/#numerical-methods",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "ko",
+      "size": "tablet",
+      "name": "runoff",
+      "file": "before-ko-tablet-runoff.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/ko/#cap-runoff",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "ko",
+      "size": "tablet",
+      "name": "dwnet",
+      "file": "before-ko-tablet-dwnet.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/ko/#cap-dwnet",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "ko",
+      "size": "tablet",
+      "name": "structures",
+      "file": "before-ko-tablet-structures.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/ko/#cap-structures",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "ko",
+      "size": "tablet",
+      "name": "dam-operation",
+      "file": "before-ko-tablet-dam-operation.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/ko/#cap-dam-operation",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "ko",
+      "size": "tablet",
+      "name": "dam-forecast",
+      "file": "before-ko-tablet-dam-forecast.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/ko/#cap-dam-forecast",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "ko",
+      "size": "tablet",
+      "name": "dam-scenario",
+      "file": "before-ko-tablet-dam-scenario.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/ko/#cap-dam-scenario",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "ko",
+      "size": "tablet",
+      "name": "coupling",
+      "file": "before-ko-tablet-coupling.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/ko/#cap-coupling",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "ko",
+      "size": "tablet",
+      "name": "fullswe",
+      "file": "before-ko-tablet-fullswe.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/ko/#cap-fullswe",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "ko",
+      "size": "tablet",
+      "name": "temperature",
+      "file": "before-ko-tablet-temperature.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/ko/#cap-temperature",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "ko",
+      "size": "tablet",
+      "name": "estuary",
+      "file": "before-ko-tablet-estuary.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/ko/#cap-estuary",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "ko",
+      "size": "tablet",
+      "name": "flood-extras",
+      "file": "before-ko-tablet-flood-extras.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/ko/#cap-flood-extras",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "ko",
+      "size": "tablet",
+      "name": "image-popup",
+      "file": "before-ko-tablet-image-popup.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/ko/#cap-dwnet",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "ko",
+      "size": "mobile",
+      "name": "home",
+      "file": "before-ko-mobile-home.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/ko/#home",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "ko",
+      "size": "mobile",
+      "name": "overview",
+      "file": "before-ko-mobile-overview.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/ko/#overview",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "ko",
+      "size": "mobile",
+      "name": "programs",
+      "file": "before-ko-mobile-programs.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/ko/#programs",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "ko",
+      "size": "mobile",
+      "name": "research",
+      "file": "before-ko-mobile-research.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/ko/#research",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "ko",
+      "size": "mobile",
+      "name": "download",
+      "file": "before-ko-mobile-download.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/ko/#download",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "ko",
+      "size": "mobile",
+      "name": "community",
+      "file": "before-ko-mobile-community.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/ko/#community",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "ko",
+      "size": "mobile",
+      "name": "numerical-methods",
+      "file": "before-ko-mobile-numerical-methods.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/ko/#numerical-methods",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "ko",
+      "size": "mobile",
+      "name": "runoff",
+      "file": "before-ko-mobile-runoff.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/ko/#cap-runoff",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "ko",
+      "size": "mobile",
+      "name": "dwnet",
+      "file": "before-ko-mobile-dwnet.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/ko/#cap-dwnet",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "ko",
+      "size": "mobile",
+      "name": "structures",
+      "file": "before-ko-mobile-structures.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/ko/#cap-structures",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "ko",
+      "size": "mobile",
+      "name": "dam-operation",
+      "file": "before-ko-mobile-dam-operation.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/ko/#cap-dam-operation",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "ko",
+      "size": "mobile",
+      "name": "dam-forecast",
+      "file": "before-ko-mobile-dam-forecast.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/ko/#cap-dam-forecast",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "ko",
+      "size": "mobile",
+      "name": "dam-scenario",
+      "file": "before-ko-mobile-dam-scenario.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/ko/#cap-dam-scenario",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "ko",
+      "size": "mobile",
+      "name": "coupling",
+      "file": "before-ko-mobile-coupling.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/ko/#cap-coupling",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "ko",
+      "size": "mobile",
+      "name": "fullswe",
+      "file": "before-ko-mobile-fullswe.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/ko/#cap-fullswe",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "ko",
+      "size": "mobile",
+      "name": "temperature",
+      "file": "before-ko-mobile-temperature.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/ko/#cap-temperature",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "ko",
+      "size": "mobile",
+      "name": "estuary",
+      "file": "before-ko-mobile-estuary.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/ko/#cap-estuary",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "ko",
+      "size": "mobile",
+      "name": "flood-extras",
+      "file": "before-ko-mobile-flood-extras.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/ko/#cap-flood-extras",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "ko",
+      "size": "mobile",
+      "name": "image-popup",
+      "file": "before-ko-mobile-image-popup.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/ko/#cap-dwnet",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "en",
+      "size": "desktop",
+      "name": "home",
+      "file": "before-en-desktop-home.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/#home",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "en",
+      "size": "desktop",
+      "name": "overview",
+      "file": "before-en-desktop-overview.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/#overview",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "en",
+      "size": "desktop",
+      "name": "programs",
+      "file": "before-en-desktop-programs.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/#programs",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "en",
+      "size": "desktop",
+      "name": "research",
+      "file": "before-en-desktop-research.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/#research",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "en",
+      "size": "desktop",
+      "name": "download",
+      "file": "before-en-desktop-download.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/#download",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "en",
+      "size": "desktop",
+      "name": "community",
+      "file": "before-en-desktop-community.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/#community",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "en",
+      "size": "desktop",
+      "name": "numerical-methods",
+      "file": "before-en-desktop-numerical-methods.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/#numerical-methods",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "en",
+      "size": "desktop",
+      "name": "runoff",
+      "file": "before-en-desktop-runoff.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/#cap-runoff",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "en",
+      "size": "desktop",
+      "name": "dwnet",
+      "file": "before-en-desktop-dwnet.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/#cap-dwnet",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "en",
+      "size": "desktop",
+      "name": "structures",
+      "file": "before-en-desktop-structures.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/#cap-structures",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "en",
+      "size": "desktop",
+      "name": "dam-operation",
+      "file": "before-en-desktop-dam-operation.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/#cap-dam-operation",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "en",
+      "size": "desktop",
+      "name": "dam-forecast",
+      "file": "before-en-desktop-dam-forecast.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/#cap-dam-forecast",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "en",
+      "size": "desktop",
+      "name": "dam-scenario",
+      "file": "before-en-desktop-dam-scenario.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/#cap-dam-scenario",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "en",
+      "size": "desktop",
+      "name": "coupling",
+      "file": "before-en-desktop-coupling.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/#cap-coupling",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "en",
+      "size": "desktop",
+      "name": "fullswe",
+      "file": "before-en-desktop-fullswe.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/#cap-fullswe",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "en",
+      "size": "desktop",
+      "name": "temperature",
+      "file": "before-en-desktop-temperature.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/#cap-temperature",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "en",
+      "size": "desktop",
+      "name": "estuary",
+      "file": "before-en-desktop-estuary.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/#cap-estuary",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "en",
+      "size": "desktop",
+      "name": "flood-extras",
+      "file": "before-en-desktop-flood-extras.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/#cap-flood-extras",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "en",
+      "size": "desktop",
+      "name": "image-popup",
+      "file": "before-en-desktop-image-popup.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/#cap-dwnet",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "en",
+      "size": "tablet",
+      "name": "home",
+      "file": "before-en-tablet-home.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/#home",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "en",
+      "size": "tablet",
+      "name": "overview",
+      "file": "before-en-tablet-overview.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/#overview",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "en",
+      "size": "tablet",
+      "name": "programs",
+      "file": "before-en-tablet-programs.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/#programs",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "en",
+      "size": "tablet",
+      "name": "research",
+      "file": "before-en-tablet-research.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/#research",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "en",
+      "size": "tablet",
+      "name": "download",
+      "file": "before-en-tablet-download.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/#download",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "en",
+      "size": "tablet",
+      "name": "community",
+      "file": "before-en-tablet-community.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/#community",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "en",
+      "size": "tablet",
+      "name": "numerical-methods",
+      "file": "before-en-tablet-numerical-methods.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/#numerical-methods",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "en",
+      "size": "tablet",
+      "name": "runoff",
+      "file": "before-en-tablet-runoff.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/#cap-runoff",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "en",
+      "size": "tablet",
+      "name": "dwnet",
+      "file": "before-en-tablet-dwnet.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/#cap-dwnet",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "en",
+      "size": "tablet",
+      "name": "structures",
+      "file": "before-en-tablet-structures.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/#cap-structures",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "en",
+      "size": "tablet",
+      "name": "dam-operation",
+      "file": "before-en-tablet-dam-operation.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/#cap-dam-operation",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "en",
+      "size": "tablet",
+      "name": "dam-forecast",
+      "file": "before-en-tablet-dam-forecast.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/#cap-dam-forecast",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "en",
+      "size": "tablet",
+      "name": "dam-scenario",
+      "file": "before-en-tablet-dam-scenario.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/#cap-dam-scenario",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "en",
+      "size": "tablet",
+      "name": "coupling",
+      "file": "before-en-tablet-coupling.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/#cap-coupling",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "en",
+      "size": "tablet",
+      "name": "fullswe",
+      "file": "before-en-tablet-fullswe.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/#cap-fullswe",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "en",
+      "size": "tablet",
+      "name": "temperature",
+      "file": "before-en-tablet-temperature.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/#cap-temperature",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "en",
+      "size": "tablet",
+      "name": "estuary",
+      "file": "before-en-tablet-estuary.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/#cap-estuary",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "en",
+      "size": "tablet",
+      "name": "flood-extras",
+      "file": "before-en-tablet-flood-extras.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/#cap-flood-extras",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "en",
+      "size": "tablet",
+      "name": "image-popup",
+      "file": "before-en-tablet-image-popup.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/#cap-dwnet",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "en",
+      "size": "mobile",
+      "name": "home",
+      "file": "before-en-mobile-home.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/#home",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "en",
+      "size": "mobile",
+      "name": "overview",
+      "file": "before-en-mobile-overview.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/#overview",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "en",
+      "size": "mobile",
+      "name": "programs",
+      "file": "before-en-mobile-programs.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/#programs",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "en",
+      "size": "mobile",
+      "name": "research",
+      "file": "before-en-mobile-research.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/#research",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "en",
+      "size": "mobile",
+      "name": "download",
+      "file": "before-en-mobile-download.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/#download",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "en",
+      "size": "mobile",
+      "name": "community",
+      "file": "before-en-mobile-community.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/#community",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "en",
+      "size": "mobile",
+      "name": "numerical-methods",
+      "file": "before-en-mobile-numerical-methods.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/#numerical-methods",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "en",
+      "size": "mobile",
+      "name": "runoff",
+      "file": "before-en-mobile-runoff.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/#cap-runoff",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "en",
+      "size": "mobile",
+      "name": "dwnet",
+      "file": "before-en-mobile-dwnet.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/#cap-dwnet",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "en",
+      "size": "mobile",
+      "name": "structures",
+      "file": "before-en-mobile-structures.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/#cap-structures",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "en",
+      "size": "mobile",
+      "name": "dam-operation",
+      "file": "before-en-mobile-dam-operation.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/#cap-dam-operation",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "en",
+      "size": "mobile",
+      "name": "dam-forecast",
+      "file": "before-en-mobile-dam-forecast.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/#cap-dam-forecast",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "en",
+      "size": "mobile",
+      "name": "dam-scenario",
+      "file": "before-en-mobile-dam-scenario.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/#cap-dam-scenario",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "en",
+      "size": "mobile",
+      "name": "coupling",
+      "file": "before-en-mobile-coupling.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/#cap-coupling",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "en",
+      "size": "mobile",
+      "name": "fullswe",
+      "file": "before-en-mobile-fullswe.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/#cap-fullswe",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "en",
+      "size": "mobile",
+      "name": "temperature",
+      "file": "before-en-mobile-temperature.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/#cap-temperature",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "en",
+      "size": "mobile",
+      "name": "estuary",
+      "file": "before-en-mobile-estuary.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/#cap-estuary",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "en",
+      "size": "mobile",
+      "name": "flood-extras",
+      "file": "before-en-mobile-flood-extras.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/#cap-flood-extras",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "en",
+      "size": "mobile",
+      "name": "image-popup",
+      "file": "before-en-mobile-image-popup.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/#cap-dwnet",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "ko",
+      "size": "desktop",
+      "name": "results",
+      "file": "before-ko-desktop-results.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/ko/#results",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "ko",
+      "size": "desktop",
+      "name": "grid-hydrology-concepts",
+      "file": "before-ko-desktop-grid-hydrology-concepts.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/ko/#grid-hydrology-concepts",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "ko",
+      "size": "tablet",
+      "name": "results",
+      "file": "before-ko-tablet-results.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/ko/#results",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "ko",
+      "size": "tablet",
+      "name": "grid-hydrology-concepts",
+      "file": "before-ko-tablet-grid-hydrology-concepts.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/ko/#grid-hydrology-concepts",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "ko",
+      "size": "mobile",
+      "name": "results",
+      "file": "before-ko-mobile-results.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/ko/#results",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "ko",
+      "size": "mobile",
+      "name": "grid-hydrology-concepts",
+      "file": "before-ko-mobile-grid-hydrology-concepts.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/ko/#grid-hydrology-concepts",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "en",
+      "size": "desktop",
+      "name": "results",
+      "file": "before-en-desktop-results.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/#results",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "en",
+      "size": "desktop",
+      "name": "grid-hydrology-concepts",
+      "file": "before-en-desktop-grid-hydrology-concepts.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/#grid-hydrology-concepts",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "en",
+      "size": "tablet",
+      "name": "results",
+      "file": "before-en-tablet-results.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/#results",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "en",
+      "size": "tablet",
+      "name": "grid-hydrology-concepts",
+      "file": "before-en-tablet-grid-hydrology-concepts.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/#grid-hydrology-concepts",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "en",
+      "size": "mobile",
+      "name": "results",
+      "file": "before-en-mobile-results.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/#results",
+      "dpr": 2
+    },
+    {
+      "version": "before",
+      "lang": "en",
+      "size": "mobile",
+      "name": "grid-hydrology-concepts",
+      "file": "before-en-mobile-grid-hydrology-concepts.png",
+      "url": "https://youngteckhur.github.io/KDRUM-Public/#grid-hydrology-concepts",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "ko",
+      "size": "desktop",
+      "name": "home",
+      "file": "after-ko-desktop-home.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/ko/#home",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "ko",
+      "size": "desktop",
+      "name": "overview",
+      "file": "after-ko-desktop-overview.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/ko/#overview",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "ko",
+      "size": "desktop",
+      "name": "programs",
+      "file": "after-ko-desktop-programs.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/ko/#programs",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "ko",
+      "size": "desktop",
+      "name": "research",
+      "file": "after-ko-desktop-research.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/ko/#research",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "ko",
+      "size": "desktop",
+      "name": "download",
+      "file": "after-ko-desktop-download.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/ko/#download",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "ko",
+      "size": "desktop",
+      "name": "community",
+      "file": "after-ko-desktop-community.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/ko/#community",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "ko",
+      "size": "desktop",
+      "name": "numerical-methods",
+      "file": "after-ko-desktop-numerical-methods.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/ko/#numerical-methods",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "ko",
+      "size": "desktop",
+      "name": "runoff",
+      "file": "after-ko-desktop-runoff.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/ko/#cap-runoff",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "ko",
+      "size": "desktop",
+      "name": "dwnet",
+      "file": "after-ko-desktop-dwnet.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/ko/#cap-dwnet",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "ko",
+      "size": "desktop",
+      "name": "structures",
+      "file": "after-ko-desktop-structures.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/ko/#cap-structures",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "ko",
+      "size": "desktop",
+      "name": "dam-operation",
+      "file": "after-ko-desktop-dam-operation.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/ko/#cap-dam-operation",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "ko",
+      "size": "desktop",
+      "name": "dam-forecast",
+      "file": "after-ko-desktop-dam-forecast.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/ko/#cap-dam-forecast",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "ko",
+      "size": "desktop",
+      "name": "dam-scenario",
+      "file": "after-ko-desktop-dam-scenario.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/ko/#cap-dam-scenario",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "ko",
+      "size": "desktop",
+      "name": "coupling",
+      "file": "after-ko-desktop-coupling.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/ko/#cap-coupling",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "ko",
+      "size": "desktop",
+      "name": "fullswe",
+      "file": "after-ko-desktop-fullswe.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/ko/#cap-fullswe",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "ko",
+      "size": "desktop",
+      "name": "temperature",
+      "file": "after-ko-desktop-temperature.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/ko/#cap-temperature",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "ko",
+      "size": "desktop",
+      "name": "estuary",
+      "file": "after-ko-desktop-estuary.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/ko/#cap-estuary",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "ko",
+      "size": "desktop",
+      "name": "flood-extras",
+      "file": "after-ko-desktop-flood-extras.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/ko/#cap-flood-extras",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "ko",
+      "size": "desktop",
+      "name": "image-popup",
+      "file": "after-ko-desktop-image-popup.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/ko/#cap-dwnet",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "ko",
+      "size": "desktop",
+      "name": "media-html-lang-ko",
+      "file": "after-ko-desktop-media-html-lang-ko.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/media.html?lang=ko",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "ko",
+      "size": "desktop",
+      "name": "seo-kdrum-html",
+      "file": "after-ko-desktop-seo-kdrum-html.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/seo-kdrum.html",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "ko",
+      "size": "desktop",
+      "name": "ko-dynamic-wave-pilot-html",
+      "file": "after-ko-desktop-ko-dynamic-wave-pilot-html.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/ko/dynamic-wave-pilot.html",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "ko",
+      "size": "tablet",
+      "name": "home",
+      "file": "after-ko-tablet-home.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/ko/#home",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "ko",
+      "size": "tablet",
+      "name": "overview",
+      "file": "after-ko-tablet-overview.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/ko/#overview",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "ko",
+      "size": "tablet",
+      "name": "programs",
+      "file": "after-ko-tablet-programs.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/ko/#programs",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "ko",
+      "size": "tablet",
+      "name": "research",
+      "file": "after-ko-tablet-research.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/ko/#research",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "ko",
+      "size": "tablet",
+      "name": "download",
+      "file": "after-ko-tablet-download.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/ko/#download",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "ko",
+      "size": "tablet",
+      "name": "community",
+      "file": "after-ko-tablet-community.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/ko/#community",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "ko",
+      "size": "tablet",
+      "name": "numerical-methods",
+      "file": "after-ko-tablet-numerical-methods.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/ko/#numerical-methods",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "ko",
+      "size": "tablet",
+      "name": "runoff",
+      "file": "after-ko-tablet-runoff.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/ko/#cap-runoff",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "ko",
+      "size": "tablet",
+      "name": "dwnet",
+      "file": "after-ko-tablet-dwnet.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/ko/#cap-dwnet",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "ko",
+      "size": "tablet",
+      "name": "structures",
+      "file": "after-ko-tablet-structures.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/ko/#cap-structures",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "ko",
+      "size": "tablet",
+      "name": "dam-operation",
+      "file": "after-ko-tablet-dam-operation.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/ko/#cap-dam-operation",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "ko",
+      "size": "tablet",
+      "name": "dam-forecast",
+      "file": "after-ko-tablet-dam-forecast.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/ko/#cap-dam-forecast",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "ko",
+      "size": "tablet",
+      "name": "dam-scenario",
+      "file": "after-ko-tablet-dam-scenario.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/ko/#cap-dam-scenario",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "ko",
+      "size": "tablet",
+      "name": "coupling",
+      "file": "after-ko-tablet-coupling.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/ko/#cap-coupling",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "ko",
+      "size": "tablet",
+      "name": "fullswe",
+      "file": "after-ko-tablet-fullswe.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/ko/#cap-fullswe",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "ko",
+      "size": "tablet",
+      "name": "temperature",
+      "file": "after-ko-tablet-temperature.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/ko/#cap-temperature",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "ko",
+      "size": "tablet",
+      "name": "estuary",
+      "file": "after-ko-tablet-estuary.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/ko/#cap-estuary",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "ko",
+      "size": "tablet",
+      "name": "flood-extras",
+      "file": "after-ko-tablet-flood-extras.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/ko/#cap-flood-extras",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "ko",
+      "size": "tablet",
+      "name": "image-popup",
+      "file": "after-ko-tablet-image-popup.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/ko/#cap-dwnet",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "ko",
+      "size": "tablet",
+      "name": "media-html-lang-ko",
+      "file": "after-ko-tablet-media-html-lang-ko.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/media.html?lang=ko",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "ko",
+      "size": "tablet",
+      "name": "seo-kdrum-html",
+      "file": "after-ko-tablet-seo-kdrum-html.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/seo-kdrum.html",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "ko",
+      "size": "tablet",
+      "name": "ko-dynamic-wave-pilot-html",
+      "file": "after-ko-tablet-ko-dynamic-wave-pilot-html.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/ko/dynamic-wave-pilot.html",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "ko",
+      "size": "mobile",
+      "name": "home",
+      "file": "after-ko-mobile-home.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/ko/#home",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "ko",
+      "size": "mobile",
+      "name": "overview",
+      "file": "after-ko-mobile-overview.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/ko/#overview",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "ko",
+      "size": "mobile",
+      "name": "programs",
+      "file": "after-ko-mobile-programs.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/ko/#programs",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "ko",
+      "size": "mobile",
+      "name": "research",
+      "file": "after-ko-mobile-research.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/ko/#research",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "ko",
+      "size": "mobile",
+      "name": "download",
+      "file": "after-ko-mobile-download.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/ko/#download",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "ko",
+      "size": "mobile",
+      "name": "community",
+      "file": "after-ko-mobile-community.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/ko/#community",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "ko",
+      "size": "mobile",
+      "name": "numerical-methods",
+      "file": "after-ko-mobile-numerical-methods.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/ko/#numerical-methods",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "ko",
+      "size": "mobile",
+      "name": "runoff",
+      "file": "after-ko-mobile-runoff.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/ko/#cap-runoff",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "ko",
+      "size": "mobile",
+      "name": "dwnet",
+      "file": "after-ko-mobile-dwnet.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/ko/#cap-dwnet",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "ko",
+      "size": "mobile",
+      "name": "structures",
+      "file": "after-ko-mobile-structures.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/ko/#cap-structures",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "ko",
+      "size": "mobile",
+      "name": "dam-operation",
+      "file": "after-ko-mobile-dam-operation.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/ko/#cap-dam-operation",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "ko",
+      "size": "mobile",
+      "name": "dam-forecast",
+      "file": "after-ko-mobile-dam-forecast.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/ko/#cap-dam-forecast",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "ko",
+      "size": "mobile",
+      "name": "dam-scenario",
+      "file": "after-ko-mobile-dam-scenario.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/ko/#cap-dam-scenario",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "ko",
+      "size": "mobile",
+      "name": "coupling",
+      "file": "after-ko-mobile-coupling.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/ko/#cap-coupling",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "ko",
+      "size": "mobile",
+      "name": "fullswe",
+      "file": "after-ko-mobile-fullswe.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/ko/#cap-fullswe",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "ko",
+      "size": "mobile",
+      "name": "temperature",
+      "file": "after-ko-mobile-temperature.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/ko/#cap-temperature",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "ko",
+      "size": "mobile",
+      "name": "estuary",
+      "file": "after-ko-mobile-estuary.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/ko/#cap-estuary",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "ko",
+      "size": "mobile",
+      "name": "flood-extras",
+      "file": "after-ko-mobile-flood-extras.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/ko/#cap-flood-extras",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "ko",
+      "size": "mobile",
+      "name": "image-popup",
+      "file": "after-ko-mobile-image-popup.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/ko/#cap-dwnet",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "ko",
+      "size": "mobile",
+      "name": "media-html-lang-ko",
+      "file": "after-ko-mobile-media-html-lang-ko.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/media.html?lang=ko",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "ko",
+      "size": "mobile",
+      "name": "seo-kdrum-html",
+      "file": "after-ko-mobile-seo-kdrum-html.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/seo-kdrum.html",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "ko",
+      "size": "mobile",
+      "name": "ko-dynamic-wave-pilot-html",
+      "file": "after-ko-mobile-ko-dynamic-wave-pilot-html.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/ko/dynamic-wave-pilot.html",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "en",
+      "size": "desktop",
+      "name": "home",
+      "file": "after-en-desktop-home.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/#home",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "en",
+      "size": "desktop",
+      "name": "overview",
+      "file": "after-en-desktop-overview.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/#overview",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "en",
+      "size": "desktop",
+      "name": "programs",
+      "file": "after-en-desktop-programs.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/#programs",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "en",
+      "size": "desktop",
+      "name": "research",
+      "file": "after-en-desktop-research.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/#research",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "en",
+      "size": "desktop",
+      "name": "download",
+      "file": "after-en-desktop-download.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/#download",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "en",
+      "size": "desktop",
+      "name": "community",
+      "file": "after-en-desktop-community.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/#community",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "en",
+      "size": "desktop",
+      "name": "numerical-methods",
+      "file": "after-en-desktop-numerical-methods.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/#numerical-methods",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "en",
+      "size": "desktop",
+      "name": "runoff",
+      "file": "after-en-desktop-runoff.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/#cap-runoff",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "en",
+      "size": "desktop",
+      "name": "dwnet",
+      "file": "after-en-desktop-dwnet.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/#cap-dwnet",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "en",
+      "size": "desktop",
+      "name": "structures",
+      "file": "after-en-desktop-structures.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/#cap-structures",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "en",
+      "size": "desktop",
+      "name": "dam-operation",
+      "file": "after-en-desktop-dam-operation.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/#cap-dam-operation",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "en",
+      "size": "desktop",
+      "name": "dam-forecast",
+      "file": "after-en-desktop-dam-forecast.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/#cap-dam-forecast",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "en",
+      "size": "desktop",
+      "name": "dam-scenario",
+      "file": "after-en-desktop-dam-scenario.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/#cap-dam-scenario",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "en",
+      "size": "desktop",
+      "name": "coupling",
+      "file": "after-en-desktop-coupling.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/#cap-coupling",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "en",
+      "size": "desktop",
+      "name": "fullswe",
+      "file": "after-en-desktop-fullswe.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/#cap-fullswe",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "en",
+      "size": "desktop",
+      "name": "temperature",
+      "file": "after-en-desktop-temperature.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/#cap-temperature",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "en",
+      "size": "desktop",
+      "name": "estuary",
+      "file": "after-en-desktop-estuary.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/#cap-estuary",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "en",
+      "size": "desktop",
+      "name": "flood-extras",
+      "file": "after-en-desktop-flood-extras.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/#cap-flood-extras",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "en",
+      "size": "desktop",
+      "name": "image-popup",
+      "file": "after-en-desktop-image-popup.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/#cap-dwnet",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "en",
+      "size": "desktop",
+      "name": "media-html-lang-en",
+      "file": "after-en-desktop-media-html-lang-en.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/media.html?lang=en",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "en",
+      "size": "desktop",
+      "name": "seo-kdrum-html",
+      "file": "after-en-desktop-seo-kdrum-html.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/seo-kdrum.html",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "en",
+      "size": "desktop",
+      "name": "dynamic-wave-pilot-html",
+      "file": "after-en-desktop-dynamic-wave-pilot-html.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/dynamic-wave-pilot.html",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "en",
+      "size": "tablet",
+      "name": "home",
+      "file": "after-en-tablet-home.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/#home",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "en",
+      "size": "tablet",
+      "name": "overview",
+      "file": "after-en-tablet-overview.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/#overview",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "en",
+      "size": "tablet",
+      "name": "programs",
+      "file": "after-en-tablet-programs.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/#programs",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "en",
+      "size": "tablet",
+      "name": "research",
+      "file": "after-en-tablet-research.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/#research",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "en",
+      "size": "tablet",
+      "name": "download",
+      "file": "after-en-tablet-download.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/#download",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "en",
+      "size": "tablet",
+      "name": "community",
+      "file": "after-en-tablet-community.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/#community",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "en",
+      "size": "tablet",
+      "name": "numerical-methods",
+      "file": "after-en-tablet-numerical-methods.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/#numerical-methods",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "en",
+      "size": "tablet",
+      "name": "runoff",
+      "file": "after-en-tablet-runoff.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/#cap-runoff",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "en",
+      "size": "tablet",
+      "name": "dwnet",
+      "file": "after-en-tablet-dwnet.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/#cap-dwnet",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "en",
+      "size": "tablet",
+      "name": "structures",
+      "file": "after-en-tablet-structures.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/#cap-structures",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "en",
+      "size": "tablet",
+      "name": "dam-operation",
+      "file": "after-en-tablet-dam-operation.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/#cap-dam-operation",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "en",
+      "size": "tablet",
+      "name": "dam-forecast",
+      "file": "after-en-tablet-dam-forecast.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/#cap-dam-forecast",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "en",
+      "size": "tablet",
+      "name": "dam-scenario",
+      "file": "after-en-tablet-dam-scenario.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/#cap-dam-scenario",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "en",
+      "size": "tablet",
+      "name": "coupling",
+      "file": "after-en-tablet-coupling.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/#cap-coupling",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "en",
+      "size": "tablet",
+      "name": "fullswe",
+      "file": "after-en-tablet-fullswe.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/#cap-fullswe",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "en",
+      "size": "tablet",
+      "name": "temperature",
+      "file": "after-en-tablet-temperature.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/#cap-temperature",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "en",
+      "size": "tablet",
+      "name": "estuary",
+      "file": "after-en-tablet-estuary.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/#cap-estuary",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "en",
+      "size": "tablet",
+      "name": "flood-extras",
+      "file": "after-en-tablet-flood-extras.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/#cap-flood-extras",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "en",
+      "size": "tablet",
+      "name": "image-popup",
+      "file": "after-en-tablet-image-popup.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/#cap-dwnet",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "en",
+      "size": "tablet",
+      "name": "media-html-lang-en",
+      "file": "after-en-tablet-media-html-lang-en.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/media.html?lang=en",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "en",
+      "size": "tablet",
+      "name": "seo-kdrum-html",
+      "file": "after-en-tablet-seo-kdrum-html.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/seo-kdrum.html",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "en",
+      "size": "tablet",
+      "name": "dynamic-wave-pilot-html",
+      "file": "after-en-tablet-dynamic-wave-pilot-html.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/dynamic-wave-pilot.html",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "en",
+      "size": "mobile",
+      "name": "home",
+      "file": "after-en-mobile-home.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/#home",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "en",
+      "size": "mobile",
+      "name": "overview",
+      "file": "after-en-mobile-overview.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/#overview",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "en",
+      "size": "mobile",
+      "name": "programs",
+      "file": "after-en-mobile-programs.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/#programs",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "en",
+      "size": "mobile",
+      "name": "research",
+      "file": "after-en-mobile-research.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/#research",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "en",
+      "size": "mobile",
+      "name": "download",
+      "file": "after-en-mobile-download.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/#download",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "en",
+      "size": "mobile",
+      "name": "community",
+      "file": "after-en-mobile-community.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/#community",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "en",
+      "size": "mobile",
+      "name": "numerical-methods",
+      "file": "after-en-mobile-numerical-methods.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/#numerical-methods",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "en",
+      "size": "mobile",
+      "name": "runoff",
+      "file": "after-en-mobile-runoff.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/#cap-runoff",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "en",
+      "size": "mobile",
+      "name": "dwnet",
+      "file": "after-en-mobile-dwnet.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/#cap-dwnet",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "en",
+      "size": "mobile",
+      "name": "structures",
+      "file": "after-en-mobile-structures.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/#cap-structures",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "en",
+      "size": "mobile",
+      "name": "dam-operation",
+      "file": "after-en-mobile-dam-operation.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/#cap-dam-operation",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "en",
+      "size": "mobile",
+      "name": "dam-forecast",
+      "file": "after-en-mobile-dam-forecast.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/#cap-dam-forecast",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "en",
+      "size": "mobile",
+      "name": "dam-scenario",
+      "file": "after-en-mobile-dam-scenario.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/#cap-dam-scenario",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "en",
+      "size": "mobile",
+      "name": "coupling",
+      "file": "after-en-mobile-coupling.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/#cap-coupling",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "en",
+      "size": "mobile",
+      "name": "fullswe",
+      "file": "after-en-mobile-fullswe.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/#cap-fullswe",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "en",
+      "size": "mobile",
+      "name": "temperature",
+      "file": "after-en-mobile-temperature.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/#cap-temperature",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "en",
+      "size": "mobile",
+      "name": "estuary",
+      "file": "after-en-mobile-estuary.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/#cap-estuary",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "en",
+      "size": "mobile",
+      "name": "flood-extras",
+      "file": "after-en-mobile-flood-extras.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/#cap-flood-extras",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "en",
+      "size": "mobile",
+      "name": "image-popup",
+      "file": "after-en-mobile-image-popup.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/#cap-dwnet",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "en",
+      "size": "mobile",
+      "name": "media-html-lang-en",
+      "file": "after-en-mobile-media-html-lang-en.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/media.html?lang=en",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "en",
+      "size": "mobile",
+      "name": "seo-kdrum-html",
+      "file": "after-en-mobile-seo-kdrum-html.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/seo-kdrum.html",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "en",
+      "size": "mobile",
+      "name": "dynamic-wave-pilot-html",
+      "file": "after-en-mobile-dynamic-wave-pilot-html.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/dynamic-wave-pilot.html",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "ko",
+      "size": "desktop",
+      "name": "results",
+      "file": "after-ko-desktop-results.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/ko/#results",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "ko",
+      "size": "desktop",
+      "name": "grid-hydrology-concepts",
+      "file": "after-ko-desktop-grid-hydrology-concepts.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/ko/#grid-hydrology-concepts",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "ko",
+      "size": "tablet",
+      "name": "results",
+      "file": "after-ko-tablet-results.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/ko/#results",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "ko",
+      "size": "tablet",
+      "name": "grid-hydrology-concepts",
+      "file": "after-ko-tablet-grid-hydrology-concepts.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/ko/#grid-hydrology-concepts",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "ko",
+      "size": "mobile",
+      "name": "results",
+      "file": "after-ko-mobile-results.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/ko/#results",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "ko",
+      "size": "mobile",
+      "name": "grid-hydrology-concepts",
+      "file": "after-ko-mobile-grid-hydrology-concepts.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/ko/#grid-hydrology-concepts",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "en",
+      "size": "desktop",
+      "name": "results",
+      "file": "after-en-desktop-results.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/#results",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "en",
+      "size": "desktop",
+      "name": "grid-hydrology-concepts",
+      "file": "after-en-desktop-grid-hydrology-concepts.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/#grid-hydrology-concepts",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "en",
+      "size": "tablet",
+      "name": "results",
+      "file": "after-en-tablet-results.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/#results",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "en",
+      "size": "tablet",
+      "name": "grid-hydrology-concepts",
+      "file": "after-en-tablet-grid-hydrology-concepts.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/#grid-hydrology-concepts",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "en",
+      "size": "mobile",
+      "name": "results",
+      "file": "after-en-mobile-results.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/#results",
+      "dpr": 2
+    },
+    {
+      "version": "after",
+      "lang": "en",
+      "size": "mobile",
+      "name": "grid-hydrology-concepts",
+      "file": "after-en-mobile-grid-hydrology-concepts.png",
+      "url": "http://127.0.0.1:8000/KDRUM-Public/#grid-hydrology-concepts",
+      "dpr": 2
+    }
+  ],
+  "failures": []
+}

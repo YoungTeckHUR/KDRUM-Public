@@ -1,0 +1,1503 @@
+[
+  {
+    "asset": "assets/branding/kdrum-symbol-approved.png",
+    "decode": "PASS",
+    "used": false,
+    "size": [
+      400,
+      400
+    ]
+  },
+  {
+    "asset": "assets/branding/kdrum-symbol-compact.png",
+    "decode": "PASS",
+    "used": false,
+    "size": [
+      192,
+      192
+    ]
+  },
+  {
+    "asset": "assets/branding/kdrum-symbol-web.png",
+    "decode": "PASS",
+    "used": false,
+    "size": [
+      400,
+      400
+    ]
+  },
+  {
+    "asset": "assets/branding/kwater-official-ci.png",
+    "decode": "PASS",
+    "used": false,
+    "size": [
+      480,
+      152
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-reference-2026-09-19/channel-geometry-en.webp",
+    "decode": "PASS",
+    "used": false,
+    "size": [
+      1672,
+      941
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-reference-2026-09-19/conservative-tracer-en.webp",
+    "decode": "PASS",
+    "used": false,
+    "size": [
+      1672,
+      941
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-reference-2026-09-19/estuary-vertical-section-en.webp",
+    "decode": "PASS",
+    "used": false,
+    "size": [
+      1672,
+      941
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-reference-2026-09-19/hillslope-channel-en.webp",
+    "decode": "PASS",
+    "used": false,
+    "size": [
+      1672,
+      941
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-reference-2026-09-19/parallel-computation-en.webp",
+    "decode": "PASS",
+    "used": false,
+    "size": [
+      1672,
+      941
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-reference-2026-09-19/rainfall-input-en.webp",
+    "decode": "PASS",
+    "used": false,
+    "size": [
+      1672,
+      941
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-reference-2026-09-19/river-floodplain-en.webp",
+    "decode": "PASS",
+    "used": false,
+    "size": [
+      1672,
+      941
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-reference-2026-09-19/river-reservoir-en.webp",
+    "decode": "PASS",
+    "used": false,
+    "size": [
+      1672,
+      941
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-reference-2026-09-19/sediment-transport-en.webp",
+    "decode": "PASS",
+    "used": false,
+    "size": [
+      1672,
+      941
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-reference-2026-09-19/snow-storage-melt-en.webp",
+    "decode": "PASS",
+    "used": false,
+    "size": [
+      1672,
+      941
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-reference-2026-09-19/state-continuity-en.webp",
+    "decode": "PASS",
+    "used": false,
+    "size": [
+      1672,
+      941
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-reference-2026-09-19/subbasin-assessment-en.webp",
+    "decode": "PASS",
+    "used": false,
+    "size": [
+      1672,
+      941
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-reference-wave2-2026-09-19/calibration-evaluation-en.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1200,
+      720
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-reference-wave2-2026-09-19/calibration-evaluation-ko.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1200,
+      720
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-reference-wave2-2026-09-19/channelbed-hydraulic-terrain-en.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1200,
+      720
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-reference-wave2-2026-09-19/channelbed-hydraulic-terrain-ko.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1200,
+      720
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-reference-wave2-2026-09-19/connected-river-network-en.webp",
+    "decode": "PASS",
+    "used": false,
+    "size": [
+      1672,
+      941
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-reference-wave2-2026-09-19/conservative-tracer-path-en.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1200,
+      720
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-reference-wave2-2026-09-19/conservative-tracer-path-ko.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1200,
+      720
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-reference-wave2-2026-09-19/continuous-state-cycle-en.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1200,
+      720
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-reference-wave2-2026-09-19/continuous-state-cycle-ko.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1200,
+      720
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-reference-wave2-2026-09-19/continuous-water-storage-en.webp",
+    "decode": "PASS",
+    "used": false,
+    "size": [
+      1672,
+      941
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-reference-wave2-2026-09-19/deep-storage-path-en.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1200,
+      720
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-reference-wave2-2026-09-19/deep-storage-path-ko.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1200,
+      720
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-reference-wave2-2026-09-19/estuary-xz-section-en.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1200,
+      720
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-reference-wave2-2026-09-19/estuary-xz-section-ko.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1200,
+      720
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-reference-wave2-2026-09-19/floodplain-grid-concept-en.webp",
+    "decode": "PASS",
+    "used": false,
+    "size": [
+      1672,
+      941
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-reference-wave2-2026-09-19/hydraulic-structure-flows-en.webp",
+    "decode": "PASS",
+    "used": false,
+    "size": [
+      1672,
+      941
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-reference-wave2-2026-09-19/hydraulic-structures-en.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1200,
+      720
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-reference-wave2-2026-09-19/hydraulic-structures-ko.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1200,
+      720
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-reference-wave2-2026-09-19/initial-state-warmup-en.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1200,
+      720
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-reference-wave2-2026-09-19/initial-state-warmup-ko.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1200,
+      720
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-reference-wave2-2026-09-19/input-readiness-en.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1200,
+      720
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-reference-wave2-2026-09-19/input-readiness-ko.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1200,
+      720
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-reference-wave2-2026-09-19/local-inertia-grid-en.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1200,
+      720
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-reference-wave2-2026-09-19/local-inertia-grid-ko.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1200,
+      720
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-reference-wave2-2026-09-19/nested-grid-patch-en.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1200,
+      720
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-reference-wave2-2026-09-19/nested-grid-patch-ko.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1200,
+      720
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-reference-wave2-2026-09-19/parallel-execution-modes-en.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1200,
+      720
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-reference-wave2-2026-09-19/parallel-execution-modes-ko.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1200,
+      720
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-reference-wave2-2026-09-19/rainfall-coverage-en.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1200,
+      720
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-reference-wave2-2026-09-19/rainfall-coverage-ko.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1200,
+      720
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-reference-wave2-2026-09-19/rainfall-spatial-forcing-en.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1200,
+      720
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-reference-wave2-2026-09-19/rainfall-spatial-forcing-ko.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1200,
+      720
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-reference-wave2-2026-09-19/reservoir-operation-en.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1200,
+      720
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-reference-wave2-2026-09-19/reservoir-operation-ko.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1200,
+      720
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-reference-wave2-2026-09-19/reservoir-scenario-assessment-en.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1200,
+      720
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-reference-wave2-2026-09-19/reservoir-scenario-assessment-en.webp",
+    "decode": "PASS",
+    "used": false,
+    "size": [
+      1672,
+      941
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-reference-wave2-2026-09-19/reservoir-scenario-assessment-ko.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1200,
+      720
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-reference-wave2-2026-09-19/result-lifecycle-en.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1200,
+      720
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-reference-wave2-2026-09-19/result-lifecycle-ko.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1200,
+      720
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-reference-wave2-2026-09-19/river-deep-storage-exchange-en.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1200,
+      720
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-reference-wave2-2026-09-19/river-deep-storage-exchange-ko.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1200,
+      720
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-reference-wave2-2026-09-19/river-floodplain-coupling-en.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1200,
+      720
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-reference-wave2-2026-09-19/river-floodplain-coupling-ko.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1200,
+      720
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-reference-wave2-2026-09-19/river-network-hydraulics-en.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1200,
+      720
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-reference-wave2-2026-09-19/river-network-hydraulics-ko.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1200,
+      720
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-reference-wave2-2026-09-19/river-result-views-en.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1200,
+      930
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-reference-wave2-2026-09-19/river-result-views-ko.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1200,
+      930
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-reference-wave2-2026-09-19/riverbed-deep-storage-en.webp",
+    "decode": "PASS",
+    "used": false,
+    "size": [
+      1672,
+      941
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-reference-wave2-2026-09-19/sediment-transport-pathways-en.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1200,
+      720
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-reference-wave2-2026-09-19/sediment-transport-pathways-ko.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1200,
+      720
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-reference-wave2-2026-09-19/separate-slope-domains-en.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1200,
+      720
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-reference-wave2-2026-09-19/separate-slope-domains-ko.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1200,
+      720
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-reference-wave2-2026-09-19/snow-process-en.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1200,
+      720
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-reference-wave2-2026-09-19/snow-process-ko.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1200,
+      720
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-reference-wave2-2026-09-19/state-save-restart-en.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1200,
+      720
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-reference-wave2-2026-09-19/state-save-restart-ko.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1200,
+      720
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-reference-wave2-2026-09-19/subbasin-comparison-en.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1200,
+      720
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-reference-wave2-2026-09-19/subbasin-comparison-ko.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1200,
+      720
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-reference-wave2-2026-09-19/watershed-water-balance-en.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1200,
+      720
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-reference-wave2-2026-09-19/watershed-water-balance-ko.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1200,
+      720
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-specific/finite-volume-en.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1200,
+      720
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-specific/finite-volume-ko.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1200,
+      720
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-specific/flood-extras-en.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1200,
+      720
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-specific/flood-extras-ko.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1200,
+      720
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-specific/inputstudio-en.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1200,
+      720
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-specific/inputstudio-ko.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1200,
+      720
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-specific/netcdf-en.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1200,
+      720
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-specific/netcdf-ko.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1200,
+      720
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-specific/rain-methods-en.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1200,
+      720
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-specific/rain-methods-ko.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1200,
+      720
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-specific/viewer-en.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1200,
+      720
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-specific/viewer-ko.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1200,
+      720
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-specific/wb-1d2d-en.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1200,
+      720
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-specific/wb-1d2d-ko.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1200,
+      720
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-specific/wb-result-bars-en.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1200,
+      720
+    ]
+  },
+  {
+    "asset": "assets/diagrams/feature-specific/wb-result-bars-ko.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1200,
+      720
+    ]
+  },
+  {
+    "asset": "assets/diagrams/grid-hydrology/dlayer-delayed-baseflow-ko.webp",
+    "decode": "PASS",
+    "used": false,
+    "size": [
+      960,
+      540
+    ]
+  },
+  {
+    "asset": "assets/diagrams/grid-hydrology/evapotranspiration-soil-water-ko.webp",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      960,
+      540
+    ]
+  },
+  {
+    "asset": "assets/diagrams/grid-hydrology/green-ampt-infiltration-ko.webp",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      960,
+      540
+    ]
+  },
+  {
+    "asset": "assets/diagrams/grid-hydrology/grid-cell-water-cycle-ko.webp",
+    "decode": "PASS",
+    "used": false,
+    "size": [
+      960,
+      540
+    ]
+  },
+  {
+    "asset": "assets/diagrams/grid-hydrology/surface-subsurface-runoff-ko.webp",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      960,
+      540
+    ]
+  },
+  {
+    "asset": "assets/diagrams/grid-water-cycle-en.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1200,
+      720
+    ]
+  },
+  {
+    "asset": "assets/diagrams/grid-water-cycle-ko.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1200,
+      720
+    ]
+  },
+  {
+    "asset": "assets/diagrams/model-workflow-en.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      960,
+      650
+    ]
+  },
+  {
+    "asset": "assets/diagrams/model-workflow-ko.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      960,
+      650
+    ]
+  },
+  {
+    "asset": "assets/diagrams/program-workflow-en.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      960,
+      600
+    ]
+  },
+  {
+    "asset": "assets/diagrams/program-workflow-ko.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      960,
+      600
+    ]
+  },
+  {
+    "asset": "assets/diagrams/rainfall-grid-en.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      960,
+      600
+    ]
+  },
+  {
+    "asset": "assets/diagrams/rainfall-grid-ko.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      960,
+      600
+    ]
+  },
+  {
+    "asset": "assets/diagrams/read-results-en.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      960,
+      600
+    ]
+  },
+  {
+    "asset": "assets/diagrams/read-results-ko.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      960,
+      600
+    ]
+  },
+  {
+    "asset": "assets/diagrams/river-floodplain-en.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      960,
+      600
+    ]
+  },
+  {
+    "asset": "assets/diagrams/river-floodplain-ko.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      960,
+      600
+    ]
+  },
+  {
+    "asset": "assets/diagrams/thermal/river-response-en.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      864,
+      519
+    ]
+  },
+  {
+    "asset": "assets/diagrams/thermal/river-response-ko.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      864,
+      519
+    ]
+  },
+  {
+    "asset": "assets/diagrams/thermal/soil-response-en.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      864,
+      519
+    ]
+  },
+  {
+    "asset": "assets/diagrams/thermal/soil-response-ko.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      864,
+      519
+    ]
+  },
+  {
+    "asset": "assets/diagrams/thermal/thermal-process-en.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1200,
+      720
+    ]
+  },
+  {
+    "asset": "assets/diagrams/thermal/thermal-process-ko.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1200,
+      720
+    ]
+  },
+  {
+    "asset": "assets/kdrum-hero-overview.jpg",
+    "decode": "FAIL",
+    "finding": "Existing inactive asset cannot be decoded; repair before reuse."
+  },
+  {
+    "asset": "assets/kdrum-symbol.png",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      400,
+      400
+    ]
+  },
+  {
+    "asset": "assets/kwater-ci.png",
+    "decode": "PASS",
+    "used": false,
+    "size": [
+      216,
+      103
+    ]
+  },
+  {
+    "asset": "assets/kwater-research-institute-qr.svg",
+    "decode": "PASS",
+    "used": false,
+    "size": [
+      37,
+      37
+    ]
+  },
+  {
+    "asset": "assets/presentation/2026-09-12-p18/01_model_overview.jpg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1600,
+      900
+    ]
+  },
+  {
+    "asset": "assets/presentation/2026-09-12-p18/02_water_cycle.jpg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1600,
+      900
+    ]
+  },
+  {
+    "asset": "assets/presentation/2026-09-12-p18/03_spatial_heterogeneity.jpg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1600,
+      900
+    ]
+  },
+  {
+    "asset": "assets/presentation/2026-09-12-p18/04_end_to_end_workflow.jpg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1600,
+      900
+    ]
+  },
+  {
+    "asset": "assets/presentation/2026-09-12-p18/05_rainfall_input.jpg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1600,
+      900
+    ]
+  },
+  {
+    "asset": "assets/presentation/2026-09-12-p18/06_snow_processes.jpg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1600,
+      900
+    ]
+  },
+  {
+    "asset": "assets/presentation/2026-09-12-p18/07_continuous_hydrology.jpg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1600,
+      900
+    ]
+  },
+  {
+    "asset": "assets/presentation/2026-09-12-p18/08_initial_state_adjustment.jpg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1600,
+      900
+    ]
+  },
+  {
+    "asset": "assets/presentation/2026-09-12-p18/09_hot_start.jpg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1600,
+      900
+    ]
+  },
+  {
+    "asset": "assets/presentation/2026-09-12-p18/10_runoff_routing.jpg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1600,
+      900
+    ]
+  },
+  {
+    "asset": "assets/presentation/2026-09-12-p18/11_subbasin_calibration.jpg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1600,
+      900
+    ]
+  },
+  {
+    "asset": "assets/presentation/2026-09-12-p18/12_solver_hierarchy.jpg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1600,
+      900
+    ]
+  },
+  {
+    "asset": "assets/presentation/2026-09-12-p18/13_river_structures_operations.jpg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1600,
+      900
+    ]
+  },
+  {
+    "asset": "assets/presentation/2026-09-12-p18/14_flood_1d_2d.jpg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1600,
+      900
+    ]
+  },
+  {
+    "asset": "assets/presentation/2026-09-12-p18/15_sediment_tracer_particles.jpg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1600,
+      900
+    ]
+  },
+  {
+    "asset": "assets/presentation/2026-09-12-p18/16_parallel_computing.jpg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1600,
+      900
+    ]
+  },
+  {
+    "asset": "assets/presentation/2026-09-12-p18/17_outputs_verification.jpg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1600,
+      900
+    ]
+  },
+  {
+    "asset": "assets/presentation/2026-09-12-p18/18_core_value_integration.jpg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1600,
+      900
+    ]
+  },
+  {
+    "asset": "assets/qr/official/KDRUM_QR_PPT_Card.svg",
+    "decode": "PASS",
+    "used": false,
+    "size": [
+      1800,
+      900
+    ]
+  },
+  {
+    "asset": "assets/qr/official/KDRUM_QR_Print_Report.svg",
+    "decode": "PASS",
+    "used": false,
+    "size": [
+      2480,
+      1748
+    ]
+  },
+  {
+    "asset": "assets/qr/official/KDRUM_QR_Standalone_Vector.svg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      45,
+      45
+    ]
+  },
+  {
+    "asset": "assets/visuals/explainers/01-grid-distributed.jpg",
+    "decode": "FAIL",
+    "finding": "Existing inactive asset cannot be decoded; repair before reuse."
+  },
+  {
+    "asset": "assets/visuals/explainers/01-grid-distributed.svg",
+    "decode": "PASS",
+    "used": false,
+    "size": [
+      1600,
+      900
+    ]
+  },
+  {
+    "asset": "assets/visuals/explainers/02-rainfall-runoff.jpg",
+    "decode": "FAIL",
+    "finding": "Existing inactive asset cannot be decoded; repair before reuse."
+  },
+  {
+    "asset": "assets/visuals/explainers/02-rainfall-runoff.svg",
+    "decode": "PASS",
+    "used": false,
+    "size": [
+      1600,
+      900
+    ]
+  },
+  {
+    "asset": "assets/visuals/explainers/03-river-1d.jpg",
+    "decode": "PASS",
+    "used": false,
+    "size": [
+      420,
+      236
+    ]
+  },
+  {
+    "asset": "assets/visuals/explainers/03-river-1d.svg",
+    "decode": "PASS",
+    "used": false,
+    "size": [
+      1600,
+      900
+    ]
+  },
+  {
+    "asset": "assets/visuals/explainers/04-flood-2d.svg",
+    "decode": "PASS",
+    "used": false,
+    "size": [
+      1600,
+      900
+    ]
+  },
+  {
+    "asset": "assets/visuals/explainers/05-coupling-1d2d.svg",
+    "decode": "PASS",
+    "used": false,
+    "size": [
+      1600,
+      900
+    ]
+  },
+  {
+    "asset": "assets/visuals/explainers/06-floodviewer.svg",
+    "decode": "PASS",
+    "used": false,
+    "size": [
+      1600,
+      900
+    ]
+  },
+  {
+    "asset": "assets/visuals/explainers/07-parallel.svg",
+    "decode": "PASS",
+    "used": false,
+    "size": [
+      1600,
+      900
+    ]
+  },
+  {
+    "asset": "assets/visuals/explainers/08-channelbed.svg",
+    "decode": "PASS",
+    "used": false,
+    "size": [
+      1600,
+      900
+    ]
+  },
+  {
+    "asset": "assets/visuals/explainers/09-estuary2dv.svg",
+    "decode": "PASS",
+    "used": false,
+    "size": [
+      1600,
+      900
+    ]
+  },
+  {
+    "asset": "assets/visuals/explainers/10-core.svg",
+    "decode": "PASS",
+    "used": false,
+    "size": [
+      1600,
+      900
+    ]
+  },
+  {
+    "asset": "assets/visuals/explainers/11-inputstudio.svg",
+    "decode": "FAIL",
+    "finding": "Existing inactive asset cannot be decoded; repair before reuse."
+  },
+  {
+    "asset": "assets/visuals/explainers/12-netcdf-output.svg",
+    "decode": "PASS",
+    "used": false,
+    "size": [
+      1600,
+      900
+    ]
+  },
+  {
+    "asset": "assets/visuals/explainers/13-surface-groundwater.svg",
+    "decode": "PASS",
+    "used": false,
+    "size": [
+      1600,
+      900
+    ]
+  },
+  {
+    "asset": "assets/visuals/features/feature-flood2d.svg",
+    "decode": "PASS",
+    "used": false,
+    "size": [
+      260,
+      120
+    ]
+  },
+  {
+    "asset": "assets/visuals/features/feature-grid.svg",
+    "decode": "PASS",
+    "used": false,
+    "size": [
+      260,
+      120
+    ]
+  },
+  {
+    "asset": "assets/visuals/features/feature-river1d.svg",
+    "decode": "PASS",
+    "used": false,
+    "size": [
+      260,
+      120
+    ]
+  },
+  {
+    "asset": "assets/visuals/features/feature-runoff.svg",
+    "decode": "PASS",
+    "used": false,
+    "size": [
+      260,
+      120
+    ]
+  },
+  {
+    "asset": "assets/visuals/kdrum-watershed-hero-approved.jpg",
+    "decode": "FAIL",
+    "finding": "Existing inactive asset cannot be decoded; repair before reuse."
+  },
+  {
+    "asset": "assets/visuals/kdrum-watershed-hero-HQ.jpg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      886,
+      760
+    ]
+  },
+  {
+    "asset": "assets/visuals/units/unit-flood2d.svg",
+    "decode": "PASS",
+    "used": false,
+    "size": [
+      96,
+      72
+    ]
+  },
+  {
+    "asset": "assets/visuals/units/unit-grid.svg",
+    "decode": "PASS",
+    "used": false,
+    "size": [
+      96,
+      72
+    ]
+  },
+  {
+    "asset": "assets/visuals/units/unit-rainfall.svg",
+    "decode": "PASS",
+    "used": false,
+    "size": [
+      96,
+      72
+    ]
+  },
+  {
+    "asset": "assets/visuals/units/unit-results.svg",
+    "decode": "PASS",
+    "used": false,
+    "size": [
+      96,
+      72
+    ]
+  },
+  {
+    "asset": "assets/visuals/units/unit-river1d.svg",
+    "decode": "PASS",
+    "used": false,
+    "size": [
+      96,
+      72
+    ]
+  },
+  {
+    "asset": "media/2026-09-12-p18/07_Digital_Reference.png",
+    "decode": "PASS",
+    "used": false,
+    "size": [
+      1672,
+      941
+    ]
+  },
+  {
+    "asset": "media/2026-10-27-opening/KDRUM_OpeningTitle_v1.1_poster.jpg",
+    "decode": "PASS",
+    "used": true,
+    "size": [
+      1280,
+      720
+    ]
+  }
+]

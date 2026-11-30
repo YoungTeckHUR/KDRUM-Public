@@ -149,8 +149,8 @@
         {
           "headingKo": "Full SWE 결합의 지원 범위",
           "headingEn": "Supported Full SWE coupling scope",
-          "textKo": "작은 격자와 빠른 유속은 시간간격을 제한합니다. 국부관성 결과와 비교할 때 입력·경계·해상도를 동일하게 놓습니다. 최신 1D 동역학파와 Full SWE 결합은 통합 검증이 완료되지 않았습니다.",
-          "textEn": "Small cells and high velocities constrain the timestep. Compare against local inertia using matched inputs, boundaries and resolution. Integrated validation of the latest 1D dynamic-wave to Full SWE combination remains incomplete.",
+          "textKo": "지원되는 1D 하천–수평 2D 국부관성파 조합에서 수위차에 따른 월류·복귀를 계산하고 수락 교환체적을 양쪽에 반대 부호로 반영합니다. 최신 1D 동역학파–Full SWE 양방향 연계는 현행 승인 기준의 지원 조합에 포함하지 않습니다.",
+          "textEn": "For supported 1D river–horizontal 2D local-inertial combinations, evaluate overflow/return from head differences and apply the accepted volume with opposite signs. Latest 1D dynamic-wave–Full SWE bilateral coupling is outside the currently approved supported combinations.",
           "equation": "",
           "unitsKo": "",
           "unitsEn": ""

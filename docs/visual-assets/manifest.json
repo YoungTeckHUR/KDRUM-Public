@@ -51,5 +51,2270 @@
       "source": null,
       "asset_path": null
     }
-  ]
+  ],
+  "inventory": [
+    {
+      "id": "assets-branding-kdrum-symbol-approved-png",
+      "asset_path": "assets/branding/kdrum-symbol-approved.png",
+      "kind": "identity-or-navigation",
+      "usedBy": [],
+      "sha256": "ff439d58cd89af7b79cda447b36243b47ac8ec66c6faf89ce7f02375b4f3b988",
+      "bytes": 10160,
+      "status": "retained-inactive-not-current-page",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Identity/navigation asset, outside the four technical illustration categories",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-branding-kdrum-symbol-compact-png",
+      "asset_path": "assets/branding/kdrum-symbol-compact.png",
+      "kind": "identity-or-navigation",
+      "usedBy": [],
+      "sha256": "e97a6084d8cc0479ff12f8b0a0f94e711fa8a32f22b6231caa1cfcb1160e63b0",
+      "bytes": 4266,
+      "status": "retained-inactive-not-current-page",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Identity/navigation asset, outside the four technical illustration categories",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-branding-kdrum-symbol-web-png",
+      "asset_path": "assets/branding/kdrum-symbol-web.png",
+      "kind": "identity-or-navigation",
+      "usedBy": [],
+      "sha256": "ff439d58cd89af7b79cda447b36243b47ac8ec66c6faf89ce7f02375b4f3b988",
+      "bytes": 10160,
+      "status": "retained-inactive-not-current-page",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Identity/navigation asset, outside the four technical illustration categories",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-branding-kwater-official-ci-png",
+      "asset_path": "assets/branding/kwater-official-ci.png",
+      "kind": "identity-or-navigation",
+      "usedBy": [],
+      "sha256": "2db031db5029b7d3123594656afc736cd11270defaac55388e118aa7a89276ed",
+      "bytes": 3561,
+      "status": "retained-inactive-not-current-page",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Identity/navigation asset, outside the four technical illustration categories",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-reference-2026-09-19-channel-geometry-en-webp",
+      "asset_path": "assets/diagrams/feature-reference-2026-09-19/channel-geometry-en.webp",
+      "kind": "physical-concept",
+      "usedBy": [],
+      "sha256": "a91fa008da0b73f7793437ace8aac007a72e2664de0b54d1dfd4706fd12ea89b",
+      "bytes": 73706,
+      "status": "retained-inactive-not-current-page",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-reference-2026-09-19-conservative-tracer-en-webp",
+      "asset_path": "assets/diagrams/feature-reference-2026-09-19/conservative-tracer-en.webp",
+      "kind": "physical-concept",
+      "usedBy": [],
+      "sha256": "3c61eaaecb4c29e1f9c82e5fad949c0f470d687c870adeca92c75672efaec83d",
+      "bytes": 86674,
+      "status": "retained-inactive-not-current-page",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-reference-2026-09-19-estuary-vertical-section-en-webp",
+      "asset_path": "assets/diagrams/feature-reference-2026-09-19/estuary-vertical-section-en.webp",
+      "kind": "physical-concept",
+      "usedBy": [],
+      "sha256": "f02274dac8576b75d117ca5b0e4063ea27a3caca9f8bca56e29525d801baee79",
+      "bytes": 69354,
+      "status": "retained-inactive-not-current-page",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-reference-2026-09-19-hillslope-channel-en-webp",
+      "asset_path": "assets/diagrams/feature-reference-2026-09-19/hillslope-channel-en.webp",
+      "kind": "physical-concept",
+      "usedBy": [],
+      "sha256": "26c8a335739f70ee71b6f4d35008c698a18e3deff511e9eff66eb84ddeac2378",
+      "bytes": 86520,
+      "status": "retained-inactive-not-current-page",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-reference-2026-09-19-parallel-computation-en-webp",
+      "asset_path": "assets/diagrams/feature-reference-2026-09-19/parallel-computation-en.webp",
+      "kind": "numerical-architecture",
+      "usedBy": [],
+      "sha256": "ba30b753b3b7f145082670312df318afac468f66c5ad8e407cd9152ae1dd4c80",
+      "bytes": 123456,
+      "status": "retained-inactive-not-current-page",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-reference-2026-09-19-rainfall-input-en-webp",
+      "asset_path": "assets/diagrams/feature-reference-2026-09-19/rainfall-input-en.webp",
+      "kind": "physical-concept",
+      "usedBy": [],
+      "sha256": "88df5f649e3b39f7ac2717a7aa1d8c6cb2b15a2a1010021f24fba8af7faab6df",
+      "bytes": 110638,
+      "status": "retained-inactive-not-current-page",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-reference-2026-09-19-river-floodplain-en-webp",
+      "asset_path": "assets/diagrams/feature-reference-2026-09-19/river-floodplain-en.webp",
+      "kind": "physical-concept",
+      "usedBy": [],
+      "sha256": "d1431c1b309801719cb1905736ad217bb4c9f2a4d710a4895fd92e3d8c5f236c",
+      "bytes": 110556,
+      "status": "retained-inactive-not-current-page",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-reference-2026-09-19-river-reservoir-en-webp",
+      "asset_path": "assets/diagrams/feature-reference-2026-09-19/river-reservoir-en.webp",
+      "kind": "physical-concept",
+      "usedBy": [],
+      "sha256": "53b0508360181ad9c4756a9e008acac235f33a571212518126a4dcd103e959c3",
+      "bytes": 105112,
+      "status": "retained-inactive-not-current-page",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-reference-2026-09-19-sediment-transport-en-webp",
+      "asset_path": "assets/diagrams/feature-reference-2026-09-19/sediment-transport-en.webp",
+      "kind": "physical-concept",
+      "usedBy": [],
+      "sha256": "27a8e4afe5affa4c6461582d9bb2506a208501eb1748d4de7457d3d74479f592",
+      "bytes": 78458,
+      "status": "retained-inactive-not-current-page",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-reference-2026-09-19-snow-storage-melt-en-webp",
+      "asset_path": "assets/diagrams/feature-reference-2026-09-19/snow-storage-melt-en.webp",
+      "kind": "physical-concept",
+      "usedBy": [],
+      "sha256": "f7ecca3caf738ba348ab4179e608d09ef1dcfaee4eb9e46e8d9a463a9e28dee2",
+      "bytes": 86886,
+      "status": "retained-inactive-not-current-page",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-reference-2026-09-19-state-continuity-en-webp",
+      "asset_path": "assets/diagrams/feature-reference-2026-09-19/state-continuity-en.webp",
+      "kind": "physical-concept",
+      "usedBy": [],
+      "sha256": "6c03102902c60984dbc3e92e2dbee1d923955f30dc577bcb4367515600032ba1",
+      "bytes": 74856,
+      "status": "retained-inactive-not-current-page",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-reference-2026-09-19-subbasin-assessment-en-webp",
+      "asset_path": "assets/diagrams/feature-reference-2026-09-19/subbasin-assessment-en.webp",
+      "kind": "physical-concept",
+      "usedBy": [],
+      "sha256": "64cca421a22d57ba4e7d1515aad333309823e51346c3606992bfd909772059b1",
+      "bytes": 86506,
+      "status": "retained-inactive-not-current-page",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-reference-wave2-2026-09-19-calibration-evaluation-en-svg",
+      "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/calibration-evaluation-en.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "index.html"
+      ],
+      "sha256": "31cbaaebb8f6bb5ed93828b07af5979aae681a85ba9bced1df25739bd0e23b7f",
+      "bytes": 3501,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-reference-wave2-2026-09-19-calibration-evaluation-ko-svg",
+      "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/calibration-evaluation-ko.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "ko/index.html"
+      ],
+      "sha256": "00aa9bc3a0658171a5cce6428382d3d34ce45df53c68ede8ad5c2e957ad149c7",
+      "bytes": 3610,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-reference-wave2-2026-09-19-channelbed-hydraulic-terrain-en-svg",
+      "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/channelbed-hydraulic-terrain-en.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "index.html"
+      ],
+      "sha256": "993b590598dbbade01b432f59edd4adc594e298d32b69b6e03d02a5fd38d9a34",
+      "bytes": 4152,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-reference-wave2-2026-09-19-channelbed-hydraulic-terrain-ko-svg",
+      "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/channelbed-hydraulic-terrain-ko.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "ko/index.html"
+      ],
+      "sha256": "2b896cda50068365b0242128886aba4e0ad0da246e61cb8d1e59b076bdb72864",
+      "bytes": 3815,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-reference-wave2-2026-09-19-connected-river-network-en-webp",
+      "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/connected-river-network-en.webp",
+      "kind": "physical-concept",
+      "usedBy": [],
+      "sha256": "5776066aa76efc09fcb6338a55d418d8709f6fe88f46aad7218595cfecb42d07",
+      "bytes": 275304,
+      "status": "retained-inactive-not-current-page",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-reference-wave2-2026-09-19-conservative-tracer-path-en-svg",
+      "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/conservative-tracer-path-en.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "index.html"
+      ],
+      "sha256": "60df4b0d929191e11cd41040cc5ba21357d1142aea3df5a8dcb90264cbaa792e",
+      "bytes": 4866,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-reference-wave2-2026-09-19-conservative-tracer-path-ko-svg",
+      "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/conservative-tracer-path-ko.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "ko/index.html"
+      ],
+      "sha256": "3adb013e9ecaac864f7412e87737bd98979ffc011cf66ec3ce9cc1562164f3cd",
+      "bytes": 4741,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-reference-wave2-2026-09-19-continuous-state-cycle-en-svg",
+      "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/continuous-state-cycle-en.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "index.html"
+      ],
+      "sha256": "4cb5e40ccbe6ef540e3d3d2f8681f8cb7de5971b7e43769f5812d7612382debd",
+      "bytes": 5042,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-reference-wave2-2026-09-19-continuous-state-cycle-ko-svg",
+      "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/continuous-state-cycle-ko.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "ko/index.html"
+      ],
+      "sha256": "c2d9ed8def6000eb92912af85879f30f3fd8ac7bfaba5a585ae56ded5350add5",
+      "bytes": 4988,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-reference-wave2-2026-09-19-continuous-water-storage-en-webp",
+      "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/continuous-water-storage-en.webp",
+      "kind": "physical-concept",
+      "usedBy": [],
+      "sha256": "b42bae75f7bd34d6a10d377ee1a475e31da4cfacbd88dd83684409e517158af5",
+      "bytes": 191458,
+      "status": "retained-inactive-not-current-page",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-reference-wave2-2026-09-19-deep-storage-path-en-svg",
+      "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/deep-storage-path-en.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "index.html"
+      ],
+      "sha256": "1cd9dd541a0752194aa12fe138b658471a52817ecb39f3128d95f9c9ddea7da7",
+      "bytes": 5683,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-reference-wave2-2026-09-19-deep-storage-path-ko-svg",
+      "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/deep-storage-path-ko.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "ko/index.html"
+      ],
+      "sha256": "53927ed5b34d394a7c8a9c87281384eee02034f2c132a9fc04490a151de78930",
+      "bytes": 5644,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-reference-wave2-2026-09-19-estuary-xz-section-en-svg",
+      "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/estuary-xz-section-en.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "index.html"
+      ],
+      "sha256": "03f5fe5db3e38963c14da697df8ed28f2654815f1c8e0ab435c0c9557781ac14",
+      "bytes": 4148,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-reference-wave2-2026-09-19-estuary-xz-section-ko-svg",
+      "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/estuary-xz-section-ko.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "ko/index.html"
+      ],
+      "sha256": "7e979b93c890cac24f8e18c16b7c04239fef33feb3f831da0cff01c72f2066d2",
+      "bytes": 4184,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-reference-wave2-2026-09-19-floodplain-grid-concept-en-webp",
+      "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/floodplain-grid-concept-en.webp",
+      "kind": "physical-concept",
+      "usedBy": [],
+      "sha256": "c7c9dc37c06f7f5a937689ce4d0e44d35f0a58a2d7bea9d56c819896669edd0e",
+      "bytes": 407778,
+      "status": "retained-inactive-not-current-page",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-reference-wave2-2026-09-19-hydraulic-structure-flows-en-webp",
+      "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/hydraulic-structure-flows-en.webp",
+      "kind": "physical-concept",
+      "usedBy": [],
+      "sha256": "dd6ed8d577c957525cfe976cc59a1d1a4ee324613932aa9d9990aeb493e52741",
+      "bytes": 252956,
+      "status": "retained-inactive-not-current-page",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-reference-wave2-2026-09-19-hydraulic-structures-en-svg",
+      "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/hydraulic-structures-en.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "index.html"
+      ],
+      "sha256": "777c846dfa9c95f732d74ae778a163f5c756dd2d64a8c260f5d2865d639f7229",
+      "bytes": 3992,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-reference-wave2-2026-09-19-hydraulic-structures-ko-svg",
+      "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/hydraulic-structures-ko.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "ko/index.html"
+      ],
+      "sha256": "bad6051928d0477fa5f80470b15c950d88fc1f05f53b11a8917dce6f6e00ea06",
+      "bytes": 3962,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-reference-wave2-2026-09-19-initial-state-warmup-en-svg",
+      "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/initial-state-warmup-en.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "index.html"
+      ],
+      "sha256": "855fc66d291793cc76a1f20328e0bede34821523aaa18db902f9de71a69d6b47",
+      "bytes": 3477,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-reference-wave2-2026-09-19-initial-state-warmup-ko-svg",
+      "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/initial-state-warmup-ko.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "ko/index.html"
+      ],
+      "sha256": "5e890fd13ceae550ec5d83f2ce742210c907a81943672b06c238eac5c5649c48",
+      "bytes": 3498,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-reference-wave2-2026-09-19-input-readiness-en-svg",
+      "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/input-readiness-en.svg",
+      "kind": "numerical-architecture",
+      "usedBy": [
+        "index.html"
+      ],
+      "sha256": "0b54ae37f8e9ca05c7848171db1b3fedf5798f4a1bfba3a50af9636ec8751691",
+      "bytes": 3188,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-reference-wave2-2026-09-19-input-readiness-ko-svg",
+      "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/input-readiness-ko.svg",
+      "kind": "numerical-architecture",
+      "usedBy": [
+        "ko/index.html"
+      ],
+      "sha256": "d92c81ec4e878400bedf7ce1d6e55e4970e8c70c3c26125d03f6ac45829c9af6",
+      "bytes": 3245,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-reference-wave2-2026-09-19-local-inertia-grid-en-svg",
+      "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/local-inertia-grid-en.svg",
+      "kind": "numerical-architecture",
+      "usedBy": [
+        "index.html"
+      ],
+      "sha256": "0b8fb150b880fcf8b0f3dc5600b0478c30c618b02ea4b7009fed8438cc4e7c9a",
+      "bytes": 5950,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-reference-wave2-2026-09-19-local-inertia-grid-ko-svg",
+      "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/local-inertia-grid-ko.svg",
+      "kind": "numerical-architecture",
+      "usedBy": [
+        "ko/index.html"
+      ],
+      "sha256": "6ac7b3499d48c41728215a8a0c9a11b57cdcb5ac5228625c5ef847ebddcd90af",
+      "bytes": 6024,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-reference-wave2-2026-09-19-nested-grid-patch-en-svg",
+      "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/nested-grid-patch-en.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "index.html"
+      ],
+      "sha256": "51c1c090ca2fc4983db3c391c53fc0cad1565b99a6ee53dd138b0332ef29b9d2",
+      "bytes": 5026,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-reference-wave2-2026-09-19-nested-grid-patch-ko-svg",
+      "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/nested-grid-patch-ko.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "ko/index.html"
+      ],
+      "sha256": "caffcf85c61a7c7385549914aae1ce8d4fa87b62f148cc31860371350d80a4e3",
+      "bytes": 5093,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-reference-wave2-2026-09-19-parallel-execution-modes-en-svg",
+      "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/parallel-execution-modes-en.svg",
+      "kind": "numerical-architecture",
+      "usedBy": [
+        "index.html"
+      ],
+      "sha256": "c91010bd1bee6bc4a12e23f3fd15f98387fd460587beefed3a4d4417db332692",
+      "bytes": 5702,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-reference-wave2-2026-09-19-parallel-execution-modes-ko-svg",
+      "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/parallel-execution-modes-ko.svg",
+      "kind": "numerical-architecture",
+      "usedBy": [
+        "ko/index.html"
+      ],
+      "sha256": "819c01c3efd0a187d1549fb1f92dc67974bfa370c385ea0b4337c025ef078285",
+      "bytes": 5730,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-reference-wave2-2026-09-19-rainfall-coverage-en-svg",
+      "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/rainfall-coverage-en.svg",
+      "kind": "numerical-architecture",
+      "usedBy": [
+        "index.html"
+      ],
+      "sha256": "89f1c587177f66a979819da0f31b226f981d13abe8a9999269f8fb258ba835f5",
+      "bytes": 3319,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-reference-wave2-2026-09-19-rainfall-coverage-ko-svg",
+      "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/rainfall-coverage-ko.svg",
+      "kind": "numerical-architecture",
+      "usedBy": [
+        "ko/index.html"
+      ],
+      "sha256": "1280f68ad380bee5a9d2c7a3e3182ccc29cd308ea0d56563d98d7a7dcd5a76e7",
+      "bytes": 3403,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-reference-wave2-2026-09-19-rainfall-spatial-forcing-en-svg",
+      "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/rainfall-spatial-forcing-en.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "index.html"
+      ],
+      "sha256": "4142e82b2165d105c36fc1f926113fb5e0950c3596cb6b55055c7517a8aa8006",
+      "bytes": 6464,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-reference-wave2-2026-09-19-rainfall-spatial-forcing-ko-svg",
+      "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/rainfall-spatial-forcing-ko.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "ko/index.html"
+      ],
+      "sha256": "287dddcfffb2fde982dc84d2a0858cbd6bc75e9391c1349c84c11876a2eac2b2",
+      "bytes": 6472,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-reference-wave2-2026-09-19-reservoir-operation-en-svg",
+      "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/reservoir-operation-en.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "index.html"
+      ],
+      "sha256": "94c0faa512e720c5b77fc4d3525d0e0aec44650a3bbb98b16f8ac705a64c7cc7",
+      "bytes": 4858,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-reference-wave2-2026-09-19-reservoir-operation-ko-svg",
+      "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/reservoir-operation-ko.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "ko/index.html"
+      ],
+      "sha256": "fcd316586360248042e9f6455e43981e3b448c8cb5715e5a67668bd753d106ff",
+      "bytes": 4970,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-reference-wave2-2026-09-19-reservoir-scenario-assessment-en-svg",
+      "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/reservoir-scenario-assessment-en.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "index.html"
+      ],
+      "sha256": "3ab498556965db7e8242b7fa074da807eaca46bdf3698fdfb06500bfd8f5d31a",
+      "bytes": 5517,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-reference-wave2-2026-09-19-reservoir-scenario-assessment-en-webp",
+      "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/reservoir-scenario-assessment-en.webp",
+      "kind": "physical-concept",
+      "usedBy": [],
+      "sha256": "f362921f3cd4e5b53873313d752d1f93396664467673339500b333d8806fe2ba",
+      "bytes": 355408,
+      "status": "retained-inactive-not-current-page",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-reference-wave2-2026-09-19-reservoir-scenario-assessment-ko-svg",
+      "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/reservoir-scenario-assessment-ko.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "ko/index.html"
+      ],
+      "sha256": "38e57be5e94bb252ea6e42352db72c013322b04ef8c7fdc5773396f9b85fe7bd",
+      "bytes": 5294,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-reference-wave2-2026-09-19-result-lifecycle-en-svg",
+      "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/result-lifecycle-en.svg",
+      "kind": "numerical-architecture",
+      "usedBy": [
+        "index.html"
+      ],
+      "sha256": "7c83cc8741b25ff6faf10ce9e4c6e7cb2a91ede4f527ff6edf9c25447e6d5128",
+      "bytes": 3642,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-reference-wave2-2026-09-19-result-lifecycle-ko-svg",
+      "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/result-lifecycle-ko.svg",
+      "kind": "numerical-architecture",
+      "usedBy": [
+        "ko/index.html"
+      ],
+      "sha256": "8a318589e1e72d5df5ab4cf8b1aedcb90b539c7554c930a7fc7d033f51b04fb5",
+      "bytes": 3701,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-reference-wave2-2026-09-19-river-deep-storage-exchange-en-svg",
+      "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/river-deep-storage-exchange-en.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "index.html"
+      ],
+      "sha256": "14a3928dafad3f8b793a8f431ae7789bcf2db7363f22edf22b14d44f054fa371",
+      "bytes": 3839,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-reference-wave2-2026-09-19-river-deep-storage-exchange-ko-svg",
+      "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/river-deep-storage-exchange-ko.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "ko/index.html"
+      ],
+      "sha256": "251c9ea50e5ec169e9e09c2b237b5082d590d598656b1a522e1ca850c01b84ab",
+      "bytes": 3802,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-reference-wave2-2026-09-19-river-floodplain-coupling-en-svg",
+      "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/river-floodplain-coupling-en.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "index.html"
+      ],
+      "sha256": "a63f977f111d53d9e73620691780aae757fcf9ec6e6b8331adacfd04a53573e3",
+      "bytes": 6257,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-reference-wave2-2026-09-19-river-floodplain-coupling-ko-svg",
+      "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/river-floodplain-coupling-ko.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "ko/index.html"
+      ],
+      "sha256": "fc39bfc2e8cc87ad68854b70f07080466d0e4639051bb4c6b385eafa4f2d8018",
+      "bytes": 6247,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-reference-wave2-2026-09-19-river-network-hydraulics-en-svg",
+      "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/river-network-hydraulics-en.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "index.html"
+      ],
+      "sha256": "f96c402bd526c9182e22c8579e14c6e209db5baa4479d75553316215aee002cc",
+      "bytes": 5479,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-reference-wave2-2026-09-19-river-network-hydraulics-ko-svg",
+      "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/river-network-hydraulics-ko.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "ko/index.html"
+      ],
+      "sha256": "71535956e469a35778978f68f8d802829801701031943616f32e5b6aa49ae5e6",
+      "bytes": 5457,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-reference-wave2-2026-09-19-river-result-views-en-svg",
+      "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/river-result-views-en.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "index.html"
+      ],
+      "sha256": "2684c93e2b7f10d00a79cb41b803c0220f40203a9018b9e09a7be0a92556aff2",
+      "bytes": 5406,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-reference-wave2-2026-09-19-river-result-views-ko-svg",
+      "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/river-result-views-ko.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "ko/index.html"
+      ],
+      "sha256": "63fd839159f4cab896e699fde7be32c33dd61b59e29bbd09d40ab5fe6d3ed36d",
+      "bytes": 5473,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-reference-wave2-2026-09-19-riverbed-deep-storage-en-webp",
+      "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/riverbed-deep-storage-en.webp",
+      "kind": "physical-concept",
+      "usedBy": [],
+      "sha256": "9819fa424bb6351524880ef1ea133603e8f3c63baa536a755e1a0511e90dba71",
+      "bytes": 266496,
+      "status": "retained-inactive-not-current-page",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-reference-wave2-2026-09-19-sediment-transport-pathways-en-svg",
+      "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/sediment-transport-pathways-en.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "index.html"
+      ],
+      "sha256": "c52407a8b5f92df11e8bd7fcafe2bceacc21577a5623f2b4a8fe37c892917104",
+      "bytes": 4102,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-reference-wave2-2026-09-19-sediment-transport-pathways-ko-svg",
+      "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/sediment-transport-pathways-ko.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "ko/index.html"
+      ],
+      "sha256": "25bfa1912b207092407fe5d345975dd51c6c1a6f7ca0748c3050fdf374e04c2e",
+      "bytes": 4148,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-reference-wave2-2026-09-19-separate-slope-domains-en-svg",
+      "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/separate-slope-domains-en.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "index.html"
+      ],
+      "sha256": "ae441bffefcd2c19fea4cd4e7fe67e2c98e008b156bd71f8ecd67b609804717e",
+      "bytes": 3611,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-reference-wave2-2026-09-19-separate-slope-domains-ko-svg",
+      "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/separate-slope-domains-ko.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "ko/index.html"
+      ],
+      "sha256": "f60974675c6c534b4d2a7e3692d5f34d258544a2f4fe3e6e2feab3766958ecce",
+      "bytes": 3724,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-reference-wave2-2026-09-19-snow-process-en-svg",
+      "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/snow-process-en.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "index.html"
+      ],
+      "sha256": "a884e8a331897855f43dd37cd64d291da81c3b2c2f7622ea3374243a00b09b2a",
+      "bytes": 4804,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-reference-wave2-2026-09-19-snow-process-ko-svg",
+      "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/snow-process-ko.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "ko/index.html"
+      ],
+      "sha256": "fe32353dd1a18a05dfd02131203eb3b3b722c412970b985037886fa03004c5d9",
+      "bytes": 4873,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-reference-wave2-2026-09-19-state-save-restart-en-svg",
+      "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/state-save-restart-en.svg",
+      "kind": "numerical-architecture",
+      "usedBy": [
+        "index.html"
+      ],
+      "sha256": "17a620100d3055962080c80cafbc92d171b2d1e98c88c4aec7b2387c3b8e4daf",
+      "bytes": 4669,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-reference-wave2-2026-09-19-state-save-restart-ko-svg",
+      "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/state-save-restart-ko.svg",
+      "kind": "numerical-architecture",
+      "usedBy": [
+        "ko/index.html"
+      ],
+      "sha256": "2f67a95f09b62eda32206ab6dc351c9ca8e7a0c1f4c9203891e598ce006fb7b5",
+      "bytes": 4805,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-reference-wave2-2026-09-19-subbasin-comparison-en-svg",
+      "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/subbasin-comparison-en.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "index.html"
+      ],
+      "sha256": "0ade32084e4eb05a50fc9eb2cc03d657f4e54fb36306be7f3805bae550535018",
+      "bytes": 4263,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-reference-wave2-2026-09-19-subbasin-comparison-ko-svg",
+      "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/subbasin-comparison-ko.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "ko/index.html"
+      ],
+      "sha256": "6138a492488f4acd68184abec55f77879d1b29753c09fc7be38e990cca857aac",
+      "bytes": 4321,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-reference-wave2-2026-09-19-watershed-water-balance-en-svg",
+      "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/watershed-water-balance-en.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "index.html"
+      ],
+      "sha256": "41c37c6f67d3fa485a4a256e0848aad9673f61ba15f102d54f161b1b883197b5",
+      "bytes": 2831,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-reference-wave2-2026-09-19-watershed-water-balance-ko-svg",
+      "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/watershed-water-balance-ko.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "ko/index.html"
+      ],
+      "sha256": "42079d88e433675b38b0884f1f8992cd025d08567089e391b1fa0d3a8ce83ab6",
+      "bytes": 2913,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-specific-finite-volume-en-svg",
+      "asset_path": "assets/diagrams/feature-specific/finite-volume-en.svg",
+      "kind": "numerical-architecture",
+      "usedBy": [
+        "index.html"
+      ],
+      "sha256": "4b6261756157a73142b2456cb2950f5a3fe0d33e59aa31028507541ebac9ff8f",
+      "bytes": 4286,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-specific-finite-volume-ko-svg",
+      "asset_path": "assets/diagrams/feature-specific/finite-volume-ko.svg",
+      "kind": "numerical-architecture",
+      "usedBy": [
+        "ko/index.html"
+      ],
+      "sha256": "2c0d5972716f4eee75be94dbb54c0ffc4a72f6ed1c17fdb418f6cd5e10483db2",
+      "bytes": 4371,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-specific-flood-extras-en-svg",
+      "asset_path": "assets/diagrams/feature-specific/flood-extras-en.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "index.html"
+      ],
+      "sha256": "184c31ad2ad6d9ba783439ba7d731bfd35ce3274069a4aaa2d29c8cde4ccd104",
+      "bytes": 8188,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-specific-flood-extras-ko-svg",
+      "asset_path": "assets/diagrams/feature-specific/flood-extras-ko.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "ko/index.html"
+      ],
+      "sha256": "f428594e617b63cf2626e652903a31fbc291324d89be78dace2699bacf27bd5f",
+      "bytes": 8226,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-specific-inputstudio-en-svg",
+      "asset_path": "assets/diagrams/feature-specific/inputstudio-en.svg",
+      "kind": "numerical-architecture",
+      "usedBy": [
+        "index.html"
+      ],
+      "sha256": "61775bf5f0f94b624d51f53be8c906b944256924f996c176724a1049e4eaa49f",
+      "bytes": 6555,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-specific-inputstudio-ko-svg",
+      "asset_path": "assets/diagrams/feature-specific/inputstudio-ko.svg",
+      "kind": "numerical-architecture",
+      "usedBy": [
+        "ko/index.html"
+      ],
+      "sha256": "cc7d9b26d41045330269217b8397e99ccc6aedca5fd9e3694ed90d425588f709",
+      "bytes": 6658,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-specific-netcdf-en-svg",
+      "asset_path": "assets/diagrams/feature-specific/netcdf-en.svg",
+      "kind": "numerical-architecture",
+      "usedBy": [
+        "index.html"
+      ],
+      "sha256": "88a57fd9b9deb0b0229831cf11f2cbf4723016706b6520164bac86c331fffba5",
+      "bytes": 2969,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-specific-netcdf-ko-svg",
+      "asset_path": "assets/diagrams/feature-specific/netcdf-ko.svg",
+      "kind": "numerical-architecture",
+      "usedBy": [
+        "ko/index.html"
+      ],
+      "sha256": "48064c41937724cdbfcd95d5bfdcc0a8c3db6aefe062c16e92ba18c0d9c2db29",
+      "bytes": 3030,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-specific-rain-methods-en-svg",
+      "asset_path": "assets/diagrams/feature-specific/rain-methods-en.svg",
+      "kind": "numerical-architecture",
+      "usedBy": [
+        "index.html"
+      ],
+      "sha256": "af29646f038ab0b24108b556769ba14ee650d2cb852ee2e6fcd94c15728475e6",
+      "bytes": 3801,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-specific-rain-methods-ko-svg",
+      "asset_path": "assets/diagrams/feature-specific/rain-methods-ko.svg",
+      "kind": "numerical-architecture",
+      "usedBy": [
+        "ko/index.html"
+      ],
+      "sha256": "5e37beb2c12c800d19262dcd53f37e0869632f74d376927338e5aa900012167e",
+      "bytes": 3933,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-specific-viewer-en-svg",
+      "asset_path": "assets/diagrams/feature-specific/viewer-en.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "index.html"
+      ],
+      "sha256": "eb95bd185fb62ac42d6208857f4f5043e335db7349d8350e40d78caaa7a7c557",
+      "bytes": 6535,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-specific-viewer-ko-svg",
+      "asset_path": "assets/diagrams/feature-specific/viewer-ko.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "ko/index.html"
+      ],
+      "sha256": "80aee7f01601337eb0c974cb52802669531eef433df2d28a303613c6a62de9db",
+      "bytes": 6611,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-specific-wb-1d2d-en-svg",
+      "asset_path": "assets/diagrams/feature-specific/wb-1d2d-en.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "index.html"
+      ],
+      "sha256": "96738cada313a6b86833a4682303dfc4fc0bfb9d49452a8e47ba112a2a5f85f9",
+      "bytes": 6509,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-specific-wb-1d2d-ko-svg",
+      "asset_path": "assets/diagrams/feature-specific/wb-1d2d-ko.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "ko/index.html"
+      ],
+      "sha256": "9f918ea24ce840107026509fa082f161dcef62346d9ad63950af74c515e93799",
+      "bytes": 6557,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-specific-wb-result-bars-en-svg",
+      "asset_path": "assets/diagrams/feature-specific/wb-result-bars-en.svg",
+      "kind": "verified-simulation-output",
+      "usedBy": [
+        "index.html"
+      ],
+      "sha256": "f204ae76a85b4a5a26b7ce988d8a660a3dcf782ca30713eaab78da69e9026585",
+      "bytes": 4891,
+      "status": "existing-public-result-reference",
+      "provenance": "Existing published water-balance example; no new private basin data imported",
+      "verification": "Original private run was not rerun in website QA; do not extrapolate accuracy",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-specific-wb-result-bars-ko-svg",
+      "asset_path": "assets/diagrams/feature-specific/wb-result-bars-ko.svg",
+      "kind": "verified-simulation-output",
+      "usedBy": [
+        "ko/index.html"
+      ],
+      "sha256": "efd9edbae29923ae7659dcdcefd004eade365ecffcba1fad795b810258e9d1b2",
+      "bytes": 4913,
+      "status": "existing-public-result-reference",
+      "provenance": "Existing published water-balance example; no new private basin data imported",
+      "verification": "Original private run was not rerun in website QA; do not extrapolate accuracy",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-grid-hydrology-dlayer-delayed-baseflow-ko-webp",
+      "asset_path": "assets/diagrams/grid-hydrology/dlayer-delayed-baseflow-ko.webp",
+      "kind": "physical-concept",
+      "usedBy": [],
+      "sha256": "7f27b24af68720d41a12000649243cf454da64b77ba2cc9a4a6155235508be89",
+      "bytes": 55806,
+      "status": "retained-inactive-not-current-page",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-grid-hydrology-evapotranspiration-soil-water-ko-webp",
+      "asset_path": "assets/diagrams/grid-hydrology/evapotranspiration-soil-water-ko.webp",
+      "kind": "physical-concept",
+      "usedBy": [
+        "index.html",
+        "ko/index.html"
+      ],
+      "sha256": "9c28cec184e5b9a3b10e92f8db7b49813ad126ff189f40433d06a72a00e90a9c",
+      "bytes": 54784,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-grid-hydrology-green-ampt-infiltration-ko-webp",
+      "asset_path": "assets/diagrams/grid-hydrology/green-ampt-infiltration-ko.webp",
+      "kind": "physical-concept",
+      "usedBy": [
+        "index.html",
+        "ko/index.html"
+      ],
+      "sha256": "2696a09439c2f2883063062ad339af311887651cbeb9068bff7cbea4d26954ff",
+      "bytes": 58938,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-grid-hydrology-grid-cell-water-cycle-ko-webp",
+      "asset_path": "assets/diagrams/grid-hydrology/grid-cell-water-cycle-ko.webp",
+      "kind": "physical-concept",
+      "usedBy": [],
+      "sha256": "2f61f4ad8586707adcb1ba0dbd2ffb334931e72c1ec5cdcb50f36b986045c5b6",
+      "bytes": 57114,
+      "status": "retained-inactive-not-current-page",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-grid-hydrology-surface-subsurface-runoff-ko-webp",
+      "asset_path": "assets/diagrams/grid-hydrology/surface-subsurface-runoff-ko.webp",
+      "kind": "physical-concept",
+      "usedBy": [
+        "index.html",
+        "ko/index.html"
+      ],
+      "sha256": "97c9c0ff7fa861bc939521117b6b634e85280d1e0ca7741997d1d8c9bfea7157",
+      "bytes": 55014,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-grid-water-cycle-en-svg",
+      "asset_path": "assets/diagrams/grid-water-cycle-en.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "index.html"
+      ],
+      "sha256": "01046d4128baecb32a385de863518453cca4fafcedc2a182e77a2f4ea3e14fe9",
+      "bytes": 7446,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-grid-water-cycle-ko-svg",
+      "asset_path": "assets/diagrams/grid-water-cycle-ko.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "ko/index.html"
+      ],
+      "sha256": "dc3b0b5ceb1877868791b36cbc6a0281b178a6542f72bd0f47ae4b61a0c4b05b",
+      "bytes": 7576,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-model-workflow-en-svg",
+      "asset_path": "assets/diagrams/model-workflow-en.svg",
+      "kind": "numerical-architecture",
+      "usedBy": [
+        "index.html"
+      ],
+      "sha256": "bd47203bb040853bc22a3593c6dca2777abb8ae7a960d77c7508560c98297ea2",
+      "bytes": 5763,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-model-workflow-ko-svg",
+      "asset_path": "assets/diagrams/model-workflow-ko.svg",
+      "kind": "numerical-architecture",
+      "usedBy": [
+        "ko/index.html"
+      ],
+      "sha256": "74129d27efe700b314d8bedc09b17b07c17742ab206e75425084332da3793c68",
+      "bytes": 5857,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-program-workflow-en-svg",
+      "asset_path": "assets/diagrams/program-workflow-en.svg",
+      "kind": "numerical-architecture",
+      "usedBy": [
+        "index.html"
+      ],
+      "sha256": "0de15974b976b30ff67a2950daedba167163acd4395397c3ed1418a056bf12fc",
+      "bytes": 7537,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-program-workflow-ko-svg",
+      "asset_path": "assets/diagrams/program-workflow-ko.svg",
+      "kind": "numerical-architecture",
+      "usedBy": [
+        "ko/index.html"
+      ],
+      "sha256": "63bf46ddb7a0b8bfbfadb8c1939fc8f28f4fd4268f857aa595d7a0af207a1be9",
+      "bytes": 7602,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-rainfall-grid-en-svg",
+      "asset_path": "assets/diagrams/rainfall-grid-en.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "index.html"
+      ],
+      "sha256": "3ff45489a445f71ec3e9c1181ab9840e750dcf75ebf7ba2f87a6ae55ac177bec",
+      "bytes": 9353,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-rainfall-grid-ko-svg",
+      "asset_path": "assets/diagrams/rainfall-grid-ko.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "ko/index.html"
+      ],
+      "sha256": "6a3c5a9f5a0ab234bfe7caca246bc37fae4097e01cb0534d7192b41205f1c19e",
+      "bytes": 9408,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-read-results-en-svg",
+      "asset_path": "assets/diagrams/read-results-en.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "index.html"
+      ],
+      "sha256": "5a630a28ff5ea0cf7f1b79948915c102597c62aa59d0fac1f4a23668418cc4b5",
+      "bytes": 7937,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-read-results-ko-svg",
+      "asset_path": "assets/diagrams/read-results-ko.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "ko/index.html"
+      ],
+      "sha256": "bc7716572d6e8513ba203a5ebb854dac8bd6c498144c537167a8e962880a5635",
+      "bytes": 7895,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-river-floodplain-en-svg",
+      "asset_path": "assets/diagrams/river-floodplain-en.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "index.html"
+      ],
+      "sha256": "6c1c8d3a078603df19006cadd4930608bfdd81390f68b1542e611afd14a7cb4e",
+      "bytes": 12571,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-river-floodplain-ko-svg",
+      "asset_path": "assets/diagrams/river-floodplain-ko.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "ko/index.html"
+      ],
+      "sha256": "a9d97fecfb7ef96f6c3aabca45addb6f667bd875d58a115884419b2cee3cc986",
+      "bytes": 12656,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-thermal-river-response-en-svg",
+      "asset_path": "assets/diagrams/thermal/river-response-en.svg",
+      "kind": "verified-simulation-output",
+      "usedBy": [
+        "index.html"
+      ],
+      "sha256": "034912539309ade257ca05fa4d88edebd87439f126a729ef0dfc12371bd1fb1b",
+      "bytes": 6440,
+      "status": "existing-public-result-reference",
+      "provenance": "THERMAL_VALIDATION.md and assets/diagrams/thermal/endpoint-data.json",
+      "verification": "Original private run was not rerun in website QA; do not extrapolate accuracy",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-thermal-river-response-ko-svg",
+      "asset_path": "assets/diagrams/thermal/river-response-ko.svg",
+      "kind": "verified-simulation-output",
+      "usedBy": [
+        "ko/index.html"
+      ],
+      "sha256": "45a38f9a6cc762a2a09245be002e5343d3424e5c0e6b5970f7cf91d51b8e6966",
+      "bytes": 6432,
+      "status": "existing-public-result-reference",
+      "provenance": "THERMAL_VALIDATION.md and assets/diagrams/thermal/endpoint-data.json",
+      "verification": "Original private run was not rerun in website QA; do not extrapolate accuracy",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-thermal-soil-response-en-svg",
+      "asset_path": "assets/diagrams/thermal/soil-response-en.svg",
+      "kind": "verified-simulation-output",
+      "usedBy": [
+        "index.html"
+      ],
+      "sha256": "4ff14dfa82bd6d5e56de294f4bdeed8394edd72b068c1b3e4342af215ccfa564",
+      "bytes": 7805,
+      "status": "existing-public-result-reference",
+      "provenance": "THERMAL_VALIDATION.md and assets/diagrams/thermal/endpoint-data.json",
+      "verification": "Original private run was not rerun in website QA; do not extrapolate accuracy",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-thermal-soil-response-ko-svg",
+      "asset_path": "assets/diagrams/thermal/soil-response-ko.svg",
+      "kind": "verified-simulation-output",
+      "usedBy": [
+        "ko/index.html"
+      ],
+      "sha256": "efae17f0e9ad82a57a2cee919283163de1ba9ce5dc36090dcac8270cbc3a6fa9",
+      "bytes": 7793,
+      "status": "existing-public-result-reference",
+      "provenance": "THERMAL_VALIDATION.md and assets/diagrams/thermal/endpoint-data.json",
+      "verification": "Original private run was not rerun in website QA; do not extrapolate accuracy",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-thermal-thermal-process-en-svg",
+      "asset_path": "assets/diagrams/thermal/thermal-process-en.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "index.html"
+      ],
+      "sha256": "0aa930cece71c4777a0f8cbd7530431e7956d96fd7942cef497a2f8f0f632c6c",
+      "bytes": 5394,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-thermal-thermal-process-ko-svg",
+      "asset_path": "assets/diagrams/thermal/thermal-process-ko.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "ko/index.html"
+      ],
+      "sha256": "03ed17e39defa5704802f51ad887cf694b31afba17b53e2f55fce9c39bee13b7",
+      "bytes": 5411,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-kdrum-hero-overview-jpg",
+      "asset_path": "assets/kdrum-hero-overview.jpg",
+      "kind": "physical-concept",
+      "usedBy": [],
+      "sha256": "0f538c9da26b4d456f86052a74b97a2a6c6742020d450adf78739e7bb08f26ba",
+      "bytes": 14679,
+      "status": "inactive-damaged-excluded-from-current-pages",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Decode failed in full inventory; repair or replace before any reuse",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-kdrum-symbol-png",
+      "asset_path": "assets/kdrum-symbol.png",
+      "kind": "identity-or-navigation",
+      "usedBy": [
+        "index.html",
+        "ko/index.html",
+        "media.html",
+        "seo-kdrum.html"
+      ],
+      "sha256": "ff439d58cd89af7b79cda447b36243b47ac8ec66c6faf89ce7f02375b4f3b988",
+      "bytes": 10160,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Identity/navigation asset, outside the four technical illustration categories",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-kwater-ci-png",
+      "asset_path": "assets/kwater-ci.png",
+      "kind": "identity-or-navigation",
+      "usedBy": [],
+      "sha256": "58f34151b62e0dfe9efe30863c06d31452cd9cfaf54a3fdff04cbdd3bb32dd43",
+      "bytes": 7203,
+      "status": "retained-inactive-not-current-page",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Identity/navigation asset, outside the four technical illustration categories",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-kwater-research-institute-qr-svg",
+      "asset_path": "assets/kwater-research-institute-qr.svg",
+      "kind": "identity-or-navigation",
+      "usedBy": [],
+      "sha256": "5d75642010959bd05e400a2f847666fa6945f6730e8058b93786a5877e84c470",
+      "bytes": 6468,
+      "status": "retained-inactive-not-current-page",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Identity/navigation asset, outside the four technical illustration categories",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-presentation-2026-09-12-p18-01-model-overview-jpg",
+      "asset_path": "assets/presentation/2026-09-12-p18/01_model_overview.jpg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "media.html"
+      ],
+      "sha256": "7fedd24c22178c53d82459b9b3dce129d5d08e344033da8c664ea364b44aef1f",
+      "bytes": 376111,
+      "status": "historical-public-material-with-current-scope-note",
+      "provenance": "Existing public illustration; historical labels do not establish current implementation",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-presentation-2026-09-12-p18-02-water-cycle-jpg",
+      "asset_path": "assets/presentation/2026-09-12-p18/02_water_cycle.jpg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "media.html"
+      ],
+      "sha256": "c685b20b1607cd3433c8b9b00cce65a00d141fbcd100805159c947e47146fa4a",
+      "bytes": 482391,
+      "status": "historical-public-material-with-current-scope-note",
+      "provenance": "Existing public illustration; historical labels do not establish current implementation",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-presentation-2026-09-12-p18-03-spatial-heterogeneity-jpg",
+      "asset_path": "assets/presentation/2026-09-12-p18/03_spatial_heterogeneity.jpg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "media.html"
+      ],
+      "sha256": "a683524c0b50234dac0c8867f2e7fc30369fbb98a998c3bce71a409668359985",
+      "bytes": 419882,
+      "status": "historical-public-material-with-current-scope-note",
+      "provenance": "Existing public illustration; historical labels do not establish current implementation",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-presentation-2026-09-12-p18-04-end-to-end-workflow-jpg",
+      "asset_path": "assets/presentation/2026-09-12-p18/04_end_to_end_workflow.jpg",
+      "kind": "numerical-architecture",
+      "usedBy": [
+        "media.html"
+      ],
+      "sha256": "2b306845ea06c32b18acdcb53eb9aa6bc49c6af2fefaf6420b30056e86a4d698",
+      "bytes": 404872,
+      "status": "historical-public-material-with-current-scope-note",
+      "provenance": "Existing public illustration; historical labels do not establish current implementation",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-presentation-2026-09-12-p18-05-rainfall-input-jpg",
+      "asset_path": "assets/presentation/2026-09-12-p18/05_rainfall_input.jpg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "media.html"
+      ],
+      "sha256": "760e63cb238b625669d0ddeb427f154451b5dd3a74e607179029fbf7e7aa7eea",
+      "bytes": 411566,
+      "status": "historical-public-material-with-current-scope-note",
+      "provenance": "Existing public illustration; historical labels do not establish current implementation",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-presentation-2026-09-12-p18-06-snow-processes-jpg",
+      "asset_path": "assets/presentation/2026-09-12-p18/06_snow_processes.jpg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "media.html"
+      ],
+      "sha256": "a949c7f281d3e2e1d3610e8cd121a23b3b1427a43e7cfc9e5a05a9d1f5bd7c52",
+      "bytes": 478216,
+      "status": "historical-public-material-with-current-scope-note",
+      "provenance": "Existing public illustration; historical labels do not establish current implementation",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-presentation-2026-09-12-p18-07-continuous-hydrology-jpg",
+      "asset_path": "assets/presentation/2026-09-12-p18/07_continuous_hydrology.jpg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "media.html"
+      ],
+      "sha256": "056f0782975de25116131375155cca839dea5aebf75420691fa29baa769b6d49",
+      "bytes": 498364,
+      "status": "historical-public-material-with-current-scope-note",
+      "provenance": "Existing public illustration; historical labels do not establish current implementation",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-presentation-2026-09-12-p18-08-initial-state-adjustment-jpg",
+      "asset_path": "assets/presentation/2026-09-12-p18/08_initial_state_adjustment.jpg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "media.html"
+      ],
+      "sha256": "1c2550513b1951206cba0b951790c8077c250ab270d60998694e3be60a7edb4a",
+      "bytes": 483725,
+      "status": "historical-public-material-with-current-scope-note",
+      "provenance": "Existing public illustration; historical labels do not establish current implementation",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-presentation-2026-09-12-p18-09-hot-start-jpg",
+      "asset_path": "assets/presentation/2026-09-12-p18/09_hot_start.jpg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "media.html"
+      ],
+      "sha256": "6b9e473bb6bb0ec1f20c27469b48de83cf77ecc59b8ade3c27ad6aba19770908",
+      "bytes": 466092,
+      "status": "historical-public-material-with-current-scope-note",
+      "provenance": "Existing public illustration; historical labels do not establish current implementation",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-presentation-2026-09-12-p18-10-runoff-routing-jpg",
+      "asset_path": "assets/presentation/2026-09-12-p18/10_runoff_routing.jpg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "media.html"
+      ],
+      "sha256": "0eaef13c8c5cba5e5eb98d93c76a73b27db5d0d27e04290b06992fc51f8a0ae6",
+      "bytes": 513046,
+      "status": "historical-public-material-with-current-scope-note",
+      "provenance": "Existing public illustration; historical labels do not establish current implementation",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-presentation-2026-09-12-p18-11-subbasin-calibration-jpg",
+      "asset_path": "assets/presentation/2026-09-12-p18/11_subbasin_calibration.jpg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "media.html"
+      ],
+      "sha256": "d686749192e76623705d78ed2319991788f005c369359e1c72bf2da26c69879e",
+      "bytes": 540316,
+      "status": "historical-public-material-with-current-scope-note",
+      "provenance": "Existing public illustration; historical labels do not establish current implementation",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-presentation-2026-09-12-p18-12-solver-hierarchy-jpg",
+      "asset_path": "assets/presentation/2026-09-12-p18/12_solver_hierarchy.jpg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "media.html"
+      ],
+      "sha256": "5156646c9873f7dcf9e9c7c626642a2b16ab7954ec5e6246c04e19855b3a1eba",
+      "bytes": 543984,
+      "status": "historical-public-material-with-current-scope-note",
+      "provenance": "Existing public illustration; historical labels do not establish current implementation",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-presentation-2026-09-12-p18-13-river-structures-operations-jpg",
+      "asset_path": "assets/presentation/2026-09-12-p18/13_river_structures_operations.jpg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "media.html"
+      ],
+      "sha256": "c337cbd23bac09bab7dc6f838a10ec75c26a5545543568cc9cdd9cc49988e253",
+      "bytes": 551740,
+      "status": "historical-public-material-with-current-scope-note",
+      "provenance": "Existing public illustration; historical labels do not establish current implementation",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-presentation-2026-09-12-p18-14-flood-1d-2d-jpg",
+      "asset_path": "assets/presentation/2026-09-12-p18/14_flood_1d_2d.jpg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "media.html"
+      ],
+      "sha256": "2b55ae23e454e67a57c7345c7935e0dff4d58935c1e4198fa49596f4744aee40",
+      "bytes": 559879,
+      "status": "historical-public-material-with-current-scope-note",
+      "provenance": "Existing public illustration; historical labels do not establish current implementation",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-presentation-2026-09-12-p18-15-sediment-tracer-particles-jpg",
+      "asset_path": "assets/presentation/2026-09-12-p18/15_sediment_tracer_particles.jpg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "media.html"
+      ],
+      "sha256": "70f7afb84731bd747a9826240ec7721a07691f68c078c061d330d33d0c202a5d",
+      "bytes": 527171,
+      "status": "historical-public-material-with-current-scope-note",
+      "provenance": "Existing public illustration; historical labels do not establish current implementation",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-presentation-2026-09-12-p18-16-parallel-computing-jpg",
+      "asset_path": "assets/presentation/2026-09-12-p18/16_parallel_computing.jpg",
+      "kind": "numerical-architecture",
+      "usedBy": [
+        "media.html"
+      ],
+      "sha256": "4ad555a29ace7b4d66d05c5c312ea4229f603b1a67afa568973973ec5feea6bc",
+      "bytes": 528556,
+      "status": "historical-public-material-with-current-scope-note",
+      "provenance": "Existing public illustration; historical labels do not establish current implementation",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-presentation-2026-09-12-p18-17-outputs-verification-jpg",
+      "asset_path": "assets/presentation/2026-09-12-p18/17_outputs_verification.jpg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "media.html"
+      ],
+      "sha256": "05ac43cec47c893b1ade2d8489afbcbe40671c391ba69461456ae537bc11e45c",
+      "bytes": 549953,
+      "status": "historical-public-material-with-current-scope-note",
+      "provenance": "Existing public illustration; historical labels do not establish current implementation",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-presentation-2026-09-12-p18-18-core-value-integration-jpg",
+      "asset_path": "assets/presentation/2026-09-12-p18/18_core_value_integration.jpg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "media.html"
+      ],
+      "sha256": "0f7e8153868aa429b2de79bb3194d4a480270c3377680fb8ea92c1c48f8500e8",
+      "bytes": 586113,
+      "status": "historical-public-material-with-current-scope-note",
+      "provenance": "Existing public illustration; historical labels do not establish current implementation",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-qr-official-KDRUM-QR-PPT-Card-svg",
+      "asset_path": "assets/qr/official/KDRUM_QR_PPT_Card.svg",
+      "kind": "identity-or-navigation",
+      "usedBy": [],
+      "sha256": "a67bed69dc9afa637794c561bc926fe9bbac8e34429db9e7ab31f3be7359e8c7",
+      "bytes": 12075,
+      "status": "retained-inactive-not-current-page",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Identity/navigation asset, outside the four technical illustration categories",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-qr-official-KDRUM-QR-Print-Report-svg",
+      "asset_path": "assets/qr/official/KDRUM_QR_Print_Report.svg",
+      "kind": "identity-or-navigation",
+      "usedBy": [],
+      "sha256": "0f19cec191ef290a1e218f92722388e506921c39ffc255556785ea992ccaa399",
+      "bytes": 12558,
+      "status": "retained-inactive-not-current-page",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Identity/navigation asset, outside the four technical illustration categories",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-qr-official-KDRUM-QR-Standalone-Vector-svg",
+      "asset_path": "assets/qr/official/KDRUM_QR_Standalone_Vector.svg",
+      "kind": "identity-or-navigation",
+      "usedBy": [
+        "index.html",
+        "ko/index.html"
+      ],
+      "sha256": "6c7b4bf418acd430a5599d30e8cb424dc2bd2f6cde4e1faf03ba31435a88f676",
+      "bytes": 10793,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Identity/navigation asset, outside the four technical illustration categories",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-visuals-explainers-01-grid-distributed-jpg",
+      "asset_path": "assets/visuals/explainers/01-grid-distributed.jpg",
+      "kind": "physical-concept",
+      "usedBy": [],
+      "sha256": "721e1b3316920fb337046f6d7f0c32c8370101bba7de08819b62a7b9a323eafe",
+      "bytes": 10401,
+      "status": "inactive-damaged-excluded-from-current-pages",
+      "provenance": "Existing public illustration; historical labels do not establish current implementation",
+      "verification": "Decode failed in full inventory; repair or replace before any reuse",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-visuals-explainers-01-grid-distributed-svg",
+      "asset_path": "assets/visuals/explainers/01-grid-distributed.svg",
+      "kind": "physical-concept",
+      "usedBy": [],
+      "sha256": "625d0d1cf606132d23e1023693236c30f3b76fe9882d2c552a2aa30e08a2f709",
+      "bytes": 3237,
+      "status": "retained-inactive-not-current-page",
+      "provenance": "Existing public illustration; historical labels do not establish current implementation",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-visuals-explainers-02-rainfall-runoff-jpg",
+      "asset_path": "assets/visuals/explainers/02-rainfall-runoff.jpg",
+      "kind": "physical-concept",
+      "usedBy": [],
+      "sha256": "ae3d4d65375a05fb781dfa41546705168778293e74bb16d42299a86ab21b18ce",
+      "bytes": 9326,
+      "status": "inactive-damaged-excluded-from-current-pages",
+      "provenance": "Existing public illustration; historical labels do not establish current implementation",
+      "verification": "Decode failed in full inventory; repair or replace before any reuse",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-visuals-explainers-02-rainfall-runoff-svg",
+      "asset_path": "assets/visuals/explainers/02-rainfall-runoff.svg",
+      "kind": "physical-concept",
+      "usedBy": [],
+      "sha256": "cdc2b2dd74f6ad20ad3c37598de3318b2cd072077b0a482a6e100a8db5e03e23",
+      "bytes": 2906,
+      "status": "retained-inactive-not-current-page",
+      "provenance": "Existing public illustration; historical labels do not establish current implementation",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-visuals-explainers-03-river-1d-jpg",
+      "asset_path": "assets/visuals/explainers/03-river-1d.jpg",
+      "kind": "physical-concept",
+      "usedBy": [],
+      "sha256": "a352674b4bc5317ff3b1a7f4217860ad1b4db47689d4caab55d46ff0ee4c3638",
+      "bytes": 8653,
+      "status": "retained-inactive-not-current-page",
+      "provenance": "Existing public illustration; historical labels do not establish current implementation",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-visuals-explainers-03-river-1d-svg",
+      "asset_path": "assets/visuals/explainers/03-river-1d.svg",
+      "kind": "physical-concept",
+      "usedBy": [],
+      "sha256": "b8f7bbeef8bb1010beccd9fda54d21f5dbb6a2e6e68ba8b5829aa2008f010291",
+      "bytes": 2616,
+      "status": "retained-inactive-not-current-page",
+      "provenance": "Existing public illustration; historical labels do not establish current implementation",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-visuals-explainers-04-flood-2d-svg",
+      "asset_path": "assets/visuals/explainers/04-flood-2d.svg",
+      "kind": "physical-concept",
+      "usedBy": [],
+      "sha256": "117dd925656fcbe3d7c94e56684bc2e807c3541b16a6dbff8a2a36e0ad3e777b",
+      "bytes": 1829,
+      "status": "retained-inactive-not-current-page",
+      "provenance": "Existing public illustration; historical labels do not establish current implementation",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-visuals-explainers-05-coupling-1d2d-svg",
+      "asset_path": "assets/visuals/explainers/05-coupling-1d2d.svg",
+      "kind": "physical-concept",
+      "usedBy": [],
+      "sha256": "4f47ac45bd0d6843eb4b87ee2d149ecc3994f9eaf0f1230837ba7b7c745aa7b3",
+      "bytes": 2879,
+      "status": "retained-inactive-not-current-page",
+      "provenance": "Existing public illustration; historical labels do not establish current implementation",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-visuals-explainers-06-floodviewer-svg",
+      "asset_path": "assets/visuals/explainers/06-floodviewer.svg",
+      "kind": "physical-concept",
+      "usedBy": [],
+      "sha256": "ce9140d0459c990f946cf639a5d98850c8e640d03b4c262ae8fc1c5644c6da5e",
+      "bytes": 2600,
+      "status": "retained-inactive-not-current-page",
+      "provenance": "Existing public illustration; historical labels do not establish current implementation",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-visuals-explainers-07-parallel-svg",
+      "asset_path": "assets/visuals/explainers/07-parallel.svg",
+      "kind": "numerical-architecture",
+      "usedBy": [],
+      "sha256": "46dcba4db16605250a908f2f50a3975d3e75ffaf7a0c3cf61e55c662c40d437c",
+      "bytes": 2437,
+      "status": "retained-inactive-not-current-page",
+      "provenance": "Existing public illustration; historical labels do not establish current implementation",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-visuals-explainers-08-channelbed-svg",
+      "asset_path": "assets/visuals/explainers/08-channelbed.svg",
+      "kind": "physical-concept",
+      "usedBy": [],
+      "sha256": "26e4f969c5b71c8124be0445854fec171861e406ba798c8e65f442cf5040d8f7",
+      "bytes": 2509,
+      "status": "retained-inactive-not-current-page",
+      "provenance": "Existing public illustration; historical labels do not establish current implementation",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-visuals-explainers-09-estuary2dv-svg",
+      "asset_path": "assets/visuals/explainers/09-estuary2dv.svg",
+      "kind": "physical-concept",
+      "usedBy": [],
+      "sha256": "4086b2e4e9ff038a7889e800f8e1a879eb585ca4c1bfc928aed96d938f9b7b82",
+      "bytes": 2525,
+      "status": "retained-inactive-not-current-page",
+      "provenance": "Existing public illustration; historical labels do not establish current implementation",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-visuals-explainers-10-core-svg",
+      "asset_path": "assets/visuals/explainers/10-core.svg",
+      "kind": "physical-concept",
+      "usedBy": [],
+      "sha256": "f03ddbe3efbaef0b76a2fdffb222f186bba7d6b4aa7cffaa9f8f9bf67c0cb941",
+      "bytes": 1907,
+      "status": "retained-inactive-not-current-page",
+      "provenance": "Existing public illustration; historical labels do not establish current implementation",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-visuals-explainers-11-inputstudio-svg",
+      "asset_path": "assets/visuals/explainers/11-inputstudio.svg",
+      "kind": "numerical-architecture",
+      "usedBy": [],
+      "sha256": "ecef811e4d5da434d06071cc8739b9ca5b6c8f0bb6bbe6bc15c99b4915f5bb2a",
+      "bytes": 2493,
+      "status": "inactive-damaged-excluded-from-current-pages",
+      "provenance": "Existing public illustration; historical labels do not establish current implementation",
+      "verification": "Decode failed in full inventory; repair or replace before any reuse",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-visuals-explainers-12-netcdf-output-svg",
+      "asset_path": "assets/visuals/explainers/12-netcdf-output.svg",
+      "kind": "numerical-architecture",
+      "usedBy": [],
+      "sha256": "fd66cd52998aacef137c027956960964fcfc74a2c5e91fd352dc5aa40b2db5a9",
+      "bytes": 2451,
+      "status": "retained-inactive-not-current-page",
+      "provenance": "Existing public illustration; historical labels do not establish current implementation",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-visuals-explainers-13-surface-groundwater-svg",
+      "asset_path": "assets/visuals/explainers/13-surface-groundwater.svg",
+      "kind": "physical-concept",
+      "usedBy": [],
+      "sha256": "662156869727a8e9bf2e68067dde3748b31b955ab1378d47a5639460f4573821",
+      "bytes": 2565,
+      "status": "retained-inactive-not-current-page",
+      "provenance": "Existing public illustration; historical labels do not establish current implementation",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-visuals-features-feature-flood2d-svg",
+      "asset_path": "assets/visuals/features/feature-flood2d.svg",
+      "kind": "physical-concept",
+      "usedBy": [],
+      "sha256": "127a5a5c7bdb67589d51525eec8e61496681ef986478b4a6f35f1b8e2c38d55d",
+      "bytes": 493,
+      "status": "retained-inactive-not-current-page",
+      "provenance": "Existing public illustration; historical labels do not establish current implementation",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-visuals-features-feature-grid-svg",
+      "asset_path": "assets/visuals/features/feature-grid.svg",
+      "kind": "physical-concept",
+      "usedBy": [],
+      "sha256": "84543dc8211a11b578da069d3b8433133b363521871b40e9e240ba3208841732",
+      "bytes": 457,
+      "status": "retained-inactive-not-current-page",
+      "provenance": "Existing public illustration; historical labels do not establish current implementation",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-visuals-features-feature-river1d-svg",
+      "asset_path": "assets/visuals/features/feature-river1d.svg",
+      "kind": "physical-concept",
+      "usedBy": [],
+      "sha256": "146b67f3396508966a437bd81404da3d87a8dce1fb99019223c5752ff2306148",
+      "bytes": 587,
+      "status": "retained-inactive-not-current-page",
+      "provenance": "Existing public illustration; historical labels do not establish current implementation",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-visuals-features-feature-runoff-svg",
+      "asset_path": "assets/visuals/features/feature-runoff.svg",
+      "kind": "physical-concept",
+      "usedBy": [],
+      "sha256": "1873959a6b9ebb059a0f2bef15dba4b0ef74a5002200e204b7b5a23b3eeac838",
+      "bytes": 859,
+      "status": "retained-inactive-not-current-page",
+      "provenance": "Existing public illustration; historical labels do not establish current implementation",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-visuals-kdrum-watershed-hero-approved-jpg",
+      "asset_path": "assets/visuals/kdrum-watershed-hero-approved.jpg",
+      "kind": "physical-concept",
+      "usedBy": [],
+      "sha256": "b7f1853c953837c31b4abbaefbae32b184b42b3784a6969ad5f12b95579b1984",
+      "bytes": 14756,
+      "status": "inactive-damaged-excluded-from-current-pages",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Decode failed in full inventory; repair or replace before any reuse",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-visuals-kdrum-watershed-hero-HQ-jpg",
+      "asset_path": "assets/visuals/kdrum-watershed-hero-HQ.jpg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "index.html",
+        "ko/index.html"
+      ],
+      "sha256": "6958cfcfba75d211c87ef692008ef4eb9b720b629c808ab0a2bb334040508c96",
+      "bytes": 382247,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-visuals-units-unit-flood2d-svg",
+      "asset_path": "assets/visuals/units/unit-flood2d.svg",
+      "kind": "physical-concept",
+      "usedBy": [],
+      "sha256": "382a80c5fe7a09a44333f9bc746832cecfeadc75d552fc75653f4f473fae189f",
+      "bytes": 350,
+      "status": "retained-inactive-not-current-page",
+      "provenance": "Existing public illustration; historical labels do not establish current implementation",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-visuals-units-unit-grid-svg",
+      "asset_path": "assets/visuals/units/unit-grid.svg",
+      "kind": "physical-concept",
+      "usedBy": [],
+      "sha256": "b0fed6039795b6017773b1e3b563592f2905ff3f5c446000cbb8d39be2eb664e",
+      "bytes": 359,
+      "status": "retained-inactive-not-current-page",
+      "provenance": "Existing public illustration; historical labels do not establish current implementation",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-visuals-units-unit-rainfall-svg",
+      "asset_path": "assets/visuals/units/unit-rainfall.svg",
+      "kind": "physical-concept",
+      "usedBy": [],
+      "sha256": "f99d449b40b1f12bdd0b1c8ff3906a924cdc7371506e7a1174c15f629c422622",
+      "bytes": 329,
+      "status": "retained-inactive-not-current-page",
+      "provenance": "Existing public illustration; historical labels do not establish current implementation",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-visuals-units-unit-results-svg",
+      "asset_path": "assets/visuals/units/unit-results.svg",
+      "kind": "physical-concept",
+      "usedBy": [],
+      "sha256": "34ecfc753dea03b7b3fef99073ba36ce076767f21748b662a23e3ce04ada59ec",
+      "bytes": 291,
+      "status": "retained-inactive-not-current-page",
+      "provenance": "Existing public illustration; historical labels do not establish current implementation",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-visuals-units-unit-river1d-svg",
+      "asset_path": "assets/visuals/units/unit-river1d.svg",
+      "kind": "physical-concept",
+      "usedBy": [],
+      "sha256": "9e9c7e5d9391bd558559aed746503744acde1769dcf9cda8a3f914a8bc37a5fe",
+      "bytes": 321,
+      "status": "retained-inactive-not-current-page",
+      "provenance": "Existing public illustration; historical labels do not establish current implementation",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "media-2026-09-12-p18-07-Digital-Reference-png",
+      "asset_path": "media/2026-09-12-p18/07_Digital_Reference.png",
+      "kind": "physical-concept",
+      "usedBy": [],
+      "sha256": "e8d8ad3e5539706e9d7b51af915f2ae73e9e8f52822d896f5585fbea982579af",
+      "bytes": 2989063,
+      "status": "retained-inactive-not-current-page",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "media-2026-10-27-opening-KDRUM-OpeningTitle-v1-1-poster-jpg",
+      "asset_path": "media/2026-10-27-opening/KDRUM_OpeningTitle_v1.1_poster.jpg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "media.html"
+      ],
+      "sha256": "89cb7835910b6e002faf991fd5b8b7b5874417f765ec380ab399769b21bf9ea4",
+      "bytes": 167374,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    }
+  ],
+  "inventoryNote": "Four technical kinds: physical-concept, numerical-architecture, verified-simulation-output, verified-software-screenshot. Branding and QR assets are separately identified. Pending actual results/screenshots remain public:false and are not substituted with synthetic results."
 }

@@ -263,3 +263,10 @@
 .formula{white-space:normal;overflow-wrap:anywhere;line-height:1.6}.method-table-scroll{max-width:100%}
 @media(min-width:801px) and (max-width:1100px){[data-navigation-layout] .hero{padding-top:24px;padding-bottom:22px}.home-introduction{gap:22px;padding-block:12px}.home-research{padding-block:16px}}
 @media(max-width:600px){.feature-methodology{padding:16px}.lifecycle-status dl{grid-template-columns:1fr;gap:5px}.lifecycle-status dd{margin-bottom:10px}.implementation-legend{padding:16px}}
+
+/* Native, self-contained MathML: equations scroll within their own region. */
+.formula { min-width:0; max-width:100%; overflow-x:auto; overflow-y:hidden; padding-block:1rem; overscroll-behavior-inline:contain; }
+.formula math { font-family: "Cambria Math", "STIX Two Math", math; font-size:1.12rem; padding:.25rem; }
+.formula:focus-visible { outline:2px solid #14648c; outline-offset:2px; }
+.method-subtopic { margin-block:1.25rem; padding-block-start:.75rem; border-top:1px solid #c7d6df; }
+@media(max-width:600px){ .formula math { font-size:1rem; } }
