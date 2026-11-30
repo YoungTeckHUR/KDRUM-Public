@@ -1,5 +1,5 @@
 {
-  "revision": "2026-11-13",
+  "revision": "2026-11-30",
   "chapters": [
     {
       "id": "numerical-processes",
@@ -80,6 +80,15 @@
           "equation": "",
           "unitsKo": "",
           "unitsEn": ""
+        },
+        {
+          "headingKo": "실유역 계산 증거와 관측 검증의 차이",
+          "headingEn": "Distinguish basin-run evidence from observation validation",
+          "textKo": "섬진강 단기 동역학파·수온 결합 시험에서 계산 완료와 수치 보존을 확인했습니다. 관측 수위·유량 정확도 및 전체 유역 성능은 별도 평가합니다.",
+          "textEn": "A bounded Seomjin dynamic-wave and temperature trial completed with numerical conservation checks. Observed stage/discharge accuracy and general basin performance require separate evaluation.",
+          "equation": "",
+          "unitsKo": "",
+          "unitsEn": ""
         }
       ],
       "references": [
@@ -127,6 +136,15 @@
           "equation": "Δt ≲ C Δx/(|u|+√(gh))",
           "unitsKo": "천수파 시간해상도의 대표 관계이며, 2D 방향·소스·연계는 추가 제한을 가질 수 있습니다. C를 모든 모드의 동일 상수로 단정하지 않습니다.",
           "unitsEn": "Representative shallow-wave timing relation; 2D directions, sources and coupling can impose additional limits. C is not assumed universal across modes."
+        },
+        {
+          "headingKo": "Full SWE 결합의 지원 범위",
+          "headingEn": "Supported Full SWE coupling scope",
+          "textKo": "작은 격자와 빠른 유속은 시간간격을 제한합니다. 국부관성 결과와 비교할 때 입력·경계·해상도를 동일하게 놓습니다. 최신 1D 동역학파와 Full SWE 결합은 통합 검증이 완료되지 않았습니다.",
+          "textEn": "Small cells and high velocities constrain the timestep. Compare against local inertia using matched inputs, boundaries and resolution. Integrated validation of the latest 1D dynamic-wave to Full SWE combination remains incomplete.",
+          "equation": "",
+          "unitsKo": "",
+          "unitsEn": ""
         }
       ],
       "references": [
@@ -292,7 +310,53 @@
           "headingEn": "Separate initialization and operation checks from observed accuracy",
           "textKo": "섬진강 시험유역에서 온도 기능의 ON/OFF, 저온·고온, 저온 후 고온 전환, 일조시간 조건을 실행했습니다. 초기 온도를 생성한 실행과 저장 상태를 읽은 실행의 온도 결과 일치도 확인했습니다. 일조시간 시험은 기존 수문·증발산을 통한 간접 반응이며 직접 일사 가열을 검증한 시험이 아닙니다. Core v3.0.5.18 정본에서 섬진강 335시간 결합운영과 재시작 시험을 확인했습니다. 실행은 완료되었지만 운영 보고서에는 물수지 경고(2.416%)가 남아 있으며 관측 지온·수온 정확도와 장기 계절 반응은 별도 검증이 필요합니다. 직접 단파·장파복사, 증발·승화 잠열, 하상전도와 동결·하천결빙은 포함하지 않습니다. 온도 NetCDF의 기존 Viewer 실제 표출과 MyWater 공식 배포본 포함 여부는 확인되지 않았습니다.",
           "textEn": "Seomjin trials covered thermal ON/OFF, cool/warm forcing, a cold-to-warm transition and sunshine-duration scenarios. Generated-state and read-state runs also produced matching temperature outputs. Sunshine-duration cases test indirect hydrologic/ET effects, not direct radiative heating. Canonical Core v3.0.5.18 includes Seomjin 335-hour coupled-operation and restart evidence. The run completed with a reported 2.416% water-balance warning; observed soil/river-temperature accuracy and seasonal behavior remain unverified. Direct shortwave/longwave radiation, evaporation/sublimation latent heat, conductive riverbed exchange and freezing/river ice are excluded. Actual temperature rendering in the existing Viewer and inclusion in the MyWater release remain unverified."
+        },
+        {
+          "headingKo": "1D 수온과 연직 2DV 경계의 순차 연결",
+          "headingEn": "Sequential transfer of 1D temperature to 2DV boundaries",
+          "textKo": "선택한 1D 해석 결과의 유량·수위·수온과 별도의 염분 경계로 연직 2DV 영역을 계산합니다. 2DV 내부 수리와 열·염분 상태는 독립적으로 계산하며 1D에 되돌리지 않습니다.",
+          "textEn": "Selected 1D flow, stage and temperature results plus separate salinity boundaries drive a 2DV domain. Its internal hydraulics and heat/salt states are computed independently without feedback to 1D.",
+          "equation": "",
+          "unitsKo": "",
+          "unitsEn": ""
         }
+      ]
+    },
+    {
+      "id": "numerical-estuary",
+      "titleKo": "14 · 종·연직 2DV 수리·열염분 해석",
+      "titleEn": "14 · Longitudinal–vertical hydraulics and thermohaline transport",
+      "sections": [
+        {
+          "headingKo": "실측 단면과 고정 표고층",
+          "headingEn": "Measured sections and fixed-elevation layers",
+          "textKo": "실측 횡단면의 수위별 폭과 층 경계를 이용해 부분 셀의 습윤 단면적 및 체적을 계산합니다. 종방향 공통면의 실제 습윤 개구를 통해 수량을 교환하고 수위 변화에 따라 층의 습윤 상태를 갱신합니다.",
+          "textEn": "Measured section widths and fixed layer elevations define wet areas and partial-cell volumes. Water crosses shared wet openings, and wet-layer states are updated with stage.",
+          "equation": "V = Δx ∫ B(z) dz",
+          "unitsKo": "V [m³], B(z) [m], Δx [m]. 적분은 습윤 층 높이 구간에서 수행합니다.",
+          "unitsEn": "V [m³], B(z) [m], Δx [m]; integrate over the wet layer height."
+        },
+        {
+          "headingKo": "밀도 효과와 보존형 열·염분 수송",
+          "headingEn": "Density effects and conservative heat/salt transport",
+          "textKo": "정수압·Boussinesq 근사를 기반으로 수온·염분에 따른 밀도 변화와 압력경사, 연직 혼합을 고려합니다. 수리계산에서 확정한 물의 이동량과 계면 확산을 사용해 열·염분의 저장 및 경계 교환을 갱신합니다.",
+          "textEn": "Hydrostatic and Boussinesq approximations account for density-dependent pressure gradients and vertical mixing. Accepted hydraulic water transfers and interface diffusion update heat/salt inventories and boundary exchange.",
+          "equation": "d(VC)/dt = ΣF_in − ΣF_out + S_C",
+          "unitsKo": "V는 습윤 체적, C는 수송 상태량, F는 계면 수송률, S_C는 외부 소스입니다. 대표 보존식입니다.",
+          "unitsEn": "V: wet volume, C: transported state, F: interface transport rate, S_C: external source. Representative conservation form."
+        },
+        {
+          "headingKo": "순차 연계와 적용 범위",
+          "headingEn": "Sequential coupling and application scope",
+          "textKo": "최신 Core 소스에 통합되었으며 섬진강 순차 연계와 낙동강 하구 계산·재시작 시험을 수행했습니다. 관측 검보정, 장기 성능 및 최신 실행파일 배포는 별도입니다. 1D→2DV의 순차 해석은 수평 1D–2D 양방향 범람 연계와 구분합니다.",
+          "textEn": "Integrated in the current Core source; bounded Seomjin sequential coupling and Nakdong estuary calculation/restart trials have been performed. Observation-based calibration, long-duration performance and distribution of the latest executable remain separate. Sequential 1D-to-2DV analysis is distinct from bidirectional horizontal 1D–2D flood coupling.",
+          "equation": "",
+          "unitsKo": "",
+          "unitsEn": ""
+        }
+      ],
+      "references": [
+        "fv-theory"
       ]
     }
   ]
