@@ -228,11 +228,11 @@ Map meteorological inputs, account for elevation effects on temperature and use 
 
 **확립된 기능 / Established**
 
-기온에 따라 강수의 눈 비율을 결정하고, 계절·기온·강우 등의 영향을 반영한 경험적 융설량을 적설수량 이내로 제한합니다.
+현재 경로는 기온 지수계수의 계절 및 시간구간 보정과 액체 강우에 의한 경험적 융설 증가를 적용합니다. 풍속을 직접 곱하지 않으며 적설수량으로 융설을 제한합니다.
 
-Partition precipitation by temperature; estimate empirical melt using seasonal, temperature and rainfall effects and limit it to available snow-water storage.
+The current path applies seasonal and interval adjustment of the temperature-index coefficient and empirical rain-on-snow enhancement. Wind speed is not multiplied directly; melt is limited by available SWE.
 
-적용 계산기법 / Implemented method: 기온 기반 강설 분리·경험 융설 / Temperature partition and empirical melt
+적용 계산기법 / Implemented method: 기온 지수법·계절 보정·강우에 의한 융설 증가 / Temperature-index melt with seasonal and rain-on-snow enhancement
 
 입력 / Inputs: 기온·표고·강우·풍속, 경사·D8 방향, 시간대와 적설수량. / Temperature/elevation, rainfall/wind, slope/D8 direction, time of day and snow-water equivalent.
 
@@ -326,17 +326,17 @@ X는 해당 형식이 저장·복원하는 상태 묶음입니다. 저장하지 
 
 **구현 완료 / Implemented**
 
-선택형 지연 복귀량은 가용 저장과 저장비의 비선형 관계로 산정하고, 단계별 가용량과 선택형 심부손실을 제한합니다. 독립적인 공간 대수층 수두 해석은 아닙니다.
+유효 복귀계수 k_eff, 활성 저장량 및 저장비에 따라 계산하고 단계별 최대 복귀량을 제한합니다. 선택형 심부손실과 구분합니다.
 
-Optional delayed return is a nonlinear function of active storage and storage ratio, limited by available volume and optional deep losses. It is not a separate spatial aquifer-head solution.
+Compute return using effective rate k_eff, active storage and storage ratio, then limit per-step return. Distinguish optional deep loss.
 
-적용 계산기법 / Implemented method: 비선형 저장–복귀 관계 / Nonlinear storage–return relation
+적용 계산기법 / Implemented method: 활성 저장량·저장비 기반 비선형 복귀 / Nonlinear active-storage and storage-ratio return
 
 입력 / Inputs: D층 저장, 상부층 유입, 지연 복귀·심부손실 설정, 하류 수위 조건. / D-layer storage, inflow from upper layers, delayed-return/deep-loss settings and downstream-stage conditions.
 
 산출물 / Outputs: 심부 저장 변화, 지연 복귀량·기저유출 기여, 심부손실. / Deep-storage change, delayed return/baseflow contribution and deep loss.
 
-보완 관계식 / Representative relationship: `qᵣ ∝ S_active (S_D/S_max)^m`
+보완 관계식 / Representative relationship: `q_r = k_eff S_active (S_D/S_max)^m`
 
 적용 조건 / Check: 기존 D층을 새로 추가한 기능으로 설명하지 않습니다. 감수곡선과 장기 물수지를 함께 사용해 유역별 계수를 검토합니다. / Do not treat the D layer itself as newly introduced. Assess basin-specific response using recession curves and long-term balance.
 
@@ -378,11 +378,11 @@ Use separate terrain and channel-bed slopes in the corresponding routing calcula
 
 **확립된 기능 / Established**
 
-사면 저장 깊이에 따른 지표·지표하 유량을 결합하고, 보존 잔차의 근을 반복적으로 구합니다. 비음수 저장과 수량 제한을 적용합니다.
+단위폭 유량 q와 유효 공급률 r로 저장 깊이 h의 보존 잔차를 구성합니다. 비음수 깊이와 구간 제한을 적용해 반복 풀이합니다.
 
-Combine surface/subsurface discharge–depth relations and iteratively solve a conservative residual with nonnegative storage and availability constraints.
+Form a storage-depth residual from unit-width flow q and supply rate r. Iterate with nonnegative depth and bracket safeguards.
 
-적용 계산기법 / Implemented method: 비선형 보존형 운동파 반복 풀이 / Nonlinear conservative kinematic-wave iteration
+적용 계산기법 / Implemented method: 비선형 보존 잔차·Newton 보정 및 구간 제한 반복 / Nonlinear conservation residual with safeguarded Newton iteration
 
 입력 / Inputs: 사면 유출, 격자 연결, 경사·길이·조도와 저장상태. / Generated runoff, connectivity, slope, length, roughness and storage.
 
@@ -892,11 +892,11 @@ h [m], q [m²/s], 우변 [m/s]로 환산한 수심 연속식입니다. / Depth h
 
 **구현 완료 · 선택 적용 / Implemented · selected configurations**
 
-기존 운동파 유사 경로는 침식원, 대표 입경, 흐름 운반능 및 침강 특성에 따라 이동·퇴적을 계산합니다. 다중입도·하상변화 완료를 뜻하지 않습니다.
+Govers 계열의 대표 운반능 관계입니다. Everaert 계열의 별도 경로와 침강 계산도 존재합니다. 입경·단위·적용 조건을 구분하며 기존 운동파 유사 범위로 한정합니다.
 
-The legacy kinematic-wave sediment path relates detachment, representative grain size, transport capacity and settling to movement/deposition; it does not imply completed multi-size morphodynamics.
+Representative Govers-family capacity relation; a separate Everaert-family path and settling calculation also exist. Distinguish grain-size units and applicability; limited to legacy kinematic-wave sediment.
 
-적용 계산기법 / Implemented method: 기존 운동파 유사·운반능 / Legacy kinematic-wave sediment and transport capacity
+적용 계산기법 / Implemented method: Govers·Everaert 계열 운반능 및 침강 / Govers/Everaert-family capacity and settling
 
 입력 / Inputs: 토양 침식특성, 경사, 유출량·유속, 유사 공급·저장. / Soil erodibility, slope, runoff/velocity and sediment supply/storage.
 
@@ -916,17 +916,17 @@ The legacy kinematic-wave sediment path relates detachment, representative grain
 
 **구현 완료 · 선택 적용 / Implemented · selected configurations**
 
-기존 운동파 하도 유사 계산은 대표 입경·유속·경사·운반능과 침강을 사용합니다. Govers 계열 선택 경로가 확인되며 최신 LI/DW의 native 유사 지원은 별도 미완료 범위입니다.
+하도 유사 경로는 유속·경사·입경에 의한 운반능과 유사 공급·퇴적을 연결합니다. LI/DW native 유사는 지원 완료로 안내하지 않습니다.
 
-Legacy kinematic-wave channel sediment uses representative grain size, velocity, slope, transport capacity and settling. A Govers-family option exists; native LI/DW sediment support remains incomplete.
+Channel sediment links velocity/slope/grain-size-dependent capacity to supply and deposition. Native LI/DW sediment is not advertised as completed.
 
-적용 계산기법 / Implemented method: 기존 KW 유사 운반능·침강 / Legacy KW sediment capacity and settling
+적용 계산기법 / Implemented method: 기존 운동파 하도 유사·Govers 계열 운반능 / Legacy kinematic-wave channel sediment and Govers-family capacity
 
 입력 / Inputs: 상류·측방 유사 공급, 유량·단면·경사, 운반 특성과 저장량. / Upstream/lateral sediment supply, flow, section, slope and transport/storage properties.
 
 산출물 / Outputs: 구간별 유사 이송·퇴적, 유출 유사량과 질량 변화. / Reach transport/deposition, sediment export and mass change.
 
-보완 관계식 / Representative relationship: `dMₛ/dt = F_in − F_out + E − D`
+보완 관계식 / Representative relationship: `dM_s/dt = F_in − F_out + E − D`
 
 적용 조건 / Check: 기존 운동파 유사 계산의 지원 범위입니다. 최신 LI/DW native 유사 및 완전한 하상변동은 지원 완료로 안내하지 않으며, 관측 검보정과 독립 유사 질량수지 검증은 별도입니다. / Supported legacy kinematic-wave sediment scope. Native LI/DW sediment and complete morphodynamics are not advertised as completed; observation calibration and independent sediment mass balance remain separate.
 
