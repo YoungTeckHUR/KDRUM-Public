@@ -323,3 +323,82 @@ Seomjin trials covered thermal ON/OFF, cool/warm forcing, a cold-to-warm transit
 `Q = ΣQₖ; F_C = ΣQₖCₖ`
 
 **공간·시간 수치기법 / Spatial and temporal methods** — 고정 표고 부분 셀, 보존형 수송, 선택형 플럭스 보정과 반복 선형계 풀이를 적용할 수 있습니다. 실제 해법 선택 및 장기 성능을 구분합니다. / Fixed-elevation partial cells, conservative transport, selectable flux correction and iterative linear solves; distinguish actual solver choice and long-run performance.
+
+
+### 토양온도·하천수온 연계 모의 / Coupled soil & river temperature — 추가 소스 대조 / Further source review
+
+**토양층 열저항과 적설 단열 / Soil-layer resistance and snow insulation**
+
+토양층의 수분 상태에 따른 열물성을 사용하고 적설층 및 토양층의 열저항을 연결하여 대기–토양 경계의 열전달을 계산합니다.
+
+Moisture-dependent thermal properties and combined snow/soil thermal resistances determine atmospheric–soil heat transfer.
+
+`qₕ = (T_air − T_soil)/R_th`
+
+**하천의 보존형 현열수송 / Conservative river sensible-heat transport**
+
+운동파·국부관성파·동역학파의 수락된 물 이동량을 이용해 현열 재고와 유입·유출을 연결합니다. 대기와의 선형 열교환을 포함하며 완전한 복사·잠열 수지와 구분합니다.
+
+Accepted water transfers from kinematic, local-inertial and dynamic-wave routes link sensible-heat inventories to inflows/outflows. Linear atmospheric exchange is distinct from a complete radiative/latent heat budget.
+
+`E = ρcVT; ΔE = E_in − E_out + E_air`
+
+### 1D 하천망 수리 해석 / 1D river-network hydraulics — 추가 소스 대조 / Further source review
+
+**음해 시간적분과 비선형 수렴 / Implicit integration and nonlinear convergence**
+
+후방 오일러법과 TR-BDF2의 각 단계에서 보존 잔차를 구성하고 Newton 반복으로 상태를 보정합니다. 잔차와 선형계 풀이의 수렴을 검사하며 시간간격 민감도와 관측 정확도는 별도입니다.
+
+Backward Euler and TR-BDF2 form conservation residuals at each stage and correct the state with Newton iterations. Residual and linear-solve convergence are checked separately from timestep sensitivity and observational accuracy.
+
+`J δX = −R(X)`
+
+### 2D 완전 천수방정식(Full SWE) / 2D full shallow-water equations (Full SWE) — 추가 소스 대조 / Further source review
+
+**수평 방향별 질량·운동량 플럭스 / Directional mass and momentum fluxes**
+
+수심과 두 방향 운동량을 보존변수로 사용합니다. 정수압과 이류 운동량을 각 방향 플럭스에 포함하고 지형·마찰·외부 소스를 별도로 처리합니다.
+
+Use depth and both horizontal momenta as conserved variables. Directional fluxes include hydrostatic pressure and advective momentum, with separate terrain, friction and external sources.
+
+`F = (hu, hu² + gh²/2, huv)ᵀ; G = (hv, huv, hv² + gh²/2)ᵀ`
+
+**선택형 Riemann 경계 해법 / Selectable Riemann interface solvers**
+
+HLL, HLLC 및 HLLC-Hybrid 계산 경로가 구현되어 있습니다. Hybrid는 면 상태에 따라 HLL 또는 HLLC를 선택합니다. 실제 지원 격자·경계·연계 조합은 별도 확인합니다.
+
+HLL, HLLC and HLLC-Hybrid flux paths are implemented. The hybrid selects HLL or HLLC according to interface conditions; supported grid, boundary and coupling combinations remain scoped.
+
+### Estuary2DV 종·연직 2차원 하구 해석 / Estuary2DV longitudinal–vertical estuary hydraulics — 추가 소스 대조 / Further source review
+
+**EOS-80 밀도와 경압력 / EOS-80 density and baroclinic pressure**
+
+수온·염분을 이용하는 EOS-80 선택 경로와 다른 밀도 근사 경로가 존재합니다. 밀도 피드백을 활성화한 경우 정수압 적분과 밀도 차에 의한 압력경사를 수리계산에 연결합니다.
+
+An EOS-80 temperature/salinity density path and alternative density approximations exist. When density feedback is enabled, hydrostatic pressure integration and density-driven pressure gradients enter hydraulics.
+
+`ρ = ρ_EOS80(T,S); ∂p/∂z = −ρg`
+
+**종·연직 수리 지배방정식 / Longitudinal–vertical governing relations**
+
+폭평균 흐름의 대표식은 연속성과 종방향 운동량 보존, 연직 정수압 관계로 구성됩니다. 실제 계산에서는 단면 폭과 습윤 체적을 사용하는 부분 셀 및 계면 교환으로 이산화합니다.
+
+The representative width-averaged physical framework comprises continuity, longitudinal momentum and vertical hydrostatic balance. Actual discretization uses partial-cell wet volumes, section widths and interface exchange.
+
+`∂(Bu)/∂x + ∂(Bw)/∂z = 0; Du/Dt = −(1/ρ₀)∂p/∂x + mixing + friction`
+
+**염분 FCT와 선택형 연직 혼합 / Salt FCT and selectable vertical mixing**
+
+염분 수송의 선택형 FCT(Flux-Corrected Transport)는 저차 보존형 결과에 제한된 보정 플럭스를 적용하고 농도 범위·질량보존을 검사합니다. Richardson 수 기반 혼합 경로는 지원 조건에서 선택합니다.
+
+Optional salt FCT applies limited correction fluxes to a low-order conservative solution and checks concentration bounds and conservation. Richardson-number mixing is selectable within supported configurations.
+
+`Ri = −(g/ρ₀)(∂ρ/∂z)/(∂u/∂z)²`
+
+**반음해 수위계산과 분산 GMRES / Semi-implicit surface calculation and distributed GMRES**
+
+선택형 반음해 자유수면 계산과 분산 GMRES(Generalized Minimal Residual) 선형계 풀이를 지원하는 계산 경로가 포함됩니다. Owned 방식은 영역별 상태를 유지하고 인접 영역 자료를 교환합니다. 출력·재시작 및 실제 장기 성능은 별도 검증합니다.
+
+Selectable semi-implicit free-surface and distributed GMRES (Generalized Minimal Residual) linear-solve paths are included. Owned execution retains domain-local state and exchanges neighboring-domain data. Output/restart and long-run performance remain separately evaluated.
+
+`Ax = b; r = b − Ax`
