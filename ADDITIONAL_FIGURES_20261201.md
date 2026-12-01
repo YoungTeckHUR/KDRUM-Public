@@ -11,3 +11,7 @@ Integrated the ten bilingual SVGs from `visuals/detail-followup-20261201`, with 
 Pre-PR static validation: all 47 capability sections per language retained; eight primary-figure mappings per language checked; SVG dimensions and source blob identity checked; unrelated feature sections unchanged; figure insertion order and manifest entries checked. Browser/CI verification and live Pages deployment are separate and must be confirmed before public acceptance.
 
 Source review: https://github.com/YoungTeckHUR/KDRUM-Public/tree/visuals/detail-followup-20261201/review/visual-detail-followup
+
+## Rainfall elevation correction — 2026-12-02
+
+Added the supplied bilingual rain-elevation schematic to cap-rain-qc, retaining both related reference links. Original SVG blobs retained. Source and calculation notes: https://github.com/YoungTeckHUR/KDRUM-Public/tree/visuals/rain-elevation-qc-20261202/review/rain-elevation-qc . Static checks retain 47 capabilities per language and all other sections unchanged. Browser and deployment verification pending.
