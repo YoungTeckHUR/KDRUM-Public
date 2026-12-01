@@ -1,0 +1,101 @@
+{
+  "revision": "2026-12-01",
+  "kind": "physical-concept",
+  "conditions": "Explanatory schematics, not observations, numerical results, or approved operating schedules. Time bars indicate illustrative windows, not discharge magnitudes.",
+  "items": [
+    {
+      "topic": "kinematic",
+      "asset_path": "assets/diagrams/additional-figures-20261201/kinematic-ko.svg",
+      "language": "ko",
+      "title": "사면에서 하도까지의 운동파",
+      "alt": "사면에서 단위폭 유량 q가 경사를 따라 흐른다. 하도는 상류 및 측방 유입을 받아 횡단면 전체를 지나는 유량 Q를 전달한다.",
+      "caption": "사면의 q는 단위폭당 유량(m²/s)이고 하도의 Q는 횡단면 전체 유량(m³/s)입니다. 각 영역은 자체 저장과 유량 관계로 운동파를 추적합니다.",
+      "anchors": [
+        "cap-kw-hill",
+        "cap-kw-river"
+      ],
+      "width": 720,
+      "height": 683,
+      "bytes": 3633,
+      "sha256": "f6f07f13202561f03ae5d985f7e63b2b45389e1c090137ec48b689ff478656a1"
+    },
+    {
+      "topic": "cell-face",
+      "asset_path": "assets/diagrams/additional-figures-20261201/cell-face-ko.svg",
+      "language": "ko",
+      "title": "한 격자면에서 무엇을 계산할까",
+      "alt": "두 셀의 같은 경계면을 비교한다. 국부관성은 면 유량을 갱신하며, Full SWE는 질량 및 두 방향 운동량의 플럭스를 구한다.",
+      "caption": "국부관성은 국부가속도·수면경사·마찰로 면 유량을 갱신합니다. Full SWE는 좌우 상태에서 이류 운동량과 정수압을 포함하는 수치 플럭스를 산정합니다. 화살표는 면의 양의 방향 예시입니다.",
+      "anchors": [
+        "cap-local-inertia",
+        "cap-fullswe"
+      ],
+      "width": 720,
+      "height": 610,
+      "bytes": 3732,
+      "sha256": "521c6ab8064ef2d869bd20bd0d054eb48c7e193d984147f69b5cdda56ed90ecc"
+    },
+    {
+      "topic": "dam-arrivals",
+      "asset_path": "assets/diagrams/additional-figures-20261201/dam-arrivals-ko.svg",
+      "language": "ko",
+      "title": "두 댐의 방류가 하류에서 만날 때",
+      "alt": "A와 B 댐이 같은 하류 지점으로 연결된다. 대안 1에서는 도달 구간이 겹치고 대안 2에서는 B의 방류를 늦춰 나누어 도달한다.",
+      "caption": "동일한 유입·초기조건에서 B댐 방류 시작 시각만 바꾼 개념 예시입니다. 막대는 시간 구간을 나타냅니다. 실제 대안은 하도 추적에 따른 도달·감쇠, 하류 허용유량 초과와 댐별 저류 변화를 함께 비교합니다.",
+      "anchors": [
+        "cap-dam-scenario"
+      ],
+      "width": 720,
+      "height": 756,
+      "bytes": 4802,
+      "sha256": "8aee8de6b1bd1dee5067b1fefb3cb005ef57f15cd1a40b920a959e90b7ed3351"
+    },
+    {
+      "topic": "kinematic",
+      "asset_path": "assets/diagrams/additional-figures-20261201/kinematic-en.svg",
+      "language": "en",
+      "title": "Kinematic waves from slope to channel",
+      "alt": "A slope conveys flow per unit width q. The channel routes upstream and lateral inflow as discharge Q through area A.",
+      "caption": "Hillslope q is discharge per unit width. Channel Q is discharge through the full cross-section. Each domain routes water using its own storage–flow relation.",
+      "anchors": [
+        "cap-kw-hill",
+        "cap-kw-river"
+      ],
+      "width": 720,
+      "height": 683,
+      "bytes": 3568,
+      "sha256": "f7e151acdfe1f47063d5f98a65701b61d6b0edeefa74ce0fcbdaad297ff9cfe9"
+    },
+    {
+      "topic": "cell-face",
+      "asset_path": "assets/diagrams/additional-figures-20261201/cell-face-en.svg",
+      "language": "en",
+      "title": "What crosses a shared cell face?",
+      "alt": "The same face illustrates a discharge update for local inertia and mass and momentum fluxes for Full SWE.",
+      "caption": "Local inertia retains local acceleration, water-surface slope and friction. Full SWE evaluates face fluxes including advective momentum and hydrostatic pressure. Arrows illustrate a positive face direction.",
+      "anchors": [
+        "cap-local-inertia",
+        "cap-fullswe"
+      ],
+      "width": 720,
+      "height": 610,
+      "bytes": 3596,
+      "sha256": "e472e5dbb49320e7b109fc285afb9129f4ce0ea5b28dacfba265f5f02d7c1e13"
+    },
+    {
+      "topic": "dam-arrivals",
+      "asset_path": "assets/diagrams/additional-figures-20261201/dam-arrivals-en.svg",
+      "language": "en",
+      "title": "When releases from two dams meet",
+      "alt": "Dams A and B drain to one control point. Arrival windows overlap in the first example and separate when B releases later in the second.",
+      "caption": "Conceptual comparison with common inflows and initial conditions. Only the release timing at B changes. Bars denote time windows. Actual scenarios compare routed arrival and attenuation, downstream exceedance and storage changes at each dam.",
+      "anchors": [
+        "cap-dam-scenario"
+      ],
+      "width": 720,
+      "height": 756,
+      "bytes": 4749,
+      "sha256": "be0d685eaa010d56c1cdf32c5c0d19c1d4358f18730800ebca493c3d331fff6a"
+    }
+  ]
+}
