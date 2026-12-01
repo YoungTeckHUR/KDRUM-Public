@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="704" height="454" viewBox="0 0 704 454" xml:lang="en" role="img" aria-labelledby="title desc">
+<title id="title">From hillslope to stream</title><desc id="desc">A solid arrow follows the sloping land surface into a stream. A dashed arrow reaches the same stream laterally through soil layer C. A thin vertical arrow shows rainfall infiltrating the slope.</desc>
+<defs><clipPath id="terrain"><path d="M28 173 C105 174 146 186 214 208 C288 230 324 246 390 266 C453 285 492 297 511 309 C524 319 528 343 540 366 C552 389 567 405 588 400 C613 394 623 365 634 347 C646 326 655 316 678 314 L678 427 L28 427 Z"/></clipPath><pattern id="grains" width="43" height="24" patternUnits="userSpaceOnUse"><circle cx="4" cy="7" r="1.25" fill="#7f7c63" opacity=".42"/><circle cx="27" cy="17" r="1" fill="#7f7c63" opacity=".35"/><path d="m35 5 3 -0.8" stroke="#7f7c63" opacity=".28" stroke-width="1.5" stroke-linecap="round"/></pattern><pattern id="deepgrains" width="48" height="26" patternUnits="userSpaceOnUse"><path d="m8 6 4 1 m24 11 5 1" fill="none" stroke="#788674" opacity=".35" stroke-width="1.4" stroke-linecap="round"/></pattern></defs>
+<rect width="704" height="454" fill="#f8f9f4"/>
+<g font-family="Noto Sans CJK KR, Malgun Gothic, Apple SD Gothic Neo, Arial, sans-serif">
+<text x="27" y="57" font-size="41" font-weight="750" fill="#163c47" text-anchor="start">From hillslope to stream</text>
+<path d="M43 107 C38 107 35 103 36 99 C36 94 41 90 47 90 C49 80 60 77 68 83 C74 72 87 72 94 82 C103 79 111 83 114 92 C120 92 125 96 124 101 C123 105 120 107 115 107 Z" stroke="#87acb0" stroke-width="2" fill="#d8e8e8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M51 119 l-5 10 M73 116 l-7 15 M94 118 l-6 11 M114 118 l-5 10 M60 140 l-5 11 M86 136 l-5 12 M107 140 l-4 8" stroke="#68a5ae" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="137" y="106" font-size="25" font-weight="600" fill="#3e686b" text-anchor="start">Rain</text>
+<path d="M28 173 C105 174 146 186 214 208 C288 230 324 246 390 266 C453 285 492 297 511 309 C524 319 528 343 540 366 C552 389 567 405 588 400 C613 394 623 365 634 347 C646 326 655 316 678 314 L678 427 L28 427 Z" stroke="none" stroke-width="1" fill="#dfceaa" stroke-linecap="round" stroke-linejoin="round" />
+<g clip-path="url(#terrain)">
+<path d="M0 0 H704 V454 H0 Z" stroke="none" stroke-width="1" fill="url(#grains)" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M23 267 C118 268 181 280 255 290 C332 299 410 331 476 350 C514 357 527 360 559 369 C593 379 635 381 685 378 L690 454 H20 Z" stroke="#9eaa94" stroke-width="1.6" fill="#cad7bf" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M23 267 C118 268 181 280 255 290 C332 299 410 331 476 350 C514 357 527 360 559 369 C593 379 635 381 685 378 L690 454 H20 Z" stroke="none" stroke-width="1" fill="url(#deepgrains)" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 394 C109 384 198 389 283 405 S428 441 516 431 C579 421 629 425 703 434 L705 464 H0 Z" stroke="#c2bda6" stroke-width="1.8" fill="#dcd8c3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M22 183 C95 182 148 196 216 217 C290 239 327 256 388 275 S489 306 514 321" stroke="#b8a079" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<path d="M527.5 334 C531 345 534 355 540 366 C552 389 567 405 588 400 C613 394 623 365 634 347 Q637.5 340 642.5 334 Z" stroke="none" stroke-width="1" fill="#a5d8e0" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M527.5 334 H642.5" stroke="#3b879d" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M566 351 q10 2 17 0 m10 0 q6 1 12 0 M585 374 q6 1 11 0" stroke="#e9f8f7" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M28 173 C105 174 146 186 214 208 C288 230 324 246 390 266 C453 285 492 297 511 309" stroke="#667e5c" stroke-width="4.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M511 309 C524 319 528 343 540 366 C552 389 567 405 588 400 C613 394 623 365 634 347 C646 326 655 316 678 314" stroke="#776f5d" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M28 427 H678" stroke="#c3c7b7" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M93 160 Q95 174 95 191 V241" stroke="#537f81" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 6"/>
+<path d="M89 234 L95 244 L101 234" stroke="#537f81" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="113" y="240" font-size="25" font-weight="650" fill="#395e61" text-anchor="start">Infiltration</text>
+<path d="M173 187 C235 205 295 228 356 248 S463 280 501 298 C517 306 523 315 537 326" stroke="#fffbed" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M173 187 C235 205 295 228 356 248 S463 280 501 298 C517 306 523 315 537 326" stroke="#166382" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M535 316 L548 338 L526 329 Z" stroke="none" stroke-width="1" fill="#166382" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M132 348 C206 348 264 348 320 354 C397 362 455 371 510 372 Q529 372 545 373" stroke="#f1f3de" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M132 348 C206 348 264 348 320 354 C397 362 455 371 510 372 Q529 372 545 373" stroke="#0c6e62" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="15 8"/>
+<path d="M542 365 L557 373 L542 381 Z" stroke="none" stroke-width="1" fill="#0c6e62" stroke-linecap="round" stroke-linejoin="round" />
+<text x="312" y="161" font-size="32" font-weight="750" fill="#135b78" text-anchor="start">Surface runoff</text>
+<path d="M377 176 L377 215 L360 242" stroke="#52829a" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="360" cy="248" r="4" fill="#166382"/>
+<text x="50" y="322" font-size="30" font-weight="750" fill="#095d54" text-anchor="start">Layer C lateral flow</text>
+<path d="M236 325 L246 339" stroke="#3d7e70" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="604" y="269" font-size="28" font-weight="700" fill="#175d75" text-anchor="middle">Stream</text>
+<path d="M604 280 L595 320" stroke="#568e98" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+</g></svg>

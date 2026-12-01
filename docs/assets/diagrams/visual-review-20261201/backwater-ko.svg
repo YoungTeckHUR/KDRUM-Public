@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="590" viewBox="0 0 680 590" role="img" lang="ko" xml:lang="ko" aria-labelledby="title desc">
+<title id="title">하류 수위가 오르면</title><desc id="desc">같은 하도의 종단면에서 하류 수위를 올리면 기준 수면선보다 높은 수면이 상류측까지 이어진다. 두 경우 모두 물은 하류로 흐른다.</desc>
+<defs><pattern id="sediment" width="19" height="17" patternUnits="userSpaceOnUse"><path d="M3 8l4 -2m7 9l2 -1" stroke="#aa976e" stroke-opacity=".38" stroke-width="1.25" stroke-linecap="round"/></pattern></defs>
+<rect width="680" height="590" fill="#fff"/>
+<g font-family="Noto Sans CJK KR, Noto Sans KR, Malgun Gothic, Apple SD Gothic Neo, Arial, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<text x="34" y="46" font-size="22" font-weight="600" fill="#43636a" text-anchor="start" >하천 종단면  /  완경사 · 아임계 흐름</text>
+<text x="33" y="102" font-size="47" font-weight="700" fill="#143b44" text-anchor="start" >하류 수위가 오르면</text>
+<path d="M36 154h41" fill="none" stroke="#275377" stroke-width="4" stroke-dasharray="8 7"/>
+<text x="88" y="162" font-size="25" font-weight="550" fill="#25434a" text-anchor="start" >기준 수면선</text>
+<path d="M295 154h41" fill="none" stroke="#006f72" stroke-width="5"/>
+<text x="348" y="162" font-size="25" font-weight="550" fill="#25434a" text-anchor="start" >상승 후 수면선</text>
+<g id="longitudinal-profiles">
+ <path d="M44 260L598 394V414H44Z" fill="#ede6d7"/>
+ <path d="M44 260L598 394V414H44Z" fill="url(#sediment)"/>
+ <path d="M44 205L598 339V394L44 260Z" fill="#dceef3"/>
+ <path d="M44 205C215 246 350 265 598 267L598 339Z" fill="#9eddd5"/>
+ <path d="M44 260L598 394" stroke="#725f44" stroke-width="4" fill="none"/>
+ <path d="M44 205L598 339" stroke="#275377" stroke-width="4" stroke-dasharray="9 8" fill="none"/>
+ <path d="M44 205C215 246 350 265 598 267" stroke="#006f72" stroke-width="5" fill="none"/>
+ <path d="M598 267V339" stroke="#799a9c" stroke-width="1.5" stroke-dasharray="4 4" fill="none"/>
+ <path d="M607 339h16M615 339v-71m-6 9l6 -9l6 9" stroke="#935015" stroke-width="3" fill="none"/>
+ <path d="M575 220h23l17 22v13" fill="none" stroke="#935015" stroke-width="2"/>
+ <path d="M151 324l22 -25" fill="none" stroke="#725f44" stroke-width="2.2"/>
+ </g>
+<text x="567" y="224" font-size="24" font-weight="600" fill="#84460f" text-anchor="end" >하류 수위 상승</text>
+<text x="144" y="345" font-size="25" font-weight="550" fill="#69583f" text-anchor="end" >하상</text>
+<text x="44" y="454" font-size="24" font-weight="650" fill="#25434a" text-anchor="start" >상류측</text>
+<text x="598" y="454" font-size="24" font-weight="650" fill="#25434a" text-anchor="end" >하류측</text>
+<text x="349" y="454" font-size="24" font-weight="600" fill="#005b64" text-anchor="end" >흐름 방향</text>
+<path d="M360 445h48m-10 -7l10 7l-10 7" fill="none" stroke="#005b64" stroke-width="3.8"/>
+<path d="M34 484H646" stroke="#c6d7d7" stroke-width="1.4"/>
+<text x="34" y="527" font-size="23" font-weight="500" fill="#28484e" text-anchor="start" >운동파는 하상경사를 이용해 유량을 추적합니다.</text>
+<text x="34" y="562" font-size="23" font-weight="500" fill="#28484e" text-anchor="start" >배수위 영향을 해석하려면 수면경사를 반영해야 합니다.</text>
+</g></svg>

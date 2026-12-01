@@ -35,6 +35,16 @@ jobs:
           }
 
           approved_binary_assets = {
+              'docs/assets/diagrams/visual-review-20261201/snowmelt-1280.webp': {
+                  'max_bytes': 378694,
+                  'magic': b'RIFF',
+                  'sha256': '45bc30c14cc081a9ba0ddf1a3a2a4a2f6f13c5c3f2e0121f757c5fc764f43ef5',
+              },
+              'docs/assets/diagrams/visual-review-20261201/snowmelt-640.webp': {
+                  'max_bytes': 101526,
+                  'magic': b'RIFF',
+                  'sha256': 'e0e732709285a3265b3f044caaeb9e58c2c8bb90ee861aba1ae68619b3fe2f1f',
+              },
               'docs/assets/results-20261130/viewer-1d-profile.png': {
                   'max_bytes': 112477,
                   'magic': b'\x89PNG\r\n\x1a\n',

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="660" viewBox="0 0 800 660" role="img" aria-labelledby="title description" xml:lang="ko">
+<title id="title">증발산과 토양수분</title><desc id="description">노출된 토양에서 증발한 물과 뿌리에서 흡수되어 잎에서 증산된 물이 대기로 이동한다. 기상조건이 결정하는 기준 증발산과 달리 실제 증발산은 층별 가용수량의 제약을 받는다.</desc>
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#eef8f7"/><stop offset="1" stop-color="#fafcf6"/></linearGradient>
+ <linearGradient id="soil" x2="0.1" y2="1"><stop stop-color="#e3c59a"/><stop offset="1" stop-color="#f3e2c8"/></linearGradient>
+ <clipPath id="frame"><rect x="31" y="146" width="738" height="393" rx="17"/></clipPath>
+ <marker id="blue" markerUnits="userSpaceOnUse" markerWidth="26" markerHeight="26" viewBox="0 0 26 26" refX="19" refY="13" orient="auto"><path d="M0 2L23 13L0 24Z" fill="#137ba8"/></marker>
+ <marker id="green" markerUnits="userSpaceOnUse" markerWidth="26" markerHeight="26" viewBox="0 0 26 26" refX="19" refY="13" orient="auto"><path d="M0 2L23 13L0 24Z" fill="#087457"/></marker>
+ </defs><rect width="800" height="660" rx="20" fill="#fff"/><g font-family="'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic',Arial,sans-serif">
+<text x="35" y="60" fill="#143c48" font-size="40" font-weight="700" text-anchor="start">증발산과 토양수분</text>
+<path d="M34 86H765" fill="none" stroke="#c9d9d9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(51 114)" fill="none" stroke="#a76b17" stroke-width="2.7" stroke-linecap="round"><circle r="8" fill="#f7d68b"/><path d="M0-15v-3M0 15v3M15 0h3M-15 0h-3M10.5-10.5l2-2M-10.5 10.5l-2 2M10.5 10.5l2 2M-10.5-10.5l-2-2"/></g>
+<text x="82" y="125" fill="#3b5559" font-size="29" font-weight="550" text-anchor="start">기상조건에 따른 기준 증발산 ET₀</text>
+<g clip-path="url(#frame)"><rect x="31" y="146" width="738" height="393" fill="url(#sky)"/>
+ <path d="M22 374Q140 361 254 378T467 375Q609 354 776 372V543H22Z" fill="url(#soil)"/>
+ <path d="M24 460Q164 431 293 459T526 461Q638 441 775 453V544H24Z" fill="#d6b484" opacity=".46"/>
+ <path d="M24 502Q179 488 331 514T615 504Q681 490 777 499" stroke="#a78661" opacity=".39" stroke-width="2" fill="none"/>
+ <path d="M22 374Q140 361 254 378T467 375Q609 354 776 372" fill="none" stroke="#8a7959" stroke-width="4"/>
+ </g>
+<path d="M451 375C448 396 432 412 423 431S414 472 395 497" fill="none" stroke="#876649" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M451 375C453 400 469 407 477 426S496 461 499 480" fill="none" stroke="#876649" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M452 375C446 411 455 430 449 454S449 483 438 507" fill="none" stroke="#876649" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M435 409Q407 416 390 441T358 468" fill="none" stroke="#876649" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M422 435Q399 441 389 455L368 465" fill="none" stroke="#876649" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M414 467Q399 475 391 484" fill="none" stroke="#876649" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M463 410Q483 413 495 422L511 436" fill="none" stroke="#876649" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M479 433Q496 433 510 446L527 452" fill="none" stroke="#876649" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M486 450Q482 469 490 487" fill="none" stroke="#876649" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M451 452Q438 457 434 474" fill="none" stroke="#876649" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M448 477Q457 483 455 495" fill="none" stroke="#876649" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M388 442L373 446L366 451" fill="none" stroke="#876649" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M497 422Q507 425 512 421" fill="none" stroke="#876649" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M451 376C452 337 463 290 458 252" fill="none" stroke="#4b7957" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M452 344Q430 331 414 289" fill="none" stroke="#4b7957" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M456 314Q475 300 486 280" fill="none" stroke="#4b7957" stroke-width="4.1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M452 365Q433 357 423 342" fill="none" stroke="#4b7957" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(458 268) rotate(-68) scale(0.64)"><path d="M0 0 C12 -17 28 -19 47 -16 C40 -2 20 10 0 0Z" fill="#42916b" stroke="#34785b" stroke-width="1.6"/><path d="M2 0 Q22 -6 40 -13" fill="none" stroke="#c5dbc0" stroke-width="1.8"/></g>
+<g transform="translate(459 279) rotate(188) scale(0.73)"><path d="M0 0 C12 -17 28 -19 47 -16 C40 -2 20 10 0 0Z" fill="#42916b" stroke="#34785b" stroke-width="1.6"/><path d="M2 0 Q22 -6 40 -13" fill="none" stroke="#c5dbc0" stroke-width="1.8"/></g>
+<g transform="translate(459 285) rotate(-12) scale(0.78)"><path d="M0 0 C12 -17 28 -19 47 -16 C40 -2 20 10 0 0Z" fill="#42916b" stroke="#34785b" stroke-width="1.6"/><path d="M2 0 Q22 -6 40 -13" fill="none" stroke="#c5dbc0" stroke-width="1.8"/></g>
+<g transform="translate(414 292) rotate(222) scale(0.7)"><path d="M0 0 C12 -17 28 -19 47 -16 C40 -2 20 10 0 0Z" fill="#42916b" stroke="#34785b" stroke-width="1.6"/><path d="M2 0 Q22 -6 40 -13" fill="none" stroke="#c5dbc0" stroke-width="1.8"/></g>
+<g transform="translate(422 309) rotate(175) scale(0.71)"><path d="M0 0 C12 -17 28 -19 47 -16 C40 -2 20 10 0 0Z" fill="#42916b" stroke="#34785b" stroke-width="1.6"/><path d="M2 0 Q22 -6 40 -13" fill="none" stroke="#c5dbc0" stroke-width="1.8"/></g>
+<g transform="translate(430 325) rotate(218) scale(0.64)"><path d="M0 0 C12 -17 28 -19 47 -16 C40 -2 20 10 0 0Z" fill="#42916b" stroke="#34785b" stroke-width="1.6"/><path d="M2 0 Q22 -6 40 -13" fill="none" stroke="#c5dbc0" stroke-width="1.8"/></g>
+<g transform="translate(481 287) rotate(-55) scale(0.69)"><path d="M0 0 C12 -17 28 -19 47 -16 C40 -2 20 10 0 0Z" fill="#42916b" stroke="#34785b" stroke-width="1.6"/><path d="M2 0 Q22 -6 40 -13" fill="none" stroke="#c5dbc0" stroke-width="1.8"/></g>
+<g transform="translate(474 299) rotate(-5) scale(0.67)"><path d="M0 0 C12 -17 28 -19 47 -16 C40 -2 20 10 0 0Z" fill="#42916b" stroke="#34785b" stroke-width="1.6"/><path d="M2 0 Q22 -6 40 -13" fill="none" stroke="#c5dbc0" stroke-width="1.8"/></g>
+<g transform="translate(463 312) rotate(2) scale(0.68)"><path d="M0 0 C12 -17 28 -19 47 -16 C40 -2 20 10 0 0Z" fill="#42916b" stroke="#34785b" stroke-width="1.6"/><path d="M2 0 Q22 -6 40 -13" fill="none" stroke="#c5dbc0" stroke-width="1.8"/></g>
+<g transform="translate(429 350) rotate(198) scale(0.73)"><path d="M0 0 C12 -17 28 -19 47 -16 C40 -2 20 10 0 0Z" fill="#42916b" stroke="#34785b" stroke-width="1.6"/><path d="M2 0 Q22 -6 40 -13" fill="none" stroke="#c5dbc0" stroke-width="1.8"/></g>
+<g transform="translate(454 336) rotate(-22) scale(0.72)"><path d="M0 0 C12 -17 28 -19 47 -16 C40 -2 20 10 0 0Z" fill="#42916b" stroke="#34785b" stroke-width="1.6"/><path d="M2 0 Q22 -6 40 -13" fill="none" stroke="#c5dbc0" stroke-width="1.8"/></g>
+<path d="M171 364C160 344 182 322 177 301S168 270 178 247" fill="none" stroke="#137ba8" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#blue)"/>
+<path d="M495 272C529 263 535 240 551 218" fill="none" stroke="#087457" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#green)"/>
+<text x="62" y="213" fill="#12678e" font-size="32" font-weight="700" text-anchor="start">토양 증발</text>
+<text x="492" y="192" fill="#0b654e" font-size="31" font-weight="700" text-anchor="start">식생 증산</text>
+<path d="M542 387h11v108h-11" fill="none" stroke="#835e3b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" />
+<text x="572" y="435" fill="#5d4835" font-size="28" font-weight="650" text-anchor="start">뿌리층의</text>
+<text x="572" y="475" fill="#5d4835" font-size="28" font-weight="650" text-anchor="start">토양수분</text>
+<path d="M38 571V634" fill="none" stroke="#117568" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="62" y="592" fill="#183e49" font-size="30" font-weight="650" text-anchor="start">실제 증발산은 층별로 이용할 수 있는</text>
+<text x="62" y="633" fill="#183e49" font-size="30" font-weight="650" text-anchor="start">물의 양에 따라 제한됩니다.</text>
+</g></svg>
