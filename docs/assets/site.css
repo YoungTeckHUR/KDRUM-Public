@@ -284,3 +284,8 @@
 .salinity-explore{margin:.75rem 0 0}
 .salinity-explore .button{white-space:normal;min-height:44px}
 @media(max-width:700px){.concept-thumbnail-grid{grid-template-columns:1fr!important}.model-content .reviewed-figure{width:100%;margin-inline:0}.reviewed-figure figcaption{font-size:.9rem}}
+
+/* Keep reviewed captions readable inside the narrower feature workspace. */
+.concept-card.reviewed-figure .media-body{min-width:0;max-width:100%}
+.concept-card.reviewed-figure .media-body p{white-space:normal;word-break:normal;overflow-wrap:anywhere;hyphens:auto;min-width:0}
+@media(max-width:1200px){.model-content .concept-overview-grid{grid-template-columns:minmax(0,1fr)}.model-content .concept-master{width:100%;max-width:850px;margin-inline:auto!important}}
