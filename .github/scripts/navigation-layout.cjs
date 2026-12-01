@@ -13,7 +13,7 @@ const community=require('./community-center-preview.cjs');
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const tr=(l,k,e)=>l==='ko'?k:e;
 const gallery={ga:'green-ampt-infiltration',runoff:'surface-subsurface-runoff',et:'evapotranspiration-soil-water',dlayer:'dlayer-delayed-baseflow'};
-function asset(item,lang,pre=''){
+function baseAsset(item,lang,pre=''){
  const revised=require('./visual-review-20261201.cjs').asset(item.id,lang,pre);if(revised)return revised;
  if(engineering.asset(item,lang,pre))return engineering.asset(item,lang,pre);
  if(item.id==='temperature')return thermal.asset(lang,pre);
@@ -22,6 +22,8 @@ function asset(item,lang,pre=''){
  if(gallery[item.id])return {src:pre+'assets/diagrams/grid-hydrology/'+gallery[item.id]+'-ko.webp',width:960,height:540,caption:item[lang],shared:false,koreanLabels:true};
  return null;
 }
+const additional=require('./additional-figures-20261201.cjs');
+function asset(item,lang,pre=''){return additional.asset(item.id,lang,pre)||baseAsset(item,lang,pre);}
 function validateAssets(data){
  const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');
  for(const lang of ['ko','en']){
@@ -29,7 +31,7 @@ function validateAssets(data){
   for(const item of data.items){const pic=asset(item,lang);if(!pic)continue;
    const bytes=fs.readFileSync(path.join(__dirname,'../../docs',pic.src));
    const hash=crypto.createHash('sha256').update(bytes).digest('hex');
-   if(seen.has(hash))throw Error('Repeated primary illustration: '+seen.get(hash)+' / '+item.id+' ('+lang+')');
+   if(seen.has(hash)&&!additional.approvedShare(seen.get(hash),item.id,lang))throw Error('Repeated primary illustration: '+seen.get(hash)+' / '+item.id+' ('+lang+')');
    seen.set(hash,item.id);
   }
  }
@@ -57,7 +59,7 @@ function resultExample(item,lang,pre=''){
  return `<figure class="figure result-example"><a class="result-example-image" href="${src}" data-enlarge data-caption="${esc(caption)}" aria-label="${esc(label)}"><img src="${src}" alt="${esc(alt)}" width="1200" height="720" loading="lazy" decoding="async"></a><figcaption><small>${esc(note)}</small><a href="${src}" data-enlarge data-caption="${esc(caption)}">${more}</a></figcaption></figure>`;
 }
 function capability(item,lang,pre,{badge,data,repo,reading}){
- const L=(k,e)=>tr(lang,k,e),suffix=lang==='ko'?'Ko':'En',guide=guidance.get(item.id,lang),pic=asset(item,lang,pre);
+ const L=(k,e)=>tr(lang,k,e),suffix=lang==='ko'?'Ko':'En',guide=guidance.get(item.id,lang),pic=baseAsset(item,lang,pre);
  const scope=L('개념 설명용이며 실제 모의 결과나 프로그램 화면이 아닙니다.','Concept illustration, not a simulation result or software screenshot.');
  const caption=(engineering.asset(item,lang)?.caption||focused.get(item.id,lang)?.caption||guide.figure)+(pic?.koreanLabels&&lang==='en'?' Image labels are in Korean.':'');
  const image=pic?`<figure class="figure feature-reference" data-reference-feature="${item.id}"><a class="feature-reference-image" href="${pic.src}" data-enlarge data-caption="${esc(caption+' '+scope)}" aria-label="${esc(L('그림 확대: ','Enlarge: ')+item[lang])}"><img src="${pic.src}" alt="${esc(caption)}" width="${pic.width}" height="${pic.height}" loading="lazy" decoding="async"></a><figcaption><small>${L('개념도 · 실제 계산 결과나 프로그램 화면이 아닙니다.','Concept illustration · not model output or a software screenshot.')}${pic.koreanLabels&&lang==='en'?' Korean labels.':''}</small><a href="${pic.src}" data-enlarge data-caption="${esc(caption+' '+scope)}">${L('확대해서 보기 ↗','Enlarge ↗')}</a></figcaption></figure>`:(item.id==='wq'?`<p class="no-active-illustration">${L('현재 빌드에서는 수질 계산이 비활성 상태입니다.','Water-quality calculations are disabled in the current build.')}</p>`:'');

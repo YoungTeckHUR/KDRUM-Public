@@ -323,6 +323,7 @@ const reviewedVisuals=[
     "provenance": "2026-12-01 reviewed bilingual scientific schematic"
   }
 ];
+reviewedVisuals.push(...require('./additional-figures-20261201.cjs').inventory);
 const revisedMap=new Map(reviewedVisuals.map(a=>[a.asset_path,a]));
 const docs=path.resolve(__dirname,'../../docs');
 function walk(d){return fs.readdirSync(d,{withFileTypes:true}).flatMap(e=>e.isDirectory()?walk(path.join(d,e.name)):[path.join(d,e.name)]);}
