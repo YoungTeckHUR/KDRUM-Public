@@ -1,0 +1,106 @@
+[
+  {
+    "file": "assets/kinematic-ko.svg",
+    "language": "ko",
+    "title": "사면에서 하도까지의 운동파",
+    "alt": "사면에서 단위폭 유량 q가 경사를 따라 흐른다. 하도는 상류 및 측방 유입을 받아 횡단면 전체를 지나는 유량 Q를 전달한다.",
+    "caption": "사면의 q는 단위폭당 유량(m²/s)이고 하도의 Q는 횡단면 전체 유량(m³/s)입니다. 각 영역은 자체 저장과 유량 관계로 운동파를 추적합니다.",
+    "anchors": [
+      "cap-kw-hill",
+      "cap-kw-river"
+    ]
+  },
+  {
+    "file": "assets/cell-face-ko.svg",
+    "language": "ko",
+    "title": "한 격자면에서 무엇을 계산할까",
+    "alt": "두 셀의 같은 경계면을 비교한다. 국부관성은 면 유량을 갱신하며, Full SWE는 질량 및 두 방향 운동량의 플럭스를 구한다.",
+    "caption": "국부관성은 국부가속도·수면경사·마찰로 면 유량을 갱신합니다. Full SWE는 좌우 상태에서 이류 운동량과 정수압을 포함하는 수치 플럭스를 산정합니다. 화살표는 면의 양의 방향 예시입니다.",
+    "anchors": [
+      "cap-local-inertia",
+      "cap-fullswe"
+    ]
+  },
+  {
+    "file": "assets/dam-arrivals-ko.svg",
+    "language": "ko",
+    "title": "두 댐의 방류가 하류에서 만날 때",
+    "alt": "A와 B 댐이 같은 하류 지점으로 연결된다. 대안 1에서는 도달 구간이 겹치고 대안 2에서는 B의 방류를 늦춰 나누어 도달한다.",
+    "caption": "동일한 유입·초기조건에서 B댐 방류 시작 시각만 바꾼 개념 예시입니다. 막대는 시간 구간을 나타냅니다. 실제 대안은 하도 추적에 따른 도달·감쇠, 하류 허용유량 초과와 댐별 저류 변화를 함께 비교합니다.",
+    "anchors": [
+      "cap-dam-scenario"
+    ]
+  },
+  {
+    "file": "assets/thermal-paths-ko.svg",
+    "language": "ko",
+    "title": "토양과 하천에서 열이 이동하는 방향",
+    "alt": "토양층 사이 열전도와 하천 종단을 따라 물이 운반하는 열, 수면의 대기 열교환을 표시한다.",
+    "caption": "토양층 간 열전도 방향은 온도 경사에 따라 바뀝니다. 하천은 이동하는 물의 양과 수온에 따라 현열을 전달합니다. 수면의 열교환도 조건에 따라 방향이 바뀝니다.",
+    "anchors": [
+      "cap-temperature"
+    ]
+  },
+  {
+    "file": "assets/tracer-budget-ko.svg",
+    "language": "ko",
+    "title": "보존성 물질의 이동과 질량수지",
+    "alt": "두 시각에 농도봉우리가 하류로 이동하고 넓어지는 개념곡선과 구간 내 주입을 포함한 질량수지.",
+    "caption": "순간 주입 후 하류로 이동하며 퍼지는 개념 예시입니다. 농도 곡선은 모의값이 아닙니다. 저장 질량은 구간별 수체적과 농도로 집계합니다.",
+    "anchors": [
+      "cap-dye"
+    ]
+  },
+  {
+    "file": "assets/kinematic-en.svg",
+    "language": "en",
+    "title": "Kinematic waves from slope to channel",
+    "alt": "A slope conveys flow per unit width q. The channel routes upstream and lateral inflow as discharge Q through area A.",
+    "caption": "Hillslope q is discharge per unit width. Channel Q is discharge through the full cross-section. Each domain routes water using its own storage–flow relation.",
+    "anchors": [
+      "cap-kw-hill",
+      "cap-kw-river"
+    ]
+  },
+  {
+    "file": "assets/cell-face-en.svg",
+    "language": "en",
+    "title": "What crosses a shared cell face?",
+    "alt": "The same face illustrates a discharge update for local inertia and mass and momentum fluxes for Full SWE.",
+    "caption": "Local inertia retains local acceleration, water-surface slope and friction. Full SWE evaluates face fluxes including advective momentum and hydrostatic pressure. Arrows illustrate a positive face direction.",
+    "anchors": [
+      "cap-local-inertia",
+      "cap-fullswe"
+    ]
+  },
+  {
+    "file": "assets/dam-arrivals-en.svg",
+    "language": "en",
+    "title": "When releases from two dams meet",
+    "alt": "Dams A and B drain to one control point. Arrival windows overlap in the first example and separate when B releases later in the second.",
+    "caption": "Conceptual comparison with common inflows and initial conditions. Only the release timing at B changes. Bars denote time windows. Actual scenarios compare routed arrival and attenuation, downstream exceedance and storage changes at each dam.",
+    "anchors": [
+      "cap-dam-scenario"
+    ]
+  },
+  {
+    "file": "assets/thermal-paths-en.svg",
+    "language": "en",
+    "title": "How heat moves in soil and rivers",
+    "alt": "Heat conducts between soil layers, travels with water along the river, and is exchanged at the surface.",
+    "caption": "The thermal gradient sets the direction of soil conduction. River water transports sensible heat with its flow. Surface heat exchange can change direction.",
+    "anchors": [
+      "cap-temperature"
+    ]
+  },
+  {
+    "file": "assets/tracer-budget-en.svg",
+    "language": "en",
+    "title": "Tracer movement and mass balance",
+    "alt": "Conceptual concentration profiles shift and spread downstream, with a reach balance including injected mass.",
+    "caption": "Illustrative profiles after a pulse injection. Stored mass is evaluated using water volume and concentration in each reach.",
+    "anchors": [
+      "cap-dye"
+    ]
+  }
+]
