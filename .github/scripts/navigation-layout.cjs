@@ -14,6 +14,7 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const tr=(l,k,e)=>l==='ko'?k:e;
 const gallery={ga:'green-ampt-infiltration',runoff:'surface-subsurface-runoff',et:'evapotranspiration-soil-water',dlayer:'dlayer-delayed-baseflow'};
 function asset(item,lang,pre=''){
+ const revised=require('./visual-review-20261201.cjs').asset(item.id,lang,pre);if(revised)return revised;
  if(engineering.asset(item,lang,pre))return engineering.asset(item,lang,pre);
  if(item.id==='temperature')return thermal.asset(lang,pre);
  if(focused.get(item.id,lang,pre))return focused.get(item.id,lang,pre);

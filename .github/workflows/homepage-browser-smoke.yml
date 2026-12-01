@@ -45,6 +45,11 @@ jobs:
           cat /tmp/kdrum-http.log
           exit 1
 
+      - name: Verify reviewed assets and salinity explorer
+        env:
+          BASE_URL: http://127.0.0.1:8000/KDRUM-Public
+        run: node .github/scripts/visual-review-audit.cjs
+
       - name: Verify compact layout, content preservation and image links
         env:
           BASE_URL: http://127.0.0.1:8000/KDRUM-Public

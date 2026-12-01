@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="722" viewBox="0 0 760 722" role="img" aria-labelledby="title desc" xml:lang="en">
+<title id="title">Green–Ampt infiltration</title><desc id="desc">A vertical dimension in the soil profile marks wetting-front depth z_f. The horizontal interval Δθ in the accompanying profile is the difference between saturated and initial volumetric water content. The shaded area equals F, the product of Δθ and z_f.</desc>
+<defs>
+<pattern id="wet" width="50" height="38" patternUnits="userSpaceOnUse"><path d="M4 12q3.5 -4 7 0M30 28q3 -3 7 0" fill="none" stroke="#5aa6a4" stroke-opacity=".32" stroke-width="1.8"/></pattern>
+<pattern id="dry" width="44" height="41" patternUnits="userSpaceOnUse"><circle cx="9" cy="11" r="1.6" fill="#b3905f" opacity=".58"/><path d="M27 30l5 -2 4 1" stroke="#b3905f" stroke-opacity=".45" fill="none" stroke-width="1.4"/></pattern>
+<pattern id="storage" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><line x1="0" y1="0" x2="0" y2="12" stroke="#167a81" stroke-opacity=".27" stroke-width="2.5"/></pattern>
+</defs><rect width="760" height="722" fill="white"/>
+<g font-family="Noto Sans CJK KR, Noto Sans KR, Arial, sans-serif">
+<text x="28" y="67" text-anchor="start" font-size="45" font-weight="750" fill="#123746">Green–Ampt infiltration</text>
+<text x="30" y="109" text-anchor="start" font-size="25" font-weight="500" fill="#405d65">A wetting front advances into homogeneous soil</text>
+<path d="M30,140 L729,140" fill="none" stroke="#c7d7d9" stroke-width="1.5" stroke-linecap="round"/>
+<text x="32" y="184" text-anchor="start" font-size="28" font-weight="700" fill="#153b47">Soil profile</text>
+<text x="405" y="184" text-anchor="start" font-size="28" font-weight="700" fill="#153b47">Water content θ</text>
+<text x="112" y="246" text-anchor="start" font-size="23" font-weight="550" fill="#576364">Surface</text>
+<text x="316" y="223" text-anchor="end" font-size="20" font-weight="650" fill="#147681">Infiltration</text>
+<rect x="108" y="265" width="231" height="153" fill="#c3e7df"/><rect x="108" y="265" width="231" height="153" fill="url(#wet)"/><rect x="108" y="418" width="231" height="111" fill="#f1e3cb"/><rect x="108" y="418" width="231" height="111" fill="url(#dry)"/>
+<path d="M108,265 L339,265" fill="none" stroke="#524c3d" stroke-width="4" stroke-linecap="round"/>
+<path d="M108,529 L339,529" fill="none" stroke="#c6b599" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M274,238 L274,294" fill="none" stroke="#18748a" stroke-width="3" stroke-linecap="round"/>
+<path d="M269,287 L274,296 L279,287" fill="none" stroke="#18748a" stroke-width="3" stroke-linejoin="round"/>
+<path d="M300,234 L300,294" fill="none" stroke="#18748a" stroke-width="3" stroke-linecap="round"/>
+<path d="M295,287 L300,296 L305,287" fill="none" stroke="#18748a" stroke-width="3" stroke-linejoin="round"/>
+<text x="124" y="340" text-anchor="start" font-size="29" font-weight="700" fill="#175b5b">Wetted soil</text>
+<text x="124" y="404" text-anchor="start" font-size="22" font-weight="700" fill="#126875">Wetting front</text>
+<text x="124" y="485" text-anchor="start" font-size="26" font-weight="650" fill="#775c35">Initial state</text>
+<path d="M108,418 L339,418" fill="none" stroke="#106b72" stroke-width="4" stroke-linecap="round" stroke-dasharray="9 5"/>
+<path d="M339,418 L504,418" fill="none" stroke="#719699" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 6"/>
+<path d="M48,265 L107,265" fill="none" stroke="#a6b7b7" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M48,418 L107,418" fill="none" stroke="#a6b7b7" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M67,265 L67,317" fill="none" stroke="#33646b" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M62,276 L67,265 L72,276" fill="none" stroke="#33646b" stroke-width="2.4"/>
+<path d="M67,418 L67,366" fill="none" stroke="#33646b" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M62,407 L67,418 L72,407" fill="none" stroke="#33646b" stroke-width="2.4"/>
+<text x="67" y="347" text-anchor="middle" font-size="30" font-weight="650" fill="#204952">z<tspan dy="6" font-size="72%">f</tspan><tspan dy="-6">&#8203;</tspan></text>
+<path d="M413,265 L724,265" fill="none" stroke="#5b7276" stroke-width="2" stroke-linecap="round"/>
+<path d="M716 260 l9 5 -9 5" stroke="#5b7276" stroke-width="2" fill="none"/>
+<path d="M413,265 L413,530" fill="none" stroke="#5b7276" stroke-width="2" stroke-linecap="round"/>
+<path d="M408 522 l5 9 5 -9" stroke="#5b7276" stroke-width="2" fill="none"/>
+<path d="M504,260 L504,273" fill="none" stroke="#4b686e" stroke-width="2" stroke-linecap="round"/>
+<text x="504" y="244" text-anchor="middle" font-size="29" font-weight="650" fill="#153b47">θ<tspan dy="6" font-size="72%">i</tspan><tspan dy="-6">&#8203;</tspan></text>
+<path d="M669,260 L669,273" fill="none" stroke="#4b686e" stroke-width="2" stroke-linecap="round"/>
+<text x="669" y="244" text-anchor="middle" font-size="29" font-weight="650" fill="#153b47">θ<tspan dy="6" font-size="72%">s</tspan><tspan dy="-6">&#8203;</tspan></text>
+<rect x="504" y="267" width="165" height="151" fill="#d5ede7"/><rect x="504" y="267" width="165" height="151" fill="url(#storage)"/>
+<path d="M504,268 L504,418" fill="none" stroke="#679996" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 5"/>
+<path d="M669 267 V418 H504 V528" fill="none" stroke="#0b656a" stroke-width="5" stroke-linejoin="round"/>
+<text x="586" y="321" text-anchor="middle" font-size="32" font-weight="700" fill="#145b62">Δθ</text>
+<path d="M510,340 L664,340" fill="none" stroke="#226970" stroke-width="2" stroke-linecap="round"/>
+<path d="M519 335l-9 5 9 5M655 335l9 5 -9 5" stroke="#226970" stroke-width="2.4" fill="none"/>
+<rect x="30" y="557" width="700" height="143" rx="11" fill="#edf6f4"/>
+<text x="48" y="595" text-anchor="start" font-size="24" font-weight="700" fill="#153b47">Cumulative infiltration depth</text>
+<text x="49" y="661" text-anchor="start" font-size="42" font-weight="650" fill="#0e5960">F = Δθ · z<tspan dy="6" font-size="72%">f</tspan><tspan dy="-6">&#8203;</tspan></text>
+<text x="435" y="611" text-anchor="start" font-size="28" font-weight="600" fill="#153b47">F, z<tspan dy="6" font-size="72%">f</tspan><tspan dy="-6">&#8203;</tspan>  [m]</text>
+<text x="435" y="663" text-anchor="start" font-size="24" font-weight="600" fill="#153b47">Δθ = θ<tspan dy="6" font-size="72%">s</tspan><tspan dy="-6">&#8203;</tspan> − θ<tspan dy="6" font-size="72%">i</tspan><tspan dy="-6">&#8203;</tspan>  [m³/m³]</text>
+</g></svg>
