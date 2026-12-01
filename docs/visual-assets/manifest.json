@@ -102,6 +102,156 @@
       "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
     },
     {
+      "conditions": "Explanatory schematic; not an observed or numerical result or approved operating schedule",
+      "caption": {
+        "ko": "국부관성은 국부가속도·수면경사·마찰로 면 유량을 갱신합니다. Full SWE는 좌우 상태에서 이류 운동량과 정수압을 포함하는 수치 플럭스를 산정합니다. 화살표는 면의 양의 방향 예시입니다.",
+        "en": "Local inertia retains local acceleration, water-surface slope and friction. Full SWE evaluates face fluxes including advective momentum and hydrostatic pressure. Arrows illustrate a positive face direction."
+      },
+      "resolution": {
+        "width": 720,
+        "height": 610,
+        "scalable": true
+      },
+      "publicReview": "approved-for-website-visual-review",
+      "id": "assets-diagrams-additional-figures-20261201-cell-face-en-svg",
+      "asset_path": "assets/diagrams/additional-figures-20261201/cell-face-en.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "index.html"
+      ],
+      "sha256": "e472e5dbb49320e7b109fc285afb9129f4ce0ea5b28dacfba265f5f02d7c1e13",
+      "bytes": 3596,
+      "status": "current-public-illustration",
+      "provenance": "2026-12-01 supplied bilingual scientific comparison schematic",
+      "verification": "Original supplied asset byte identity verified; browser/layout checks separate from model validation",
+      "replacement": "Replace the independent source asset; update reviewed bilingual metadata, intrinsic dimensions and safety checksum where required."
+    },
+    {
+      "conditions": "Explanatory schematic; not an observed or numerical result or approved operating schedule",
+      "caption": {
+        "ko": "국부관성은 국부가속도·수면경사·마찰로 면 유량을 갱신합니다. Full SWE는 좌우 상태에서 이류 운동량과 정수압을 포함하는 수치 플럭스를 산정합니다. 화살표는 면의 양의 방향 예시입니다.",
+        "en": "Local inertia retains local acceleration, water-surface slope and friction. Full SWE evaluates face fluxes including advective momentum and hydrostatic pressure. Arrows illustrate a positive face direction."
+      },
+      "resolution": {
+        "width": 720,
+        "height": 610,
+        "scalable": true
+      },
+      "publicReview": "approved-for-website-visual-review",
+      "id": "assets-diagrams-additional-figures-20261201-cell-face-ko-svg",
+      "asset_path": "assets/diagrams/additional-figures-20261201/cell-face-ko.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "ko/index.html"
+      ],
+      "sha256": "521c6ab8064ef2d869bd20bd0d054eb48c7e193d984147f69b5cdda56ed90ecc",
+      "bytes": 3732,
+      "status": "current-public-illustration",
+      "provenance": "2026-12-01 supplied bilingual scientific comparison schematic",
+      "verification": "Original supplied asset byte identity verified; browser/layout checks separate from model validation",
+      "replacement": "Replace the independent source asset; update reviewed bilingual metadata, intrinsic dimensions and safety checksum where required."
+    },
+    {
+      "conditions": "Explanatory schematic; not an observed or numerical result or approved operating schedule",
+      "caption": {
+        "ko": "동일한 유입·초기조건에서 B댐 방류 시작 시각만 바꾼 개념 예시입니다. 막대는 시간 구간을 나타냅니다. 실제 대안은 하도 추적에 따른 도달·감쇠, 하류 허용유량 초과와 댐별 저류 변화를 함께 비교합니다.",
+        "en": "Conceptual comparison with common inflows and initial conditions. Only the release timing at B changes. Bars denote time windows. Actual scenarios compare routed arrival and attenuation, downstream exceedance and storage changes at each dam."
+      },
+      "resolution": {
+        "width": 720,
+        "height": 756,
+        "scalable": true
+      },
+      "publicReview": "approved-for-website-visual-review",
+      "id": "assets-diagrams-additional-figures-20261201-dam-arrivals-en-svg",
+      "asset_path": "assets/diagrams/additional-figures-20261201/dam-arrivals-en.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "index.html"
+      ],
+      "sha256": "be0d685eaa010d56c1cdf32c5c0d19c1d4358f18730800ebca493c3d331fff6a",
+      "bytes": 4749,
+      "status": "current-public-illustration",
+      "provenance": "2026-12-01 supplied bilingual scientific comparison schematic",
+      "verification": "Original supplied asset byte identity verified; browser/layout checks separate from model validation",
+      "replacement": "Replace the independent source asset; update reviewed bilingual metadata, intrinsic dimensions and safety checksum where required."
+    },
+    {
+      "conditions": "Explanatory schematic; not an observed or numerical result or approved operating schedule",
+      "caption": {
+        "ko": "동일한 유입·초기조건에서 B댐 방류 시작 시각만 바꾼 개념 예시입니다. 막대는 시간 구간을 나타냅니다. 실제 대안은 하도 추적에 따른 도달·감쇠, 하류 허용유량 초과와 댐별 저류 변화를 함께 비교합니다.",
+        "en": "Conceptual comparison with common inflows and initial conditions. Only the release timing at B changes. Bars denote time windows. Actual scenarios compare routed arrival and attenuation, downstream exceedance and storage changes at each dam."
+      },
+      "resolution": {
+        "width": 720,
+        "height": 756,
+        "scalable": true
+      },
+      "publicReview": "approved-for-website-visual-review",
+      "id": "assets-diagrams-additional-figures-20261201-dam-arrivals-ko-svg",
+      "asset_path": "assets/diagrams/additional-figures-20261201/dam-arrivals-ko.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "ko/index.html"
+      ],
+      "sha256": "8aee8de6b1bd1dee5067b1fefb3cb005ef57f15cd1a40b920a959e90b7ed3351",
+      "bytes": 4802,
+      "status": "current-public-illustration",
+      "provenance": "2026-12-01 supplied bilingual scientific comparison schematic",
+      "verification": "Original supplied asset byte identity verified; browser/layout checks separate from model validation",
+      "replacement": "Replace the independent source asset; update reviewed bilingual metadata, intrinsic dimensions and safety checksum where required."
+    },
+    {
+      "conditions": "Explanatory schematic; not an observed or numerical result or approved operating schedule",
+      "caption": {
+        "ko": "사면의 q는 단위폭당 유량(m²/s)이고 하도의 Q는 횡단면 전체 유량(m³/s)입니다. 각 영역은 자체 저장과 유량 관계로 운동파를 추적합니다.",
+        "en": "Hillslope q is discharge per unit width. Channel Q is discharge through the full cross-section. Each domain routes water using its own storage–flow relation."
+      },
+      "resolution": {
+        "width": 720,
+        "height": 683,
+        "scalable": true
+      },
+      "publicReview": "approved-for-website-visual-review",
+      "id": "assets-diagrams-additional-figures-20261201-kinematic-en-svg",
+      "asset_path": "assets/diagrams/additional-figures-20261201/kinematic-en.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "index.html"
+      ],
+      "sha256": "f7e151acdfe1f47063d5f98a65701b61d6b0edeefa74ce0fcbdaad297ff9cfe9",
+      "bytes": 3568,
+      "status": "current-public-illustration",
+      "provenance": "2026-12-01 supplied bilingual scientific comparison schematic",
+      "verification": "Original supplied asset byte identity verified; browser/layout checks separate from model validation",
+      "replacement": "Replace the independent source asset; update reviewed bilingual metadata, intrinsic dimensions and safety checksum where required."
+    },
+    {
+      "conditions": "Explanatory schematic; not an observed or numerical result or approved operating schedule",
+      "caption": {
+        "ko": "사면의 q는 단위폭당 유량(m²/s)이고 하도의 Q는 횡단면 전체 유량(m³/s)입니다. 각 영역은 자체 저장과 유량 관계로 운동파를 추적합니다.",
+        "en": "Hillslope q is discharge per unit width. Channel Q is discharge through the full cross-section. Each domain routes water using its own storage–flow relation."
+      },
+      "resolution": {
+        "width": 720,
+        "height": 683,
+        "scalable": true
+      },
+      "publicReview": "approved-for-website-visual-review",
+      "id": "assets-diagrams-additional-figures-20261201-kinematic-ko-svg",
+      "asset_path": "assets/diagrams/additional-figures-20261201/kinematic-ko.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "ko/index.html"
+      ],
+      "sha256": "f6f07f13202561f03ae5d985f7e63b2b45389e1c090137ec48b689ff478656a1",
+      "bytes": 3633,
+      "status": "current-public-illustration",
+      "provenance": "2026-12-01 supplied bilingual scientific comparison schematic",
+      "verification": "Original supplied asset byte identity verified; browser/layout checks separate from model validation",
+      "replacement": "Replace the independent source asset; update reviewed bilingual metadata, intrinsic dimensions and safety checksum where required."
+    },
+    {
       "id": "assets-diagrams-engineering-20261130-erosion-en-svg",
       "asset_path": "assets/diagrams/engineering-20261130/erosion-en.svg",
       "kind": "physical-concept",
@@ -185,12 +335,10 @@
       "id": "assets-diagrams-engineering-20261130-hillslope-en-svg",
       "asset_path": "assets/diagrams/engineering-20261130/hillslope-en.svg",
       "kind": "physical-concept",
-      "usedBy": [
-        "index.html"
-      ],
+      "usedBy": [],
       "sha256": "5a613fdd3a1883ef9f0b6de6f1e2e0d58e439439cd732353a70e9a3c1c480b4e",
       "bytes": 4233,
-      "status": "current-public-illustration",
+      "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
       "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
@@ -199,12 +347,10 @@
       "id": "assets-diagrams-engineering-20261130-hillslope-ko-svg",
       "asset_path": "assets/diagrams/engineering-20261130/hillslope-ko.svg",
       "kind": "physical-concept",
-      "usedBy": [
-        "ko/index.html"
-      ],
+      "usedBy": [],
       "sha256": "a6028dc19a98ba511a677ff04784537464c6410172a47d9c8d5bf84d8ba97354",
       "bytes": 4303,
-      "status": "current-public-illustration",
+      "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
       "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
@@ -213,12 +359,10 @@
       "id": "assets-diagrams-engineering-20261130-inertia2d-en-svg",
       "asset_path": "assets/diagrams/engineering-20261130/inertia2d-en.svg",
       "kind": "physical-concept",
-      "usedBy": [
-        "index.html"
-      ],
+      "usedBy": [],
       "sha256": "28217d011d57c5d8b7c4bba852e18bb891f22fc7f9adec7f925887973ed4e7f0",
       "bytes": 4157,
-      "status": "current-public-illustration",
+      "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
       "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
@@ -227,12 +371,10 @@
       "id": "assets-diagrams-engineering-20261130-inertia2d-ko-svg",
       "asset_path": "assets/diagrams/engineering-20261130/inertia2d-ko.svg",
       "kind": "physical-concept",
-      "usedBy": [
-        "ko/index.html"
-      ],
+      "usedBy": [],
       "sha256": "05d086d89a1c58e4a3bf4b45c58442cd7238256c7fa153fc8c9fa523de269b64",
       "bytes": 4226,
-      "status": "current-public-illustration",
+      "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
       "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
@@ -265,12 +407,10 @@
       "id": "assets-diagrams-engineering-20261130-kinematic-en-svg",
       "asset_path": "assets/diagrams/engineering-20261130/kinematic-en.svg",
       "kind": "physical-concept",
-      "usedBy": [
-        "index.html"
-      ],
+      "usedBy": [],
       "sha256": "179c19c038b720b4dd3a123c8d33e83f3728d571cfaca134f698f4d923d657bf",
       "bytes": 4241,
-      "status": "current-public-illustration",
+      "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
       "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
@@ -279,12 +419,10 @@
       "id": "assets-diagrams-engineering-20261130-kinematic-ko-svg",
       "asset_path": "assets/diagrams/engineering-20261130/kinematic-ko.svg",
       "kind": "physical-concept",
-      "usedBy": [
-        "ko/index.html"
-      ],
+      "usedBy": [],
       "sha256": "b676de60b36a1c807a5bab873e12c9bc23aa603ed066ccf2420bbfd79fb4236e",
       "bytes": 4292,
-      "status": "current-public-illustration",
+      "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
       "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
@@ -453,12 +591,10 @@
       "id": "assets-diagrams-engineering-20261130-swe2d-en-svg",
       "asset_path": "assets/diagrams/engineering-20261130/swe2d-en.svg",
       "kind": "physical-concept",
-      "usedBy": [
-        "index.html"
-      ],
+      "usedBy": [],
       "sha256": "231f7a19903b473206386cc290e1001b303e7ce0aa016fef9a43353f80f85a04",
       "bytes": 4131,
-      "status": "current-public-illustration",
+      "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
       "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
@@ -467,12 +603,10 @@
       "id": "assets-diagrams-engineering-20261130-swe2d-ko-svg",
       "asset_path": "assets/diagrams/engineering-20261130/swe2d-ko.svg",
       "kind": "physical-concept",
-      "usedBy": [
-        "ko/index.html"
-      ],
+      "usedBy": [],
       "sha256": "14f1c9d05ca6f6a80ff64e5ae63a8fac97d1636328163ae2ca49769632744b33",
       "bytes": 4210,
-      "status": "current-public-illustration",
+      "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
       "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
@@ -2402,13 +2536,10 @@
       "id": "assets-diagrams-visual-review-20261201-snowmelt-640-webp",
       "asset_path": "assets/diagrams/visual-review-20261201/snowmelt-640.webp",
       "kind": "physical-concept",
-      "usedBy": [
-        "index.html",
-        "ko/index.html"
-      ],
+      "usedBy": [],
       "sha256": "e0e732709285a3265b3f044caaeb9e58c2c8bb90ee861aba1ae68619b3fe2f1f",
       "bytes": 101526,
-      "status": "current-public-illustration",
+      "status": "retained-inactive-not-current-page",
       "provenance": "2026-12-01 approved visual review illustration",
       "verification": "Original supplied asset byte identity verified; browser/layout checks separate from model validation",
       "replacement": "Replace the independent source asset; update reviewed bilingual metadata, intrinsic dimensions and safety checksum where required."
@@ -4676,6 +4807,102 @@
       },
       "conditions": "Scientific explanatory schematic; not a numerical or observational result",
       "provenance": "2026-12-01 reviewed bilingual scientific schematic"
+    },
+    {
+      "asset_path": "assets/diagrams/additional-figures-20261201/kinematic-ko.svg",
+      "topic": "kinematic",
+      "kind": "physical-concept",
+      "caption": {
+        "ko": "사면의 q는 단위폭당 유량(m²/s)이고 하도의 Q는 횡단면 전체 유량(m³/s)입니다. 각 영역은 자체 저장과 유량 관계로 운동파를 추적합니다.",
+        "en": "Hillslope q is discharge per unit width. Channel Q is discharge through the full cross-section. Each domain routes water using its own storage–flow relation."
+      },
+      "resolution": {
+        "width": 720,
+        "height": 683,
+        "scalable": true
+      },
+      "conditions": "Explanatory schematic; not an observed or numerical result or approved operating schedule",
+      "provenance": "2026-12-01 supplied bilingual scientific comparison schematic"
+    },
+    {
+      "asset_path": "assets/diagrams/additional-figures-20261201/cell-face-ko.svg",
+      "topic": "cell-face",
+      "kind": "physical-concept",
+      "caption": {
+        "ko": "국부관성은 국부가속도·수면경사·마찰로 면 유량을 갱신합니다. Full SWE는 좌우 상태에서 이류 운동량과 정수압을 포함하는 수치 플럭스를 산정합니다. 화살표는 면의 양의 방향 예시입니다.",
+        "en": "Local inertia retains local acceleration, water-surface slope and friction. Full SWE evaluates face fluxes including advective momentum and hydrostatic pressure. Arrows illustrate a positive face direction."
+      },
+      "resolution": {
+        "width": 720,
+        "height": 610,
+        "scalable": true
+      },
+      "conditions": "Explanatory schematic; not an observed or numerical result or approved operating schedule",
+      "provenance": "2026-12-01 supplied bilingual scientific comparison schematic"
+    },
+    {
+      "asset_path": "assets/diagrams/additional-figures-20261201/dam-arrivals-ko.svg",
+      "topic": "dam-arrivals",
+      "kind": "physical-concept",
+      "caption": {
+        "ko": "동일한 유입·초기조건에서 B댐 방류 시작 시각만 바꾼 개념 예시입니다. 막대는 시간 구간을 나타냅니다. 실제 대안은 하도 추적에 따른 도달·감쇠, 하류 허용유량 초과와 댐별 저류 변화를 함께 비교합니다.",
+        "en": "Conceptual comparison with common inflows and initial conditions. Only the release timing at B changes. Bars denote time windows. Actual scenarios compare routed arrival and attenuation, downstream exceedance and storage changes at each dam."
+      },
+      "resolution": {
+        "width": 720,
+        "height": 756,
+        "scalable": true
+      },
+      "conditions": "Explanatory schematic; not an observed or numerical result or approved operating schedule",
+      "provenance": "2026-12-01 supplied bilingual scientific comparison schematic"
+    },
+    {
+      "asset_path": "assets/diagrams/additional-figures-20261201/kinematic-en.svg",
+      "topic": "kinematic",
+      "kind": "physical-concept",
+      "caption": {
+        "ko": "사면의 q는 단위폭당 유량(m²/s)이고 하도의 Q는 횡단면 전체 유량(m³/s)입니다. 각 영역은 자체 저장과 유량 관계로 운동파를 추적합니다.",
+        "en": "Hillslope q is discharge per unit width. Channel Q is discharge through the full cross-section. Each domain routes water using its own storage–flow relation."
+      },
+      "resolution": {
+        "width": 720,
+        "height": 683,
+        "scalable": true
+      },
+      "conditions": "Explanatory schematic; not an observed or numerical result or approved operating schedule",
+      "provenance": "2026-12-01 supplied bilingual scientific comparison schematic"
+    },
+    {
+      "asset_path": "assets/diagrams/additional-figures-20261201/cell-face-en.svg",
+      "topic": "cell-face",
+      "kind": "physical-concept",
+      "caption": {
+        "ko": "국부관성은 국부가속도·수면경사·마찰로 면 유량을 갱신합니다. Full SWE는 좌우 상태에서 이류 운동량과 정수압을 포함하는 수치 플럭스를 산정합니다. 화살표는 면의 양의 방향 예시입니다.",
+        "en": "Local inertia retains local acceleration, water-surface slope and friction. Full SWE evaluates face fluxes including advective momentum and hydrostatic pressure. Arrows illustrate a positive face direction."
+      },
+      "resolution": {
+        "width": 720,
+        "height": 610,
+        "scalable": true
+      },
+      "conditions": "Explanatory schematic; not an observed or numerical result or approved operating schedule",
+      "provenance": "2026-12-01 supplied bilingual scientific comparison schematic"
+    },
+    {
+      "asset_path": "assets/diagrams/additional-figures-20261201/dam-arrivals-en.svg",
+      "topic": "dam-arrivals",
+      "kind": "physical-concept",
+      "caption": {
+        "ko": "동일한 유입·초기조건에서 B댐 방류 시작 시각만 바꾼 개념 예시입니다. 막대는 시간 구간을 나타냅니다. 실제 대안은 하도 추적에 따른 도달·감쇠, 하류 허용유량 초과와 댐별 저류 변화를 함께 비교합니다.",
+        "en": "Conceptual comparison with common inflows and initial conditions. Only the release timing at B changes. Bars denote time windows. Actual scenarios compare routed arrival and attenuation, downstream exceedance and storage changes at each dam."
+      },
+      "resolution": {
+        "width": 720,
+        "height": 756,
+        "scalable": true
+      },
+      "conditions": "Explanatory schematic; not an observed or numerical result or approved operating schedule",
+      "provenance": "2026-12-01 supplied bilingual scientific comparison schematic"
     }
   ],
   "resultDetail": {
