@@ -1,5 +1,5 @@
 {
-  "revision": "2026-12-01",
+  "revision": "2026-12-02",
   "kind": "physical-concept",
   "conditions": "Explanatory schematics, not observations, numerical results, or approved operating schedules. Time bars indicate illustrative windows, not discharge magnitudes.",
   "items": [
@@ -16,8 +16,8 @@
       ],
       "width": 720,
       "height": 683,
-      "bytes": 3633,
-      "sha256": "f6f07f13202561f03ae5d985f7e63b2b45389e1c090137ec48b689ff478656a1"
+      "bytes": 3958,
+      "sha256": "4b2e5a479c91fd8de1098b1360eeae8c5fe7cdf398d9b864f76529a53b55b5a3"
     },
     {
       "topic": "cell-face",
@@ -31,9 +31,9 @@
         "cap-fullswe"
       ],
       "width": 720,
-      "height": 610,
-      "bytes": 3732,
-      "sha256": "521c6ab8064ef2d869bd20bd0d054eb48c7e193d984147f69b5cdda56ed90ecc"
+      "height": 635,
+      "bytes": 3877,
+      "sha256": "af933172412c98da98a4d0a9eb2ab37b94f5573834bc1048633976544622f036"
     },
     {
       "topic": "dam-arrivals",
@@ -47,8 +47,38 @@
       ],
       "width": 720,
       "height": 756,
-      "bytes": 4802,
-      "sha256": "8aee8de6b1bd1dee5067b1fefb3cb005ef57f15cd1a40b920a959e90b7ed3351"
+      "bytes": 6168,
+      "sha256": "36e2fbe6b0290bcc02d2848ee80de8a3175378214e3ee456a5afffb2c1a2e7ec"
+    },
+    {
+      "topic": "thermal-paths",
+      "asset_path": "assets/diagrams/additional-figures-20261201/thermal-paths-ko.svg",
+      "language": "ko",
+      "title": "토양과 하천에서 열이 이동하는 방향",
+      "alt": "토양층 사이 열전도와 하천 종단을 따라 물이 운반하는 열, 수면의 대기 열교환을 표시한다.",
+      "caption": "토양층 간 열전도 방향은 온도 경사에 따라 바뀝니다. 하천은 이동하는 물의 양과 수온에 따라 현열을 전달합니다. 수면의 열교환도 조건에 따라 방향이 바뀝니다.",
+      "anchors": [
+        "cap-temperature"
+      ],
+      "width": 720,
+      "height": 610,
+      "bytes": 3505,
+      "sha256": "aeb476ee2d00949e52f5e3d888e231b483f943da26a27ecfbc25d57b66bad2a1"
+    },
+    {
+      "topic": "tracer-budget",
+      "asset_path": "assets/diagrams/additional-figures-20261201/tracer-budget-ko.svg",
+      "language": "ko",
+      "title": "보존성 물질의 이동과 질량수지",
+      "alt": "두 시각에 농도봉우리가 하류로 이동하고 넓어지는 개념곡선과 구간 내 주입을 포함한 질량수지.",
+      "caption": "순간 주입 후 하류로 이동하며 퍼지는 개념 예시입니다. 농도 곡선은 모의값이 아닙니다. 저장 질량은 구간별 수체적과 농도로 집계합니다. 농도 곡선 아래 면적은 저장 질량을 뜻하지 않습니다.",
+      "anchors": [
+        "cap-dye"
+      ],
+      "width": 720,
+      "height": 638,
+      "bytes": 2550,
+      "sha256": "b65f28296f5db078e9f54f45239dff26f3420d0af8844782ca6beae2a5650f45"
     },
     {
       "topic": "kinematic",
@@ -63,8 +93,8 @@
       ],
       "width": 720,
       "height": 683,
-      "bytes": 3568,
-      "sha256": "f7e151acdfe1f47063d5f98a65701b61d6b0edeefa74ce0fcbdaad297ff9cfe9"
+      "bytes": 3893,
+      "sha256": "895e12cd751108769e3556c39b9c0a4eb1d54e6056df8edfee8e96e760fa4c7f"
     },
     {
       "topic": "cell-face",
@@ -78,9 +108,9 @@
         "cap-fullswe"
       ],
       "width": 720,
-      "height": 610,
-      "bytes": 3596,
-      "sha256": "e472e5dbb49320e7b109fc285afb9129f4ce0ea5b28dacfba265f5f02d7c1e13"
+      "height": 635,
+      "bytes": 3741,
+      "sha256": "7c6ad4c823b6cbeacad051ae80f52b2c3bdad0b5a164a21fff733f33c202dd90"
     },
     {
       "topic": "dam-arrivals",
@@ -94,8 +124,66 @@
       ],
       "width": 720,
       "height": 756,
-      "bytes": 4749,
-      "sha256": "be0d685eaa010d56c1cdf32c5c0d19c1d4358f18730800ebca493c3d331fff6a"
+      "bytes": 6115,
+      "sha256": "8abc790b43bf56f0f6ae9f8b57e7e09f2ad9b0f0f23744420724200291c1805c"
+    },
+    {
+      "topic": "thermal-paths",
+      "asset_path": "assets/diagrams/additional-figures-20261201/thermal-paths-en.svg",
+      "language": "en",
+      "title": "How heat moves in soil and rivers",
+      "alt": "Heat conducts between soil layers, travels with water along the river, and is exchanged at the surface.",
+      "caption": "The thermal gradient sets the direction of soil conduction. River water transports sensible heat with its flow. Surface heat exchange can change direction.",
+      "anchors": [
+        "cap-temperature"
+      ],
+      "width": 720,
+      "height": 610,
+      "bytes": 3480,
+      "sha256": "73f4b934aaedef33928840d4542d38862442344ccab6d42d67b7b24b1af1805c"
+    },
+    {
+      "topic": "tracer-budget",
+      "asset_path": "assets/diagrams/additional-figures-20261201/tracer-budget-en.svg",
+      "language": "en",
+      "title": "Tracer movement and mass balance",
+      "alt": "Conceptual concentration profiles shift and spread downstream, with a reach balance including injected mass.",
+      "caption": "Illustrative profiles after a pulse injection. Stored mass is evaluated using water volume and concentration in each reach. The profiles are illustrative, not model output; their areas do not represent stored mass.",
+      "anchors": [
+        "cap-dye"
+      ],
+      "width": 720,
+      "height": 638,
+      "bytes": 2492,
+      "sha256": "929268af1fa21a2e1f155b20ddc32b59f880cb998a4623d36811c5d66c595c41"
+    }
+  ],
+  "reused": [
+    {
+      "topic": "river-junction",
+      "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/river-network-hydraulics-ko.svg",
+      "language": "ko",
+      "title": "하천망의 분기·합류와 단면 연결",
+      "alt": "지류가 합류하고 하류에서 분기되는 하천망과 연결 구간별 횡단면을 보여 주는 개념도.",
+      "caption": "분기·합류에서는 연결 구간별 유량과 접합부 수위·저장량을 함께 해석합니다. 접합부의 저장량 변화는 유입과 유출의 차이를 반영합니다. 아래 화면은 실제 Viewer의 단일시각 표시 예시입니다.",
+      "anchors": [
+        "cap-junction"
+      ],
+      "width": 1200,
+      "height": 720
+    },
+    {
+      "topic": "river-junction",
+      "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/river-network-hydraulics-en.svg",
+      "language": "en",
+      "title": "Branches, confluences and cross-section connectivity",
+      "alt": "Schematic of a river network with tributary inflow, a downstream branch and cross sections along connected reaches.",
+      "caption": "Branch and confluence hydraulics connect reach discharges with junction stage and storage. Junction storage changes reflect net inflow over time. The following image is an actual single-time Viewer example.",
+      "anchors": [
+        "cap-junction"
+      ],
+      "width": 1200,
+      "height": 720
     }
   ]
 }

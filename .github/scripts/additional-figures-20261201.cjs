@@ -2,8 +2,9 @@
 /* Additional approved comparison diagrams, independent original SVGs and bilingual metadata. */
 function makeAPI(metadata){
  const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
- const ids=[...new Set(metadata.items.flatMap(x=>x.anchors.map(a=>a.replace(/^cap-/,""))))];
- function record(id,lang){return metadata.items.find(x=>x.language===lang&&x.anchors.includes("cap-"+id));}
+ const records=metadata.items.concat(metadata.reused||[]);
+ const ids=[...new Set(records.flatMap(x=>x.anchors.map(a=>a.replace(/^cap-/,""))))];
+ function record(id,lang){return records.find(x=>x.language===lang&&x.anchors.includes("cap-"+id));}
  function asset(id,lang,pre=""){const a=record(id,lang);if(!a)return null;return {src:pre+a.asset_path,width:a.width,height:a.height,title:a.title,caption:a.caption,alt:a.alt,reviewed:true,shared:a.anchors.length>1,sharedGroup:a.topic};}
  function approvedShare(a,b,lang){const x=record(a,lang),y=record(b,lang);return Boolean(x&&y&&a!==b&&x.asset_path===y.asset_path&&x.anchors.length===2&&y.anchors.length===2);}
  function figure(id,lang){
@@ -16,9 +17,9 @@ function makeAPI(metadata){
    const id=part.match(/^<details class="capability" id="cap-([^"]+)"/)?.[1];if(!ids.includes(id))return part;
    counts[id]=(counts[id]||0)+1;
    const a=asset(id,lang),replacement=figure(id,lang);
-   const re=/<figure class="figure feature-reference"[^>]*>[\s\S]*?<\/figure>/;
+   const re=/<figure class="figure feature-reference(?: [^"]*)?"[^>]*>[\s\S]*?<\/figure>/;
    if(re.test(part)){part=part.replace(re,()=>replacement);}
-   else{const marker=/<div class="feature-answer">[\s\S]*?<\/div>/;if(id!=="dam-scenario"||!marker.test(part))throw Error("Expected existing primary figure: "+id);part=part.replace(marker,s=>s+replacement);}
+   else{const marker=/<div class="feature-answer">[\s\S]*?<\/div>/;if(!["dam-scenario","junction"].includes(id)||!marker.test(part))throw Error("Expected existing primary figure: "+id);part=part.replace(marker,s=>s+replacement);}
    const reading=/<div class="figure-reading"><h4>[^<]*<\/h4><p>[\s\S]*?<\/p><\/div>/;
    const cue=`<div class="figure-reading"><h4>${ko?"그림에서 볼 부분":"Reading the illustration"}</h4><p>${esc(a.alt)}</p></div>`;
    if(reading.test(part))part=part.replace(reading,()=>cue);else{const intro=/<details class="technical-details"><summary>[^<]*<\/summary>/;if(!intro.test(part))throw Error("Missing technical details: "+id);part=part.replace(intro,s=>s+cue);}
@@ -27,7 +28,7 @@ function makeAPI(metadata){
   for(const id of ids)if(counts[id]!==1)throw Error("Missing or duplicate capability "+id);
   return result;
  }
- const inventory=metadata.items.map(m=>({asset_path:m.asset_path,topic:m.topic,kind:"physical-concept",caption:Object.fromEntries(["ko","en"].map(l=>[l,metadata.items.find(a=>a.topic===m.topic&&a.language===l).caption])),resolution:{width:m.width,height:m.height,scalable:true},conditions:"Explanatory schematic; not an observed or numerical result or approved operating schedule",provenance:"2026-12-01 supplied bilingual scientific comparison schematic"}));
+ const inventory=metadata.items.map(m=>({asset_path:m.asset_path,topic:m.topic,kind:"physical-concept",caption:Object.fromEntries(["ko","en"].map(l=>[l,metadata.items.find(a=>a.topic===m.topic&&a.language===l).caption])),resolution:{width:m.width,height:m.height,scalable:true},conditions:"Explanatory schematic; not an observed or numerical result or approved operating schedule",provenance:"2026-12-01 supplied bilingual scientific comparison schematic; detail follow-up integrated 2026-12-02"}));
  return {asset,approvedShare,apply,ids,inventory,metadata};
 }
 module.exports=makeAPI(require('../../docs/visual-assets/additional-figures-20261201.json'));

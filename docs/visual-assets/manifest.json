@@ -1,6 +1,6 @@
 {
   "schema": "KDRUM_PUBLIC_VISUAL_REVIEW_V1",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "policy": "No unpublished image, placeholder, private output, or unverified screenshot is presented as a public numerical result.",
   "items": [
     {
@@ -109,7 +109,7 @@
       },
       "resolution": {
         "width": 720,
-        "height": 610,
+        "height": 635,
         "scalable": true
       },
       "publicReview": "approved-for-website-visual-review",
@@ -119,10 +119,10 @@
       "usedBy": [
         "index.html"
       ],
-      "sha256": "e472e5dbb49320e7b109fc285afb9129f4ce0ea5b28dacfba265f5f02d7c1e13",
-      "bytes": 3596,
+      "sha256": "7c6ad4c823b6cbeacad051ae80f52b2c3bdad0b5a164a21fff733f33c202dd90",
+      "bytes": 3741,
       "status": "current-public-illustration",
-      "provenance": "2026-12-01 supplied bilingual scientific comparison schematic",
+      "provenance": "2026-12-01 supplied bilingual scientific comparison schematic; detail follow-up integrated 2026-12-02",
       "verification": "Original supplied asset byte identity verified; browser/layout checks separate from model validation",
       "replacement": "Replace the independent source asset; update reviewed bilingual metadata, intrinsic dimensions and safety checksum where required."
     },
@@ -134,7 +134,7 @@
       },
       "resolution": {
         "width": 720,
-        "height": 610,
+        "height": 635,
         "scalable": true
       },
       "publicReview": "approved-for-website-visual-review",
@@ -144,10 +144,10 @@
       "usedBy": [
         "ko/index.html"
       ],
-      "sha256": "521c6ab8064ef2d869bd20bd0d054eb48c7e193d984147f69b5cdda56ed90ecc",
-      "bytes": 3732,
+      "sha256": "af933172412c98da98a4d0a9eb2ab37b94f5573834bc1048633976544622f036",
+      "bytes": 3877,
       "status": "current-public-illustration",
-      "provenance": "2026-12-01 supplied bilingual scientific comparison schematic",
+      "provenance": "2026-12-01 supplied bilingual scientific comparison schematic; detail follow-up integrated 2026-12-02",
       "verification": "Original supplied asset byte identity verified; browser/layout checks separate from model validation",
       "replacement": "Replace the independent source asset; update reviewed bilingual metadata, intrinsic dimensions and safety checksum where required."
     },
@@ -169,10 +169,10 @@
       "usedBy": [
         "index.html"
       ],
-      "sha256": "be0d685eaa010d56c1cdf32c5c0d19c1d4358f18730800ebca493c3d331fff6a",
-      "bytes": 4749,
+      "sha256": "8abc790b43bf56f0f6ae9f8b57e7e09f2ad9b0f0f23744420724200291c1805c",
+      "bytes": 6115,
       "status": "current-public-illustration",
-      "provenance": "2026-12-01 supplied bilingual scientific comparison schematic",
+      "provenance": "2026-12-01 supplied bilingual scientific comparison schematic; detail follow-up integrated 2026-12-02",
       "verification": "Original supplied asset byte identity verified; browser/layout checks separate from model validation",
       "replacement": "Replace the independent source asset; update reviewed bilingual metadata, intrinsic dimensions and safety checksum where required."
     },
@@ -194,10 +194,10 @@
       "usedBy": [
         "ko/index.html"
       ],
-      "sha256": "8aee8de6b1bd1dee5067b1fefb3cb005ef57f15cd1a40b920a959e90b7ed3351",
-      "bytes": 4802,
+      "sha256": "36e2fbe6b0290bcc02d2848ee80de8a3175378214e3ee456a5afffb2c1a2e7ec",
+      "bytes": 6168,
       "status": "current-public-illustration",
-      "provenance": "2026-12-01 supplied bilingual scientific comparison schematic",
+      "provenance": "2026-12-01 supplied bilingual scientific comparison schematic; detail follow-up integrated 2026-12-02",
       "verification": "Original supplied asset byte identity verified; browser/layout checks separate from model validation",
       "replacement": "Replace the independent source asset; update reviewed bilingual metadata, intrinsic dimensions and safety checksum where required."
     },
@@ -219,10 +219,10 @@
       "usedBy": [
         "index.html"
       ],
-      "sha256": "f7e151acdfe1f47063d5f98a65701b61d6b0edeefa74ce0fcbdaad297ff9cfe9",
-      "bytes": 3568,
+      "sha256": "895e12cd751108769e3556c39b9c0a4eb1d54e6056df8edfee8e96e760fa4c7f",
+      "bytes": 3893,
       "status": "current-public-illustration",
-      "provenance": "2026-12-01 supplied bilingual scientific comparison schematic",
+      "provenance": "2026-12-01 supplied bilingual scientific comparison schematic; detail follow-up integrated 2026-12-02",
       "verification": "Original supplied asset byte identity verified; browser/layout checks separate from model validation",
       "replacement": "Replace the independent source asset; update reviewed bilingual metadata, intrinsic dimensions and safety checksum where required."
     },
@@ -244,10 +244,110 @@
       "usedBy": [
         "ko/index.html"
       ],
-      "sha256": "f6f07f13202561f03ae5d985f7e63b2b45389e1c090137ec48b689ff478656a1",
-      "bytes": 3633,
+      "sha256": "4b2e5a479c91fd8de1098b1360eeae8c5fe7cdf398d9b864f76529a53b55b5a3",
+      "bytes": 3958,
       "status": "current-public-illustration",
-      "provenance": "2026-12-01 supplied bilingual scientific comparison schematic",
+      "provenance": "2026-12-01 supplied bilingual scientific comparison schematic; detail follow-up integrated 2026-12-02",
+      "verification": "Original supplied asset byte identity verified; browser/layout checks separate from model validation",
+      "replacement": "Replace the independent source asset; update reviewed bilingual metadata, intrinsic dimensions and safety checksum where required."
+    },
+    {
+      "conditions": "Explanatory schematic; not an observed or numerical result or approved operating schedule",
+      "caption": {
+        "ko": "토양층 간 열전도 방향은 온도 경사에 따라 바뀝니다. 하천은 이동하는 물의 양과 수온에 따라 현열을 전달합니다. 수면의 열교환도 조건에 따라 방향이 바뀝니다.",
+        "en": "The thermal gradient sets the direction of soil conduction. River water transports sensible heat with its flow. Surface heat exchange can change direction."
+      },
+      "resolution": {
+        "width": 720,
+        "height": 610,
+        "scalable": true
+      },
+      "publicReview": "approved-for-website-visual-review",
+      "id": "assets-diagrams-additional-figures-20261201-thermal-paths-en-svg",
+      "asset_path": "assets/diagrams/additional-figures-20261201/thermal-paths-en.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "index.html"
+      ],
+      "sha256": "73f4b934aaedef33928840d4542d38862442344ccab6d42d67b7b24b1af1805c",
+      "bytes": 3480,
+      "status": "current-public-illustration",
+      "provenance": "2026-12-01 supplied bilingual scientific comparison schematic; detail follow-up integrated 2026-12-02",
+      "verification": "Original supplied asset byte identity verified; browser/layout checks separate from model validation",
+      "replacement": "Replace the independent source asset; update reviewed bilingual metadata, intrinsic dimensions and safety checksum where required."
+    },
+    {
+      "conditions": "Explanatory schematic; not an observed or numerical result or approved operating schedule",
+      "caption": {
+        "ko": "토양층 간 열전도 방향은 온도 경사에 따라 바뀝니다. 하천은 이동하는 물의 양과 수온에 따라 현열을 전달합니다. 수면의 열교환도 조건에 따라 방향이 바뀝니다.",
+        "en": "The thermal gradient sets the direction of soil conduction. River water transports sensible heat with its flow. Surface heat exchange can change direction."
+      },
+      "resolution": {
+        "width": 720,
+        "height": 610,
+        "scalable": true
+      },
+      "publicReview": "approved-for-website-visual-review",
+      "id": "assets-diagrams-additional-figures-20261201-thermal-paths-ko-svg",
+      "asset_path": "assets/diagrams/additional-figures-20261201/thermal-paths-ko.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "ko/index.html"
+      ],
+      "sha256": "aeb476ee2d00949e52f5e3d888e231b483f943da26a27ecfbc25d57b66bad2a1",
+      "bytes": 3505,
+      "status": "current-public-illustration",
+      "provenance": "2026-12-01 supplied bilingual scientific comparison schematic; detail follow-up integrated 2026-12-02",
+      "verification": "Original supplied asset byte identity verified; browser/layout checks separate from model validation",
+      "replacement": "Replace the independent source asset; update reviewed bilingual metadata, intrinsic dimensions and safety checksum where required."
+    },
+    {
+      "conditions": "Explanatory schematic; not an observed or numerical result or approved operating schedule",
+      "caption": {
+        "ko": "순간 주입 후 하류로 이동하며 퍼지는 개념 예시입니다. 농도 곡선은 모의값이 아닙니다. 저장 질량은 구간별 수체적과 농도로 집계합니다. 농도 곡선 아래 면적은 저장 질량을 뜻하지 않습니다.",
+        "en": "Illustrative profiles after a pulse injection. Stored mass is evaluated using water volume and concentration in each reach. The profiles are illustrative, not model output; their areas do not represent stored mass."
+      },
+      "resolution": {
+        "width": 720,
+        "height": 638,
+        "scalable": true
+      },
+      "publicReview": "approved-for-website-visual-review",
+      "id": "assets-diagrams-additional-figures-20261201-tracer-budget-en-svg",
+      "asset_path": "assets/diagrams/additional-figures-20261201/tracer-budget-en.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "index.html"
+      ],
+      "sha256": "929268af1fa21a2e1f155b20ddc32b59f880cb998a4623d36811c5d66c595c41",
+      "bytes": 2492,
+      "status": "current-public-illustration",
+      "provenance": "2026-12-01 supplied bilingual scientific comparison schematic; detail follow-up integrated 2026-12-02",
+      "verification": "Original supplied asset byte identity verified; browser/layout checks separate from model validation",
+      "replacement": "Replace the independent source asset; update reviewed bilingual metadata, intrinsic dimensions and safety checksum where required."
+    },
+    {
+      "conditions": "Explanatory schematic; not an observed or numerical result or approved operating schedule",
+      "caption": {
+        "ko": "순간 주입 후 하류로 이동하며 퍼지는 개념 예시입니다. 농도 곡선은 모의값이 아닙니다. 저장 질량은 구간별 수체적과 농도로 집계합니다. 농도 곡선 아래 면적은 저장 질량을 뜻하지 않습니다.",
+        "en": "Illustrative profiles after a pulse injection. Stored mass is evaluated using water volume and concentration in each reach. The profiles are illustrative, not model output; their areas do not represent stored mass."
+      },
+      "resolution": {
+        "width": 720,
+        "height": 638,
+        "scalable": true
+      },
+      "publicReview": "approved-for-website-visual-review",
+      "id": "assets-diagrams-additional-figures-20261201-tracer-budget-ko-svg",
+      "asset_path": "assets/diagrams/additional-figures-20261201/tracer-budget-ko.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "ko/index.html"
+      ],
+      "sha256": "b65f28296f5db078e9f54f45239dff26f3420d0af8844782ca6beae2a5650f45",
+      "bytes": 2550,
+      "status": "current-public-illustration",
+      "provenance": "2026-12-01 supplied bilingual scientific comparison schematic; detail follow-up integrated 2026-12-02",
       "verification": "Original supplied asset byte identity verified; browser/layout checks separate from model validation",
       "replacement": "Replace the independent source asset; update reviewed bilingual metadata, intrinsic dimensions and safety checksum where required."
     },
@@ -639,12 +739,10 @@
       "id": "assets-diagrams-engineering-20261130-thermal-en-svg",
       "asset_path": "assets/diagrams/engineering-20261130/thermal-en.svg",
       "kind": "physical-concept",
-      "usedBy": [
-        "index.html"
-      ],
+      "usedBy": [],
       "sha256": "9988346272edfc88a627a36e71ee04edabf20f96f4872487f62f229d5b7876fa",
       "bytes": 4595,
-      "status": "current-public-illustration",
+      "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
       "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
@@ -653,12 +751,10 @@
       "id": "assets-diagrams-engineering-20261130-thermal-ko-svg",
       "asset_path": "assets/diagrams/engineering-20261130/thermal-ko.svg",
       "kind": "physical-concept",
-      "usedBy": [
-        "ko/index.html"
-      ],
+      "usedBy": [],
       "sha256": "8f6fca252c468bae57ff89aeddcf04364dd2a0babb6928c8635841d184ae110e",
       "bytes": 4634,
-      "status": "current-public-illustration",
+      "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
       "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
@@ -667,12 +763,10 @@
       "id": "assets-diagrams-engineering-20261130-tracer-en-svg",
       "asset_path": "assets/diagrams/engineering-20261130/tracer-en.svg",
       "kind": "physical-concept",
-      "usedBy": [
-        "index.html"
-      ],
+      "usedBy": [],
       "sha256": "56e9e39d714ca9c1866a894985e2f0fe628436b4151a8799b130f8876e40604d",
       "bytes": 3946,
-      "status": "current-public-illustration",
+      "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
       "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
@@ -681,12 +775,10 @@
       "id": "assets-diagrams-engineering-20261130-tracer-ko-svg",
       "asset_path": "assets/diagrams/engineering-20261130/tracer-ko.svg",
       "kind": "physical-concept",
-      "usedBy": [
-        "ko/index.html"
-      ],
+      "usedBy": [],
       "sha256": "780bb069a42463ac985b30a58d5592bb18d10e499a107533e81aab180d240fbf",
       "bytes": 3984,
-      "status": "current-public-illustration",
+      "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
       "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
@@ -4825,7 +4917,7 @@
         "scalable": true
       },
       "conditions": "Explanatory schematic; not an observed or numerical result or approved operating schedule",
-      "provenance": "2026-12-01 supplied bilingual scientific comparison schematic"
+      "provenance": "2026-12-01 supplied bilingual scientific comparison schematic; detail follow-up integrated 2026-12-02"
     },
     {
       "asset_path": "assets/diagrams/additional-figures-20261201/cell-face-ko.svg",
@@ -4837,11 +4929,11 @@
       },
       "resolution": {
         "width": 720,
-        "height": 610,
+        "height": 635,
         "scalable": true
       },
       "conditions": "Explanatory schematic; not an observed or numerical result or approved operating schedule",
-      "provenance": "2026-12-01 supplied bilingual scientific comparison schematic"
+      "provenance": "2026-12-01 supplied bilingual scientific comparison schematic; detail follow-up integrated 2026-12-02"
     },
     {
       "asset_path": "assets/diagrams/additional-figures-20261201/dam-arrivals-ko.svg",
@@ -4857,7 +4949,39 @@
         "scalable": true
       },
       "conditions": "Explanatory schematic; not an observed or numerical result or approved operating schedule",
-      "provenance": "2026-12-01 supplied bilingual scientific comparison schematic"
+      "provenance": "2026-12-01 supplied bilingual scientific comparison schematic; detail follow-up integrated 2026-12-02"
+    },
+    {
+      "asset_path": "assets/diagrams/additional-figures-20261201/thermal-paths-ko.svg",
+      "topic": "thermal-paths",
+      "kind": "physical-concept",
+      "caption": {
+        "ko": "토양층 간 열전도 방향은 온도 경사에 따라 바뀝니다. 하천은 이동하는 물의 양과 수온에 따라 현열을 전달합니다. 수면의 열교환도 조건에 따라 방향이 바뀝니다.",
+        "en": "The thermal gradient sets the direction of soil conduction. River water transports sensible heat with its flow. Surface heat exchange can change direction."
+      },
+      "resolution": {
+        "width": 720,
+        "height": 610,
+        "scalable": true
+      },
+      "conditions": "Explanatory schematic; not an observed or numerical result or approved operating schedule",
+      "provenance": "2026-12-01 supplied bilingual scientific comparison schematic; detail follow-up integrated 2026-12-02"
+    },
+    {
+      "asset_path": "assets/diagrams/additional-figures-20261201/tracer-budget-ko.svg",
+      "topic": "tracer-budget",
+      "kind": "physical-concept",
+      "caption": {
+        "ko": "순간 주입 후 하류로 이동하며 퍼지는 개념 예시입니다. 농도 곡선은 모의값이 아닙니다. 저장 질량은 구간별 수체적과 농도로 집계합니다. 농도 곡선 아래 면적은 저장 질량을 뜻하지 않습니다.",
+        "en": "Illustrative profiles after a pulse injection. Stored mass is evaluated using water volume and concentration in each reach. The profiles are illustrative, not model output; their areas do not represent stored mass."
+      },
+      "resolution": {
+        "width": 720,
+        "height": 638,
+        "scalable": true
+      },
+      "conditions": "Explanatory schematic; not an observed or numerical result or approved operating schedule",
+      "provenance": "2026-12-01 supplied bilingual scientific comparison schematic; detail follow-up integrated 2026-12-02"
     },
     {
       "asset_path": "assets/diagrams/additional-figures-20261201/kinematic-en.svg",
@@ -4873,7 +4997,7 @@
         "scalable": true
       },
       "conditions": "Explanatory schematic; not an observed or numerical result or approved operating schedule",
-      "provenance": "2026-12-01 supplied bilingual scientific comparison schematic"
+      "provenance": "2026-12-01 supplied bilingual scientific comparison schematic; detail follow-up integrated 2026-12-02"
     },
     {
       "asset_path": "assets/diagrams/additional-figures-20261201/cell-face-en.svg",
@@ -4885,11 +5009,11 @@
       },
       "resolution": {
         "width": 720,
-        "height": 610,
+        "height": 635,
         "scalable": true
       },
       "conditions": "Explanatory schematic; not an observed or numerical result or approved operating schedule",
-      "provenance": "2026-12-01 supplied bilingual scientific comparison schematic"
+      "provenance": "2026-12-01 supplied bilingual scientific comparison schematic; detail follow-up integrated 2026-12-02"
     },
     {
       "asset_path": "assets/diagrams/additional-figures-20261201/dam-arrivals-en.svg",
@@ -4905,7 +5029,39 @@
         "scalable": true
       },
       "conditions": "Explanatory schematic; not an observed or numerical result or approved operating schedule",
-      "provenance": "2026-12-01 supplied bilingual scientific comparison schematic"
+      "provenance": "2026-12-01 supplied bilingual scientific comparison schematic; detail follow-up integrated 2026-12-02"
+    },
+    {
+      "asset_path": "assets/diagrams/additional-figures-20261201/thermal-paths-en.svg",
+      "topic": "thermal-paths",
+      "kind": "physical-concept",
+      "caption": {
+        "ko": "토양층 간 열전도 방향은 온도 경사에 따라 바뀝니다. 하천은 이동하는 물의 양과 수온에 따라 현열을 전달합니다. 수면의 열교환도 조건에 따라 방향이 바뀝니다.",
+        "en": "The thermal gradient sets the direction of soil conduction. River water transports sensible heat with its flow. Surface heat exchange can change direction."
+      },
+      "resolution": {
+        "width": 720,
+        "height": 610,
+        "scalable": true
+      },
+      "conditions": "Explanatory schematic; not an observed or numerical result or approved operating schedule",
+      "provenance": "2026-12-01 supplied bilingual scientific comparison schematic; detail follow-up integrated 2026-12-02"
+    },
+    {
+      "asset_path": "assets/diagrams/additional-figures-20261201/tracer-budget-en.svg",
+      "topic": "tracer-budget",
+      "kind": "physical-concept",
+      "caption": {
+        "ko": "순간 주입 후 하류로 이동하며 퍼지는 개념 예시입니다. 농도 곡선은 모의값이 아닙니다. 저장 질량은 구간별 수체적과 농도로 집계합니다. 농도 곡선 아래 면적은 저장 질량을 뜻하지 않습니다.",
+        "en": "Illustrative profiles after a pulse injection. Stored mass is evaluated using water volume and concentration in each reach. The profiles are illustrative, not model output; their areas do not represent stored mass."
+      },
+      "resolution": {
+        "width": 720,
+        "height": 638,
+        "scalable": true
+      },
+      "conditions": "Explanatory schematic; not an observed or numerical result or approved operating schedule",
+      "provenance": "2026-12-01 supplied bilingual scientific comparison schematic; detail follow-up integrated 2026-12-02"
     }
   ],
   "resultDetail": {
