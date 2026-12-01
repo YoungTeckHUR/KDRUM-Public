@@ -273,3 +273,14 @@
 
 /* Original image evidence retains aspect ratio and full labels. */
 .verified-visuals{margin:1.8rem 0}.verified-result img{display:block;width:100%;height:auto;object-fit:contain}.verified-result figcaption{display:block}.verified-result figcaption p{margin:.65rem 0}.verified-result figcaption>a{display:block;margin-top:.65rem}.verified-result figcaption small{display:block}
+
+/* 2026-12-01 reviewed technical diagrams: preserve native aspect ratios; no fixed detail height. */
+.model-content .feature-reference img{max-height:none;height:auto;max-width:100%;object-fit:contain}
+.model-content .reviewed-figure{max-width:850px;margin-inline:auto}
+.model-content .reviewed-figure img,.reviewed-figure img{display:block;width:100%;max-width:100%;height:auto;max-height:none;aspect-ratio:auto;object-fit:contain;background:#fff}
+.concept-card.reviewed-figure{max-width:none;width:100%}
+.reviewed-figure figcaption p{margin:.5rem 0;line-height:1.65;overflow-wrap:anywhere}
+.reviewed-figure figcaption strong{display:block}
+.salinity-explore{margin:.75rem 0 0}
+.salinity-explore .button{white-space:normal;min-height:44px}
+@media(max-width:700px){.concept-thumbnail-grid{grid-template-columns:1fr!important}.model-content .reviewed-figure{width:100%;margin-inline:0}.reviewed-figure figcaption{font-size:.9rem}}
