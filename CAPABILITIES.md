@@ -40,9 +40,9 @@ Vₚ: 강우체적 [m³], Pᵢ: 구간 강우깊이 [mm], Aᵢ: 격자면적 [m�
 
 **구현 완료 / Implemented**
 
-선택형 관측소 공간배분에는 Thiessen, IDW 및 고도보정 IDW 경로가 있습니다. 유효한 관측점의 거리 가중치를 정규화하며 관측소와 격자 위치가 일치하는 경우를 구분합니다.
+현재 공개 지원하는 관측소 공간배분은 IDW와 고도보정 IDW입니다. 유효 관측점의 거리 가중치를 정규화하며 관측소와 계산격자 위치가 일치하는 경우를 별도로 처리합니다. 레이더 등 격자 강우는 공간 정합을 거칩니다.
 
-Selectable station mapping includes Thiessen, IDW and elevation-corrected IDW. Normalize weights of valid stations and handle coincident grid/station locations separately.
+The currently supported public station-mapping methods are IDW and elevation-corrected IDW. Normalize distance weights of valid stations and handle coincident station and grid locations separately. Gridded rainfall such as radar is spatially aligned.
 
 입력 / Inputs: 유효 관측소 강우, 관측소와 격자의 거리, 거리 가중 설정. / Valid station rainfall, station-to-cell distances and distance-weight settings.
 

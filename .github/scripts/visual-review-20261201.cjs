@@ -252,6 +252,7 @@ function makeAPI(D,featureMap,galleryMap,directory,correctCopy){
     [`assets/diagrams/engineering-20261130/layers-${lang}.svg`,"layers"],
     [`assets/diagrams/engineering-20261130/reservoir-${lang}.svg`,"reservoir"],
     [`assets/diagrams/engineering-20261130/estuary-${lang}.svg`,"estuary"]])html=html.split(old).join(image(key,lang).src);
+  html=html.replace(/<a\b[^>]*data-reference-target="(?:rain-spatial|dlayer)"[^>]*>/g,tag=>{const id=tag.match(/data-reference-target="([^"]+)"/)[1],a=asset(id,lang,pre);return tag.replace(/data-caption="[^"]*"/,'data-caption="'+esc(a.caption)+'"');});
   html=html.replace(/ Image labels are in Korean\.| Korean labels\./g,"");
   return html;
  }
