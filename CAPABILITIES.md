@@ -24,7 +24,7 @@ Align observed/forecast rainfall with simulation intervals and map accumulated d
 
 입력 / Inputs: 강우 시계열 또는 강우장, 관측 위치·좌표계, 계산격자, 시간 간격과 결측 표시. / Rainfall time series or fields, station positions and coordinate reference, model cells, timestamps and missing-data flags.
 
-산출물 / Outputs: 격자별 강우 시계열, 유역·소유역 강우량과 누적 강우체적. / Cell rainfall series, basin/subbasin rainfall and accumulated rainfall volume.
+산출물 / Outputs: 격자마다 강우량이 시간에 따라 어떻게 달라지는지 확인합니다. 유역과 소유역별로는 강우량과 누적 강우체적을 비교할 수 있습니다. / Cell rainfall series, basin/subbasin rainfall and accumulated rainfall volume.
 
 적용 조건 / Check: 시간대, 누적구간의 시작·종료 기준, mm와 mm/h, 원자료와 계산격자의 유효 영역을 맞춥니다. / Align time zone, accumulation-window convention, mm versus mm/h and the valid spatial footprint.
 
@@ -46,7 +46,7 @@ The currently supported public station-mapping methods are IDW and elevation-cor
 
 입력 / Inputs: 유효 관측소 강우, 관측소와 격자의 거리, 거리 가중 설정. / Valid station rainfall, station-to-cell distances and distance-weight settings.
 
-산출물 / Outputs: 계산격자별 강우와 공간적인 강우 집중 분포. / Cell rainfall and the spatial pattern of rainfall concentration.
+산출물 / Outputs: 관측소 강우량을 격자별로 보간한 결과에서 비가 집중된 위치와 범위를 확인합니다. / Cell rainfall and the spatial pattern of rainfall concentration.
 
 적용 조건 / Check: 관측소가 없는 지역의 분포는 관측망 배치에 민감합니다. 고도보정과 거리 가중 효과를 구분해 비교합니다. / Unsampled areas are sensitive to station layout. Evaluate elevation correction separately from distance weighting.
 
@@ -90,7 +90,7 @@ Count valid, missing, observed and forecast records against the expected timelin
 
 입력 / Inputs: 모의 시작·종료 시각, 자료 종류, 시계열 간격과 유효 여부. / Simulation start/end times, record type, cadence and validity.
 
-산출물 / Outputs: 자료 종류별 사용 구간, 누락 시간과 완전성 요약. / Coverage by data type, missing periods and completeness summaries.
+산출물 / Outputs: 모의에 사용한 관측 강우와 예측 강우의 기간을 구분하고, 자료가 빠진 시간대를 확인합니다. / Coverage by data type, missing periods and completeness summaries.
 
 적용 조건 / Check: 모의 종료시각 포함 여부와 중복시각 처리 기준을 동일하게 놓고 집계합니다. / Use consistent end-time inclusion and duplicate-record conventions.
 
@@ -130,7 +130,7 @@ Compute infiltration capacity from wetting-front suction and saturated conductiv
 
 입력 / Inputs: 투수계수, 습윤전선 흡인수두, 초기·포화 함수율, 강우와 지표 가용수. / Hydraulic conductivity, wetting-front suction, initial/saturated water content, rainfall and available surface water.
 
-산출물 / Outputs: 구간 침투량·누적침투량, 지표 초과강우와 토양 저장 변화. / Interval/cumulative infiltration, surface excess and soil-storage change.
+산출물 / Outputs: 계산 시간마다 침투한 물의 양과 누적침투량을 확인합니다. 토양에 저장된 물의 변화와 지표에 남은 초과강우도 함께 볼 수 있습니다. / Interval/cumulative infiltration, surface excess and soil-storage change.
 
 적용 조건 / Check: 서로 다른 단위의 투수계수와 시간간격을 섞지 않습니다. 포화·불포화 조건 및 불투수면 설정을 함께 확인합니다. / Keep conductivity and timestep units consistent and review saturation and impervious-area settings.
 
@@ -306,9 +306,9 @@ Compute return using effective rate k_eff, active storage and storage ratio, the
 
 입력 / Inputs: D층 저장, 상부층 유입, 지연 복귀·심부손실 설정, 하류 수위 조건. / D-layer storage, inflow from upper layers, delayed-return/deep-loss settings and downstream-stage conditions.
 
-산출물 / Outputs: 심부 저장 변화, 지연 복귀량·기저유출 기여, 심부손실. / Deep-storage change, delayed return/baseflow contribution and deep loss.
+산출물 / Outputs: D층 저장량이 시간에 따라 얼마나 변하는지, 저장된 물 중 얼마가 C층을 거쳐 기저유출에 기여하는지 살펴봅니다. 심부 손실을 설정한 경우에는 그 양도 확인합니다. / Deep-storage change, delayed return/baseflow contribution and deep loss.
 
-적용 조건 / Check: 기존 D층을 새로 추가한 기능으로 설명하지 않습니다. 감수곡선과 장기 물수지를 함께 사용해 유역별 계수를 검토합니다. / Do not treat the D layer itself as newly introduced. Assess basin-specific response using recession curves and long-term balance.
+적용 조건 / Check: 강우가 그친 뒤 관측유량과 모의유량이 감소하는 속도를 비교합니다. D층 계수를 조정할 때는 장기 물수지도 함께 확인합니다. / Do not treat the D layer itself as newly introduced. Assess basin-specific response using recession curves and long-term balance.
 
 대표 관계식 / Representative relationship:
 
@@ -352,7 +352,7 @@ Form a storage-depth residual from unit-width flow q and supply rate r. Iterate 
 
 입력 / Inputs: 사면 유출, 격자 연결, 경사·길이·조도와 저장상태. / Generated runoff, connectivity, slope, length, roughness and storage.
 
-산출물 / Outputs: 격자별 사면 유출·저장과 하천 측방유입. / Cell hillslope outflow/storage and lateral river contributions.
+산출물 / Outputs: 사면 격자에 남아 있는 물과 격자에서 흘러나간 물을 구분하고, 하천으로 들어가는 측방유입량을 확인합니다. / Cell hillslope outflow/storage and lateral river contributions.
 
 적용 조건 / Check: 침투에 의해 정해진 유출 생성과 운동파 전달을 구분하고, 완만한 배수 영향 구간의 수리해석 필요성을 검토합니다. / Separate runoff generation from routing and assess whether backwater-affected areas require a hydraulic solver.
 
@@ -374,9 +374,9 @@ Channel kinematic-wave routing couples continuity to a gravity/friction discharg
 
 입력 / Inputs: 상류 유량·측방유입, 하도 폭·길이·경사·조도, 흐름방향. / Upstream/lateral inflows, channel width, length, slope, roughness and routing direction.
 
-산출물 / Outputs: 하도 유량과 저장, 유역 출구·소유역 지점의 수문곡선. / Channel flow/storage and outlet or subbasin hydrographs.
+산출물 / Outputs: 각 하도 구간의 유량과 저장량을 확인합니다. 소유역과 전체 유역의 출구에서는 유량수문곡선을 비교할 수 있습니다. / Channel flow/storage and outlet or subbasin hydrographs.
 
-적용 조건 / Check: 같은 유량에 서로 다른 수위가 가능한 배수 영향 구간은 단일 운동파 수위 관계로 설명하지 않습니다. / Do not use a single kinematic rating to explain backwater reaches where the same discharge can occur at different stages.
+적용 조건 / Check: 하류 수위가 상류 흐름에 영향을 주는 배수 구간에서는 유량이 같아도 수위가 달라질 수 있습니다. 이 구간의 수위를 해석할 때는 하류 경계조건을 반영할 수 있는지 확인합니다. / Do not use a single kinematic rating to explain backwater reaches where the same discharge can occur at different stages.
 
 대표 관계식 / Representative relationship:
 
@@ -442,9 +442,9 @@ Calculate basin residual from external fluxes and storage change; prevent double
 
 입력 / Inputs: 강우·외부유입·출구유출·증발산·심부손실, 초기·최종 저장. / Rainfall, external inflow, outlet flow, ET, deep loss and initial/final storage.
 
-산출물 / Outputs: 체적·등가수심별 수지항, 잔차와 상대오차, 내부 이동 설명. / Balance terms in volume/equivalent depth, residuals, relative error and internal-transfer interpretation.
+산출물 / Outputs: 유입·유출·증발산·저장량 변화를 체적 또는 유역 평균 수심으로 환산해 비교합니다. 유역 전체에서 물의 양이 얼마나 맞는지는 물수지 잔차와 상대오차로 확인합니다. / Balance terms in volume/equivalent depth, residuals, relative error and internal-transfer interpretation.
 
-적용 조건 / Check: 유량은 시간 적분하고 수심은 면적을 곱합니다. 상대오차 분모와 수리·수문 저장 집계범위를 먼저 확인합니다. / Integrate flow over time and multiply depth by area; check the relative-error denominator and hydrologic/hydraulic storage domain.
+적용 조건 / Check: 유량은 기간에 걸쳐 적분하고, 수심은 해당 면적을 곱해 체적으로 환산합니다. 상대오차를 비교할 때는 분모와 저장량에 포함된 영역이 같은지 확인합니다. / Integrate flow over time and multiply depth by area; check the relative-error denominator and hydrologic/hydraulic storage domain.
 
 대표 관계식 / Representative relationship:
 
@@ -464,9 +464,9 @@ Record accepted interface volumes with opposite signs and distinguish trial exch
 
 입력 / Inputs: 확정된 계산구간의 교환유량·체적, 하천·범람원 저장, 교환 연결정보. / Accepted-interval exchange fluxes/volumes, domain storage and interface mapping.
 
-산출물 / Outputs: 1D→2D·2D→1D 누적체적, 순교환량과 양 영역 교환 잔차. / Cumulative volumes in each direction, net exchange and inter-domain transfer residual.
+산출물 / Outputs: 하천에서 범람원으로 넘친 체적과 하천으로 돌아온 체적을 각각 누적합니다. 두 값의 차이는 순교환량이며, 양쪽 영역에 기록된 교환량을 대조하면 교환 과정의 물수지 오차를 확인할 수 있습니다. / Cumulative volumes in each direction, net exchange and inter-domain transfer residual.
 
-적용 조건 / Check: 연계 시간구간과 부호·단위를 일치시키고, 한 영역의 수위 오차가 교환수지 오차와 같은 의미인지 구분합니다. / Match interval, sign and units; stage errors and exchange-balance errors are different quantities.
+적용 조건 / Check: 같은 기간의 교환량을 같은 체적 단위로 비교하고, 한쪽의 유출이 다른 쪽의 유입으로 기록됐는지 확인합니다. 수위 재현성은 관측 수위와 별도로 비교합니다. / Match interval, sign and units; stage errors and exchange-balance errors are different quantities.
 
 대표 관계식 / Representative relationship:
 
@@ -486,9 +486,9 @@ Aggregate status, elapsed time and warnings for input checks, initialization, co
 
 입력 / Inputs: 실행 모드·버전, 모의기간, 자료점검·초기화·계산·출력 상태. / Run mode/version, period, input checks, initialization, solver and output status.
 
-산출물 / Outputs: 실행 요약, 물수지·자료 품질·출력상태·시간 정보. / Run summaries combining balance, input quality, output state and timing.
+산출물 / Outputs: 실행 보고서에서 계산 완료 여부, 입력자료 경고, 결과 파일 기록 상태, 물수지 오차와 총 소요시간을 확인합니다. / Run summaries combining balance, input quality, output state and timing.
 
-적용 조건 / Check: 실제 총 소요시간과 반복·실패 시도가 포함된 개별 계산기 누적시간을 같은 지표로 비교하지 않습니다. / Do not equate end-to-end elapsed time with cumulative solver timings that may include repeated or rejected trials.
+적용 조건 / Check: 실행 전체의 소요시간은 시작부터 종료까지 걸린 시간입니다. 계산 모듈별 누적시간에는 반복 계산과 실패 후 재시도에 쓴 시간도 포함될 수 있습니다. / Do not equate end-to-end elapsed time with cumulative solver timings that may include repeated or rejected trials.
 
 [K-DRUM: current capability status and scope](https://github.com/YoungTeckHUR/KDRUM-Public/blob/main/DEVELOPMENT_STATUS.md)
 
@@ -502,7 +502,7 @@ Distinguish area-weighted local basin statistics from cumulative network outlet 
 
 입력 / Inputs: 소유역 구분·연결, 평가 지점, 강우·유출·저장 등 집계 결과. / Subbasin delineation/connectivity, target sites and rainfall/runoff/storage outputs.
 
-산출물 / Outputs: 소유역별 요약, 목표지점 수문곡선과 기여량 비교. / Subbasin summaries, target-site hydrographs and contribution comparisons.
+산출물 / Outputs: 소유역별 강우와 유출을 비교하고, 평가 지점의 유량수문곡선에서 상류 유역의 기여를 살펴봅니다. / Subbasin summaries, target-site hydrographs and contribution comparisons.
 
 적용 조건 / Check: 관측소의 집수면적과 집계한 소유역 범위를 맞추고, 상류 누적량을 국소 발생량과 중복 합산하지 않습니다. / Match gauge drainage area with the aggregation domain and avoid double counting upstream totals as local contributions.
 
@@ -546,9 +546,9 @@ Compare observed and simulated responses at subbasins/targets, accounting for pa
 
 입력 / Inputs: 소유역·목표지점 연결, 관측자료, 후보 매개변수와 지역별 결과. / Subbasin/target-site mapping, observations, parameter candidates and spatial diagnostics.
 
-산출물 / Outputs: 지점별 성능, 보정 전후의 지역 반응과 적용 매개변수 범위. / Site-wise performance, spatial response before/after calibration and parameter application scope.
+산출물 / Outputs: 평가 지점별로 보정 전후의 유량수문곡선을 비교하고, 어느 범위의 매개변수에서 관측유량을 잘 재현하는지 확인합니다. / Site-wise performance, spatial response before/after calibration and parameter application scope.
 
-적용 조건 / Check: 소유역 결과 보고, 선택 지점 보정, 모든 지점 동시 최적화는 서로 다른 기능입니다. / Subbasin reporting, selected-site calibration and simultaneous all-site optimization are different capabilities.
+적용 조건 / Check: 보정할 소유역이 평가 지점의 상류에 있는지 먼저 확인합니다. 한 지점에서 선정한 매개변수를 다른 지점에 적용할 때는 그 지점의 관측유량으로 다시 평가합니다. / Subbasin reporting, selected-site calibration and simultaneous all-site optimization are different capabilities.
 
 대표 관계식 / Representative relationship:
 
@@ -568,7 +568,7 @@ Check required variables, dimensions, time coverage, valid values and completion
 
 입력 / Inputs: 출력 파일·메타데이터, 요구 변수, 마지막 저장시각과 종료상태. / Output files/metadata, required variables, last stored timestamp and completion state.
 
-산출물 / Outputs: 출력 준비상태, 누락·불완전 기록과 검토 가능한 결과기간. / Output readiness, missing/incomplete records and the available analysis period.
+산출물 / Outputs: 결과 파일의 마지막 기록 시각과 누락된 항목을 확인해 분석에 사용할 수 있는 기간을 정합니다. / Output readiness, missing/incomplete records and the available analysis period.
 
 적용 조건 / Check: 마지막 기록시각, 단위·좌표·시간 기준, 비정상 값과 정상 마감 여부를 함께 확인합니다. / Inspect final timestamp, units, spatial/time reference, invalid values and finalization together.
 
@@ -720,7 +720,7 @@ For supported 1D river–horizontal 2D local-inertial combinations, evaluate ove
 
 입력 / Inputs: 1D 하천 수리상태, 2D 지형·수심, 제방·연결경계, 교환 시간구간. / 1D hydraulic state, 2D terrain/depth, banks/interface geometry and exchange interval.
 
-산출물 / Outputs: 월류·복귀유량, 하천 수위 피드백, 범람 전개와 교환 물수지. / Overflow/return discharge, river-stage feedback, inundation development and exchange balance.
+산출물 / Outputs: 하천에서 범람원으로 넘친 유량과 하천으로 되돌아온 유량을 확인합니다. 그에 따른 하천 수위와 침수 범위의 변화를 살펴보고 두 영역의 교환량을 대조합니다. / Overflow/return discharge, river-stage feedback, inundation development and exchange balance.
 
 적용 조건 / Check: 연결 위치·제방고·단면·DEM 수직기준이 맞아야 합니다. 같은 물의 양이 교환되는 것과 두 영역의 운동량을 완전 보존하는 것은 다릅니다. 최신 1D 동역학파–Full SWE 양방향 연계는 향후 확장 범위입니다. / Match interface location, crest and section/DEM datums. Equal exchanged water volume does not imply complete coupled momentum conservation. Latest 1D dynamic-wave–Full SWE bilateral coupling remains a future extension.
 
@@ -742,7 +742,7 @@ Retain local acceleration, surface slope and friction but omit advective momentu
 
 입력 / Inputs: 수리 지형·격자, 조도, 초기 수심, 경계·교환유입·강우·배수. / Hydraulic terrain/grid, roughness, initial depth, boundary/exchange inflows, rainfall and drainage.
 
-산출물 / Outputs: 수심·수면표고·유속, 침수영역과 시간 변화·최대값. / Depth, water-surface elevation, velocity, inundation evolution and maxima.
+산출물 / Outputs: 시간별 수심·수면표고·유속과 침수 범위를 확인합니다. 최대수심 분포를 보면 모의기간 중 물이 가장 깊게 찬 위치를 찾을 수 있습니다. / Depth, water-surface elevation, velocity, inundation evolution and maxima.
 
 적용 조건 / Check: 유속과 급변류 영향이 큰 구간은 국부관성 가정의 적합성을 검토합니다. 최소수심·조도·시간간격에 대한 민감도와 물수지를 함께 봅니다. / Assess local-inertial assumptions where advection or rapid transitions matter, together with wet/dry, roughness, timestep sensitivity and balance.
 
@@ -764,7 +764,7 @@ Conservatively advance depth and both momentum components using HLL-family fluxe
 
 입력 / Inputs: 지원되는 수리격자·지형, 수심·두 방향 유량, 조도, 경계·소스. / Supported hydraulic grid/terrain, depth and directional discharge, roughness, boundaries and sources.
 
-산출물 / Outputs: 수심·유속벡터·운동량 변화, 급격한 흐름 전이와 침수 결과. / Depth, velocity vectors, momentum response, flow transitions and inundation.
+산출물 / Outputs: 수심과 유속의 크기·방향을 확인하고, 흐름이 급격히 변하는 구간에서 운동량과 침수 범위가 어떻게 달라지는지 살펴봅니다. / Depth, velocity vectors, momentum response, flow transitions and inundation.
 
 적용 조건 / Check: 작은 격자와 빠른 유속은 시간간격을 제한합니다. 국부관성 결과와 비교할 때 입력·경계·해상도를 동일하게 놓습니다. 최신 1D 동역학파–Full SWE 양방향 연계는 향후 확장 범위입니다. / Small cells and high velocities constrain the timestep. Compare against local inertia using matched inputs, boundaries and resolution. Latest 1D dynamic-wave–Full SWE bilateral coupling remains a future extension.
 
@@ -876,7 +876,7 @@ Transport conservative mass using accepted river water transfers to compute conc
 
 입력 / Inputs: 주입 위치·시각·질량, 하천 저장량·상하류 유량, 초기 농도. / Injection location/time/mass, river storage, connecting flow and initial concentration.
 
-산출물 / Outputs: 농도 시계열, 질량 유출입과 잔존 질량. / Concentration series, transported mass and remaining mass.
+산출물 / Outputs: 지점별 농도 시계열에서 물질의 도달 시각과 최고 농도를 확인합니다. 유입·유출 질량과 하천에 남은 질량을 함께 비교할 수 있습니다. / Concentration series, transported mass and remaining mass.
 
 적용 조건 / Check: 섬진강 장시간 하천 결합운영 및 재시작, 남강댐 선택형 추적자 출력 시험을 확인했습니다. 전체 추적자 질량수지와 관측 농도 정확도는 별도 평가합니다. / Selected long Seomjin coupled operation/restart and Namgang tracer-output trials were checked. Full tracer mass closure and observed concentration accuracy require separate assessment.
 
@@ -960,7 +960,7 @@ Define grid, time, variables, units and missing values; check coordinate/time co
 
 입력 / Inputs: 계산된 격자·하천·범람 상태, 저장 변수·간격, 좌표·시간 기준. / Computed cell/river/flood states, selected variables/intervals and spatial/time reference.
 
-산출물 / Outputs: 자기설명형 결과 파일, 시계열·공간분포와 분석도구 연결. / Self-describing result files for temporal/spatial analysis and viewer integration.
+산출물 / Outputs: NetCDF 파일에 기록된 변수명·단위·좌표·시각을 이용해 원하는 지점의 시계열이나 특정 시각의 공간 분포를 읽습니다. / Self-describing result files for temporal/spatial analysis and viewer integration.
 
 적용 조건 / Check: 파일 확장자만 보고 격자·시간이 같다고 가정하지 않고 차원·단위·결측값·최종 저장시각을 확인합니다. / Check dimensions, units, missing values and final timestamp rather than inferring alignment from the extension.
 
@@ -976,7 +976,7 @@ Analyze horizontal hydraulic outputs through spatial fields, inundation depth an
 
 입력 / Inputs: 지원 결과파일, 공간좌표·시간축·변수, 관심지점·영역. / Supported results, coordinates, time axis, variables and selected points/areas.
 
-산출물 / Outputs: 지도·시계열·최대값과 관심지점 변화 비교. / Maps, series, maxima and selected-location comparisons.
+산출물 / Outputs: 지도에서 침수 범위와 최대수심을 확인하고, 관심 지점의 시계열을 열어 언제 수심이 커졌는지 살펴봅니다. / Maps, series, maxima and selected-location comparisons.
 
 적용 조건 / Check: rc2.21 정본에 VWorld 관련 수정과 Windows 포터블 패키징이 반영되었습니다. 실제 위성·Hybrid 지도 수신, 사용자 PC 실행 및 전체 결과 호환성은 별도로 확인해야 합니다. / Canonical rc2.21 includes VWorld-related fixes and Windows portable packaging. Live satellite/hybrid delivery, user-PC execution and broad result compatibility require separate verification.
 

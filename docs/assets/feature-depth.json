@@ -74,7 +74,7 @@
   "dlayer": {
     "principleKo": "유효 복귀계수 k_eff, 활성 저장량 및 저장비에 따라 계산하고 단계별 최대 복귀량을 제한합니다. 선택형 심부손실과 구분합니다.",
     "principleEn": "Compute return using effective rate k_eff, active storage and storage ratio, then limit per-step return. Distinguish optional deep loss.",
-    "exampleKo": "기존 D층을 새로 추가한 기능으로 설명하지 않습니다. 감수곡선과 장기 물수지를 함께 사용해 유역별 계수를 검토합니다.",
+    "exampleKo": "강우가 그친 뒤 관측유량과 모의유량이 감소하는 속도를 비교합니다. D층 계수를 조정할 때는 장기 물수지도 함께 확인합니다.",
     "exampleEn": "Do not treat the D layer itself as newly introduced. Assess basin-specific response using recession curves and long-term balance."
   },
   "slope-separate": {
@@ -92,7 +92,7 @@
   "kw-river": {
     "principleKo": "하도 운동파는 중력·마찰 균형에 기반한 유량–단면 관계와 연속식을 결합합니다. 하천망 방향을 따라 상류·측방 유입을 전달합니다.",
     "principleEn": "Channel kinematic-wave routing couples continuity to a gravity/friction discharge–area relation and routes upstream/lateral inputs along the network.",
-    "exampleKo": "같은 유량에 서로 다른 수위가 가능한 배수 영향 구간은 단일 운동파 수위 관계로 설명하지 않습니다.",
+    "exampleKo": "하류 수위가 상류 흐름에 영향을 주는 배수 구간에서는 유량이 같아도 수위가 달라질 수 있습니다. 이 구간의 수위를 해석할 때는 하류 경계조건을 반영할 수 있는지 확인합니다.",
     "exampleEn": "Do not use a single kinematic rating to explain backwater reaches where the same discharge can occur at different stages."
   },
   "river-infil": {
@@ -110,19 +110,19 @@
   "wb": {
     "principleKo": "강우·외부유입·출구유출·외부손실과 최종 저장 변화로 유역 잔차를 계산하고 내부 교환의 중복 계상을 방지합니다.",
     "principleEn": "Calculate basin residual from external fluxes and storage change; prevent double counting internal exchange.",
-    "exampleKo": "유량은 시간 적분하고 수심은 면적을 곱합니다. 상대오차 분모와 수리·수문 저장 집계범위를 먼저 확인합니다.",
+    "exampleKo": "유량은 기간에 걸쳐 적분하고, 수심은 해당 면적을 곱해 체적으로 환산합니다. 상대오차를 비교할 때는 분모와 저장량에 포함된 영역이 같은지 확인합니다.",
     "exampleEn": "Integrate flow over time and multiply depth by area; check the relative-error denominator and hydrologic/hydraulic storage domain."
   },
   "wb-1d2d": {
     "principleKo": "동일 경계에서 수락한 교환 체적을 반대 부호로 기록하고 시험 교환과 최종 반영을 분리합니다.",
     "principleEn": "Record accepted interface volumes with opposite signs and distinguish trial exchange from committed exchange.",
-    "exampleKo": "연계 시간구간과 부호·단위를 일치시키고, 한 영역의 수위 오차가 교환수지 오차와 같은 의미인지 구분합니다.",
+    "exampleKo": "같은 기간의 교환량을 같은 체적 단위로 비교하고, 한쪽의 유출이 다른 쪽의 유입으로 기록됐는지 확인합니다. 수위 재현성은 관측 수위와 별도로 비교합니다.",
     "exampleEn": "Match interval, sign and units; stage errors and exchange-balance errors are different quantities."
   },
   "run-report": {
     "principleKo": "입력 검사·초기화·본계산·출력의 단계별 상태와 경과시간·경고를 집계하고 완료 여부를 판정합니다.",
     "principleEn": "Aggregate status, elapsed time and warnings for input checks, initialization, computation and output; determine completion.",
-    "exampleKo": "실제 총 소요시간과 반복·실패 시도가 포함된 개별 계산기 누적시간을 같은 지표로 비교하지 않습니다.",
+    "exampleKo": "실행 전체의 소요시간은 시작부터 종료까지 걸린 시간입니다. 계산 모듈별 누적시간에는 반복 계산과 실패 후 재시도에 쓴 시간도 포함될 수 있습니다.",
     "exampleEn": "Do not equate end-to-end elapsed time with cumulative solver timings that may include repeated or rejected trials."
   },
   "subbasin-report": {
@@ -140,7 +140,7 @@
   "subcal": {
     "principleKo": "소유역·목표지점별 관측과 모의 반응을 비교해 후보 매개변수의 적용 영역과 연결 영향을 평가합니다.",
     "principleEn": "Compare observed and simulated responses at subbasins/targets, accounting for parameter regions and network dependencies.",
-    "exampleKo": "소유역 결과 보고, 선택 지점 보정, 모든 지점 동시 최적화는 서로 다른 기능입니다.",
+    "exampleKo": "보정할 소유역이 평가 지점의 상류에 있는지 먼저 확인합니다. 한 지점에서 선정한 매개변수를 다른 지점에 적용할 때는 그 지점의 관측유량으로 다시 평가합니다.",
     "exampleEn": "Subbasin reporting, selected-site calibration and simultaneous all-site optimization are different capabilities."
   },
   "output-integrity": {
