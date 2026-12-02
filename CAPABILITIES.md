@@ -262,7 +262,7 @@ Adjust initial storage using target versus simulated discharge; check iteration 
 
 입력 / Inputs: 초기 저장·유량, 목표지점 유량, 반복·종료 조건. / Initial storage/flow, target-site flow and iteration/stopping conditions.
 
-산출물 / Outputs: 조정된 시작 상태, 반복 이력과 목표유량 오차. / Adjusted initial states, iteration history and target-flow residuals.
+산출물 / Outputs: 본 모의에 사용할 토양·유출 상태와 적설 상태를 준비합니다. 목표 초기유량을 설정한 경우에는 모의 초기유량과의 차이도 확인합니다. / Prepare soil, runoff and snow states for the simulation. If a target initial discharge is specified, also check the difference between simulated and target discharge.
 
 적용 조건 / Check: 목표유량, 관측 시점과 모의 시작시각의 의미를 맞추고, 준비기간 결과를 분석기간 통계와 구분합니다. / Align target-flow timing with initialization and separate warm-up outputs from analysis-period statistics.
 
@@ -808,7 +808,7 @@ Connect direct rainfall, drainage, structures and tracers to the selected 2D pat
 
 입력 / Inputs: 직접강우·배수조건, 구조물 형상·개구, 추적자 주입·입자 초기 위치. / Direct rainfall/drainage, structure geometry/opening, tracer injection and particle starting positions.
 
-산출물 / Outputs: 강우·배수 반영 수심, 구조물 유량, 농도 분포와 입자 이동. / Source-adjusted depth, structure flow, concentration fields and particle trajectories.
+산출물 / Outputs: 선택한 해석 경로에 따라 직접강우·배수가 수심에 미치는 영향과 구조물 통과유량을 확인합니다. 물질추적 결과는 적용 경로에 따라 농도 분포 또는 입자 위치로 읽습니다. / For the selected solver and coupling path, inspect how rainfall and drainage affect depth and how much flow crosses a structure. Depending on the supported tracking method, read tracer results as concentration fields or particle positions.
 
 적용 조건 / Check: 하천을 통한 유입과 같은 강우를 2D에 중복 투입하지 않습니다. 입자 개수·위치를 수질 반응농도로 해석하지 않습니다. / Avoid double counting water already entering via the river; particle positions/counts are not reactive water-quality concentrations.
 
@@ -832,7 +832,7 @@ Representative Govers-family capacity relation; a separate Everaert-family path 
 
 입력 / Inputs: 토양 침식특성, 경사, 유출량·유속, 유사 공급·저장. / Soil erodibility, slope, runoff/velocity and sediment supply/storage.
 
-산출물 / Outputs: 사면 유사 발생·이동·퇴적과 하천으로 전달되는 유사. / Hillslope sediment generation, transport, deposition and delivery to channels.
+산출물 / Outputs: 사면에서는 침식된 토사가 물을 따라 이동해 일부가 퇴적되고 일부가 하천에 도달합니다. / On hillslopes, eroded sediment moves with runoff. Some settles and some reaches the channel.
 
 적용 조건 / Check: 기존 운동파 유사 계산의 지원 범위입니다. 최신 LI/DW native 유사 및 완전한 하상변동은 지원 완료로 안내하지 않으며, 관측 검보정과 독립 유사 질량수지 검증은 별도입니다. / Supported legacy kinematic-wave sediment scope. Native LI/DW sediment and complete morphodynamics are not advertised as completed; observation calibration and independent sediment mass balance remain separate.
 
@@ -854,7 +854,7 @@ Channel sediment links velocity/slope/grain-size-dependent capacity to supply an
 
 입력 / Inputs: 상류·측방 유사 공급, 유량·단면·경사, 운반 특성과 저장량. / Upstream/lateral sediment supply, flow, section, slope and transport/storage properties.
 
-산출물 / Outputs: 구간별 유사 이송·퇴적, 유출 유사량과 질량 변화. / Reach transport/deposition, sediment export and mass change.
+산출물 / Outputs: 하천 구간에서는 상류·측방에서 들어온 유사, 하상과 주고받은 유사, 하류로 나간 유사를 함께 살펴봅니다. / For a channel reach, track upstream and lateral sediment inputs, exchange with the bed and downstream export.
 
 적용 조건 / Check: 기존 운동파 유사 계산의 지원 범위입니다. 최신 LI/DW native 유사 및 완전한 하상변동은 지원 완료로 안내하지 않으며, 관측 검보정과 독립 유사 질량수지 검증은 별도입니다. / Supported legacy kinematic-wave sediment scope. Native LI/DW sediment and complete morphodynamics are not advertised as completed; observation calibration and independent sediment mass balance remain separate.
 

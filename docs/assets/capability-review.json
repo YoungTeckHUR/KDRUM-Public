@@ -338,7 +338,7 @@
         "summary": "초기 토양·유출 상태를 반복 조정하여 모의 시작의 불균형을 줄입니다.",
         "inputs": "초기 저장·유량, 목표지점 유량, 반복·종료 조건.",
         "mechanism": "목표 초기유량과 모의 유량의 차이를 이용하여 초기 저장상태를 조정합니다. 반복 횟수 및 종료조건 충족 여부를 함께 확인합니다.",
-        "outputs": "조정된 시작 상태, 반복 이력과 목표유량 오차.",
+        "outputs": "본 모의에 사용할 토양·유출 상태와 적설 상태를 준비합니다. 목표 초기유량을 설정한 경우에는 모의 초기유량과의 차이도 확인합니다.",
         "check": "목표유량, 관측 시점과 모의 시작시각의 의미를 맞추고, 준비기간 결과를 분석기간 통계와 구분합니다.",
         "symbols": "eQ·Qinitial·Qtarget: 초기유량 오차·모의유량·목표유량 [m³/s]."
       },
@@ -346,7 +346,7 @@
         "summary": "Iteratively adjusts initial soil/runoff states to reduce initialization imbalance.",
         "inputs": "Initial storage/flow, target-site flow and iteration/stopping conditions.",
         "mechanism": "Adjust initial storage using target versus simulated discharge; check iteration limits and convergence conditions.",
-        "outputs": "Adjusted initial states, iteration history and target-flow residuals.",
+        "outputs": "Prepare soil, runoff and snow states for the simulation. If a target initial discharge is specified, also check the difference between simulated and target discharge.",
         "check": "Align target-flow timing with initialization and separate warm-up outputs from analysis-period statistics.",
         "symbols": "eQ/Qinitial/Qtarget: initial-flow error, simulated flow and target [m³/s]."
       },
@@ -946,7 +946,7 @@
         "summary": "2D 계산에 직접강우·배수·구조물과 추적물질·입자 기능을 선택적으로 연결합니다.",
         "inputs": "직접강우·배수조건, 구조물 형상·개구, 추적자 주입·입자 초기 위치.",
         "mechanism": "선택한 2D 경로에 직접강우·배수·구조물·추적자를 연결합니다. Full SWE 계산 루프에는 입자 시간간격 제한, 이동 및 출력 호출이 존재합니다. 다만 현재 온라인 연계 호출 전체에서 입자 상태가 전달되는 것으로 확인되지 않아 일반적인 통합 실행 지원과 구분합니다. 입자 위치·개수는 반응성 수질농도가 아닙니다.",
-        "outputs": "강우·배수 반영 수심, 구조물 유량, 농도 분포와 입자 이동.",
+        "outputs": "선택한 해석 경로에 따라 직접강우·배수가 수심에 미치는 영향과 구조물 통과유량을 확인합니다. 물질추적 결과는 적용 경로에 따라 농도 분포 또는 입자 위치로 읽습니다.",
         "check": "하천을 통한 유입과 같은 강우를 2D에 중복 투입하지 않습니다. 입자 개수·위치를 수질 반응농도로 해석하지 않습니다.",
         "symbols": "h [m], q [m²/s], 우변 [m/s]로 환산한 수심 연속식입니다."
       },
@@ -954,7 +954,7 @@
         "summary": "Adds optional direct rainfall, drainage, structures, tracers and particles to supported 2D paths.",
         "inputs": "Direct rainfall/drainage, structure geometry/opening, tracer injection and particle starting positions.",
         "mechanism": "Connect direct rainfall, drainage, structures and tracers to the selected 2D path. The Full SWE loop contains particle timestep limiting, advancement and output calls. Particle state is not confirmed as passed through all current online coupling callers, so this is distinct from general integrated-run support. Particle locations/counts are not reactive water-quality concentrations.",
-        "outputs": "Source-adjusted depth, structure flow, concentration fields and particle trajectories.",
+        "outputs": "For the selected solver and coupling path, inspect how rainfall and drainage affect depth and how much flow crosses a structure. Depending on the supported tracking method, read tracer results as concentration fields or particle positions.",
         "check": "Avoid double counting water already entering via the river; particle positions/counts are not reactive water-quality concentrations.",
         "symbols": "Depth h [m], unit-width q [m²/s], and source/sink rates [m/s]."
       },
@@ -971,7 +971,7 @@
         "summary": "사면의 토양조건·유출과 운반능을 이용해 침식·유사 이동·퇴적을 연구합니다.",
         "inputs": "토양 침식특성, 경사, 유출량·유속, 유사 공급·저장.",
         "mechanism": "Govers 계열의 대표 운반능 관계입니다. Everaert 계열의 별도 경로와 침강 계산도 존재합니다. 입경·단위·적용 조건을 구분하며 기존 운동파 유사 범위로 한정합니다.",
-        "outputs": "사면 유사 발생·이동·퇴적과 하천으로 전달되는 유사.",
+        "outputs": "사면에서는 침식된 토사가 물을 따라 이동해 일부가 퇴적되고 일부가 하천에 도달합니다.",
         "check": "기존 운동파 유사 계산의 지원 범위입니다. 최신 LI/DW native 유사 및 완전한 하상변동은 지원 완료로 안내하지 않으며, 관측 검보정과 독립 유사 질량수지 검증은 별도입니다.",
         "symbols": "ω·ω_c: 단위수류력과 임계값(계산 경로의 단위계), α·β: 입경 등에 의존하는 경험계수. C_cap 단위는 선택식에 따르므로 SI식으로 임의 혼용하지 않습니다."
       },
@@ -979,7 +979,7 @@
         "summary": "Represents hillslope detachment, sediment transport and deposition using soil and runoff conditions.",
         "inputs": "Soil erodibility, slope, runoff/velocity and sediment supply/storage.",
         "mechanism": "Representative Govers-family capacity relation; a separate Everaert-family path and settling calculation also exist. Distinguish grain-size units and applicability; limited to legacy kinematic-wave sediment.",
-        "outputs": "Hillslope sediment generation, transport, deposition and delivery to channels.",
+        "outputs": "On hillslopes, eroded sediment moves with runoff. Some settles and some reaches the channel.",
         "check": "Supported legacy kinematic-wave sediment scope. Native LI/DW sediment and complete morphodynamics are not advertised as completed; observation calibration and independent sediment mass balance remain separate.",
         "symbols": "ω/ω_c: unit stream power and threshold in the selected law’s units; α/β: empirical grain-dependent coefficients. C_cap units follow that law; do not mix legacy and SI conventions."
       },
@@ -995,7 +995,7 @@
         "summary": "하천으로 공급된 유사와 구간 운반능을 비교하여 이송·퇴적을 연구합니다.",
         "inputs": "상류·측방 유사 공급, 유량·단면·경사, 운반 특성과 저장량.",
         "mechanism": "하도 유사 경로는 유속·경사·입경에 의한 운반능과 유사 공급·퇴적을 연결합니다. LI/DW native 유사는 지원 완료로 안내하지 않습니다.",
-        "outputs": "구간별 유사 이송·퇴적, 유출 유사량과 질량 변화.",
+        "outputs": "하천 구간에서는 상류·측방에서 들어온 유사, 하상과 주고받은 유사, 하류로 나간 유사를 함께 살펴봅니다.",
         "check": "기존 운동파 유사 계산의 지원 범위입니다. 최신 LI/DW native 유사 및 완전한 하상변동은 지원 완료로 안내하지 않으며, 관측 검보정과 독립 유사 질량수지 검증은 별도입니다.",
         "symbols": "M_s: 유사질량 [kg], F_in·F_out·E·D: 유입·유출·발생·퇴적률 [kg/s], t [s]. 일반 수지식이며 native LI/DW 유사 지원을 뜻하지 않습니다."
       },
@@ -1003,7 +1003,7 @@
         "summary": "Studies river sediment transport and deposition using upstream supply and reach transport capacity.",
         "inputs": "Upstream/lateral sediment supply, flow, section, slope and transport/storage properties.",
         "mechanism": "Channel sediment links velocity/slope/grain-size-dependent capacity to supply and deposition. Native LI/DW sediment is not advertised as completed.",
-        "outputs": "Reach transport/deposition, sediment export and mass change.",
+        "outputs": "For a channel reach, track upstream and lateral sediment inputs, exchange with the bed and downstream export.",
         "check": "Supported legacy kinematic-wave sediment scope. Native LI/DW sediment and complete morphodynamics are not advertised as completed; observation calibration and independent sediment mass balance remain separate.",
         "symbols": "M_s: sediment mass [kg]; F_in/F_out/E/D: input/output/entrainment/deposition rates [kg/s]; t [s]. General balance, not a claim of native LI/DW sediment support."
       },

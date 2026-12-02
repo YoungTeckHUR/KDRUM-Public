@@ -102,17 +102,6 @@
       "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
     },
     {
-      "conditions": "Explanatory schematic; not an observed or numerical result or approved operating schedule",
-      "caption": {
-        "ko": "국부관성은 국부가속도·수면경사·마찰로 면 유량을 갱신합니다. Full SWE는 좌우 상태에서 이류 운동량과 정수압을 포함하는 수치 플럭스를 산정합니다. 화살표는 면의 양의 방향 예시입니다.",
-        "en": "Local inertia retains local acceleration, water-surface slope and friction. Full SWE evaluates face fluxes including advective momentum and hydrostatic pressure. Arrows illustrate a positive face direction."
-      },
-      "resolution": {
-        "width": 720,
-        "height": 635,
-        "scalable": true
-      },
-      "publicReview": "approved-for-website-visual-review",
       "id": "assets-diagrams-additional-figures-20261201-cell-face-en-svg",
       "asset_path": "assets/diagrams/additional-figures-20261201/cell-face-en.svg",
       "kind": "physical-concept",
@@ -120,22 +109,11 @@
       "sha256": "7c6ad4c823b6cbeacad051ae80f52b2c3bdad0b5a164a21fff733f33c202dd90",
       "bytes": 3741,
       "status": "retained-inactive-not-current-page",
-      "provenance": "2026-12-01 supplied bilingual scientific comparison schematic; detail follow-up integrated 2026-12-02",
-      "verification": "Original supplied asset byte identity verified; browser/layout checks separate from model validation",
-      "replacement": "Replace the independent source asset; update reviewed bilingual metadata, intrinsic dimensions and safety checksum where required."
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
     },
     {
-      "conditions": "Explanatory schematic; not an observed or numerical result or approved operating schedule",
-      "caption": {
-        "ko": "국부관성은 국부가속도·수면경사·마찰로 면 유량을 갱신합니다. Full SWE는 좌우 상태에서 이류 운동량과 정수압을 포함하는 수치 플럭스를 산정합니다. 화살표는 면의 양의 방향 예시입니다.",
-        "en": "Local inertia retains local acceleration, water-surface slope and friction. Full SWE evaluates face fluxes including advective momentum and hydrostatic pressure. Arrows illustrate a positive face direction."
-      },
-      "resolution": {
-        "width": 720,
-        "height": 635,
-        "scalable": true
-      },
-      "publicReview": "approved-for-website-visual-review",
       "id": "assets-diagrams-additional-figures-20261201-cell-face-ko-svg",
       "asset_path": "assets/diagrams/additional-figures-20261201/cell-face-ko.svg",
       "kind": "physical-concept",
@@ -143,9 +121,9 @@
       "sha256": "af933172412c98da98a4d0a9eb2ab37b94f5573834bc1048633976544622f036",
       "bytes": 3877,
       "status": "retained-inactive-not-current-page",
-      "provenance": "2026-12-01 supplied bilingual scientific comparison schematic; detail follow-up integrated 2026-12-02",
-      "verification": "Original supplied asset byte identity verified; browser/layout checks separate from model validation",
-      "replacement": "Replace the independent source asset; update reviewed bilingual metadata, intrinsic dimensions and safety checksum where required."
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
     },
     {
       "conditions": "Explanatory schematic; not an observed or numerical result or approved operating schedule",
@@ -198,17 +176,6 @@
       "replacement": "Replace the independent source asset; update reviewed bilingual metadata, intrinsic dimensions and safety checksum where required."
     },
     {
-      "conditions": "Explanatory schematic; not an observed or numerical result or approved operating schedule",
-      "caption": {
-        "ko": "사면의 q는 단위폭당 유량(m²/s)이고 하도의 Q는 횡단면 전체 유량(m³/s)입니다. 각 영역은 자체 저장과 유량 관계로 운동파를 추적합니다.",
-        "en": "Hillslope q is discharge per unit width. Channel Q is discharge through the full cross-section. Each domain routes water using its own storage–flow relation."
-      },
-      "resolution": {
-        "width": 720,
-        "height": 683,
-        "scalable": true
-      },
-      "publicReview": "approved-for-website-visual-review",
       "id": "assets-diagrams-additional-figures-20261201-kinematic-en-svg",
       "asset_path": "assets/diagrams/additional-figures-20261201/kinematic-en.svg",
       "kind": "physical-concept",
@@ -216,22 +183,11 @@
       "sha256": "895e12cd751108769e3556c39b9c0a4eb1d54e6056df8edfee8e96e760fa4c7f",
       "bytes": 3893,
       "status": "retained-inactive-not-current-page",
-      "provenance": "2026-12-01 supplied bilingual scientific comparison schematic; detail follow-up integrated 2026-12-02",
-      "verification": "Original supplied asset byte identity verified; browser/layout checks separate from model validation",
-      "replacement": "Replace the independent source asset; update reviewed bilingual metadata, intrinsic dimensions and safety checksum where required."
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
     },
     {
-      "conditions": "Explanatory schematic; not an observed or numerical result or approved operating schedule",
-      "caption": {
-        "ko": "사면의 q는 단위폭당 유량(m²/s)이고 하도의 Q는 횡단면 전체 유량(m³/s)입니다. 각 영역은 자체 저장과 유량 관계로 운동파를 추적합니다.",
-        "en": "Hillslope q is discharge per unit width. Channel Q is discharge through the full cross-section. Each domain routes water using its own storage–flow relation."
-      },
-      "resolution": {
-        "width": 720,
-        "height": 683,
-        "scalable": true
-      },
-      "publicReview": "approved-for-website-visual-review",
       "id": "assets-diagrams-additional-figures-20261201-kinematic-ko-svg",
       "asset_path": "assets/diagrams/additional-figures-20261201/kinematic-ko.svg",
       "kind": "physical-concept",
@@ -239,9 +195,9 @@
       "sha256": "4b2e5a479c91fd8de1098b1360eeae8c5fe7cdf398d9b864f76529a53b55b5a3",
       "bytes": 3958,
       "status": "retained-inactive-not-current-page",
-      "provenance": "2026-12-01 supplied bilingual scientific comparison schematic; detail follow-up integrated 2026-12-02",
-      "verification": "Original supplied asset byte identity verified; browser/layout checks separate from model validation",
-      "replacement": "Replace the independent source asset; update reviewed bilingual metadata, intrinsic dimensions and safety checksum where required."
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
     },
     {
       "conditions": "Explanatory schematic; not an observed or numerical result or approved operating schedule",
@@ -400,8 +356,8 @@
       "usedBy": [
         "index.html"
       ],
-      "sha256": "0a20e88d33720be72b8a59d723f1ce94645cf8c74fa7f736391411780df7a1dc",
-      "bytes": 3731,
+      "sha256": "d57faeb6c525d4ad4cbe14d2ea3c09e6f78cb453e6dc541834f650383b113e93",
+      "bytes": 3899,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -414,8 +370,8 @@
       "usedBy": [
         "ko/index.html"
       ],
-      "sha256": "f7effe3a425b04cbfb9b365d7c113dabb1248047c0eda63f3a6131bafe6899f7",
-      "bytes": 3743,
+      "sha256": "59c28cb2ade23e15391ab8969358ba6e8a493ed2e978c4c6eb2b26477014c7a3",
+      "bytes": 3911,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -676,8 +632,8 @@
       "usedBy": [
         "index.html"
       ],
-      "sha256": "bb561fced54358edda04a7060a3c8246522b4c462485eeacb50b522ef48426c7",
-      "bytes": 3940,
+      "sha256": "51a5f4dffc4fcfe8ec85001d6a124c930e88b77eac97bfdede1d5c9cefdbbcd0",
+      "bytes": 4550,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -690,8 +646,8 @@
       "usedBy": [
         "ko/index.html"
       ],
-      "sha256": "cb8ec9a2231dc82df273dd92237b234e9baa0bd041dbeea8fe147b0ec7e1bda0",
-      "bytes": 3994,
+      "sha256": "ae772946fbb00f72046db36b9260540e9a21476af1a9074ad2246844e1d1ca8e",
+      "bytes": 4610,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -824,8 +780,8 @@
     {
       "conditions": "Explanatory schematic; not an observed or numerical result or approved operating schedule",
       "caption": {
-        "ko": "같은 제방 단면에서 하천 수위가 높으면 하천에서 범람원으로, 범람원 수위가 높고 연결부가 잠겨 있으면 반대로 흐릅니다. 한 시간단계의 수락 체적 ΔV를 한쪽에서 빼고 다른 쪽에 더합니다. 수평 2D 국부관성 연계의 예입니다.",
-        "en": "At a submerged crest, the higher stage sets the direction. Each step subtracts the accepted volume ΔV from the donor and adds it to the receiver. This example uses horizontal 2D local inertia."
+        "ko": "하천 수면이 제방 마루를 넘고 범람원 수면보다 높으면 물이 범람원으로 흐릅니다. 연결부에 물이 있고 범람원 수면이 더 높으면 하천으로 되돌아옵니다. 한 계산 단계에서 한쪽이 잃은 물의 체적 ΔV만큼 다른 쪽이 얻습니다.",
+        "en": "Water spills onto the floodplain when river stage exceeds the crest and the floodplain water level. Flow can return when the connection is wet and the floodplain water level is higher. The volume lost on one side equals the volume gained on the other during the same time step."
       },
       "resolution": {
         "width": 680,
@@ -839,8 +795,8 @@
       "usedBy": [
         "index.html"
       ],
-      "sha256": "f05af4f772788ce5d21ccfd3411042a7518496178019f05fefa3eabb829798db",
-      "bytes": 4137,
+      "sha256": "131c3ac3d4c5cc9d4f997064eee019958a89b79f17582e07f96c489e803f3592",
+      "bytes": 4387,
       "status": "current-public-illustration",
       "provenance": "2026-12-01 supplied bilingual scientific comparison schematic; detail follow-up integrated 2026-12-02",
       "verification": "Original supplied asset byte identity verified; browser/layout checks separate from model validation",
@@ -849,8 +805,8 @@
     {
       "conditions": "Explanatory schematic; not an observed or numerical result or approved operating schedule",
       "caption": {
-        "ko": "같은 제방 단면에서 하천 수위가 높으면 하천에서 범람원으로, 범람원 수위가 높고 연결부가 잠겨 있으면 반대로 흐릅니다. 한 시간단계의 수락 체적 ΔV를 한쪽에서 빼고 다른 쪽에 더합니다. 수평 2D 국부관성 연계의 예입니다.",
-        "en": "At a submerged crest, the higher stage sets the direction. Each step subtracts the accepted volume ΔV from the donor and adds it to the receiver. This example uses horizontal 2D local inertia."
+        "ko": "하천 수면이 제방 마루를 넘고 범람원 수면보다 높으면 물이 범람원으로 흐릅니다. 연결부에 물이 있고 범람원 수면이 더 높으면 하천으로 되돌아옵니다. 한 계산 단계에서 한쪽이 잃은 물의 체적 ΔV만큼 다른 쪽이 얻습니다.",
+        "en": "Water spills onto the floodplain when river stage exceeds the crest and the floodplain water level. Flow can return when the connection is wet and the floodplain water level is higher. The volume lost on one side equals the volume gained on the other during the same time step."
       },
       "resolution": {
         "width": 680,
@@ -864,8 +820,8 @@
       "usedBy": [
         "ko/index.html"
       ],
-      "sha256": "143cf1e60a7e5765342c7526ac340f1d54881116ba6dd1a1540e4e5cc4eb8a62",
-      "bytes": 4270,
+      "sha256": "371017ec00b911383a23098f2add5d4c4c961dccf5f1f99124555c32d7681344",
+      "bytes": 4433,
       "status": "current-public-illustration",
       "provenance": "2026-12-01 supplied bilingual scientific comparison schematic; detail follow-up integrated 2026-12-02",
       "verification": "Original supplied asset byte identity verified; browser/layout checks separate from model validation",
@@ -874,8 +830,8 @@
     {
       "conditions": "Explanatory schematic; not an observed or numerical result or approved operating schedule",
       "caption": {
-        "ko": "C→D 함양 후 흐름방향도가 지정하는 하류 이웃 D층으로 전달될 수 있습니다. 수위차와 설정이 전달을 제어하며 D→C 복류 후 C층에서 하천으로 유출됩니다.",
-        "en": "Recharge enters D from C. Flow direction selects the downstream neighbour, and head difference controls transfer when enabled. Return flow enters C before reaching the stream."
+        "ko": "C층에서 아래로 스며든 물이 D층을 채웁니다. 격자 간 이동을 켜면 수위차에 따라 흐름방향도가 지정한 하류 격자의 D층으로 물이 이동할 수 있습니다. D층에서 C층으로 돌아온 물은 C층의 측방유출을 통해 하천에 이릅니다.",
+        "en": "Percolation from layer C recharges layer D. When intercell transfer is enabled, the head difference controls transfer to layer D in the downstream cell selected by the flow-direction map. Water returning to layer C can reach the river through lateral flow."
       },
       "resolution": {
         "width": 680,
@@ -889,8 +845,8 @@
       "usedBy": [
         "index.html"
       ],
-      "sha256": "02997e657271f22052b44c311c6e5cea1f094761281d794960717ad65a06bab7",
-      "bytes": 3557,
+      "sha256": "53ff9eaf4e75e98cb9d40ad5e9f37f53b75e34410100b99e5f2223b697a75711",
+      "bytes": 3638,
       "status": "current-public-illustration",
       "provenance": "2026-12-01 supplied bilingual scientific comparison schematic; detail follow-up integrated 2026-12-02",
       "verification": "Original supplied asset byte identity verified; browser/layout checks separate from model validation",
@@ -899,8 +855,8 @@
     {
       "conditions": "Explanatory schematic; not an observed or numerical result or approved operating schedule",
       "caption": {
-        "ko": "C→D 함양 후 흐름방향도가 지정하는 하류 이웃 D층으로 전달될 수 있습니다. 수위차와 설정이 전달을 제어하며 D→C 복류 후 C층에서 하천으로 유출됩니다.",
-        "en": "Recharge enters D from C. Flow direction selects the downstream neighbour, and head difference controls transfer when enabled. Return flow enters C before reaching the stream."
+        "ko": "C층에서 아래로 스며든 물이 D층을 채웁니다. 격자 간 이동을 켜면 수위차에 따라 흐름방향도가 지정한 하류 격자의 D층으로 물이 이동할 수 있습니다. D층에서 C층으로 돌아온 물은 C층의 측방유출을 통해 하천에 이릅니다.",
+        "en": "Percolation from layer C recharges layer D. When intercell transfer is enabled, the head difference controls transfer to layer D in the downstream cell selected by the flow-direction map. Water returning to layer C can reach the river through lateral flow."
       },
       "resolution": {
         "width": 680,
@@ -914,8 +870,8 @@
       "usedBy": [
         "ko/index.html"
       ],
-      "sha256": "e074c2a61241058cb22f3a395f9ba5788c42ec49354a36a40c0d8e01421f78f2",
-      "bytes": 3634,
+      "sha256": "4764477160e0050f82bb8aed73d182e299bce92c379f19be18160b1accbc3c1c",
+      "bytes": 3722,
       "status": "current-public-illustration",
       "provenance": "2026-12-01 supplied bilingual scientific comparison schematic; detail follow-up integrated 2026-12-02",
       "verification": "Original supplied asset byte identity verified; browser/layout checks separate from model validation",
@@ -1174,8 +1130,8 @@
     {
       "conditions": "Explanatory schematic; not an observed or numerical result or approved operating schedule",
       "caption": {
-        "ko": "보고서 판독 안내도. 단계별 상태에서 완료 여부를 확인하고 경고와 물수지를 검토한 뒤 전체 경과시간을 읽습니다. 실제 실행 로그나 성공 사례를 재현한 화면이 아닙니다.",
-        "en": "A reading guide. Check completion by stage, inspect warnings and water balance, then read elapsed time. No run values are shown."
+        "ko": "실행 보고서에서 먼저 각 계산 단계의 완료 여부를 확인합니다. 이어서 경고 메시지와 물수지 오차를 살펴보고 전체 소요시간을 확인합니다.",
+        "en": "In the run report, first check which stages completed. Then review warnings, water-balance errors and total elapsed time."
       },
       "resolution": {
         "width": 680,
@@ -1189,8 +1145,8 @@
       "usedBy": [
         "index.html"
       ],
-      "sha256": "ed43f4371e2d64d1d9646f9ab8109d8288ad5599fe6a17d2404a0ccefbd3f0d2",
-      "bytes": 2093,
+      "sha256": "5cf62a993533ad65ca97bc36b3dde306a89320d90e027ec60dda1dfe581672dc",
+      "bytes": 2086,
       "status": "current-public-illustration",
       "provenance": "2026-12-01 supplied bilingual scientific comparison schematic; detail follow-up integrated 2026-12-02",
       "verification": "Original supplied asset byte identity verified; browser/layout checks separate from model validation",
@@ -1199,8 +1155,8 @@
     {
       "conditions": "Explanatory schematic; not an observed or numerical result or approved operating schedule",
       "caption": {
-        "ko": "보고서 판독 안내도. 단계별 상태에서 완료 여부를 확인하고 경고와 물수지를 검토한 뒤 전체 경과시간을 읽습니다. 실제 실행 로그나 성공 사례를 재현한 화면이 아닙니다.",
-        "en": "A reading guide. Check completion by stage, inspect warnings and water balance, then read elapsed time. No run values are shown."
+        "ko": "실행 보고서에서 먼저 각 계산 단계의 완료 여부를 확인합니다. 이어서 경고 메시지와 물수지 오차를 살펴보고 전체 소요시간을 확인합니다.",
+        "en": "In the run report, first check which stages completed. Then review warnings, water-balance errors and total elapsed time."
       },
       "resolution": {
         "width": 680,
@@ -1214,8 +1170,8 @@
       "usedBy": [
         "ko/index.html"
       ],
-      "sha256": "97fe48dd3aebdd88b9e893345c8df18f0799cf248958e7e76a460219ea8c9ea2",
-      "bytes": 2208,
+      "sha256": "cd8978c446a9bbd71cb7b6898b4d84716fdfcb729705eb269404e4f92d603512",
+      "bytes": 2166,
       "status": "current-public-illustration",
       "provenance": "2026-12-01 supplied bilingual scientific comparison schematic; detail follow-up integrated 2026-12-02",
       "verification": "Original supplied asset byte identity verified; browser/layout checks separate from model validation",
@@ -1324,8 +1280,8 @@
     {
       "conditions": "Explanatory schematic; not an observed or numerical result or approved operating schedule",
       "caption": {
-        "ko": "각 소유역의 깊이 값은 면적가중으로 집계합니다. 출구 유량은 상류 기여를 포함하므로 집수면적과 시각을 맞춰 관측값과 비교하고 누적유량을 재합산하지 않습니다.",
-        "en": "Depths are area-weighted within each subbasin. Outlet discharge includes upstream contributions. Match drainage area and time before comparing to observations, and avoid summing cumulative flows twice."
+        "ko": "소유역 평균 강우량은 격자별 강우량을 면적으로 가중해 구합니다. 하류 출구 유량에는 상류의 기여가 포함됩니다. 관측값과 비교할 때는 집수범위와 시각을 맞추고 상류 출구 유량을 중복해 더하지 않습니다.",
+        "en": "Compute mean subbasin rainfall by weighting cell rainfall by area. Discharge at a downstream outlet includes upstream contributions. Match the contributing area and time when comparing with observations, and avoid counting upstream discharge twice."
       },
       "resolution": {
         "width": 680,
@@ -1339,8 +1295,8 @@
       "usedBy": [
         "index.html"
       ],
-      "sha256": "3e93c9d8ae2783981a0fd8593f859ec6bb5d8a387e24c44c22b4912b59be6878",
-      "bytes": 2507,
+      "sha256": "61f311949680f53323a0f4e92f32c22f51fc35ca72e955f2c190476e685800ba",
+      "bytes": 2554,
       "status": "current-public-illustration",
       "provenance": "2026-12-01 supplied bilingual scientific comparison schematic; detail follow-up integrated 2026-12-02",
       "verification": "Original supplied asset byte identity verified; browser/layout checks separate from model validation",
@@ -1349,8 +1305,8 @@
     {
       "conditions": "Explanatory schematic; not an observed or numerical result or approved operating schedule",
       "caption": {
-        "ko": "각 소유역의 깊이 값은 면적가중으로 집계합니다. 출구 유량은 상류 기여를 포함하므로 집수면적과 시각을 맞춰 관측값과 비교하고 누적유량을 재합산하지 않습니다.",
-        "en": "Depths are area-weighted within each subbasin. Outlet discharge includes upstream contributions. Match drainage area and time before comparing to observations, and avoid summing cumulative flows twice."
+        "ko": "소유역 평균 강우량은 격자별 강우량을 면적으로 가중해 구합니다. 하류 출구 유량에는 상류의 기여가 포함됩니다. 관측값과 비교할 때는 집수범위와 시각을 맞추고 상류 출구 유량을 중복해 더하지 않습니다.",
+        "en": "Compute mean subbasin rainfall by weighting cell rainfall by area. Discharge at a downstream outlet includes upstream contributions. Match the contributing area and time when comparing with observations, and avoid counting upstream discharge twice."
       },
       "resolution": {
         "width": 680,
@@ -1364,8 +1320,8 @@
       "usedBy": [
         "ko/index.html"
       ],
-      "sha256": "b6e3e64f9cf0bafa197cf034f971d69c197c9b54d9ae761dbf4364c7dcb9972c",
-      "bytes": 2562,
+      "sha256": "026221aa0561933fee82aac51a8275c4943345a70191390f55dd97d1371597ee",
+      "bytes": 2618,
       "status": "current-public-illustration",
       "provenance": "2026-12-01 supplied bilingual scientific comparison schematic; detail follow-up integrated 2026-12-02",
       "verification": "Original supplied asset byte identity verified; browser/layout checks separate from model validation",
@@ -1374,8 +1330,8 @@
     {
       "conditions": "Explanatory schematic; not an observed or numerical result or approved operating schedule",
       "caption": {
-        "ko": "G 상류의 예시 유역에서 사선 영역의 후보 매개변수를 조정한다. G의 관측·모의 유량을 같은 기간에 비교하고 별도 기간에 다시 평가한다. 가상 유역과 예시 곡선입니다.",
-        "en": "In the example basin upstream of G, candidate parameters apply in the hatched area. Compare observed and simulated discharge at G over matching times and evaluate a separate period. Illustrative basin and curves."
+        "ko": "빗금은 매개변수를 조정할 구역이고 G는 평가 지점입니다. 보정기간에 G의 관측유량과 모의유량을 비교해 매개변수를 선정합니다. 별도 검증기간에는 선정값을 고정해 성능을 확인합니다. 유역과 곡선은 설명용 예시입니다.",
+        "en": "Hatching marks the area where parameters are adjusted. At gauge G, compare observed and simulated discharge during calibration. Keep the selected parameters fixed during validation. The basin and curves are illustrative."
       },
       "resolution": {
         "width": 600,
@@ -1389,8 +1345,8 @@
       "usedBy": [
         "index.html"
       ],
-      "sha256": "c27299b177f905fd3cbc0534a219820cf93694e706795bb0a704bdbb70d10317",
-      "bytes": 2785,
+      "sha256": "bb7db95bb63b850c039e7483e2fb0065ad053d071904fb18e66d52f580ce21b2",
+      "bytes": 2824,
       "status": "current-public-illustration",
       "provenance": "2026-12-01 supplied bilingual scientific comparison schematic; detail follow-up integrated 2026-12-02",
       "verification": "Original supplied asset byte identity verified; browser/layout checks separate from model validation",
@@ -1399,8 +1355,8 @@
     {
       "conditions": "Explanatory schematic; not an observed or numerical result or approved operating schedule",
       "caption": {
-        "ko": "G 상류의 예시 유역에서 사선 영역의 후보 매개변수를 조정한다. G의 관측·모의 유량을 같은 기간에 비교하고 별도 기간에 다시 평가한다. 가상 유역과 예시 곡선입니다.",
-        "en": "In the example basin upstream of G, candidate parameters apply in the hatched area. Compare observed and simulated discharge at G over matching times and evaluate a separate period. Illustrative basin and curves."
+        "ko": "빗금은 매개변수를 조정할 구역이고 G는 평가 지점입니다. 보정기간에 G의 관측유량과 모의유량을 비교해 매개변수를 선정합니다. 별도 검증기간에는 선정값을 고정해 성능을 확인합니다. 유역과 곡선은 설명용 예시입니다.",
+        "en": "Hatching marks the area where parameters are adjusted. At gauge G, compare observed and simulated discharge during calibration. Keep the selected parameters fixed during validation. The basin and curves are illustrative."
       },
       "resolution": {
         "width": 600,
@@ -1414,8 +1370,8 @@
       "usedBy": [
         "ko/index.html"
       ],
-      "sha256": "e598ba8eed792f3483ec7c5a2becb55cc9d8a1980c5defd9b5a22e5ca5e2505d",
-      "bytes": 2830,
+      "sha256": "1efab0a2f6ce7b1e5a239824a289c29c22b1932d116734f7d931c275f922719e",
+      "bytes": 2943,
       "status": "current-public-illustration",
       "provenance": "2026-12-01 supplied bilingual scientific comparison schematic; detail follow-up integrated 2026-12-02",
       "verification": "Original supplied asset byte identity verified; browser/layout checks separate from model validation",
@@ -1572,8 +1528,8 @@
       "usedBy": [
         "index.html"
       ],
-      "sha256": "31cbaaebb8f6bb5ed93828b07af5979aae681a85ba9bced1df25739bd0e23b7f",
-      "bytes": 3501,
+      "sha256": "4199494da5a1329dc4f6c33ab15be9d36e1c26a9e2dcacd78e562845a0be86cf",
+      "bytes": 3915,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -1586,8 +1542,8 @@
       "usedBy": [
         "ko/index.html"
       ],
-      "sha256": "00aa9bc3a0658171a5cce6428382d3d34ce45df53c68ede8ad5c2e957ad149c7",
-      "bytes": 3610,
+      "sha256": "2423d6c6136d8396a800928145219b811bab44fd6f690b1f7ef4db3726c30b04",
+      "bytes": 4017,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -1932,8 +1888,8 @@
       "usedBy": [
         "index.html"
       ],
-      "sha256": "89f1c587177f66a979819da0f31b226f981d13abe8a9999269f8fb258ba835f5",
-      "bytes": 3319,
+      "sha256": "431b96f1e32ee08d1fd7c3b2323a2a29339b7ffc6f747d6b84c88750aa1239bf",
+      "bytes": 3326,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -1946,8 +1902,8 @@
       "usedBy": [
         "ko/index.html"
       ],
-      "sha256": "1280f68ad380bee5a9d2c7a3e3182ccc29cd308ea0d56563d98d7a7dcd5a76e7",
-      "bytes": 3403,
+      "sha256": "5228c4947a32ffe9ffbc1e931448f5d39efda8fd6a5de4aa2bac76774713da6d",
+      "bytes": 3393,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -2402,6 +2358,34 @@
       "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
     },
     {
+      "id": "assets-diagrams-feature-specific-flood-extras-overview-en-svg",
+      "asset_path": "assets/diagrams/feature-specific/flood-extras-overview-en.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "index.html"
+      ],
+      "sha256": "af5e67c109369beeafea23c204b328fc56e429ea5bfd66fa0adbbfcc0c143feb",
+      "bytes": 2132,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-specific-flood-extras-overview-ko-svg",
+      "asset_path": "assets/diagrams/feature-specific/flood-extras-overview-ko.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "ko/index.html"
+      ],
+      "sha256": "907b68a2eaf5bb99f7208543b78bf7529dd78f8ab66fbc4f4dcec2b23cd7a0de",
+      "bytes": 2173,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
       "id": "assets-diagrams-feature-specific-inputstudio-en-svg",
       "asset_path": "assets/diagrams/feature-specific/inputstudio-en.svg",
       "kind": "numerical-architecture",
@@ -2436,8 +2420,8 @@
       "usedBy": [
         "index.html"
       ],
-      "sha256": "88a57fd9b9deb0b0229831cf11f2cbf4723016706b6520164bac86c331fffba5",
-      "bytes": 2969,
+      "sha256": "167712da7491f066cbe2067b99d71e2f2bc971b827db94353a6e52dc1b6a86ec",
+      "bytes": 2976,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -2450,8 +2434,8 @@
       "usedBy": [
         "ko/index.html"
       ],
-      "sha256": "48064c41937724cdbfcd95d5bfdcc0a8c3db6aefe062c16e92ba18c0d9c2db29",
-      "bytes": 3030,
+      "sha256": "9491df10f64ef0bdedf851bdee053a7fc41e9ee17a5452e82bc363398305c1a6",
+      "bytes": 3047,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -2514,6 +2498,34 @@
       "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
     },
     {
+      "id": "assets-diagrams-feature-specific-warmup-overview-en-svg",
+      "asset_path": "assets/diagrams/feature-specific/warmup-overview-en.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "index.html"
+      ],
+      "sha256": "f480884b3539f189cc28f53cb7447dd95e882d4226022fdae7c2b79093c72665",
+      "bytes": 1252,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-diagrams-feature-specific-warmup-overview-ko-svg",
+      "asset_path": "assets/diagrams/feature-specific/warmup-overview-ko.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "ko/index.html"
+      ],
+      "sha256": "c2cb1c5cb9de2d79828ad2992af6ff6f9336a198340a8cda344b97deb40f2421",
+      "bytes": 1287,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
       "id": "assets-diagrams-feature-specific-wb-1d2d-en-svg",
       "asset_path": "assets/diagrams/feature-specific/wb-1d2d-en.svg",
       "kind": "physical-concept",
@@ -2548,8 +2560,8 @@
       "usedBy": [
         "index.html"
       ],
-      "sha256": "f204ae76a85b4a5a26b7ce988d8a660a3dcf782ca30713eaab78da69e9026585",
-      "bytes": 4891,
+      "sha256": "4677f46975320bda86a2e2bfb7df1c57cb4e8e5bb63158cacda4d1324b7a8f90",
+      "bytes": 4856,
       "status": "existing-public-result-reference",
       "provenance": "Existing published water-balance example; no new private basin data imported",
       "verification": "Original private run was not rerun in website QA; do not extrapolate accuracy",
@@ -2562,8 +2574,8 @@
       "usedBy": [
         "ko/index.html"
       ],
-      "sha256": "efd9edbae29923ae7659dcdcefd004eade365ecffcba1fad795b810258e9d1b2",
-      "bytes": 4913,
+      "sha256": "9e85da7ca461d166d6ede0ca2c5e25b1067ce67002d3c8be34835fa3216fbc1e",
+      "bytes": 4878,
       "status": "existing-public-result-reference",
       "provenance": "Existing published water-balance example; no new private basin data imported",
       "verification": "Original private run was not rerun in website QA; do not extrapolate accuracy",
@@ -2688,8 +2700,8 @@
       "usedBy": [
         "index.html"
       ],
-      "sha256": "0de15974b976b30ff67a2950daedba167163acd4395397c3ed1418a056bf12fc",
-      "bytes": 7537,
+      "sha256": "f6b073821d0d6f65f222f13beda8cca307e67b23e6018a4cf594273e10583354",
+      "bytes": 7536,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -2702,8 +2714,8 @@
       "usedBy": [
         "ko/index.html"
       ],
-      "sha256": "63bf46ddb7a0b8bfbfadb8c1939fc8f28f4fd4268f857aa595d7a0af207a1be9",
-      "bytes": 7602,
+      "sha256": "d9a43650b27e8335f504fe5c1ca9c334ca6605d90da827f0c42e6c09a2af952d",
+      "bytes": 7601,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -2714,8 +2726,8 @@
       "asset_path": "assets/diagrams/rainfall-grid-en.svg",
       "kind": "physical-concept",
       "usedBy": [],
-      "sha256": "3ff45489a445f71ec3e9c1181ab9840e750dcf75ebf7ba2f87a6ae55ac177bec",
-      "bytes": 9353,
+      "sha256": "ac5432d0d437d4924e1836928163ad5a9b555255fbe82d24d351f3f39c475cbc",
+      "bytes": 9352,
       "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -2726,8 +2738,8 @@
       "asset_path": "assets/diagrams/rainfall-grid-ko.svg",
       "kind": "physical-concept",
       "usedBy": [],
-      "sha256": "6a3c5a9f5a0ab234bfe7caca246bc37fae4097e01cb0534d7192b41205f1c19e",
-      "bytes": 9408,
+      "sha256": "4d763e4feadfa68b340eea9ae41b0e064200fc01e5d26378d40ff90df674ee3b",
+      "bytes": 9407,
       "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -2740,8 +2752,8 @@
       "usedBy": [
         "index.html"
       ],
-      "sha256": "5a630a28ff5ea0cf7f1b79948915c102597c62aa59d0fac1f4a23668418cc4b5",
-      "bytes": 7937,
+      "sha256": "2a83c4c47f99ce8b2e2a89dbdce9f552c90abed8473982597de0620531339849",
+      "bytes": 7936,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -2754,8 +2766,8 @@
       "usedBy": [
         "ko/index.html"
       ],
-      "sha256": "bc7716572d6e8513ba203a5ebb854dac8bd6c498144c537167a8e962880a5635",
-      "bytes": 7895,
+      "sha256": "212c56a69b83c64cb94edbd5ec9c0e8e2953da7842e9ddde70348173ef534adb",
+      "bytes": 7894,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -2768,8 +2780,8 @@
       "usedBy": [
         "index.html"
       ],
-      "sha256": "6c1c8d3a078603df19006cadd4930608bfdd81390f68b1542e611afd14a7cb4e",
-      "bytes": 12571,
+      "sha256": "21daf9b50808e588c8131acb5c5198cc3b95884b9962e917221ba9cd227c7f09",
+      "bytes": 12570,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -2782,8 +2794,8 @@
       "usedBy": [
         "ko/index.html"
       ],
-      "sha256": "a9d97fecfb7ef96f6c3aabca45addb6f667bd875d58a115884419b2cee3cc986",
-      "bytes": 12656,
+      "sha256": "63a358f68a8206732dfd30d8d524e509312a8be938ba228c3af612b40b181c03",
+      "bytes": 12655,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -2796,8 +2808,8 @@
       "usedBy": [
         "index.html"
       ],
-      "sha256": "034912539309ade257ca05fa4d88edebd87439f126a729ef0dfc12371bd1fb1b",
-      "bytes": 6440,
+      "sha256": "ba784fd60a7bda7e77b16e4777c0225b5ddd732bf0bd7a045738649281abca7a",
+      "bytes": 6289,
       "status": "existing-public-result-reference",
       "provenance": "THERMAL_VALIDATION.md and assets/diagrams/thermal/endpoint-data.json",
       "verification": "Original private run was not rerun in website QA; do not extrapolate accuracy",
@@ -2810,8 +2822,8 @@
       "usedBy": [
         "ko/index.html"
       ],
-      "sha256": "45a38f9a6cc762a2a09245be002e5343d3424e5c0e6b5970f7cf91d51b8e6966",
-      "bytes": 6432,
+      "sha256": "f1dc27eea40c0c9808fbe352bedcb6b8e90cf39adad971282e60fb163d058bc8",
+      "bytes": 6281,
       "status": "existing-public-result-reference",
       "provenance": "THERMAL_VALIDATION.md and assets/diagrams/thermal/endpoint-data.json",
       "verification": "Original private run was not rerun in website QA; do not extrapolate accuracy",
@@ -2824,8 +2836,8 @@
       "usedBy": [
         "index.html"
       ],
-      "sha256": "4ff14dfa82bd6d5e56de294f4bdeed8394edd72b068c1b3e4342af215ccfa564",
-      "bytes": 7805,
+      "sha256": "667156c16840fbeac93201de9c4f7d4aae9f8253ac41240d86f4b7a0cba6ad70",
+      "bytes": 7620,
       "status": "existing-public-result-reference",
       "provenance": "THERMAL_VALIDATION.md and assets/diagrams/thermal/endpoint-data.json",
       "verification": "Original private run was not rerun in website QA; do not extrapolate accuracy",
@@ -2838,8 +2850,8 @@
       "usedBy": [
         "ko/index.html"
       ],
-      "sha256": "efae17f0e9ad82a57a2cee919283163de1ba9ce5dc36090dcac8270cbc3a6fa9",
-      "bytes": 7793,
+      "sha256": "06a2f414af4461cd614f31c07138ae011fd440260b52d90278765b953ab0ccca",
+      "bytes": 7608,
       "status": "existing-public-result-reference",
       "provenance": "THERMAL_VALIDATION.md and assets/diagrams/thermal/endpoint-data.json",
       "verification": "Original private run was not rerun in website QA; do not extrapolate accuracy",
@@ -3254,10 +3266,13 @@
       "id": "assets-diagrams-visual-review-20261201-snowmelt-640-webp",
       "asset_path": "assets/diagrams/visual-review-20261201/snowmelt-640.webp",
       "kind": "physical-concept",
-      "usedBy": [],
+      "usedBy": [
+        "index.html",
+        "ko/index.html"
+      ],
       "sha256": "e0e732709285a3265b3f044caaeb9e58c2c8bb90ee861aba1ae68619b3fe2f1f",
       "bytes": 101526,
-      "status": "retained-inactive-not-current-page",
+      "status": "current-public-illustration",
       "provenance": "2026-12-01 approved visual review illustration",
       "verification": "Original supplied asset byte identity verified; browser/layout checks separate from model validation",
       "replacement": "Replace the independent source asset; update reviewed bilingual metadata, intrinsic dimensions and safety checksum where required."
@@ -3404,8 +3419,8 @@
       "asset_path": "assets/kwater-research-institute-qr.svg",
       "kind": "identity-or-navigation",
       "usedBy": [],
-      "sha256": "5d75642010959bd05e400a2f847666fa6945f6730e8058b93786a5877e84c470",
-      "bytes": 6468,
+      "sha256": "34191a8db4560e79e888515349f38fe94a318ba31e9de19c6158a8585592a407",
+      "bytes": 6467,
       "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Identity/navigation asset, outside the four technical illustration categories",
@@ -3668,8 +3683,8 @@
       "asset_path": "assets/qr/official/KDRUM_QR_PPT_Card.svg",
       "kind": "identity-or-navigation",
       "usedBy": [],
-      "sha256": "a67bed69dc9afa637794c561bc926fe9bbac8e34429db9e7ab31f3be7359e8c7",
-      "bytes": 12075,
+      "sha256": "7a05c5f2c03ba2f8eb076c85af4623baf87bc98ebf4a3685c2cbeef3dc921c1a",
+      "bytes": 12058,
       "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Identity/navigation asset, outside the four technical illustration categories",
@@ -3680,8 +3695,8 @@
       "asset_path": "assets/qr/official/KDRUM_QR_Print_Report.svg",
       "kind": "identity-or-navigation",
       "usedBy": [],
-      "sha256": "0f19cec191ef290a1e218f92722388e506921c39ffc255556785ea992ccaa399",
-      "bytes": 12558,
+      "sha256": "600027ea2e84ca5b4d9961d6374167881242ea520c54ef749066fcb1e6887d0d",
+      "bytes": 12538,
       "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Identity/navigation asset, outside the four technical illustration categories",
@@ -3695,8 +3710,8 @@
         "index.html",
         "ko/index.html"
       ],
-      "sha256": "6c7b4bf418acd430a5599d30e8cb424dc2bd2f6cde4e1faf03ba31435a88f676",
-      "bytes": 10793,
+      "sha256": "b363800b416939f77a74fe69a8487b249301c733789491ba1c126045c6148bc7",
+      "bytes": 10792,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Identity/navigation asset, outside the four technical illustration categories",
@@ -3968,8 +3983,8 @@
       "asset_path": "assets/visuals/explainers/02-rainfall-runoff.svg",
       "kind": "physical-concept",
       "usedBy": [],
-      "sha256": "cdc2b2dd74f6ad20ad3c37598de3318b2cd072077b0a482a6e100a8db5e03e23",
-      "bytes": 2906,
+      "sha256": "5bc4ce7e9d82274b1cded3e431ea72ee03e82fa3bd2e27c10bb1c3dfe1d309ec",
+      "bytes": 2890,
       "status": "retained-inactive-not-current-page",
       "provenance": "Existing public illustration; historical labels do not establish current implementation",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -3992,8 +4007,8 @@
       "asset_path": "assets/visuals/explainers/03-river-1d.svg",
       "kind": "physical-concept",
       "usedBy": [],
-      "sha256": "b8f7bbeef8bb1010beccd9fda54d21f5dbb6a2e6e68ba8b5829aa2008f010291",
-      "bytes": 2616,
+      "sha256": "36b02329e5ae918ccaaffe2e154ee060d6dcde8d87938fc4daa97e4cae9cb3da",
+      "bytes": 2605,
       "status": "retained-inactive-not-current-page",
       "provenance": "Existing public illustration; historical labels do not establish current implementation",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -5412,6 +5427,21 @@
       "provenance": "2026-12-01 approved visual review illustration"
     },
     {
+      "asset_path": "assets/diagrams/visual-review-20261201/snowmelt-640.webp",
+      "topic": "snow",
+      "kind": "physical-concept",
+      "caption": {
+        "ko": "산지에 남은 눈이 녹아 계곡 물길로 이어지는 봄철의 모습을 그린 창작 삽화입니다. 적설 저장과 융설의 계산 과정은 기존 기능 도식에서 확인할 수 있습니다.",
+        "en": "An original, AI-generated landscape illustration of spring snowmelt in a mountain catchment. The companion process diagram explains snow storage and melt in the model."
+      },
+      "resolution": {
+        "width": 640,
+        "height": 427
+      },
+      "conditions": "AI-generated landscape illustration; not observed or simulated data",
+      "provenance": "2026-12-01 approved visual review illustration"
+    },
+    {
       "asset_path": "assets/diagrams/visual-review-20261201/soil-layers-overview-en.svg",
       "topic": "layers",
       "kind": "physical-concept",
@@ -5576,8 +5606,8 @@
       "topic": "coupling",
       "kind": "physical-concept",
       "caption": {
-        "ko": "같은 제방 단면에서 하천 수위가 높으면 하천에서 범람원으로, 범람원 수위가 높고 연결부가 잠겨 있으면 반대로 흐릅니다. 한 시간단계의 수락 체적 ΔV를 한쪽에서 빼고 다른 쪽에 더합니다. 수평 2D 국부관성 연계의 예입니다.",
-        "en": "At a submerged crest, the higher stage sets the direction. Each step subtracts the accepted volume ΔV from the donor and adds it to the receiver. This example uses horizontal 2D local inertia."
+        "ko": "하천 수면이 제방 마루를 넘고 범람원 수면보다 높으면 물이 범람원으로 흐릅니다. 연결부에 물이 있고 범람원 수면이 더 높으면 하천으로 되돌아옵니다. 한 계산 단계에서 한쪽이 잃은 물의 체적 ΔV만큼 다른 쪽이 얻습니다.",
+        "en": "Water spills onto the floodplain when river stage exceeds the crest and the floodplain water level. Flow can return when the connection is wet and the floodplain water level is higher. The volume lost on one side equals the volume gained on the other during the same time step."
       },
       "resolution": {
         "width": 680,
@@ -5640,8 +5670,8 @@
       "topic": "dlayer",
       "kind": "physical-concept",
       "caption": {
-        "ko": "C→D 함양 후 흐름방향도가 지정하는 하류 이웃 D층으로 전달될 수 있습니다. 수위차와 설정이 전달을 제어하며 D→C 복류 후 C층에서 하천으로 유출됩니다.",
-        "en": "Recharge enters D from C. Flow direction selects the downstream neighbour, and head difference controls transfer when enabled. Return flow enters C before reaching the stream."
+        "ko": "C층에서 아래로 스며든 물이 D층을 채웁니다. 격자 간 이동을 켜면 수위차에 따라 흐름방향도가 지정한 하류 격자의 D층으로 물이 이동할 수 있습니다. D층에서 C층으로 돌아온 물은 C층의 측방유출을 통해 하천에 이릅니다.",
+        "en": "Percolation from layer C recharges layer D. When intercell transfer is enabled, the head difference controls transfer to layer D in the downstream cell selected by the flow-direction map. Water returning to layer C can reach the river through lateral flow."
       },
       "resolution": {
         "width": 680,
@@ -5720,8 +5750,8 @@
       "topic": "run-report",
       "kind": "physical-concept",
       "caption": {
-        "ko": "보고서 판독 안내도. 단계별 상태에서 완료 여부를 확인하고 경고와 물수지를 검토한 뒤 전체 경과시간을 읽습니다. 실제 실행 로그나 성공 사례를 재현한 화면이 아닙니다.",
-        "en": "A reading guide. Check completion by stage, inspect warnings and water balance, then read elapsed time. No run values are shown."
+        "ko": "실행 보고서에서 먼저 각 계산 단계의 완료 여부를 확인합니다. 이어서 경고 메시지와 물수지 오차를 살펴보고 전체 소요시간을 확인합니다.",
+        "en": "In the run report, first check which stages completed. Then review warnings, water-balance errors and total elapsed time."
       },
       "resolution": {
         "width": 680,
@@ -5736,8 +5766,8 @@
       "topic": "subbasin-report",
       "kind": "physical-concept",
       "caption": {
-        "ko": "각 소유역의 깊이 값은 면적가중으로 집계합니다. 출구 유량은 상류 기여를 포함하므로 집수면적과 시각을 맞춰 관측값과 비교하고 누적유량을 재합산하지 않습니다.",
-        "en": "Depths are area-weighted within each subbasin. Outlet discharge includes upstream contributions. Match drainage area and time before comparing to observations, and avoid summing cumulative flows twice."
+        "ko": "소유역 평균 강우량은 격자별 강우량을 면적으로 가중해 구합니다. 하류 출구 유량에는 상류의 기여가 포함됩니다. 관측값과 비교할 때는 집수범위와 시각을 맞추고 상류 출구 유량을 중복해 더하지 않습니다.",
+        "en": "Compute mean subbasin rainfall by weighting cell rainfall by area. Discharge at a downstream outlet includes upstream contributions. Match the contributing area and time when comparing with observations, and avoid counting upstream discharge twice."
       },
       "resolution": {
         "width": 680,
@@ -5752,8 +5782,8 @@
       "topic": "coupling",
       "kind": "physical-concept",
       "caption": {
-        "ko": "같은 제방 단면에서 하천 수위가 높으면 하천에서 범람원으로, 범람원 수위가 높고 연결부가 잠겨 있으면 반대로 흐릅니다. 한 시간단계의 수락 체적 ΔV를 한쪽에서 빼고 다른 쪽에 더합니다. 수평 2D 국부관성 연계의 예입니다.",
-        "en": "At a submerged crest, the higher stage sets the direction. Each step subtracts the accepted volume ΔV from the donor and adds it to the receiver. This example uses horizontal 2D local inertia."
+        "ko": "하천 수면이 제방 마루를 넘고 범람원 수면보다 높으면 물이 범람원으로 흐릅니다. 연결부에 물이 있고 범람원 수면이 더 높으면 하천으로 되돌아옵니다. 한 계산 단계에서 한쪽이 잃은 물의 체적 ΔV만큼 다른 쪽이 얻습니다.",
+        "en": "Water spills onto the floodplain when river stage exceeds the crest and the floodplain water level. Flow can return when the connection is wet and the floodplain water level is higher. The volume lost on one side equals the volume gained on the other during the same time step."
       },
       "resolution": {
         "width": 680,
@@ -5816,8 +5846,8 @@
       "topic": "dlayer",
       "kind": "physical-concept",
       "caption": {
-        "ko": "C→D 함양 후 흐름방향도가 지정하는 하류 이웃 D층으로 전달될 수 있습니다. 수위차와 설정이 전달을 제어하며 D→C 복류 후 C층에서 하천으로 유출됩니다.",
-        "en": "Recharge enters D from C. Flow direction selects the downstream neighbour, and head difference controls transfer when enabled. Return flow enters C before reaching the stream."
+        "ko": "C층에서 아래로 스며든 물이 D층을 채웁니다. 격자 간 이동을 켜면 수위차에 따라 흐름방향도가 지정한 하류 격자의 D층으로 물이 이동할 수 있습니다. D층에서 C층으로 돌아온 물은 C층의 측방유출을 통해 하천에 이릅니다.",
+        "en": "Percolation from layer C recharges layer D. When intercell transfer is enabled, the head difference controls transfer to layer D in the downstream cell selected by the flow-direction map. Water returning to layer C can reach the river through lateral flow."
       },
       "resolution": {
         "width": 680,
@@ -5896,8 +5926,8 @@
       "topic": "run-report",
       "kind": "physical-concept",
       "caption": {
-        "ko": "보고서 판독 안내도. 단계별 상태에서 완료 여부를 확인하고 경고와 물수지를 검토한 뒤 전체 경과시간을 읽습니다. 실제 실행 로그나 성공 사례를 재현한 화면이 아닙니다.",
-        "en": "A reading guide. Check completion by stage, inspect warnings and water balance, then read elapsed time. No run values are shown."
+        "ko": "실행 보고서에서 먼저 각 계산 단계의 완료 여부를 확인합니다. 이어서 경고 메시지와 물수지 오차를 살펴보고 전체 소요시간을 확인합니다.",
+        "en": "In the run report, first check which stages completed. Then review warnings, water-balance errors and total elapsed time."
       },
       "resolution": {
         "width": 680,
@@ -5912,8 +5942,8 @@
       "topic": "subbasin-report",
       "kind": "physical-concept",
       "caption": {
-        "ko": "각 소유역의 깊이 값은 면적가중으로 집계합니다. 출구 유량은 상류 기여를 포함하므로 집수면적과 시각을 맞춰 관측값과 비교하고 누적유량을 재합산하지 않습니다.",
-        "en": "Depths are area-weighted within each subbasin. Outlet discharge includes upstream contributions. Match drainage area and time before comparing to observations, and avoid summing cumulative flows twice."
+        "ko": "소유역 평균 강우량은 격자별 강우량을 면적으로 가중해 구합니다. 하류 출구 유량에는 상류의 기여가 포함됩니다. 관측값과 비교할 때는 집수범위와 시각을 맞추고 상류 출구 유량을 중복해 더하지 않습니다.",
+        "en": "Compute mean subbasin rainfall by weighting cell rainfall by area. Discharge at a downstream outlet includes upstream contributions. Match the contributing area and time when comparing with observations, and avoid counting upstream discharge twice."
       },
       "resolution": {
         "width": 680,
@@ -5928,8 +5958,8 @@
       "topic": "subcal",
       "kind": "physical-concept",
       "caption": {
-        "ko": "G 상류의 예시 유역에서 사선 영역의 후보 매개변수를 조정한다. G의 관측·모의 유량을 같은 기간에 비교하고 별도 기간에 다시 평가한다. 가상 유역과 예시 곡선입니다.",
-        "en": "In the example basin upstream of G, candidate parameters apply in the hatched area. Compare observed and simulated discharge at G over matching times and evaluate a separate period. Illustrative basin and curves."
+        "ko": "빗금은 매개변수를 조정할 구역이고 G는 평가 지점입니다. 보정기간에 G의 관측유량과 모의유량을 비교해 매개변수를 선정합니다. 별도 검증기간에는 선정값을 고정해 성능을 확인합니다. 유역과 곡선은 설명용 예시입니다.",
+        "en": "Hatching marks the area where parameters are adjusted. At gauge G, compare observed and simulated discharge during calibration. Keep the selected parameters fixed during validation. The basin and curves are illustrative."
       },
       "resolution": {
         "width": 600,
@@ -5944,8 +5974,8 @@
       "topic": "subcal",
       "kind": "physical-concept",
       "caption": {
-        "ko": "G 상류의 예시 유역에서 사선 영역의 후보 매개변수를 조정한다. G의 관측·모의 유량을 같은 기간에 비교하고 별도 기간에 다시 평가한다. 가상 유역과 예시 곡선입니다.",
-        "en": "In the example basin upstream of G, candidate parameters apply in the hatched area. Compare observed and simulated discharge at G over matching times and evaluate a separate period. Illustrative basin and curves."
+        "ko": "빗금은 매개변수를 조정할 구역이고 G는 평가 지점입니다. 보정기간에 G의 관측유량과 모의유량을 비교해 매개변수를 선정합니다. 별도 검증기간에는 선정값을 고정해 성능을 확인합니다. 유역과 곡선은 설명용 예시입니다.",
+        "en": "Hatching marks the area where parameters are adjusted. At gauge G, compare observed and simulated discharge during calibration. Keep the selected parameters fixed during validation. The basin and curves are illustrative."
       },
       "resolution": {
         "width": 600,
