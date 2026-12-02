@@ -66,7 +66,7 @@
       "v": "rainmap",
       "ko": "공간 강우 입력",
       "en": "Spatial rainfall forcing",
-      "sumKo": "관측소·레이더·격자 강우의 공간·시간 분포를 유역 계산격자에 연결합니다.",
+      "sumKo": "관측소·레이더·격자 강우자료를 이용해 각 계산 격자의 시간별 강우량을 구합니다.",
       "sumEn": "Maps the spatial and temporal distribution of gauge, radar and gridded rainfall to watershed cells.",
       "stepsKo": [
         "강우 시계열",
@@ -122,7 +122,7 @@
       "v": "rainqc",
       "ko": "강우 고도보정·품질점검 (QC)",
       "en": "Elevation correction & rainfall quality checks",
-      "sumKo": "강우의 고도 차이와 원자료 품질을 구분하여 격자 강우 입력을 점검합니다.",
+      "sumKo": "관측 강우자료의 품질을 점검하고, 관측소와 계산 격자의 표고 차이를 고려해 격자 강우량을 보정합니다.",
       "sumEn": "Separately assesses elevation effects and observation quality when preparing gridded rainfall.",
       "stepsKo": [
         "원자료 강우",
@@ -206,7 +206,7 @@
       "v": "infiltration",
       "ko": "Green-Ampt 침투",
       "en": "Green-Ampt infiltration",
-      "sumKo": "Green-Ampt 침투로 토양에 들어가는 물과 지표유출에 기여하는 초과량을 구분합니다.",
+      "sumKo": "Green-Ampt 침투식으로 토양에 스며드는 물의 양을 구하고, 침투하지 못한 물은 지표유출 계산에 반영합니다.",
       "sumEn": "Uses Green–Ampt infiltration to partition soil entry and surface rainfall excess.",
       "stepsKo": [
         "강우",
@@ -324,7 +324,7 @@
       "v": "snow",
       "ko": "적설·융설",
       "en": "Snow accumulation & melt",
-      "sumKo": "강우·강설 구분, 적설수량의 저장과 경험적 융설을 수문 입력에 연결합니다.",
+      "sumKo": "강수를 비와 눈으로 나누고, 쌓인 눈의 양과 녹은 물의 양을 계산해 유출 모의에 반영합니다.",
       "sumEn": "Connects precipitation phase, snow-water storage and empirical melt to hydrologic forcing.",
       "stepsKo": [
         "강수·기온",
@@ -381,7 +381,7 @@
       "v": "warmup",
       "ko": "워밍업·초기상태 안정화",
       "en": "Warm-up & initial-state stabilization",
-      "sumKo": "초기 토양·유출 상태를 반복 조정하여 모의 시작의 불균형을 줄입니다.",
+      "sumKo": "본 모의에 앞서 준비 기간을 반복 계산해 초기 토양수분과 적설 상태를 안정화합니다.",
       "sumEn": "Iteratively adjusts initial soil/runoff states to reduce initialization imbalance.",
       "stepsKo": [
         "초기 토양·유출 상태와 목표유량",
@@ -437,7 +437,7 @@
       "v": "groundwater",
       "ko": "D층 지하수 저장·장기유출",
       "en": "D-layer groundwater storage & long-term runoff",
-      "sumKo": "기존 D층의 심부 저장에 지연 복귀·기저유출 반응과 선택적 손실을 연결합니다.",
+      "sumKo": "D층에 저장된 지하수는 C층을 거쳐 뒤늦게 하천으로 유출되어 기저유출에 기여합니다. 설정에 따라 심부 손실도 계산합니다.",
       "sumEn": "Connects the existing D-layer deep store with delayed return, baseflow response and optional losses.",
       "stepsKo": [
         "심부 저장",
@@ -550,7 +550,7 @@
       "v": "riverinfil",
       "ko": "하천 침투·심부저장 연계",
       "en": "River infiltration to deeper storage",
-      "sumKo": "하천의 가용수와 침투능·심부 저장여유를 연결해 하천–D층 교환을 계산합니다.",
+      "sumKo": "하천에서 침투할 수 있는 물의 양, 하상의 침투능, D층에 추가로 저장할 수 있는 양을 고려해 하상 침투량을 계산합니다.",
       "sumEn": "Calculates river-to-D-layer exchange subject to available river water, infiltration capacity and deep-storage space.",
       "stepsKo": [
         "하천수",
@@ -606,7 +606,7 @@
       "v": "waterbalance",
       "ko": "유역 물수지 분석",
       "en": "Basin water-balance analysis",
-      "sumKo": "유입·유출·증발산·저장 변화의 연결을 분석해 유역 전체 물수지를 점검합니다.",
+      "sumKo": "유역에 들어온 물과 유출·증발산으로 빠져나간 물의 차이를 저장량 변화와 비교해 물수지를 점검합니다.",
       "sumEn": "Links inflow, outflow, evapotranspiration and storage changes to audit basin water balance.",
       "stepsKo": [
         "강우·유입·증발산·유출·저류량",
@@ -662,7 +662,7 @@
       "v": "report",
       "ko": "통합 실행 결과요약",
       "en": "Unified run summary",
-      "sumKo": "실행조건·초기화·물수지·경고·성능 정보를 한 실행 단위로 정리합니다.",
+      "sumKo": "한 번의 모의에 사용한 실행 조건과 초기화 내역, 물수지 오차, 경고 메시지, 계산 소요시간을 보고서에 정리합니다.",
       "sumEn": "Summarizes configuration, initialization, balance, warnings and timing for one simulation.",
       "stepsKo": [
         "실행정보",
@@ -746,7 +746,7 @@
       "v": "subcal",
       "ko": "소유역·목표지점 평가 및 보정",
       "en": "Subbasin & target-site evaluation and calibration",
-      "sumKo": "소유역 진단과 목표지점 보정을 연결하여 보정 영향의 공간 범위를 살펴봅니다.",
+      "sumKo": "평가 지점 상류에서 보정할 소유역을 정하고, 매개변수 조정에 따라 해당 지점의 모의유량이 어떻게 달라지는지 확인합니다.",
       "sumEn": "Links subbasin diagnostics and target-site calibration to assess spatial effects of parameter changes.",
       "stepsKo": [
         "소유역 진단",
@@ -774,7 +774,7 @@
       "v": "integrity",
       "ko": "출력 파일 무결성·생성상태 점검",
       "en": "Output-file integrity & completion checks",
-      "sumKo": "결과 파일의 기록기간·변수·마감 상태를 점검하여 사용할 수 있는 결과를 구분합니다.",
+      "sumKo": "결과 파일에 필요한 기간과 변수가 모두 기록되었는지, 파일 쓰기가 정상적으로 끝났는지 확인합니다.",
       "sumEn": "Checks recorded periods, variables and finalization to identify usable output files.",
       "stepsKo": [
         "계산결과",
@@ -942,7 +942,7 @@
       "v": "scenario",
       "ko": "다수 댐 운영 시나리오 비교",
       "en": "Multi-reservoir operating scenarios",
-      "sumKo": "여러 댐의 운영 대안을 재모의·하도 추적하여 상하류 영향을 비교합니다.",
+      "sumKo": "댐별 방류 대안에 따라 하도 유량을 다시 계산하고, 상·하류 지점의 유량 변화를 비교합니다.",
       "sumEn": "Compares multi-reservoir operation alternatives through replay and river routing.",
       "stepsKo": [
         "수계 내 여러 댐",
@@ -970,7 +970,7 @@
       "v": "coupling",
       "ko": "양방향 1D-2D 연계",
       "en": "Bidirectional 1D-2D coupling",
-      "sumKo": "하천의 월류와 범람원의 복귀유량을 양방향으로 교환하여 두 계산영역을 연결합니다.",
+      "sumKo": "하천수가 범람원으로 넘치거나 범람원의 물이 하천으로 되돌아갈 때, 한쪽에서 빠져나간 체적만큼 다른 쪽의 저장량을 늘립니다.",
       "sumEn": "Connects river and floodplain domains through bidirectional overflow and return flow.",
       "stepsKo": [
         "1D 하천·2D 범람원 상태",
@@ -1026,7 +1026,7 @@
       "v": "swe",
       "ko": "2D 완전 천수방정식(Full SWE)",
       "en": "2D full shallow-water equations (Full SWE)",
-      "sumKo": "이류 운동량을 포함하는 완전 천수방정식으로 선택한 2D 수리영역을 해석합니다.",
+      "sumKo": "완전 천수방정식으로 선택한 2차원 영역의 수심과 두 수평 방향의 운동량을 계산합니다. 흐름에 의한 운동량 수송도 반영합니다.",
       "sumEn": "Solves the full shallow-water equations, including advective momentum, for supported 2D configurations.",
       "stepsKo": [
         "고해상도 영역",
@@ -1195,7 +1195,7 @@
       "v": "wq",
       "ko": "수질 과정 모듈",
       "en": "Water-quality process module",
-      "sumKo": "질소·인·BOD 등 반응성 수질 과정은 현재 활성 계산·출력 기능과 구분합니다.",
+      "sumKo": "현재 버전에서는 질소·인·생화학적 산소요구량(BOD) 등 반응성 수질 항목을 계산하거나 출력하지 않습니다.",
       "sumEn": "Separates historical reactive nutrient/BOD processes from currently active calculations and outputs.",
       "stepsKo": [
         "질소·인·BOD 등 과거 수질코드",

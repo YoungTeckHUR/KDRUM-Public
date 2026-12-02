@@ -223,7 +223,7 @@
       "time": "Implicit soil conduction; river transport follows accepted steps / 음해 토양 전도·수락 하천 시간단계",
       "flux": "Conduction and donor sensible heat / 전도·공여측 현열",
       "solve": "Tridiagonal soil solve; selected river transport solve / 토양 삼대각·하천 수송 풀이",
-      "stability": "Positive capacity, finite temperature, accepted volume / 양의 열용량·유한 온도·수락 체적",
+      "stability": "Positive capacity, finite temperature, accepted volume / 양의 열용량·유한한 온도·계산에 반영된 물의 체적",
       "wetdry": "Water availability and dry-cell handling / 가용 수량·건조 처리",
       "conservation": "Separate physical heat residual from numerical corrections / 물리 열잔차·수치보정 구분",
       "parallel": "Column work and owned water/heat exchange / 토양열·소유 수량/열 교환",
