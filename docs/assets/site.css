@@ -290,10 +290,10 @@
 .concept-card.reviewed-figure .media-body p{white-space:normal;word-break:normal;overflow-wrap:anywhere;hyphens:auto;min-width:0}
 @media(max-width:1200px){.model-content .concept-overview-grid{grid-template-columns:minmax(0,1fr)}.model-content .concept-master{width:100%;max-width:850px;margin-inline:auto!important}}
 
-.feature-picker:not([hidden]){position:sticky;top:var(--header-height,0px);z-index:3;display:flex;align-items:center;gap:.65rem;padding:.4rem 0;background:white;border-bottom:1px solid var(--line)}
-.feature-picker label{font-weight:700;white-space:nowrap}
-.feature-picker select{min-width:0;max-width:100%;width:24rem;min-height:44px;padding:.35rem;color:inherit;background:white;border:1px solid var(--line);border-radius:4px;font:inherit;text-overflow:ellipsis}
-@media print{.feature-picker:not([hidden]){display:none}}
+@media screen and (min-width:801px){
+ .workspace-ready .model-workspace{height:calc(100dvh - var(--header-height,80px) - 2rem);margin-block:1rem;align-items:stretch}
+ .workspace-ready .workspace-menu,.workspace-ready .model-content{height:auto;min-height:0;overflow-y:auto;scrollbar-gutter:stable}
+}
 @media(min-width:1024px){
  [data-navigation-layout] .hero{padding-block:20px}
  [data-navigation-layout] .hero-image img{height:270px}
