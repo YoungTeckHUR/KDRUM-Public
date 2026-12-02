@@ -1,40 +1,8 @@
 {
-  "revision": "2026-12-01",
+  "revision": "2026-12-02",
   "kind": "physical-concept",
   "conditions": "Explanatory schematics, not observations, numerical results, or approved operating schedules. Time bars indicate illustrative windows, not discharge magnitudes.",
   "items": [
-    {
-      "topic": "kinematic",
-      "asset_path": "assets/diagrams/additional-figures-20261201/kinematic-ko.svg",
-      "language": "ko",
-      "title": "사면에서 하도까지의 운동파",
-      "alt": "사면에서 단위폭 유량 q가 경사를 따라 흐른다. 하도는 상류 및 측방 유입을 받아 횡단면 전체를 지나는 유량 Q를 전달한다.",
-      "caption": "사면의 q는 단위폭당 유량(m²/s)이고 하도의 Q는 횡단면 전체 유량(m³/s)입니다. 각 영역은 자체 저장과 유량 관계로 운동파를 추적합니다.",
-      "anchors": [
-        "cap-kw-hill",
-        "cap-kw-river"
-      ],
-      "width": 720,
-      "height": 683,
-      "bytes": 3633,
-      "sha256": "f6f07f13202561f03ae5d985f7e63b2b45389e1c090137ec48b689ff478656a1"
-    },
-    {
-      "topic": "cell-face",
-      "asset_path": "assets/diagrams/additional-figures-20261201/cell-face-ko.svg",
-      "language": "ko",
-      "title": "한 격자면에서 무엇을 계산할까",
-      "alt": "두 셀의 같은 경계면을 비교한다. 국부관성은 면 유량을 갱신하며, Full SWE는 질량 및 두 방향 운동량의 플럭스를 구한다.",
-      "caption": "국부관성은 국부가속도·수면경사·마찰로 면 유량을 갱신합니다. Full SWE는 좌우 상태에서 이류 운동량과 정수압을 포함하는 수치 플럭스를 산정합니다. 화살표는 면의 양의 방향 예시입니다.",
-      "anchors": [
-        "cap-local-inertia",
-        "cap-fullswe"
-      ],
-      "width": 720,
-      "height": 610,
-      "bytes": 3732,
-      "sha256": "521c6ab8064ef2d869bd20bd0d054eb48c7e193d984147f69b5cdda56ed90ecc"
-    },
     {
       "topic": "dam-arrivals",
       "asset_path": "assets/diagrams/additional-figures-20261201/dam-arrivals-ko.svg",
@@ -47,40 +15,38 @@
       ],
       "width": 720,
       "height": 756,
-      "bytes": 4802,
-      "sha256": "8aee8de6b1bd1dee5067b1fefb3cb005ef57f15cd1a40b920a959e90b7ed3351"
+      "bytes": 6168,
+      "sha256": "36e2fbe6b0290bcc02d2848ee80de8a3175378214e3ee456a5afffb2c1a2e7ec"
     },
     {
-      "topic": "kinematic",
-      "asset_path": "assets/diagrams/additional-figures-20261201/kinematic-en.svg",
-      "language": "en",
-      "title": "Kinematic waves from slope to channel",
-      "alt": "A slope conveys flow per unit width q. The channel routes upstream and lateral inflow as discharge Q through area A.",
-      "caption": "Hillslope q is discharge per unit width. Channel Q is discharge through the full cross-section. Each domain routes water using its own storage–flow relation.",
+      "topic": "thermal-paths",
+      "asset_path": "assets/diagrams/additional-figures-20261201/thermal-paths-ko.svg",
+      "language": "ko",
+      "title": "토양과 하천에서 열이 이동하는 방향",
+      "alt": "토양층 사이 열전도와 하천 종단을 따라 물이 운반하는 열, 수면의 대기 열교환을 표시한다.",
+      "caption": "토양층 간 열전도 방향은 온도 경사에 따라 바뀝니다. 하천은 이동하는 물의 양과 수온에 따라 현열을 전달합니다. 수면의 열교환도 조건에 따라 방향이 바뀝니다.",
       "anchors": [
-        "cap-kw-hill",
-        "cap-kw-river"
-      ],
-      "width": 720,
-      "height": 683,
-      "bytes": 3568,
-      "sha256": "f7e151acdfe1f47063d5f98a65701b61d6b0edeefa74ce0fcbdaad297ff9cfe9"
-    },
-    {
-      "topic": "cell-face",
-      "asset_path": "assets/diagrams/additional-figures-20261201/cell-face-en.svg",
-      "language": "en",
-      "title": "What crosses a shared cell face?",
-      "alt": "The same face illustrates a discharge update for local inertia and mass and momentum fluxes for Full SWE.",
-      "caption": "Local inertia retains local acceleration, water-surface slope and friction. Full SWE evaluates face fluxes including advective momentum and hydrostatic pressure. Arrows illustrate a positive face direction.",
-      "anchors": [
-        "cap-local-inertia",
-        "cap-fullswe"
+        "cap-temperature"
       ],
       "width": 720,
       "height": 610,
-      "bytes": 3596,
-      "sha256": "e472e5dbb49320e7b109fc285afb9129f4ce0ea5b28dacfba265f5f02d7c1e13"
+      "bytes": 3505,
+      "sha256": "aeb476ee2d00949e52f5e3d888e231b483f943da26a27ecfbc25d57b66bad2a1"
+    },
+    {
+      "topic": "tracer-budget",
+      "asset_path": "assets/diagrams/additional-figures-20261201/tracer-budget-ko.svg",
+      "language": "ko",
+      "title": "보존성 물질의 이동과 질량수지",
+      "alt": "두 시각에 농도봉우리가 하류로 이동하고 넓어지는 개념곡선과 구간 내 주입을 포함한 질량수지.",
+      "caption": "순간 주입 후 하류로 이동하며 퍼지는 개념 예시입니다. 농도 곡선은 모의값이 아닙니다. 저장 질량은 구간별 수체적과 농도로 집계합니다. 농도 곡선 아래 면적은 저장 질량을 뜻하지 않습니다.",
+      "anchors": [
+        "cap-dye"
+      ],
+      "width": 720,
+      "height": 638,
+      "bytes": 2550,
+      "sha256": "b65f28296f5db078e9f54f45239dff26f3420d0af8844782ca6beae2a5650f45"
     },
     {
       "topic": "dam-arrivals",
@@ -94,8 +60,456 @@
       ],
       "width": 720,
       "height": 756,
-      "bytes": 4749,
-      "sha256": "be0d685eaa010d56c1cdf32c5c0d19c1d4358f18730800ebca493c3d331fff6a"
+      "bytes": 6115,
+      "sha256": "8abc790b43bf56f0f6ae9f8b57e7e09f2ad9b0f0f23744420724200291c1805c"
+    },
+    {
+      "topic": "thermal-paths",
+      "asset_path": "assets/diagrams/additional-figures-20261201/thermal-paths-en.svg",
+      "language": "en",
+      "title": "How heat moves in soil and rivers",
+      "alt": "Heat conducts between soil layers, travels with water along the river, and is exchanged at the surface.",
+      "caption": "The thermal gradient sets the direction of soil conduction. River water transports sensible heat with its flow. Surface heat exchange can change direction.",
+      "anchors": [
+        "cap-temperature"
+      ],
+      "width": 720,
+      "height": 610,
+      "bytes": 3480,
+      "sha256": "73f4b934aaedef33928840d4542d38862442344ccab6d42d67b7b24b1af1805c"
+    },
+    {
+      "topic": "tracer-budget",
+      "asset_path": "assets/diagrams/additional-figures-20261201/tracer-budget-en.svg",
+      "language": "en",
+      "title": "Tracer movement and mass balance",
+      "alt": "Conceptual concentration profiles shift and spread downstream, with a reach balance including injected mass.",
+      "caption": "Illustrative profiles after a pulse injection. Stored mass is evaluated using water volume and concentration in each reach. The profiles are illustrative, not model output; their areas do not represent stored mass.",
+      "anchors": [
+        "cap-dye"
+      ],
+      "width": 720,
+      "height": 638,
+      "bytes": 2492,
+      "sha256": "929268af1fa21a2e1f155b20ddc32b59f880cb998a4623d36811c5d66c595c41"
+    },
+    {
+      "topic": "rain-elevation",
+      "asset_path": "assets/diagrams/additional-figures-20261201/rain-elevation-ko.svg",
+      "language": "ko",
+      "title": "관측소 표고로 격자 강우 보정하기",
+      "alt": "관측소 강우와 표고의 가중 회귀선, 관측값과 추세의 차이인 잔차, 보정 조건 충족 여부에 따른 두 계산 경로.",
+      "caption": "격자마다 인접 관측소의 유효 강우를 선별합니다. 거리 가중 회귀의 기울기를 제한한 뒤, 격자 표고의 추세값에 관측소 잔차의 거리 가중평균을 더합니다. 회귀 조건이 부족하면 같은 유효 관측소의 기본 IDW 값을 사용합니다.",
+      "anchors": [
+        "cap-rain-qc"
+      ],
+      "width": 720,
+      "height": 732,
+      "bytes": 2870,
+      "sha256": "55992bc98dcb451b5ebcea9c2636bbd7f87382b027b0fe460c2eda2eb23a7b75"
+    },
+    {
+      "topic": "rain-elevation",
+      "asset_path": "assets/diagrams/additional-figures-20261201/rain-elevation-en.svg",
+      "language": "en",
+      "title": "Adjusting rainfall for grid elevation",
+      "alt": "Gauge rainfall versus elevation, a weighted trend and a marked residual. Two branches show when the model applies elevation correction or ordinary IDW.",
+      "caption": "For each cell, screen nearby gauges, fit a distance-weighted trend and limit its slope. Add the weighted mean of gauge residuals to the trend at the cell elevation. Use ordinary IDW over the valid gauges when the fit conditions fail.",
+      "anchors": [
+        "cap-rain-qc"
+      ],
+      "width": 720,
+      "height": 732,
+      "bytes": 2808,
+      "sha256": "6e89503ef875cba02a4141badde59d0610bfbd2ae398d637e5863c15cc7bb3b3"
+    },
+    {
+      "topic": "coupling",
+      "asset_path": "assets/diagrams/feature-figures-20261202/coupling-ko.svg",
+      "language": "ko",
+      "title": "제방을 넘는 물과 되돌아오는 물",
+      "alt": "같은 제방 단면에서 하천 수위가 높으면 하천에서 범람원으로, 범람원 수위가 높고 연결부가 잠겨 있으면 반대로 흐릅니다. 한 시간단계의 수락 체적 ΔV를 한쪽에서 빼고 다른 쪽에 더합니다. 수평 2D 국부관성 연계의 예입니다.",
+      "caption": "같은 제방 단면에서 하천 수위가 높으면 하천에서 범람원으로, 범람원 수위가 높고 연결부가 잠겨 있으면 반대로 흐릅니다. 한 시간단계의 수락 체적 ΔV를 한쪽에서 빼고 다른 쪽에 더합니다. 수평 2D 국부관성 연계의 예입니다.",
+      "anchors": [
+        "cap-coupling"
+      ],
+      "width": 680,
+      "height": 490,
+      "bytes": 4270,
+      "sha256": "143cf1e60a7e5765342c7526ac340f1d54881116ba6dd1a1540e4e5cc4eb8a62"
+    },
+    {
+      "topic": "local-inertia",
+      "asset_path": "assets/diagrams/feature-figures-20261202/local-inertia-ko.svg",
+      "language": "ko",
+      "title": "국부관성으로 셀면 유량 갱신",
+      "alt": "수면차와 이전 면 유량, 마찰을 이용해 면 유량을 갱신합니다. 화살표는 예시 흐름 방향입니다.",
+      "caption": "수면차와 이전 면 유량, 마찰을 이용해 면 유량을 갱신합니다. 화살표는 예시 흐름 방향입니다.",
+      "anchors": [
+        "cap-local-inertia"
+      ],
+      "width": 680,
+      "height": 430,
+      "bytes": 2235,
+      "sha256": "e0c5cd710b6aaf6377ce0c7234d531a1b7410a7d3d7447bc1025e7db5889b14b"
+    },
+    {
+      "topic": "fullswe",
+      "asset_path": "assets/diagrams/feature-figures-20261202/fullswe-ko.svg",
+      "language": "ko",
+      "title": "완전 천수방정식의 보존량 전달",
+      "alt": "면 양측의 수심과 두 방향 운동량으로 수치 플럭스를 구하고, 지형·마찰 등 생성항과 함께 셀 상태를 갱신합니다.",
+      "caption": "면 양측의 수심과 두 방향 운동량으로 수치 플럭스를 구하고, 지형·마찰 등 생성항과 함께 셀 상태를 갱신합니다.",
+      "anchors": [
+        "cap-fullswe"
+      ],
+      "width": 680,
+      "height": 483,
+      "bytes": 2236,
+      "sha256": "727493d1ae3db32eefeb43c195f6990aaba98c587313d26b3af151b5d3d2844e"
+    },
+    {
+      "topic": "runoff",
+      "asset_path": "assets/diagrams/feature-figures-20261202/runoff-ko.svg",
+      "language": "ko",
+      "title": "한 격자 안의 사면과 하천",
+      "alt": "A·B·C층은 물을 아래층으로 전달하면서 하천 측방유출에도 기여합니다. 화살표는 가능한 경로이며 유량 비율은 저장 상태에 따라 달라집니다.",
+      "caption": "A·B·C층은 물을 아래층으로 전달하면서 하천 측방유출에도 기여합니다. 화살표는 가능한 경로이며 유량 비율은 저장 상태에 따라 달라집니다.",
+      "anchors": [
+        "cap-runoff"
+      ],
+      "width": 680,
+      "height": 490,
+      "bytes": 2927,
+      "sha256": "144dd4870864f73fe2d00eaf533dc4e86976342bac4cdc535d07b15421358a50"
+    },
+    {
+      "topic": "dlayer",
+      "asset_path": "assets/diagrams/feature-figures-20261202/dlayer-ko.svg",
+      "language": "ko",
+      "title": "D층 물이 격자 사이를 이동하는 경로",
+      "alt": "C→D 함양 후 흐름방향도가 지정하는 하류 이웃 D층으로 전달될 수 있습니다. 수위차와 설정이 전달을 제어하며 D→C 복류 후 C층에서 하천으로 유출됩니다.",
+      "caption": "C→D 함양 후 흐름방향도가 지정하는 하류 이웃 D층으로 전달될 수 있습니다. 수위차와 설정이 전달을 제어하며 D→C 복류 후 C층에서 하천으로 유출됩니다.",
+      "anchors": [
+        "cap-dlayer"
+      ],
+      "width": 680,
+      "height": 462,
+      "bytes": 3634,
+      "sha256": "e074c2a61241058cb22f3a395f9ba5788c42ec49354a36a40c0d8e01421f78f2"
+    },
+    {
+      "topic": "river-infil",
+      "asset_path": "assets/diagrams/feature-figures-20261202/river-infil-ko.svg",
+      "language": "ko",
+      "title": "하천수가 하상 아래로 침투할 때",
+      "alt": "하천수가 하상을 통해 심부 저장으로 이동합니다. 같은 체적을 하천에서 빼고 D층에 더하며 영역 밖 손실은 별도로 계산합니다.",
+      "caption": "하천수가 하상을 통해 심부 저장으로 이동합니다. 같은 체적을 하천에서 빼고 D층에 더하며 영역 밖 손실은 별도로 계산합니다.",
+      "anchors": [
+        "cap-river-infil"
+      ],
+      "width": 680,
+      "height": 490,
+      "bytes": 2192,
+      "sha256": "f86b2f0144919197d7740f39fad95ba45ceba8f613e781598b41319a0bd863eb"
+    },
+    {
+      "topic": "slope-separate",
+      "asset_path": "assets/diagrams/feature-figures-20261202/slope-separate-ko.svg",
+      "language": "ko",
+      "title": "사면경사와 하도경사를 재는 방향",
+      "alt": "위는 사면의 표고차와 대응 수평거리, 아래는 하도 종단의 하상고 차와 하천을 따른 평면거리입니다. 각각의 무차원 경사를 해당 추적에 적용합니다.",
+      "caption": "위는 사면의 표고차와 대응 수평거리, 아래는 하도 종단의 하상고 차와 하천을 따른 평면거리입니다. 각각의 무차원 경사를 해당 추적에 적용합니다.",
+      "anchors": [
+        "cap-slope-separate"
+      ],
+      "width": 680,
+      "height": 450,
+      "bytes": 2377,
+      "sha256": "d3cb7b29c62ec9651cd9070e6c0f2d6aa96783a07279b8a600030f3824bb1a77"
+    },
+    {
+      "topic": "kw-hill",
+      "asset_path": "assets/diagrams/feature-figures-20261202/kw-hill-ko.svg",
+      "language": "ko",
+      "title": "사면 운동파  |  단위폭 흐름",
+      "alt": "사면상의 폭 1 m 띠를 예시로 단위폭 유량 q와 저장 깊이의 관계를 보입니다. 공급수와 유입·유출의 차이로 저장이 변합니다.",
+      "caption": "사면상의 폭 1 m 띠를 예시로 단위폭 유량 q와 저장 깊이의 관계를 보입니다. 공급수와 유입·유출의 차이로 저장이 변합니다.",
+      "anchors": [
+        "cap-kw-hill"
+      ],
+      "width": 680,
+      "height": 447,
+      "bytes": 2210,
+      "sha256": "6aa521785a366cee2b264f049128afbcb797e81b938b171a8f94a7144608cf43"
+    },
+    {
+      "topic": "kw-river",
+      "asset_path": "assets/diagrams/feature-figures-20261202/kw-river-ko.svg",
+      "language": "ko",
+      "title": "하도 운동파  |  단면 통과유량",
+      "alt": "상류와 측방에서 유입한 물이 하천망을 따라 흐릅니다. 하도 운동파는 단면적 A와 단면 전체 유량 Q의 관계를 사용합니다.",
+      "caption": "상류와 측방에서 유입한 물이 하천망을 따라 흐릅니다. 하도 운동파는 단면적 A와 단면 전체 유량 Q의 관계를 사용합니다.",
+      "anchors": [
+        "cap-kw-river"
+      ],
+      "width": 680,
+      "height": 470,
+      "bytes": 2493,
+      "sha256": "26fe1c470e3319a4e5694f891e7507b2963d3440b377f5a741bd270d11e52d4e"
+    },
+    {
+      "topic": "run-report",
+      "asset_path": "assets/diagrams/feature-figures-20261202/run-report-ko.svg",
+      "language": "ko",
+      "title": "통합 실행 결과요약 읽기",
+      "alt": "보고서 판독 안내도. 단계별 상태에서 완료 여부를 확인하고 경고와 물수지를 검토한 뒤 전체 경과시간을 읽습니다. 실제 실행 로그나 성공 사례를 재현한 화면이 아닙니다.",
+      "caption": "보고서 판독 안내도. 단계별 상태에서 완료 여부를 확인하고 경고와 물수지를 검토한 뒤 전체 경과시간을 읽습니다. 실제 실행 로그나 성공 사례를 재현한 화면이 아닙니다.",
+      "anchors": [
+        "cap-run-report"
+      ],
+      "width": 680,
+      "height": 470,
+      "bytes": 2208,
+      "sha256": "97fe48dd3aebdd88b9e893345c8df18f0799cf248958e7e76a460219ea8c9ea2"
+    },
+    {
+      "topic": "subbasin-report",
+      "asset_path": "assets/diagrams/feature-figures-20261202/subbasin-report-ko.svg",
+      "language": "ko",
+      "title": "소유역 집계와 출구 지점 비교",
+      "alt": "각 소유역의 깊이 값은 면적가중으로 집계합니다. 출구 유량은 상류 기여를 포함하므로 집수면적과 시각을 맞춰 관측값과 비교하고 누적유량을 재합산하지 않습니다.",
+      "caption": "각 소유역의 깊이 값은 면적가중으로 집계합니다. 출구 유량은 상류 기여를 포함하므로 집수면적과 시각을 맞춰 관측값과 비교하고 누적유량을 재합산하지 않습니다.",
+      "anchors": [
+        "cap-subbasin-report"
+      ],
+      "width": 680,
+      "height": 490,
+      "bytes": 2562,
+      "sha256": "b6e3e64f9cf0bafa197cf034f971d69c197c9b54d9ae761dbf4364c7dcb9972c"
+    },
+    {
+      "topic": "coupling",
+      "asset_path": "assets/diagrams/feature-figures-20261202/coupling-en.svg",
+      "language": "en",
+      "title": "Water exchange across a levee",
+      "alt": "At a submerged crest, the higher stage sets the direction. Each step subtracts the accepted volume ΔV from the donor and adds it to the receiver. This example uses horizontal 2D local inertia.",
+      "caption": "At a submerged crest, the higher stage sets the direction. Each step subtracts the accepted volume ΔV from the donor and adds it to the receiver. This example uses horizontal 2D local inertia.",
+      "anchors": [
+        "cap-coupling"
+      ],
+      "width": 680,
+      "height": 490,
+      "bytes": 4137,
+      "sha256": "f05af4f772788ce5d21ccfd3411042a7518496178019f05fefa3eabb829798db"
+    },
+    {
+      "topic": "local-inertia",
+      "asset_path": "assets/diagrams/feature-figures-20261202/local-inertia-en.svg",
+      "language": "en",
+      "title": "Local inertia updates face flow",
+      "alt": "Surface slope, previous face flow and friction determine the updated face flow. The arrow shows an example direction.",
+      "caption": "Surface slope, previous face flow and friction determine the updated face flow. The arrow shows an example direction.",
+      "anchors": [
+        "cap-local-inertia"
+      ],
+      "width": 680,
+      "height": 430,
+      "bytes": 2210,
+      "sha256": "0ce67895c54de232332d34bd09f176b60683afef2ff0d310e703211a49ec30af"
+    },
+    {
+      "topic": "fullswe",
+      "asset_path": "assets/diagrams/feature-figures-20261202/fullswe-en.svg",
+      "language": "en",
+      "title": "Full SWE transports momentum",
+      "alt": "The numerical flux uses depth and both momentum components on each side. Fluxes and source terms update the conserved state.",
+      "caption": "The numerical flux uses depth and both momentum components on each side. Fluxes and source terms update the conserved state.",
+      "anchors": [
+        "cap-fullswe"
+      ],
+      "width": 680,
+      "height": 483,
+      "bytes": 2193,
+      "sha256": "09566c6e27c1a5472486e50198d2b074e8f0690aed2ef5a488559cda1d35748f"
+    },
+    {
+      "topic": "runoff",
+      "asset_path": "assets/diagrams/feature-figures-20261202/runoff-en.svg",
+      "language": "en",
+      "title": "Hillslope and stream in one cell",
+      "alt": "Layers A, B and C can transfer water downwards and laterally to the stream. Contributions depend on the storage state.",
+      "caption": "Layers A, B and C can transfer water downwards and laterally to the stream. Contributions depend on the storage state.",
+      "anchors": [
+        "cap-runoff"
+      ],
+      "width": 680,
+      "height": 490,
+      "bytes": 2854,
+      "sha256": "6fb597fc05ea83940b08398d807c00831656c0031a5a683d41601f0d995a304a"
+    },
+    {
+      "topic": "dlayer",
+      "asset_path": "assets/diagrams/feature-figures-20261202/dlayer-en.svg",
+      "language": "en",
+      "title": "How deep storage connects cells",
+      "alt": "Recharge enters D from C. Flow direction selects the downstream neighbour, and head difference controls transfer when enabled. Return flow enters C before reaching the stream.",
+      "caption": "Recharge enters D from C. Flow direction selects the downstream neighbour, and head difference controls transfer when enabled. Return flow enters C before reaching the stream.",
+      "anchors": [
+        "cap-dlayer"
+      ],
+      "width": 680,
+      "height": 462,
+      "bytes": 3557,
+      "sha256": "02997e657271f22052b44c311c6e5cea1f094761281d794960717ad65a06bab7"
+    },
+    {
+      "topic": "river-infil",
+      "asset_path": "assets/diagrams/feature-figures-20261202/river-infil-en.svg",
+      "language": "en",
+      "title": "When stream water infiltrates the bed",
+      "alt": "Water moves through the bed into deep storage. The same volume leaves the stream and enters D. External losses are accounted for separately.",
+      "caption": "Water moves through the bed into deep storage. The same volume leaves the stream and enters D. External losses are accounted for separately.",
+      "anchors": [
+        "cap-river-infil"
+      ],
+      "width": 680,
+      "height": 490,
+      "bytes": 2137,
+      "sha256": "18f9b91a0e6ffc9f3f869e14c1da44da24d57f42ca0fb77af2705621a039ea56"
+    },
+    {
+      "topic": "slope-separate",
+      "asset_path": "assets/diagrams/feature-figures-20261202/slope-separate-en.svg",
+      "language": "en",
+      "title": "Hillslope and channel slopes",
+      "alt": "Use land-surface elevation change over horizontal hillslope distance, and bed elevation change over plan length along the reach. Each routing domain uses its own dimensionless slope.",
+      "caption": "Use land-surface elevation change over horizontal hillslope distance, and bed elevation change over plan length along the reach. Each routing domain uses its own dimensionless slope.",
+      "anchors": [
+        "cap-slope-separate"
+      ],
+      "width": 680,
+      "height": 450,
+      "bytes": 2335,
+      "sha256": "14a8aef8d59a4281f7a1c222d6c82c351ad5dfd089d9922ef8b2751db9485d67"
+    },
+    {
+      "topic": "kw-hill",
+      "asset_path": "assets/diagrams/feature-figures-20261202/kw-hill-en.svg",
+      "language": "en",
+      "title": "Hillslope kinematic wave",
+      "alt": "A one-metre strip illustrates discharge per unit width q. Supply and the difference between inflow and outflow change the stored depth.",
+      "caption": "A one-metre strip illustrates discharge per unit width q. Supply and the difference between inflow and outflow change the stored depth.",
+      "anchors": [
+        "cap-kw-hill"
+      ],
+      "width": 680,
+      "height": 447,
+      "bytes": 2149,
+      "sha256": "12a6a87f912cf4d46c735c1d9966997c47c2237c30f4e90f4b46a6cc8d5348a9"
+    },
+    {
+      "topic": "kw-river",
+      "asset_path": "assets/diagrams/feature-figures-20261202/kw-river-en.svg",
+      "language": "en",
+      "title": "Channel kinematic wave",
+      "alt": "Upstream and lateral inflows travel down the channel network. Routing uses the relation between wetted area A and total discharge Q.",
+      "caption": "Upstream and lateral inflows travel down the channel network. Routing uses the relation between wetted area A and total discharge Q.",
+      "anchors": [
+        "cap-kw-river"
+      ],
+      "width": 680,
+      "height": 470,
+      "bytes": 2437,
+      "sha256": "248647ac477431463b2b3d457ea3f24f2649d9608802d77f91791b4e11c7bf0f"
+    },
+    {
+      "topic": "run-report",
+      "asset_path": "assets/diagrams/feature-figures-20261202/run-report-en.svg",
+      "language": "en",
+      "title": "Reading the integrated run report",
+      "alt": "A reading guide. Check completion by stage, inspect warnings and water balance, then read elapsed time. No run values are shown.",
+      "caption": "A reading guide. Check completion by stage, inspect warnings and water balance, then read elapsed time. No run values are shown.",
+      "anchors": [
+        "cap-run-report"
+      ],
+      "width": 680,
+      "height": 470,
+      "bytes": 2093,
+      "sha256": "ed43f4371e2d64d1d9646f9ab8109d8288ad5599fe6a17d2404a0ccefbd3f0d2"
+    },
+    {
+      "topic": "subbasin-report",
+      "asset_path": "assets/diagrams/feature-figures-20261202/subbasin-report-en.svg",
+      "language": "en",
+      "title": "Subbasins and the outlet gauge",
+      "alt": "Depths are area-weighted within each subbasin. Outlet discharge includes upstream contributions. Match drainage area and time before comparing to observations, and avoid summing cumulative flows twice.",
+      "caption": "Depths are area-weighted within each subbasin. Outlet discharge includes upstream contributions. Match drainage area and time before comparing to observations, and avoid summing cumulative flows twice.",
+      "anchors": [
+        "cap-subbasin-report"
+      ],
+      "width": 680,
+      "height": 490,
+      "bytes": 2507,
+      "sha256": "3e93c9d8ae2783981a0fd8593f859ec6bb5d8a387e24c44c22b4912b59be6878"
+    },
+    {
+      "topic": "subcal",
+      "asset_path": "assets/diagrams/feature-figures-20261202/subcal-ko.svg",
+      "language": "ko",
+      "title": "소유역·목표지점 평가 및 보정",
+      "alt": "G 상류의 예시 유역에서 사선 영역의 후보 매개변수를 조정한다. G의 관측·모의 유량을 같은 기간에 비교하고 별도 기간에 다시 평가한다.",
+      "caption": "G 상류의 예시 유역에서 사선 영역의 후보 매개변수를 조정한다. G의 관측·모의 유량을 같은 기간에 비교하고 별도 기간에 다시 평가한다. 가상 유역과 예시 곡선입니다.",
+      "anchors": [
+        "cap-subcal"
+      ],
+      "width": 600,
+      "height": 510,
+      "bytes": 2830,
+      "sha256": "e598ba8eed792f3483ec7c5a2becb55cc9d8a1980c5defd9b5a22e5ca5e2505d"
+    },
+    {
+      "topic": "subcal",
+      "asset_path": "assets/diagrams/feature-figures-20261202/subcal-en.svg",
+      "language": "en",
+      "title": "Subbasin and target-gauge calibration",
+      "alt": "In the example basin upstream of G, candidate parameters apply in the hatched area. Compare observed and simulated discharge at G over matching times and evaluate a separate period.",
+      "caption": "In the example basin upstream of G, candidate parameters apply in the hatched area. Compare observed and simulated discharge at G over matching times and evaluate a separate period. Illustrative basin and curves.",
+      "anchors": [
+        "cap-subcal"
+      ],
+      "width": 600,
+      "height": 510,
+      "bytes": 2785,
+      "sha256": "c27299b177f905fd3cbc0534a219820cf93694e706795bb0a704bdbb70d10317"
+    }
+  ],
+  "reused": [
+    {
+      "topic": "river-junction",
+      "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/river-network-hydraulics-ko.svg",
+      "language": "ko",
+      "title": "하천망의 분기·합류와 단면 연결",
+      "alt": "지류가 합류하고 하류에서 분기되는 하천망과 연결 구간별 횡단면을 보여 주는 개념도.",
+      "caption": "분기·합류에서는 연결 구간별 유량과 접합부 수위·저장량을 함께 해석합니다. 접합부의 저장량 변화는 유입과 유출의 차이를 반영합니다. 아래 화면은 실제 Viewer의 단일시각 표시 예시입니다.",
+      "anchors": [
+        "cap-junction"
+      ],
+      "width": 1200,
+      "height": 720
+    },
+    {
+      "topic": "river-junction",
+      "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/river-network-hydraulics-en.svg",
+      "language": "en",
+      "title": "Branches, confluences and cross-section connectivity",
+      "alt": "Schematic of a river network with tributary inflow, a downstream branch and cross sections along connected reaches.",
+      "caption": "Branch and confluence hydraulics connect reach discharges with junction stage and storage. Junction storage changes reflect net inflow over time. The following image is an actual single-time Viewer example.",
+      "anchors": [
+        "cap-junction"
+      ],
+      "width": 1200,
+      "height": 720
     }
   ]
 }
