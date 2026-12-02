@@ -128,7 +128,7 @@
     {
       "conditions": "Explanatory schematic; not an observed or numerical result or approved operating schedule",
       "caption": {
-        "ko": "동일한 유입·초기조건에서 B댐 방류 시작 시각만 바꾼 개념 예시입니다. 막대는 시간 구간을 나타냅니다. 실제 대안은 하도 추적에 따른 도달·감쇠, 하류 허용유량 초과와 댐별 저류 변화를 함께 비교합니다.",
+        "ko": "두 대안의 유입량과 초기 조건은 같고 B댐의 방류 시작 시각만 다릅니다. 각 막대의 시작과 끝은 방류수가 하류 지점에 도달하는 시간 범위를 나타냅니다. 실제 운영 대안을 비교할 때는 하도 추적으로 도달 시각과 홍수파의 감쇠를 계산하고, 하류 허용유량 초과 여부와 댐별 저류량 변화를 확인합니다.",
         "en": "Conceptual comparison with common inflows and initial conditions. Only the release timing at B changes. Bars denote time windows. Actual scenarios compare routed arrival and attenuation, downstream exceedance and storage changes at each dam."
       },
       "resolution": {
@@ -153,7 +153,7 @@
     {
       "conditions": "Explanatory schematic; not an observed or numerical result or approved operating schedule",
       "caption": {
-        "ko": "동일한 유입·초기조건에서 B댐 방류 시작 시각만 바꾼 개념 예시입니다. 막대는 시간 구간을 나타냅니다. 실제 대안은 하도 추적에 따른 도달·감쇠, 하류 허용유량 초과와 댐별 저류 변화를 함께 비교합니다.",
+        "ko": "두 대안의 유입량과 초기 조건은 같고 B댐의 방류 시작 시각만 다릅니다. 각 막대의 시작과 끝은 방류수가 하류 지점에 도달하는 시간 범위를 나타냅니다. 실제 운영 대안을 비교할 때는 하도 추적으로 도달 시각과 홍수파의 감쇠를 계산하고, 하류 허용유량 초과 여부와 댐별 저류량 변화를 확인합니다.",
         "en": "Conceptual comparison with common inflows and initial conditions. Only the release timing at B changes. Bars denote time windows. Actual scenarios compare routed arrival and attenuation, downstream exceedance and storage changes at each dam."
       },
       "resolution": {
@@ -168,8 +168,8 @@
       "usedBy": [
         "ko/index.html"
       ],
-      "sha256": "36e2fbe6b0290bcc02d2848ee80de8a3175378214e3ee456a5afffb2c1a2e7ec",
-      "bytes": 6168,
+      "sha256": "ece96e79302380b68a62b97d5f52de64fd35c0ee1fee13b1aa1c7a6c449b6279",
+      "bytes": 6176,
       "status": "current-public-illustration",
       "provenance": "2026-12-01 supplied bilingual scientific comparison schematic; detail follow-up integrated 2026-12-02",
       "verification": "Original supplied asset byte identity verified; browser/layout checks separate from model validation",
@@ -302,7 +302,7 @@
     {
       "conditions": "Explanatory schematic; not an observed or numerical result or approved operating schedule",
       "caption": {
-        "ko": "순간 주입 후 하류로 이동하며 퍼지는 개념 예시입니다. 농도 곡선은 모의값이 아닙니다. 저장 질량은 구간별 수체적과 농도로 집계합니다. 농도 곡선 아래 면적은 저장 질량을 뜻하지 않습니다.",
+        "ko": "곡선은 순간 주입한 보존성 물질이 하류로 이동하며 퍼지는 과정을 나타낸 예시입니다. 하천에 남아 있는 물질의 질량은 구간별 물의 체적에 해당 구간의 농도를 곱한 뒤 합산해 구합니다.",
         "en": "Illustrative profiles after a pulse injection. Stored mass is evaluated using water volume and concentration in each reach. The profiles are illustrative, not model output; their areas do not represent stored mass."
       },
       "resolution": {
@@ -327,7 +327,7 @@
     {
       "conditions": "Explanatory schematic; not an observed or numerical result or approved operating schedule",
       "caption": {
-        "ko": "순간 주입 후 하류로 이동하며 퍼지는 개념 예시입니다. 농도 곡선은 모의값이 아닙니다. 저장 질량은 구간별 수체적과 농도로 집계합니다. 농도 곡선 아래 면적은 저장 질량을 뜻하지 않습니다.",
+        "ko": "곡선은 순간 주입한 보존성 물질이 하류로 이동하며 퍼지는 과정을 나타낸 예시입니다. 하천에 남아 있는 물질의 질량은 구간별 물의 체적에 해당 구간의 농도를 곱한 뒤 합산해 구합니다.",
         "en": "Illustrative profiles after a pulse injection. Stored mass is evaluated using water volume and concentration in each reach. The profiles are illustrative, not model output; their areas do not represent stored mass."
       },
       "resolution": {
@@ -342,8 +342,8 @@
       "usedBy": [
         "ko/index.html"
       ],
-      "sha256": "b65f28296f5db078e9f54f45239dff26f3420d0af8844782ca6beae2a5650f45",
-      "bytes": 2550,
+      "sha256": "67ab0773c008cc4b4322102db7f5f0390d5f54ae2f54e94e0a6ec0b9c7a696fa",
+      "bytes": 2652,
       "status": "current-public-illustration",
       "provenance": "2026-12-01 supplied bilingual scientific comparison schematic; detail follow-up integrated 2026-12-02",
       "verification": "Original supplied asset byte identity verified; browser/layout checks separate from model validation",
@@ -820,8 +820,8 @@
       "usedBy": [
         "ko/index.html"
       ],
-      "sha256": "371017ec00b911383a23098f2add5d4c4c961dccf5f1f99124555c32d7681344",
-      "bytes": 4433,
+      "sha256": "218afdda58be817420301ec56075718a3fb283001b7a41f786866b7ca26294c1",
+      "bytes": 4355,
       "status": "current-public-illustration",
       "provenance": "2026-12-01 supplied bilingual scientific comparison schematic; detail follow-up integrated 2026-12-02",
       "verification": "Original supplied asset byte identity verified; browser/layout checks separate from model validation",
@@ -870,8 +870,8 @@
       "usedBy": [
         "ko/index.html"
       ],
-      "sha256": "4764477160e0050f82bb8aed73d182e299bce92c379f19be18160b1accbc3c1c",
-      "bytes": 3722,
+      "sha256": "588b72125b893cdfea9618fe735925771f9c2bfbf2db3d7a1d6cf2d1045d996d",
+      "bytes": 3645,
       "status": "current-public-illustration",
       "provenance": "2026-12-01 supplied bilingual scientific comparison schematic; detail follow-up integrated 2026-12-02",
       "verification": "Original supplied asset byte identity verified; browser/layout checks separate from model validation",
@@ -880,7 +880,7 @@
     {
       "conditions": "Explanatory schematic; not an observed or numerical result or approved operating schedule",
       "caption": {
-        "ko": "면 양측의 수심과 두 방향 운동량으로 수치 플럭스를 구하고, 지형·마찰 등 생성항과 함께 셀 상태를 갱신합니다.",
+        "ko": "격자면 양쪽의 수심과 두 수평 방향의 운동량으로 격자면을 통과하는 질량·운동량 플럭스를 계산합니다. 여기에 지형과 마찰의 영향을 반영해 각 격자의 수심과 운동량을 갱신합니다.",
         "en": "The numerical flux uses depth and both momentum components on each side. Fluxes and source terms update the conserved state."
       },
       "resolution": {
@@ -905,7 +905,7 @@
     {
       "conditions": "Explanatory schematic; not an observed or numerical result or approved operating schedule",
       "caption": {
-        "ko": "면 양측의 수심과 두 방향 운동량으로 수치 플럭스를 구하고, 지형·마찰 등 생성항과 함께 셀 상태를 갱신합니다.",
+        "ko": "격자면 양쪽의 수심과 두 수평 방향의 운동량으로 격자면을 통과하는 질량·운동량 플럭스를 계산합니다. 여기에 지형과 마찰의 영향을 반영해 각 격자의 수심과 운동량을 갱신합니다.",
         "en": "The numerical flux uses depth and both momentum components on each side. Fluxes and source terms update the conserved state."
       },
       "resolution": {
@@ -920,8 +920,8 @@
       "usedBy": [
         "ko/index.html"
       ],
-      "sha256": "727493d1ae3db32eefeb43c195f6990aaba98c587313d26b3af151b5d3d2844e",
-      "bytes": 2236,
+      "sha256": "28311eee8fcff87dcfcf76cfd01a7c3a04689e718ae79eb6f3d6d37ebe9d6a2d",
+      "bytes": 2329,
       "status": "current-public-illustration",
       "provenance": "2026-12-01 supplied bilingual scientific comparison schematic; detail follow-up integrated 2026-12-02",
       "verification": "Original supplied asset byte identity verified; browser/layout checks separate from model validation",
@@ -930,7 +930,7 @@
     {
       "conditions": "Explanatory schematic; not an observed or numerical result or approved operating schedule",
       "caption": {
-        "ko": "사면상의 폭 1 m 띠를 예시로 단위폭 유량 q와 저장 깊이의 관계를 보입니다. 공급수와 유입·유출의 차이로 저장이 변합니다.",
+        "ko": "폭 1 m의 사면을 따라 흐르는 물을 나타냈습니다. 사면에 공급되는 물과 상류에서 들어오는 물, 하류로 빠져나가는 물의 양에 따라 저류수심이 변합니다. 사면 운동파는 이 수심과 단위폭 유량 q의 관계를 이용합니다.",
         "en": "A one-metre strip illustrates discharge per unit width q. Supply and the difference between inflow and outflow change the stored depth."
       },
       "resolution": {
@@ -955,7 +955,7 @@
     {
       "conditions": "Explanatory schematic; not an observed or numerical result or approved operating schedule",
       "caption": {
-        "ko": "사면상의 폭 1 m 띠를 예시로 단위폭 유량 q와 저장 깊이의 관계를 보입니다. 공급수와 유입·유출의 차이로 저장이 변합니다.",
+        "ko": "폭 1 m의 사면을 따라 흐르는 물을 나타냈습니다. 사면에 공급되는 물과 상류에서 들어오는 물, 하류로 빠져나가는 물의 양에 따라 저류수심이 변합니다. 사면 운동파는 이 수심과 단위폭 유량 q의 관계를 이용합니다.",
         "en": "A one-metre strip illustrates discharge per unit width q. Supply and the difference between inflow and outflow change the stored depth."
       },
       "resolution": {
@@ -970,8 +970,8 @@
       "usedBy": [
         "ko/index.html"
       ],
-      "sha256": "6aa521785a366cee2b264f049128afbcb797e81b938b171a8f94a7144608cf43",
-      "bytes": 2210,
+      "sha256": "740233eabcf29461aa6d76de89596ff580dbcef69af6a2f9c3186e41859a9a76",
+      "bytes": 2330,
       "status": "current-public-illustration",
       "provenance": "2026-12-01 supplied bilingual scientific comparison schematic; detail follow-up integrated 2026-12-02",
       "verification": "Original supplied asset byte identity verified; browser/layout checks separate from model validation",
@@ -1030,7 +1030,7 @@
     {
       "conditions": "Explanatory schematic; not an observed or numerical result or approved operating schedule",
       "caption": {
-        "ko": "수면차와 이전 면 유량, 마찰을 이용해 면 유량을 갱신합니다. 화살표는 예시 흐름 방향입니다.",
+        "ko": "인접한 두 격자의 수위 차, 이전 계산 단계의 격자면 유량, 마찰을 반영해 다음 단계의 격자면 유량을 구합니다. 화살표는 그림에 표시한 수위 조건에서의 흐름 방향입니다.",
         "en": "Surface slope, previous face flow and friction determine the updated face flow. The arrow shows an example direction."
       },
       "resolution": {
@@ -1055,7 +1055,7 @@
     {
       "conditions": "Explanatory schematic; not an observed or numerical result or approved operating schedule",
       "caption": {
-        "ko": "수면차와 이전 면 유량, 마찰을 이용해 면 유량을 갱신합니다. 화살표는 예시 흐름 방향입니다.",
+        "ko": "인접한 두 격자의 수위 차, 이전 계산 단계의 격자면 유량, 마찰을 반영해 다음 단계의 격자면 유량을 구합니다. 화살표는 그림에 표시한 수위 조건에서의 흐름 방향입니다.",
         "en": "Surface slope, previous face flow and friction determine the updated face flow. The arrow shows an example direction."
       },
       "resolution": {
@@ -1070,8 +1070,8 @@
       "usedBy": [
         "ko/index.html"
       ],
-      "sha256": "e0c5cd710b6aaf6377ce0c7234d531a1b7410a7d3d7447bc1025e7db5889b14b",
-      "bytes": 2235,
+      "sha256": "f8857d881019afc4ff7e78c537c9924d4a63bbd5370255b637045ac2d79eaeba",
+      "bytes": 2337,
       "status": "current-public-illustration",
       "provenance": "2026-12-01 supplied bilingual scientific comparison schematic; detail follow-up integrated 2026-12-02",
       "verification": "Original supplied asset byte identity verified; browser/layout checks separate from model validation",
@@ -1230,7 +1230,7 @@
     {
       "conditions": "Explanatory schematic; not an observed or numerical result or approved operating schedule",
       "caption": {
-        "ko": "위는 사면의 표고차와 대응 수평거리, 아래는 하도 종단의 하상고 차와 하천을 따른 평면거리입니다. 각각의 무차원 경사를 해당 추적에 적용합니다.",
+        "ko": "사면경사는 사면의 표고차를 수평거리로 나누어 구합니다. 하도경사는 상·하류의 하상고 차를 하도를 따라 잰 평면거리로 나누어 구합니다. 두 경사는 각각 사면과 하도의 유출 추적에 쓰입니다.",
         "en": "Use land-surface elevation change over horizontal hillslope distance, and bed elevation change over plan length along the reach. Each routing domain uses its own dimensionless slope."
       },
       "resolution": {
@@ -1255,7 +1255,7 @@
     {
       "conditions": "Explanatory schematic; not an observed or numerical result or approved operating schedule",
       "caption": {
-        "ko": "위는 사면의 표고차와 대응 수평거리, 아래는 하도 종단의 하상고 차와 하천을 따른 평면거리입니다. 각각의 무차원 경사를 해당 추적에 적용합니다.",
+        "ko": "사면경사는 사면의 표고차를 수평거리로 나누어 구합니다. 하도경사는 상·하류의 하상고 차를 하도를 따라 잰 평면거리로 나누어 구합니다. 두 경사는 각각 사면과 하도의 유출 추적에 쓰입니다.",
         "en": "Use land-surface elevation change over horizontal hillslope distance, and bed elevation change over plan length along the reach. Each routing domain uses its own dimensionless slope."
       },
       "resolution": {
@@ -1270,8 +1270,8 @@
       "usedBy": [
         "ko/index.html"
       ],
-      "sha256": "d3cb7b29c62ec9651cd9070e6c0f2d6aa96783a07279b8a600030f3824bb1a77",
-      "bytes": 2377,
+      "sha256": "8e1b0d7a781e0e7f1ed0aa702d5c445f29de96378755882da325a3543adfd096",
+      "bytes": 2438,
       "status": "current-public-illustration",
       "provenance": "2026-12-01 supplied bilingual scientific comparison schematic; detail follow-up integrated 2026-12-02",
       "verification": "Original supplied asset byte identity verified; browser/layout checks separate from model validation",
@@ -5478,7 +5478,7 @@
       "topic": "dam-arrivals",
       "kind": "physical-concept",
       "caption": {
-        "ko": "동일한 유입·초기조건에서 B댐 방류 시작 시각만 바꾼 개념 예시입니다. 막대는 시간 구간을 나타냅니다. 실제 대안은 하도 추적에 따른 도달·감쇠, 하류 허용유량 초과와 댐별 저류 변화를 함께 비교합니다.",
+        "ko": "두 대안의 유입량과 초기 조건은 같고 B댐의 방류 시작 시각만 다릅니다. 각 막대의 시작과 끝은 방류수가 하류 지점에 도달하는 시간 범위를 나타냅니다. 실제 운영 대안을 비교할 때는 하도 추적으로 도달 시각과 홍수파의 감쇠를 계산하고, 하류 허용유량 초과 여부와 댐별 저류량 변화를 확인합니다.",
         "en": "Conceptual comparison with common inflows and initial conditions. Only the release timing at B changes. Bars denote time windows. Actual scenarios compare routed arrival and attenuation, downstream exceedance and storage changes at each dam."
       },
       "resolution": {
@@ -5510,7 +5510,7 @@
       "topic": "tracer-budget",
       "kind": "physical-concept",
       "caption": {
-        "ko": "순간 주입 후 하류로 이동하며 퍼지는 개념 예시입니다. 농도 곡선은 모의값이 아닙니다. 저장 질량은 구간별 수체적과 농도로 집계합니다. 농도 곡선 아래 면적은 저장 질량을 뜻하지 않습니다.",
+        "ko": "곡선은 순간 주입한 보존성 물질이 하류로 이동하며 퍼지는 과정을 나타낸 예시입니다. 하천에 남아 있는 물질의 질량은 구간별 물의 체적에 해당 구간의 농도를 곱한 뒤 합산해 구합니다.",
         "en": "Illustrative profiles after a pulse injection. Stored mass is evaluated using water volume and concentration in each reach. The profiles are illustrative, not model output; their areas do not represent stored mass."
       },
       "resolution": {
@@ -5526,7 +5526,7 @@
       "topic": "dam-arrivals",
       "kind": "physical-concept",
       "caption": {
-        "ko": "동일한 유입·초기조건에서 B댐 방류 시작 시각만 바꾼 개념 예시입니다. 막대는 시간 구간을 나타냅니다. 실제 대안은 하도 추적에 따른 도달·감쇠, 하류 허용유량 초과와 댐별 저류 변화를 함께 비교합니다.",
+        "ko": "두 대안의 유입량과 초기 조건은 같고 B댐의 방류 시작 시각만 다릅니다. 각 막대의 시작과 끝은 방류수가 하류 지점에 도달하는 시간 범위를 나타냅니다. 실제 운영 대안을 비교할 때는 하도 추적으로 도달 시각과 홍수파의 감쇠를 계산하고, 하류 허용유량 초과 여부와 댐별 저류량 변화를 확인합니다.",
         "en": "Conceptual comparison with common inflows and initial conditions. Only the release timing at B changes. Bars denote time windows. Actual scenarios compare routed arrival and attenuation, downstream exceedance and storage changes at each dam."
       },
       "resolution": {
@@ -5558,7 +5558,7 @@
       "topic": "tracer-budget",
       "kind": "physical-concept",
       "caption": {
-        "ko": "순간 주입 후 하류로 이동하며 퍼지는 개념 예시입니다. 농도 곡선은 모의값이 아닙니다. 저장 질량은 구간별 수체적과 농도로 집계합니다. 농도 곡선 아래 면적은 저장 질량을 뜻하지 않습니다.",
+        "ko": "곡선은 순간 주입한 보존성 물질이 하류로 이동하며 퍼지는 과정을 나타낸 예시입니다. 하천에 남아 있는 물질의 질량은 구간별 물의 체적에 해당 구간의 농도를 곱한 뒤 합산해 구합니다.",
         "en": "Illustrative profiles after a pulse injection. Stored mass is evaluated using water volume and concentration in each reach. The profiles are illustrative, not model output; their areas do not represent stored mass."
       },
       "resolution": {
@@ -5622,7 +5622,7 @@
       "topic": "local-inertia",
       "kind": "physical-concept",
       "caption": {
-        "ko": "수면차와 이전 면 유량, 마찰을 이용해 면 유량을 갱신합니다. 화살표는 예시 흐름 방향입니다.",
+        "ko": "인접한 두 격자의 수위 차, 이전 계산 단계의 격자면 유량, 마찰을 반영해 다음 단계의 격자면 유량을 구합니다. 화살표는 그림에 표시한 수위 조건에서의 흐름 방향입니다.",
         "en": "Surface slope, previous face flow and friction determine the updated face flow. The arrow shows an example direction."
       },
       "resolution": {
@@ -5638,7 +5638,7 @@
       "topic": "fullswe",
       "kind": "physical-concept",
       "caption": {
-        "ko": "면 양측의 수심과 두 방향 운동량으로 수치 플럭스를 구하고, 지형·마찰 등 생성항과 함께 셀 상태를 갱신합니다.",
+        "ko": "격자면 양쪽의 수심과 두 수평 방향의 운동량으로 격자면을 통과하는 질량·운동량 플럭스를 계산합니다. 여기에 지형과 마찰의 영향을 반영해 각 격자의 수심과 운동량을 갱신합니다.",
         "en": "The numerical flux uses depth and both momentum components on each side. Fluxes and source terms update the conserved state."
       },
       "resolution": {
@@ -5702,7 +5702,7 @@
       "topic": "slope-separate",
       "kind": "physical-concept",
       "caption": {
-        "ko": "위는 사면의 표고차와 대응 수평거리, 아래는 하도 종단의 하상고 차와 하천을 따른 평면거리입니다. 각각의 무차원 경사를 해당 추적에 적용합니다.",
+        "ko": "사면경사는 사면의 표고차를 수평거리로 나누어 구합니다. 하도경사는 상·하류의 하상고 차를 하도를 따라 잰 평면거리로 나누어 구합니다. 두 경사는 각각 사면과 하도의 유출 추적에 쓰입니다.",
         "en": "Use land-surface elevation change over horizontal hillslope distance, and bed elevation change over plan length along the reach. Each routing domain uses its own dimensionless slope."
       },
       "resolution": {
@@ -5718,7 +5718,7 @@
       "topic": "kw-hill",
       "kind": "physical-concept",
       "caption": {
-        "ko": "사면상의 폭 1 m 띠를 예시로 단위폭 유량 q와 저장 깊이의 관계를 보입니다. 공급수와 유입·유출의 차이로 저장이 변합니다.",
+        "ko": "폭 1 m의 사면을 따라 흐르는 물을 나타냈습니다. 사면에 공급되는 물과 상류에서 들어오는 물, 하류로 빠져나가는 물의 양에 따라 저류수심이 변합니다. 사면 운동파는 이 수심과 단위폭 유량 q의 관계를 이용합니다.",
         "en": "A one-metre strip illustrates discharge per unit width q. Supply and the difference between inflow and outflow change the stored depth."
       },
       "resolution": {
@@ -5798,7 +5798,7 @@
       "topic": "local-inertia",
       "kind": "physical-concept",
       "caption": {
-        "ko": "수면차와 이전 면 유량, 마찰을 이용해 면 유량을 갱신합니다. 화살표는 예시 흐름 방향입니다.",
+        "ko": "인접한 두 격자의 수위 차, 이전 계산 단계의 격자면 유량, 마찰을 반영해 다음 단계의 격자면 유량을 구합니다. 화살표는 그림에 표시한 수위 조건에서의 흐름 방향입니다.",
         "en": "Surface slope, previous face flow and friction determine the updated face flow. The arrow shows an example direction."
       },
       "resolution": {
@@ -5814,7 +5814,7 @@
       "topic": "fullswe",
       "kind": "physical-concept",
       "caption": {
-        "ko": "면 양측의 수심과 두 방향 운동량으로 수치 플럭스를 구하고, 지형·마찰 등 생성항과 함께 셀 상태를 갱신합니다.",
+        "ko": "격자면 양쪽의 수심과 두 수평 방향의 운동량으로 격자면을 통과하는 질량·운동량 플럭스를 계산합니다. 여기에 지형과 마찰의 영향을 반영해 각 격자의 수심과 운동량을 갱신합니다.",
         "en": "The numerical flux uses depth and both momentum components on each side. Fluxes and source terms update the conserved state."
       },
       "resolution": {
@@ -5878,7 +5878,7 @@
       "topic": "slope-separate",
       "kind": "physical-concept",
       "caption": {
-        "ko": "위는 사면의 표고차와 대응 수평거리, 아래는 하도 종단의 하상고 차와 하천을 따른 평면거리입니다. 각각의 무차원 경사를 해당 추적에 적용합니다.",
+        "ko": "사면경사는 사면의 표고차를 수평거리로 나누어 구합니다. 하도경사는 상·하류의 하상고 차를 하도를 따라 잰 평면거리로 나누어 구합니다. 두 경사는 각각 사면과 하도의 유출 추적에 쓰입니다.",
         "en": "Use land-surface elevation change over horizontal hillslope distance, and bed elevation change over plan length along the reach. Each routing domain uses its own dimensionless slope."
       },
       "resolution": {
@@ -5894,7 +5894,7 @@
       "topic": "kw-hill",
       "kind": "physical-concept",
       "caption": {
-        "ko": "사면상의 폭 1 m 띠를 예시로 단위폭 유량 q와 저장 깊이의 관계를 보입니다. 공급수와 유입·유출의 차이로 저장이 변합니다.",
+        "ko": "폭 1 m의 사면을 따라 흐르는 물을 나타냈습니다. 사면에 공급되는 물과 상류에서 들어오는 물, 하류로 빠져나가는 물의 양에 따라 저류수심이 변합니다. 사면 운동파는 이 수심과 단위폭 유량 q의 관계를 이용합니다.",
         "en": "A one-metre strip illustrates discharge per unit width q. Supply and the difference between inflow and outflow change the stored depth."
       },
       "resolution": {
