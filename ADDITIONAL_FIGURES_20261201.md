@@ -15,3 +15,7 @@ Source review: https://github.com/YoungTeckHUR/KDRUM-Public/tree/visuals/detail-
 ## Rainfall elevation correction — 2026-12-02
 
 Added the supplied bilingual rain-elevation schematic to cap-rain-qc, retaining both related reference links. Original SVG blobs retained. Source and calculation notes: https://github.com/YoungTeckHUR/KDRUM-Public/tree/visuals/rain-elevation-qc-20261202/review/rain-elevation-qc . Static checks retain 47 capabilities per language and all other sections unchanged. Browser and deployment verification pending.
+
+## Feature-specific batch — 2026-12-02
+
+Integrated the feature-specific bilingual diagrams and subcal pair; retained rain, thermal, tracer and dam figures and original result images. Shared primary diagram exceptions removed. Runoff and D-layer gallery cards use their dedicated diagrams; overview retained. Source review: visuals/feature-figures-batch-20261202. Remaining warmup, flood-extras, gallery translation and other audit recommendations require separate review. Browser CI pending.

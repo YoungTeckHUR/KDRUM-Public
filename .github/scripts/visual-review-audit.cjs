@@ -5,7 +5,7 @@ const base = (process.env.BASE_URL || 'http://127.0.0.1:8000/KDRUM-Public').repl
 const docs = path.resolve(__dirname, '../../docs');
 const manifest = require('../../docs/visual-assets/manifest.json');
 async function main() {
- assert.equal(manifest.reviewedAssets.length, 32);
+ assert.equal(manifest.reviewedAssets.length, 47);
  for (const a of manifest.reviewedAssets) {
   const item=manifest.inventory.find(x=>x.asset_path===a.asset_path);
   assert.ok(item && item.usedBy.length,a.asset_path);
@@ -14,8 +14,8 @@ async function main() {
  const browser = await chromium.launch();
  try {
   const added=require('./additional-figures-20261201.cjs');
-  assert.equal(added.metadata.items.length,12);
-  assert.equal(added.ids.length,9);
+  assert.equal(added.metadata.items.length,32);
+  assert.equal(added.ids.length,17);
   for(const a of added.metadata.items){
    const bytes=fs.readFileSync(path.join(docs,a.asset_path));
    assert.equal(bytes.length,a.bytes,a.asset_path);
