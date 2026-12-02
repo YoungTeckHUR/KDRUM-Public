@@ -41,7 +41,7 @@
   document.querySelectorAll('.model-overview-link,.workspace-reading a,.model-next a').forEach(a=>{if(a.getAttribute('href')==='#'+id)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
   document.querySelectorAll('[data-page-link]').forEach(a=>{if(a.dataset.pageLink===(page==='model'?'capabilities':page))a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
   document.querySelector('.model-overview-link').toggleAttribute('data-current',id==='overview');
-  if(matchMedia('(max-width:800px)').matches)menu.open=false;
+  if(matchMedia('(max-width:679px)').matches)menu.open=false;
   updateLanguageLinks(id);
   if(target?.matches('.numerical-topic'))target.open=true;
   if(focus){content.scrollTop=0;const heading=feature?.querySelector('h3')||target?.querySelector('h1,h2,h3')||target;heading?.setAttribute('tabindex','-1');heading?.focus({preventScroll:true});window.scrollTo({top:0,behavior:'instant'});if(id.startsWith('concept-')||target?.matches('.numerical-topic'))target.scrollIntoView({block:'start',behavior:'instant'});}
@@ -51,14 +51,14 @@
   const header=document.querySelector('.site-header');
   function sizeWorkspace(){menu.parentElement.style.setProperty('--header-height',Math.ceil(header.getBoundingClientRect().height)+'px');}
   sizeWorkspace();
-  new ResizeObserver(sizeWorkspace).observe(header);
+  if(window.ResizeObserver)new ResizeObserver(sizeWorkspace).observe(header);
   query.addEventListener('compositionstart',()=>composing=true);
   query.addEventListener('compositionend',()=>{composing=false;filter();});
   query.addEventListener('input',event=>{if(!composing&&!event.isComposing)filter();});
   document.getElementById('feature-reset').addEventListener('click',()=>{query.value='';composing=false;filter();query.focus();});
   groups.forEach(group=>group.addEventListener('toggle',()=>{if(group.open&&!query.value)groups.forEach(other=>{if(other!==group)other.open=false;});}));
-  menu.open=!matchMedia('(max-width:800px)').matches;
-  matchMedia('(max-width:800px)').addEventListener('change',event=>menu.open=!event.matches);
+  menu.open=!matchMedia('(max-width:679px)').matches;
+  matchMedia('(max-width:679px)').addEventListener('change',event=>menu.open=!event.matches);
   cards.forEach(card=>card.querySelector(':scope>summary').addEventListener('click',event=>event.preventDefault()));
   addEventListener('hashchange',()=>route(true));filter();route(Boolean(location.hash));
   // Initial native fragment scrolling can run after the selected-view route.
