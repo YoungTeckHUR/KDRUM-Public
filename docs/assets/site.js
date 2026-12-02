@@ -10,7 +10,7 @@
  const query=document.getElementById('feature-search'),menu=document.querySelector('.workspace-menu');
  const groups=[...document.querySelectorAll('.feature-group')],links=[...document.querySelectorAll('[data-feature-link]')];
  const searchable=new Map(cards.map(card=>[card.dataset.feature,normalize(card.textContent+' '+card.dataset.searchTerms)]));
- const featureJump=document.getElementById('feature-jump');
+ const content=document.querySelector('.model-content');
  let activeFeature='ga',composing=false;
  function filter(){
   const terms=normalize(query.value).split(' ').filter(Boolean);let count=0;
@@ -33,7 +33,7 @@
   if(page!=='home')document.querySelectorAll('.home-introduction video').forEach(video=>video.pause());
   document.querySelectorAll('[data-model-view]').forEach(el=>el.hidden=el!==view);
   cards.forEach(card=>{card.hidden=card!==feature;card.open=card===feature;});
-  if(feature){featureJump.value=activeFeature;query.value='';filter();}
+  if(feature){query.value='';filter();}
   links.forEach(a=>{if(feature&&a.dataset.featureLink===activeFeature)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current');});
   const groupTitle=feature?groups.find(g=>g.dataset.group===feature.dataset.group)?.querySelector('summary').textContent:'';
   const viewLabels=ko?{overview:'모형 개요','numerical-methods':'방정식·수치기법',results:'결과 해석 안내','grid-hydrology-concepts':'수문 개념도'}:{overview:'Model overview','numerical-methods':'Equations & numerics',results:'Reading model results','grid-hydrology-concepts':'Hydrology illustrations'};
@@ -44,17 +44,14 @@
   if(matchMedia('(max-width:800px)').matches)menu.open=false;
   updateLanguageLinks(id);
   if(target?.matches('.numerical-topic'))target.open=true;
-  if(focus){const heading=feature?.querySelector('h3')||target?.querySelector('h1,h2,h3')||target;heading?.setAttribute('tabindex','-1');heading?.focus({preventScroll:true});window.scrollTo({top:0,behavior:'instant'});if(id.startsWith('concept-')||target?.matches('.numerical-topic'))target.scrollIntoView({block:'start',behavior:'instant'});}
+  if(focus){content.scrollTop=0;const heading=feature?.querySelector('h3')||target?.querySelector('h1,h2,h3')||target;heading?.setAttribute('tabindex','-1');heading?.focus({preventScroll:true});window.scrollTo({top:0,behavior:'instant'});if(id.startsWith('concept-')||target?.matches('.numerical-topic'))target.scrollIntoView({block:'start',behavior:'instant'});}
  }
  if(workspace){
   document.documentElement.classList.add('workspace-ready');document.querySelector('.workspace-search').hidden=false;
-  const picker=featureJump.closest('.feature-picker');
-  picker.hidden=false;
   const header=document.querySelector('.site-header');
-  function positionPicker(){picker.style.setProperty('--header-height',Math.ceil(header.getBoundingClientRect().height)+'px');}
-  positionPicker();
-  new ResizeObserver(positionPicker).observe(header);
-  featureJump.addEventListener('change',()=>{location.hash='cap-'+featureJump.value;});
+  function sizeWorkspace(){menu.parentElement.style.setProperty('--header-height',Math.ceil(header.getBoundingClientRect().height)+'px');}
+  sizeWorkspace();
+  new ResizeObserver(sizeWorkspace).observe(header);
   query.addEventListener('compositionstart',()=>composing=true);
   query.addEventListener('compositionend',()=>{composing=false;filter();});
   query.addEventListener('input',event=>{if(!composing&&!event.isComposing)filter();});
