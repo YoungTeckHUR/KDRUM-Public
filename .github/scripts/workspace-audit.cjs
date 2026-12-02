@@ -61,6 +61,15 @@ async function navigation(page,lang,width){
  if(width<=800)assert.equal(await page.locator('.workspace-menu').evaluate(e=>e.open),false);
  await menuOpen(page);await search.fill('강우');assert.ok(await page.locator('[data-feature-link="rain-spatial"]').isVisible());await page.locator('#feature-reset').click();assert.equal(await search.inputValue(),'');assert.ok(await search.evaluate(e=>e===document.activeElement));
  await choose(page,data.items.find(i=>i.id==='ga'));await page.locator('#cap-ga .related-capabilities a[href="#cap-runoff"]').click();await page.locator('#cap-runoff').waitFor({state:'visible'});assert.ok(page.url().endsWith('#cap-runoff'));await page.goBack();await page.locator('#cap-ga').waitFor({state:'visible'});assert.ok(page.url().endsWith('#cap-ga'));assert.ok(await page.locator('#cap-ga').isVisible());
+ const picker=page.locator('#feature-jump');
+ assert.equal(await picker.locator('option').count(),data.items.length);
+ assert.equal(await picker.inputValue(),'ga');
+ await picker.selectOption('temperature');
+ await page.locator('#cap-temperature').waitFor({state:'visible'});
+ assert.ok(page.url().endsWith('#cap-temperature'));
+ await page.goBack();
+ await page.locator('#cap-ga').waitFor({state:'visible'});
+ assert.equal(await picker.inputValue(),'ga');
  const language=page.locator('.language a[lang="'+(lang==='ko'?'en':'ko')+'"]');assert.ok((await language.getAttribute('href')).endsWith('#cap-ga'));await language.click();assert.equal(await page.locator('html').getAttribute('lang'),lang==='ko'?'en':'ko');assert.ok(await page.locator('#cap-ga').isVisible());await ready(page,home(lang)+'#cap-ga');
  await page.evaluate(()=>Object.defineProperty(navigator,'clipboard',{configurable:true,value:{writeText:async value=>{window.copiedFeature=value;}}}));await page.locator('#cap-ga .feature-share').click();assert.ok((await page.evaluate(()=>window.copiedFeature)).endsWith('#cap-ga'));
  await page.evaluate(()=>Object.defineProperty(navigator,'clipboard',{configurable:true,value:{writeText:async()=>{throw Error('Denied');}}}));await page.locator('#cap-ga .feature-share').click();assert.equal(await page.locator('#cap-ga .feature-share-status').innerText(),lang==='ko'?'주소창의 링크를 복사해 주세요.':'Copy the link from the address bar.');
