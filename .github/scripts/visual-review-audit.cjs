@@ -5,7 +5,7 @@ const base = (process.env.BASE_URL || 'http://127.0.0.1:8000/KDRUM-Public').repl
 const docs = path.resolve(__dirname, '../../docs');
 const manifest = require('../../docs/visual-assets/manifest.json');
 async function main() {
- assert.equal(manifest.reviewedAssets.length, 47);
+ assert.equal(manifest.reviewedAssets.length, 48);
  for (const a of manifest.reviewedAssets) {
   const item=manifest.inventory.find(x=>x.asset_path===a.asset_path);
   assert.ok(item && item.usedBy.length,a.asset_path);
