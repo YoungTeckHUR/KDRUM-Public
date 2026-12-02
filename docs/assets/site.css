@@ -113,7 +113,7 @@
 .model-workspace{display:grid;grid-template-columns:258px minmax(0,1fr);align-items:start;gap:0;margin-top:28px;margin-bottom:40px;border:1px solid var(--line);border-radius:8px;overflow:clip}
 .workspace-menu{background:var(--soft);min-width:0;height:100%;border-right:1px solid var(--line)}
 .workspace-menu>summary{padding:14px 18px;font-weight:700;min-height:48px}
-@media(min-width:801px){.workspace-menu>summary{display:none}.workspace-menu::details-content{display:block!important;content-visibility:visible!important}}
+@media(min-width:680px){.workspace-menu>summary{display:none}.workspace-menu::details-content{display:block!important;content-visibility:visible!important}}
 .workspace-sidebar{padding:20px 16px}
 .model-overview-link{display:block;padding:8px 10px;min-height:44px;text-decoration:none;font-weight:700}
 .model-overview-link[data-current]{background:#dceef8;border-radius:4px}
@@ -290,9 +290,14 @@
 .concept-card.reviewed-figure .media-body p{white-space:normal;word-break:normal;overflow-wrap:anywhere;hyphens:auto;min-width:0}
 @media(max-width:1200px){.model-content .concept-overview-grid{grid-template-columns:minmax(0,1fr)}.model-content .concept-master{width:100%;max-width:850px;margin-inline:auto!important}}
 
-@media screen and (min-width:801px){
- .workspace-ready .model-workspace{height:calc(100dvh - var(--header-height,80px) - 2rem);margin-block:1rem;align-items:stretch}
- .workspace-ready .workspace-menu,.workspace-ready .model-content{height:auto;min-height:0;overflow-y:auto;scrollbar-gutter:stable}
+@media screen{
+ html:not(.workspace-ready) .capability-grid>.capability:not(:target),.capability-grid>.capability:not(:target):not([open]){display:none}
+}
+@media screen and (min-width:680px){
+ .model-workspace:not([hidden]){display:grid;grid-template-columns:clamp(190px,25%,258px) minmax(0,1fr);grid-template-rows:minmax(0,1fr);height:calc(100vh - var(--header-height,120px) - 2rem);height:calc(100dvh - var(--header-height,120px) - 2rem);margin-block:1rem;align-items:stretch}
+ .model-workspace>.workspace-menu,.model-workspace>.model-content{box-sizing:border-box;height:100%;min-height:0;overflow-y:auto;overscroll-behavior-y:contain;scrollbar-gutter:stable}
+ .model-workspace>.workspace-menu{margin:0;border-right:1px solid var(--line)}
+ .model-workspace>.model-content{padding:16px}
 }
 @media(min-width:1024px){
  [data-navigation-layout] .hero{padding-block:20px}

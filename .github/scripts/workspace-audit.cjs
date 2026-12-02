@@ -58,18 +58,23 @@ async function navigation(page,lang,width){
  await page.locator('.workspace-nav [data-page-link="capabilities"]').click();await page.locator('#overview').waitFor({state:'visible'});await choose(page,data.items.find(i=>i.id==='ga'));assert.equal(await page.locator('.capability:visible').count(),1);
  await menuOpen(page);const search=page.locator('#feature-search');await search.fill('zz-no-matching-feature');assert.ok(await page.locator('#no-results').isVisible());assert.equal(await page.locator('[data-feature-link]:visible').count(),0);assert.equal(await page.locator('.capability:visible').count(),1);
  await search.fill('NetCDF');assert.ok(await page.locator('[data-feature-link="netcdf"]').isVisible());await page.locator('[data-feature-link="netcdf"]').click();await page.locator('#cap-netcdf').waitFor({state:'visible'});assert.ok(page.url().endsWith('#cap-netcdf'));assert.equal(await search.inputValue(),'');
- if(width<=800)assert.equal(await page.locator('.workspace-menu').evaluate(e=>e.open),false);
+ if(width<680)assert.equal(await page.locator('.workspace-menu').evaluate(e=>e.open),false);
  await menuOpen(page);await search.fill('강우');assert.ok(await page.locator('[data-feature-link="rain-spatial"]').isVisible());await page.locator('#feature-reset').click();assert.equal(await search.inputValue(),'');assert.ok(await search.evaluate(e=>e===document.activeElement));
  await choose(page,data.items.find(i=>i.id==='ga'));await page.locator('#cap-ga .related-capabilities a[href="#cap-runoff"]').click();await page.locator('#cap-runoff').waitFor({state:'visible'});assert.ok(page.url().endsWith('#cap-runoff'));await page.goBack();await page.locator('#cap-ga').waitFor({state:'visible'});assert.ok(page.url().endsWith('#cap-ga'));assert.ok(await page.locator('#cap-ga').isVisible());
- if(width>800){
+ if(width>=680){
   await page.locator('#cap-ga .technical-details>summary').click();
+  await page.locator('#feature-search').fill(lang==='ko'?'유량':'flow');
   const independent=await page.evaluate(()=>{
    const detail=document.querySelector('.model-content'),menu=document.querySelector('.workspace-menu');
    const top=menu.scrollTop;
    detail.scrollTop=200;
-   return detail.scrollTop>0 && menu.scrollTop===top;
+   const detailTop=detail.scrollTop;
+   if(!detailTop || menu.scrollTop!==top)return false;
+   menu.scrollTop=200;
+   return menu.scrollTop>0 && detail.scrollTop===detailTop;
   });
-  assert.ok(independent,'Detail scroll preserves contents position');
+  assert.ok(independent,'Both panes scroll independently');
+  await page.locator('#feature-search').fill('');
   await page.locator('#cap-ga .technical-details>summary').click();
  }
  const language=page.locator('.language a[lang="'+(lang==='ko'?'en':'ko')+'"]');assert.ok((await language.getAttribute('href')).endsWith('#cap-ga'));await language.click();assert.equal(await page.locator('html').getAttribute('lang'),lang==='ko'?'en':'ko');assert.ok(await page.locator('#cap-ga').isVisible());await ready(page,home(lang)+'#cap-ga');
@@ -123,7 +128,7 @@ async function run(mode='navigation'){
    assert.deepEqual(errors,[]);results.push({lang,width,mode,status:'PASS',homeHeight,contrast:colors});console.log('PASS',mode,lang,width);await context.close();
   }
   if(mode==='navigation'){
-   for(const lang of ['ko','en']){const c=await browser.newContext({javaScriptEnabled:false,viewport:{width:390,height:900}}),p=await c.newPage();await p.goto(home(lang));assert.equal(await p.locator('.capability:visible').count(),47);await p.locator('#cap-ga>summary').click();await p.locator('#cap-ga .technical-details>summary').click();assert.ok(await p.locator('#cap-ga .detail-overview').isVisible());assert.ok((await p.locator('#cap-ga .feature-reference-image').getAttribute('href')).match(/\.(webp|svg)$/));await bounds(p,'no-js '+lang);await c.close();}
+   for(const lang of ['ko','en']){const c=await browser.newContext({javaScriptEnabled:false,viewport:{width:390,height:900}}),p=await c.newPage();await p.goto(home(lang)+'#cap-ga');assert.equal(await p.locator('.capability:visible').count(),1);await p.locator('#cap-ga>summary').click();await p.locator('#cap-ga .technical-details>summary').click();assert.ok(await p.locator('#cap-ga .detail-overview').isVisible());assert.ok((await p.locator('#cap-ga .feature-reference-image').getAttribute('href')).match(/\.(webp|svg)$/));await bounds(p,'no-js '+lang);await c.close();}
    const p=await browser.newPage();await p.goto(base+'/seo-kdrum.html');assert.equal(await p.locator('.faq').count(),12);assert.equal(await p.locator('link[hreflang]').count(),0);await bounds(p,'FAQ');await p.close();
   }
   if(mode==='details')assert.equal(results.filter(r=>r.id).length,data.items.length * widths.length * 2);
