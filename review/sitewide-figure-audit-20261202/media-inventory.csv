@@ -1,0 +1,189 @@
+page,feature_or_anchor,element,attribute,url,local_file_exists,alt
+index.html,,img,src,assets/kdrum-symbol.png,True,
+index.html,home,img,src,assets/visuals/kdrum-watershed-hero-HQ.jpg,True,"K-DRUM concept image of watershed terrain, computational cells and rivers"
+index.html,home,video,poster,media/2026-10-27-opening/KDRUM_OpeningTitle_v1.1_poster.jpg,True,
+index.html,home,source,src,media/2026-10-27-opening/KDRUM_OpeningTitle_v1.1_web.mp4,True,
+index.html,overview,img,src,assets/diagrams/model-workflow-en.svg,True,The model workflow distinguishes established hydrology from implemented river and flood hydraulics.
+index.html,overview,img,src,assets/diagrams/visual-review-20261201/soil-layers-overview-en.svg,True,"Schematic hillslope and stream in two model cells. Surface runoff, evapotranspiration and infiltration are shown alongside D-layer recharge, intercell transfer, D-to-C return and lateral outflow from C to the channel."
+index.html,overview,img,src,assets/diagrams/visual-review-20261201/rainfall-grid-en.svg,True,"Three gauges contribute by distance to a target cell. In a second panel, gridded radar rainfall is aligned to the model grid."
+index.html,numerical-flow-terms,img,src,assets/diagrams/visual-review-20261201/backwater-en.svg,True,Longitudinal profiles of the same river show a raised downstream water level lifting the water surface upstream. Both examples have downstream flow.
+index.html,numerical-discretization,img,src,assets/diagrams/feature-specific/finite-volume-en.svg,True,Finite-volume concept: three cells share face discharges so internal exchanges cancel
+index.html,grid-hydrology-concepts,img,src,assets/diagrams/visual-review-20261201/soil-layers-overview-en.svg,True,"Schematic hillslope and stream in two model cells. Surface runoff, evapotranspiration and infiltration are shown alongside D-layer recharge, intercell transfer, D-to-C return and lateral outflow from C to the channel."
+index.html,concept-ga,img,src,assets/diagrams/visual-review-20261201/green-ampt-en.svg,True,"A vertical dimension in the soil profile marks wetting-front depth z_f. The horizontal interval Δθ in the accompanying profile is the difference between saturated and initial volumetric water content. The shaded area equals F, the product of Δθ and z_f."
+index.html,concept-et,img,src,assets/diagrams/visual-review-20261201/et-en.svg,True,"Water evaporates from exposed soil and returns to the air through leaves after root uptake. Weather determines reference evapotranspiration, while available water in each layer constrains actual evapotranspiration."
+index.html,concept-runoff,img,src,assets/diagrams/visual-review-20261201/runoff-paths-en.svg,True,A solid arrow follows the sloping land surface into a stream. A dashed arrow reaches the same stream laterally through soil layer C. A thin vertical arrow shows rainfall infiltrating the slope.
+index.html,concept-dlayer,img,src,assets/diagrams/visual-review-20261201/soil-layers-en.svg,True,"Schematic section through two cells and a stream. Recharge runs from C to D, where water can move into a neighbouring D cell along a hydraulic gradient. Delayed return ends in C. A separate lateral outflow arrow runs from C to the stream."
+index.html,rain-spatial,img,src,assets/diagrams/visual-review-20261201/rainfall-grid-en.svg,True,"Three gauges contribute by distance to a target cell. In a second panel, gridded radar rainfall is aligned to the model grid."
+index.html,rain-methods,img,src,assets/diagrams/feature-specific/rain-methods-en.svg,True,Illustrates station rainfall mapped to model cells with IDW distance weighting; no observed or calculated values are shown.
+index.html,rain-summary,img,src,assets/diagrams/feature-reference-wave2-2026-09-19/rainfall-coverage-en.svg,True,Read the three interval categories; obtain actual durations or proportions from the run report.
+index.html,input-precheck,img,src,assets/diagrams/feature-reference-wave2-2026-09-19/input-readiness-en.svg,True,"Follow source data, consistency checks and check results. This is not an input-editor screenshot."
+index.html,ga,img,src,assets/diagrams/visual-review-20261201/green-ampt-en.svg,True,"A vertical dimension in the soil profile marks wetting-front depth z_f. The horizontal interval Δθ in the accompanying profile is the difference between saturated and initial volumetric water content. The shaded area equals F, the product of Δθ and z_f."
+index.html,runoff,img,src,assets/diagrams/visual-review-20261201/soil-layers-overview-en.svg,True,"Schematic hillslope and stream in two model cells. Surface runoff, evapotranspiration and infiltration are shown alongside D-layer recharge, intercell transfer, D-to-C return and lateral outflow from C to the channel."
+index.html,continuous,img,src,assets/diagrams/feature-reference-wave2-2026-09-19/continuous-state-cycle-en.svg,True,Notice how storage carries between rainy and dry periods.
+index.html,et,img,src,assets/diagrams/visual-review-20261201/et-en.svg,True,"Water evaporates from exposed soil and returns to the air through leaves after root uptake. Weather determines reference evapotranspiration, while available water in each layer constrains actual evapotranspiration."
+index.html,snow,img,src,assets/diagrams/feature-reference-wave2-2026-09-19/snow-process-en.svg,True,"Follow rain/snow partitioning, melt-factor adjustment, snow storage and meltwater. Terrain conditions modify the melt factor."
+index.html,snow,img,src,assets/diagrams/visual-review-20261201/snowmelt-1280.webp,True,Illustration of lingering snow in a shaded mountain catchment and meltwater joining a small stream.
+index.html,temperature,img,src,assets/diagrams/engineering-20261130/thermal-en.svg,True,Soil conduction and river heat transport
+index.html,temperature,img,src,assets/diagrams/thermal/soil-response-en.svg,True,Warm minus baseline at 12 h: temperature differences in A/B/C/D at one soil cell.
+index.html,temperature,img,src,assets/diagrams/thermal/river-response-en.svg,True,Endpoint differences from the same trial: a single river cell and the arithmetic mean of 548 wet river cells are different spatial statistics.
+index.html,warmup,img,src,assets/diagrams/feature-reference-wave2-2026-09-19/initial-state-warmup-en.svg,True,"Follow adjustment, target-site review and iteration; this is different from simply restoring a checkpoint."
+index.html,hotstart,img,src,assets/diagrams/feature-reference-wave2-2026-09-19/state-save-restart-en.svg,True,Follow the saved state becoming the starting point for the next computation.
+index.html,dlayer,img,src,assets/diagrams/visual-review-20261201/soil-layers-en.svg,True,"Schematic section through two cells and a stream. Recharge runs from C to D, where water can move into a neighbouring D cell along a hydraulic gradient. Delayed return ends in C. A separate lateral outflow arrow runs from C to the stream."
+index.html,slope-separate,img,src,assets/diagrams/feature-reference-wave2-2026-09-19/separate-slope-domains-en.svg,True,"Hillslope and channel are separate calculation domains, not sequential stages. Follow where Sₕ and S𝚌 are applied."
+index.html,kw-hill,img,src,assets/diagrams/additional-figures-20261201/kinematic-en.svg,True,A slope conveys flow per unit width q. The channel routes upstream and lateral inflow as discharge Q through area A.
+index.html,kw-river,img,src,assets/diagrams/additional-figures-20261201/kinematic-en.svg,True,A slope conveys flow per unit width q. The channel routes upstream and lateral inflow as discharge Q through area A.
+index.html,river-infil,img,src,assets/diagrams/feature-reference-wave2-2026-09-19/river-deep-storage-exchange-en.svg,True,"Match river loss with D-layer storage gain using the same transferred volume, and distinguish it from later delayed return."
+index.html,channelbed,img,src,assets/diagrams/feature-reference-wave2-2026-09-19/channelbed-hydraulic-terrain-en.svg,True,"Compare the DEM surface, unresolved submerged channel and the supplemented hydraulic terrain side by side."
+index.html,wb,img,src,assets/diagrams/feature-reference-wave2-2026-09-19/watershed-water-balance-en.svg,True,Distinguish boundary fluxes from changes in storage inside the watershed.
+index.html,wb,img,src,assets/diagrams/feature-specific/wb-result-bars-en.svg,True,"Verified water-balance result example showing outlet, storage change, actual evapotranspiration, external loss and 1D-2D exchange"
+index.html,wb-1d2d,img,src,assets/diagrams/feature-specific/wb-1d2d-en.svg,True,"Read opposite signed entries for the same exchange volume, separating overflow and return flow."
+index.html,subbasin-report,img,src,assets/diagrams/feature-reference-wave2-2026-09-19/subbasin-comparison-en.svg,True,"Distinguish S1/S2/S3 subbasin summaries from gauge G, which may integrate contributions from multiple upstream areas."
+index.html,optimization,img,src,assets/diagrams/feature-reference-wave2-2026-09-19/calibration-evaluation-en.svg,True,Follow observations and candidate parameters into a common evaluation; no optimization performance is demonstrated by the schematic.
+index.html,output-integrity,img,src,assets/diagrams/feature-reference-wave2-2026-09-19/result-lifecycle-en.svg,True,"Follow file creation, output checks and handover to postprocessing."
+index.html,dwnet,img,src,assets/diagrams/engineering-20261130/river1d-en.svg,True,1D hydraulics: sections and water levels
+index.html,dwnet,img,src,assets/results-20261130/viewer-1d-profile.png,True,Longitudinal profile in the 1D Viewer
+index.html,dwnet,img,src,assets/results-20261130/viewer-1d-section.png,True,Selected cross section in the 1D Viewer
+index.html,junction,img,src,assets/results-20261130/viewer-network.png,True,River-network display in the 1D Viewer
+index.html,structures,img,src,assets/diagrams/engineering-20261130/structures-en.svg,True,Head-driven weir and gate flows
+index.html,structures,img,src,assets/results-20261130/structure-orifice-replay.png,True,Head and discharge in a fixed-orifice test
+index.html,dam-operation,img,src,assets/diagrams/visual-review-20261201/reservoir-en.svg,True,"Reservoir section showing inflow, controlled release, storage V and its corresponding water level H. Gated release uses upstream effective head, gate dimensions, count and opening."
+index.html,dam-forecast,img,src,assets/diagrams/feature-reference-wave2-2026-09-19/reservoir-scenario-assessment-en.svg,True,"Read forecast inflows, reservoirs and downstream assessment reaches together."
+index.html,dam-scenario,img,src,assets/diagrams/additional-figures-20261201/dam-arrivals-en.svg,True,Dams A and B drain to one control point. Arrival windows overlap in the first example and separate when B releases later in the second.
+index.html,coupling,img,src,assets/diagrams/engineering-20261130/exchange-en.svg,True,Bidirectional 1D–2D volume exchange
+index.html,local-inertia,img,src,assets/diagrams/additional-figures-20261201/cell-face-en.svg,True,The same face illustrates a discharge update for local inertia and mass and momentum fluxes for Full SWE.
+index.html,local-inertia,img,src,assets/results-20261130/floodviewer-native.png,True,Horizontal-result display in FloodViewer
+index.html,fullswe,img,src,assets/diagrams/additional-figures-20261201/cell-face-en.svg,True,The same face illustrates a discharge update for local inertia and mass and momentum fluxes for Full SWE.
+index.html,multires,img,src,assets/diagrams/feature-reference-wave2-2026-09-19/nested-grid-patch-en.svg,True,See background cells grouped from one source grid while selected areas retain source resolution.
+index.html,flood-extras,img,src,assets/diagrams/feature-specific/flood-extras-en.svg,True,The left panel selects computational cells; the right sets connections between active cells. The same cells can have different edge conditions. Wall/open examples are conceptual; check support for the selected solver.
+index.html,sed-hill,img,src,assets/diagrams/engineering-20261130/erosion-en.svg,True,"Hillslope erosion, transport and deposition"
+index.html,sed-river,img,src,assets/diagrams/engineering-20261130/sediment-en.svg,True,River sediment and bed exchange
+index.html,dye,img,src,assets/diagrams/engineering-20261130/tracer-en.svg,True,Conservative transport: advection and dispersion
+index.html,parallel,img,src,assets/diagrams/engineering-20261130/parallel-en.svg,True,Domain partitioning and boundary exchange
+index.html,netcdf,img,src,assets/diagrams/feature-specific/netcdf-en.svg,True,"Inspect coordinates, times, variables and units per file. A shared format does not imply a shared grid or timestamps."
+index.html,viewer,img,src,assets/diagrams/feature-specific/viewer-en.svg,True,Connect a location on a plan-view map with its time variation. This is not a software screenshot or a simulation result.
+index.html,viewer,img,src,assets/results-20261130/floodviewer-native.png,True,Horizontal-result display in FloodViewer
+index.html,inputstudio,img,src,assets/diagrams/feature-specific/inputstudio-en.svg,True,"Organize source data into a project, check it and prepare engine inputs. This is not an editor screenshot."
+index.html,inputstudio,img,src,assets/results-20261130/studio-spatial-editor.png,True,Spatial data and section editing in Studio
+index.html,estuary,img,src,assets/diagrams/visual-review-20261201/estuary-2dv-en.svg,True,Width-averaged longitudinal estuary section with fresher water moving seaward near the surface and saltier water moving landward along the bed. The fixed-elevation grid covers only the wetted section.
+index.html,estuary,img,src,assets/results-20261130/estuary-research-salinity.png,True,Salinity in a longitudinal–vertical research run
+index.html,estuary,img,src,assets/results-20261130/estuary-research-velocity.png,True,Longitudinal velocity from the same research run
+index.html,river-viewer,img,src,assets/diagrams/feature-reference-wave2-2026-09-19/river-result-views-en.svg,True,"Profiles show along-river change, cross sections show geometry, and time series show temporal change; these are not screenshots."
+index.html,river-viewer,img,src,assets/results-20261130/viewer-1d-profile.png,True,Longitudinal profile in the 1D Viewer
+index.html,river-viewer,img,src,assets/results-20261130/viewer-1d-section.png,True,Selected cross section in the 1D Viewer
+index.html,results,img,src,assets/diagrams/read-results-en.svg,True,"Time and discharge axes of a hydrograph, with the components of a water balance."
+index.html,results,img,src,assets/diagrams/river-floodplain-en.svg,True,"Conceptual river–floodplain exchange. This illustrates implemented exchange; assess terrain, stage and balance for each application."
+index.html,programs,img,src,assets/diagrams/program-workflow-en.svg,True,Program roles and the exchange of data.
+ko/index.html,,img,src,../assets/kdrum-symbol.png,True,
+ko/index.html,home,img,src,../assets/visuals/kdrum-watershed-hero-HQ.jpg,True,"유역 지형과 계산격자, 하천망을 나타낸 K-DRUM 개념 이미지"
+ko/index.html,home,video,poster,../media/2026-10-27-opening/KDRUM_OpeningTitle_v1.1_poster.jpg,True,
+ko/index.html,home,source,src,../media/2026-10-27-opening/KDRUM_OpeningTitle_v1.1_web.mp4,True,
+ko/index.html,overview,img,src,../assets/diagrams/model-workflow-ko.svg,True,확립된 수문 기반과 개발 완료된 하천수리·범람 기능을 구분한 전체 계산 흐름.
+ko/index.html,overview,img,src,../assets/diagrams/visual-review-20261201/soil-layers-overview-ko.svg,True,"사면과 하천을 잇는 두 계산격자 단면. 지표 유출과 증발산, 침투·침루의 경로를 D층 함양, 격자 간 전달, C층 복류 및 하천으로의 측방 유출과 함께 표시합니다."
+ko/index.html,overview,img,src,../assets/diagrams/visual-review-20261201/rainfall-grid-ko.svg,True,"세 관측소에서 대상 격자까지의 거리를 이용해 강우를 배분하는 그림과, 면으로 주어진 레이더 강우를 계산격자에 맞추는 그림."
+ko/index.html,numerical-flow-terms,img,src,../assets/diagrams/visual-review-20261201/backwater-ko.svg,True,같은 하도의 종단면에서 하류 수위를 올리면 기준 수면선보다 높은 수면이 상류측까지 이어진다. 두 경우 모두 물은 하류로 흐른다.
+ko/index.html,numerical-discretization,img,src,../assets/diagrams/feature-specific/finite-volume-ko.svg,True,세 셀의 경계 유량을 공유해 내부 교환이 상쇄되는 유한체적 개념도
+ko/index.html,grid-hydrology-concepts,img,src,../assets/diagrams/visual-review-20261201/soil-layers-overview-ko.svg,True,"사면과 하천을 잇는 두 계산격자 단면. 지표 유출과 증발산, 침투·침루의 경로를 D층 함양, 격자 간 전달, C층 복류 및 하천으로의 측방 유출과 함께 표시합니다."
+ko/index.html,concept-ga,img,src,../assets/diagrams/visual-review-20261201/green-ampt-ko.svg,True,토양 단면의 습윤전선 깊이 z_f는 수직 길이입니다. 같은 깊이의 함수율 분포에서 가로 간격 Δθ는 포화 함수율과 초기 함수율의 차이입니다. 빗금 영역의 면적 F는 Δθ와 z_f의 곱입니다.
+ko/index.html,concept-et,img,src,../assets/diagrams/visual-review-20261201/et-ko.svg,True,노출된 토양에서 증발한 물과 뿌리에서 흡수되어 잎에서 증산된 물이 대기로 이동한다. 기상조건이 결정하는 기준 증발산과 달리 실제 증발산은 층별 가용수량의 제약을 받는다.
+ko/index.html,concept-runoff,img,src,../assets/diagrams/visual-review-20261201/runoff-paths-ko.svg,True,"강우가 내리는 사면 단면에서 실선 화살표는 지표를 따라, 파선 화살표는 토양의 C층을 따라 인접한 하천으로 들어간다. 가는 수직 화살표는 토양으로의 침투를 나타낸다."
+ko/index.html,concept-dlayer,img,src,../assets/diagrams/visual-review-20261201/soil-layers-ko.svg,True,"두 격자와 하천을 잇는 모식 단면. C층에서 D층으로 함양된 물은 수위차에 따라 이웃 D층으로 이동할 수 있습니다. D층 복류의 끝점은 C층이며, 그곳에서 별도 측방 유출 화살표가 하천까지 이어집니다."
+ko/index.html,rain-spatial,img,src,../assets/diagrams/visual-review-20261201/rainfall-grid-ko.svg,True,"세 관측소에서 대상 격자까지의 거리를 이용해 강우를 배분하는 그림과, 면으로 주어진 레이더 강우를 계산격자에 맞추는 그림."
+ko/index.html,rain-methods,img,src,../assets/diagrams/feature-specific/rain-methods-ko.svg,True,관측소 강우를 IDW 거리 가중으로 계산격자에 배분하는 과정을 설명합니다. 실제 관측값·계산값은 표시하지 않습니다.
+ko/index.html,rain-summary,img,src,../assets/diagrams/feature-reference-wave2-2026-09-19/rainfall-coverage-ko.svg,True,세 유형의 기간을 나누어 집계하는 관계를 보세요. 시간수나 비율은 실제 실행 결과요약에서 확인합니다.
+ko/index.html,input-precheck,img,src,../assets/diagrams/feature-reference-wave2-2026-09-19/input-readiness-ko.svg,True,원자료 → 정합성 검사 → 점검 결과의 순서를 보세요. 실제 입력 작성 화면은 아닙니다.
+ko/index.html,ga,img,src,../assets/diagrams/visual-review-20261201/green-ampt-ko.svg,True,토양 단면의 습윤전선 깊이 z_f는 수직 길이입니다. 같은 깊이의 함수율 분포에서 가로 간격 Δθ는 포화 함수율과 초기 함수율의 차이입니다. 빗금 영역의 면적 F는 Δθ와 z_f의 곱입니다.
+ko/index.html,runoff,img,src,../assets/diagrams/visual-review-20261201/soil-layers-overview-ko.svg,True,"사면과 하천을 잇는 두 계산격자 단면. 지표 유출과 증발산, 침투·침루의 경로를 D층 함양, 격자 간 전달, C층 복류 및 하천으로의 측방 유출과 함께 표시합니다."
+ko/index.html,continuous,img,src,../assets/diagrams/feature-reference-wave2-2026-09-19/continuous-state-cycle-ko.svg,True,비가 오는 시기와 마른 시기 사이에도 토양·저장상태가 이어지는 점을 보세요.
+ko/index.html,et,img,src,../assets/diagrams/visual-review-20261201/et-ko.svg,True,노출된 토양에서 증발한 물과 뿌리에서 흡수되어 잎에서 증산된 물이 대기로 이동한다. 기상조건이 결정하는 기준 증발산과 달리 실제 증발산은 층별 가용수량의 제약을 받는다.
+ko/index.html,snow,img,src,../assets/diagrams/feature-reference-wave2-2026-09-19/snow-process-ko.svg,True,"강우·강설 구분, 융설계수 보정, 적설 저장량과 융설수의 연결을 보세요. 지형 조건은 융설계수에 반영됩니다."
+ko/index.html,snow,img,src,../assets/diagrams/visual-review-20261201/snowmelt-1280.webp,True,"산지 계곡의 그늘진 사면에 눈이 남고, 낮은 곳에서 녹은 눈이 작은 물길로 이어지는 개념 삽화."
+ko/index.html,temperature,img,src,../assets/diagrams/engineering-20261130/thermal-ko.svg,True,토양 열전도와 하천 현열수송
+ko/index.html,temperature,img,src,../assets/diagrams/thermal/soil-response-ko.svg,True,12시간 말 고온 조건−기준 조건. 동일 토양격자의 A/B/C/D층 온도 차이입니다.
+ko/index.html,temperature,img,src,../assets/diagrams/thermal/river-response-ko.svg,True,같은 시험의 12시간 말 수온 차이입니다. 한 하천격자의 값과 548개 젖은 하천격자의 산술평균은 서로 다른 공간 통계입니다.
+ko/index.html,warmup,img,src,../assets/diagrams/feature-reference-wave2-2026-09-19/initial-state-warmup-ko.svg,True,초기상태 조정 → 목표지점 평가 → 반복 조정의 연결을 보세요. 저장 상태를 단순히 복원하는 과정과 다릅니다.
+ko/index.html,hotstart,img,src,../assets/diagrams/feature-reference-wave2-2026-09-19/state-save-restart-ko.svg,True,저장된 상태가 다음 계산의 시작점으로 전달되는 연결을 보세요.
+ko/index.html,dlayer,img,src,../assets/diagrams/visual-review-20261201/soil-layers-ko.svg,True,"두 격자와 하천을 잇는 모식 단면. C층에서 D층으로 함양된 물은 수위차에 따라 이웃 D층으로 이동할 수 있습니다. D층 복류의 끝점은 C층이며, 그곳에서 별도 측방 유출 화살표가 하천까지 이어집니다."
+ko/index.html,slope-separate,img,src,../assets/diagrams/feature-reference-wave2-2026-09-19/separate-slope-domains-ko.svg,True,사면과 하도는 순차 처리단계가 아니라 서로 다른 계산영역입니다. 사면경사 Sₕ와 하도 종단경사 S𝚌가 각각 어디에 적용되는지 보세요.
+ko/index.html,kw-hill,img,src,../assets/diagrams/additional-figures-20261201/kinematic-ko.svg,True,사면에서 단위폭 유량 q가 경사를 따라 흐른다. 하도는 상류 및 측방 유입을 받아 횡단면 전체를 지나는 유량 Q를 전달한다.
+ko/index.html,kw-river,img,src,../assets/diagrams/additional-figures-20261201/kinematic-ko.svg,True,사면에서 단위폭 유량 q가 경사를 따라 흐른다. 하도는 상류 및 측방 유입을 받아 횡단면 전체를 지나는 유량 Q를 전달한다.
+ko/index.html,river-infil,img,src,../assets/diagrams/feature-reference-wave2-2026-09-19/river-deep-storage-exchange-ko.svg,True,"하천에서 빠진 물과 D층 저장 증가를 같은 이동량으로 대응시키고, 이후 지연 복귀와 구분해 보세요."
+ko/index.html,channelbed,img,src,../assets/diagrams/feature-reference-wave2-2026-09-19/channelbed-hydraulic-terrain-ko.svg,True,"DEM 표면과 수중 하상·저수로의 차이, 그리고 추가 자료로 보완된 수리해석용 지형을 나란히 비교해 보세요."
+ko/index.html,wb,img,src,../assets/diagrams/feature-reference-wave2-2026-09-19/watershed-water-balance-ko.svg,True,유역 경계를 넘는 유입·유출과 내부 저장량 변화를 구분해 보세요.
+ko/index.html,wb,img,src,../assets/diagrams/feature-specific/wb-result-bars-ko.svg,True,"강우 입력이 유역 출구 유출, 저장 변화, 실제 증발산과 외부 손실로 배분되고 1D-2D 교환량을 함께 보여주는 물수지 결과 예시"
+ko/index.html,wb-1d2d,img,src,../assets/diagrams/feature-specific/wb-1d2d-ko.svg,True,같은 교환량이 두 영역에 반대 부호로 기록되는 관계입니다. 월류와 복귀를 나누어 읽으세요.
+ko/index.html,subbasin-report,img,src,../assets/diagrams/feature-reference-wave2-2026-09-19/subbasin-comparison-ko.svg,True,S1·S2·S3 소유역 집계와 지점 G의 집수범위를 구분해 보세요. 지점 G는 여러 상류 기여를 통합할 수 있습니다.
+ko/index.html,optimization,img,src,../assets/diagrams/feature-reference-wave2-2026-09-19/calibration-evaluation-ko.svg,True,관측자료와 여러 매개변수 조합이 같은 평가 단계로 모이는 흐름을 보세요. 최적화 성능을 입증한 수치 예시는 아닙니다.
+ko/index.html,output-integrity,img,src,../assets/diagrams/feature-reference-wave2-2026-09-19/result-lifecycle-ko.svg,True,결과 생성 이후 출력 요건을 점검하고 결과 분석으로 전달하는 순서를 보세요.
+ko/index.html,dwnet,img,src,../assets/diagrams/engineering-20261130/river1d-ko.svg,True,1D 수리: 단면과 수위 영향
+ko/index.html,dwnet,img,src,../assets/results-20261130/viewer-1d-profile.png,True,1D Viewer의 종단면 표시
+ko/index.html,dwnet,img,src,../assets/results-20261130/viewer-1d-section.png,True,1D Viewer의 선택 횡단면
+ko/index.html,junction,img,src,../assets/results-20261130/viewer-network.png,True,1D Viewer의 하천망 표시
+ko/index.html,structures,img,src,../assets/diagrams/engineering-20261130/structures-ko.svg,True,위어와 수문의 수위차 흐름
+ko/index.html,structures,img,src,../assets/results-20261130/structure-orifice-replay.png,True,고정 오리피스 시험의 양측 수위·유량
+ko/index.html,dam-operation,img,src,../assets/diagrams/visual-review-20261201/reservoir-ko.svg,True,"저수지 단면에서 유입량과 방류량을 화살표로, 저수량 V와 이에 대응하는 저수위 H를 표시했다. 수문 방류 경로는 상류 유효수두와 수문 제원·개도를 사용한다."
+ko/index.html,dam-forecast,img,src,../assets/diagrams/feature-reference-wave2-2026-09-19/reservoir-scenario-assessment-ko.svg,True,"예측 유입, 저수지와 하류 평가구간을 함께 보세요. 방류 대안 간 차이를 검토하는 개념입니다."
+ko/index.html,dam-scenario,img,src,../assets/diagrams/additional-figures-20261201/dam-arrivals-ko.svg,True,A와 B 댐이 같은 하류 지점으로 연결된다. 대안 1에서는 도달 구간이 겹치고 대안 2에서는 B의 방류를 늦춰 나누어 도달한다.
+ko/index.html,coupling,img,src,../assets/diagrams/engineering-20261130/exchange-ko.svg,True,1D–2D 양방향 체적 교환
+ko/index.html,local-inertia,img,src,../assets/diagrams/additional-figures-20261201/cell-face-ko.svg,True,"두 셀의 같은 경계면을 비교한다. 국부관성은 면 유량을 갱신하며, Full SWE는 질량 및 두 방향 운동량의 플럭스를 구한다."
+ko/index.html,local-inertia,img,src,../assets/results-20261130/floodviewer-native.png,True,FloodViewer의 수평 결과 표시 화면
+ko/index.html,fullswe,img,src,../assets/diagrams/additional-figures-20261201/cell-face-ko.svg,True,"두 셀의 같은 경계면을 비교한다. 국부관성은 면 유량을 갱신하며, Full SWE는 질량 및 두 방향 운동량의 플럭스를 구한다."
+ko/index.html,multires,img,src,../assets/diagrams/feature-reference-wave2-2026-09-19/nested-grid-patch-ko.svg,True,같은 원지형 격자에서 배경은 묶고 관심구간은 원해상도로 남기는 관계를 보세요.
+ko/index.html,flood-extras,img,src,../assets/diagrams/feature-specific/flood-extras-ko.svg,True,"왼쪽은 계산 셀의 포함 여부, 오른쪽은 포함된 셀 사이의 연결 조건입니다. 같은 활성 셀도 경계 조건에 따라 연결이 달라집니다. 벽·개방만 표시한 개념 예시이며 지원 조건은 해석 경로마다 확인합니다."
+ko/index.html,sed-hill,img,src,../assets/diagrams/engineering-20261130/erosion-ko.svg,True,사면 침식·이송·퇴적
+ko/index.html,sed-river,img,src,../assets/diagrams/engineering-20261130/sediment-ko.svg,True,하천 유사: 부유와 하상 교환
+ko/index.html,dye,img,src,../assets/diagrams/engineering-20261130/tracer-ko.svg,True,보존성 물질의 이류·분산
+ko/index.html,parallel,img,src,../assets/diagrams/engineering-20261130/parallel-ko.svg,True,영역 분할과 경계정보 교환
+ko/index.html,netcdf,img,src,../assets/diagrams/feature-specific/netcdf-ko.svg,True,파일별 좌표·시간·변수·단위를 확인한 뒤 비교합니다. 공통 파일 형식이 같은 격자나 시각을 뜻하지는 않습니다.
+ko/index.html,viewer,img,src,../assets/diagrams/feature-specific/viewer-ko.svg,True,평면 지도에서 고른 위치와 시간 변화를 연결해 읽는 개념입니다. 실제 화면이나 계산 결과는 아닙니다.
+ko/index.html,viewer,img,src,../assets/results-20261130/floodviewer-native.png,True,FloodViewer의 수평 결과 표시 화면
+ko/index.html,inputstudio,img,src,../assets/diagrams/feature-specific/inputstudio-ko.svg,True,원자료를 프로젝트로 구성하고 검사한 뒤 엔진 입력으로 전달하는 역할입니다. 실제 편집 화면은 아닙니다.
+ko/index.html,inputstudio,img,src,../assets/results-20261130/studio-spatial-editor.png,True,Studio 공간자료와 단면 편집 화면
+ko/index.html,estuary,img,src,../assets/diagrams/visual-review-20261201/estuary-2dv-ko.svg,True,"폭평균 하구 종·연직 개념도. 표층의 저염분수는 해측으로, 하상의 고염분수는 하천측으로 이동하는 성층 예시이며 고정 표고 격자는 수면과 하상 사이에 표시됩니다."
+ko/index.html,estuary,img,src,../assets/results-20261130/estuary-research-salinity.png,True,연직 2DV 연구계산의 염분 분포
+ko/index.html,estuary,img,src,../assets/results-20261130/estuary-research-velocity.png,True,같은 연구계산의 종방향 유속
+ko/index.html,river-viewer,img,src,../assets/diagrams/feature-reference-wave2-2026-09-19/river-result-views-ko.svg,True,"종단면은 하천을 따른 변화, 횡단면은 단면 형상, 시계열은 시간 변화를 설명합니다. 실제 화면은 아닙니다."
+ko/index.html,river-viewer,img,src,../assets/results-20261130/viewer-1d-profile.png,True,1D Viewer의 종단면 표시
+ko/index.html,river-viewer,img,src,../assets/results-20261130/viewer-1d-section.png,True,1D Viewer의 선택 횡단면
+ko/index.html,results,img,src,../assets/diagrams/read-results-ko.svg,True,수문곡선의 시간·유량 축과 물수지 구성 항목.
+ko/index.html,results,img,src,../assets/diagrams/river-floodplain-ko.svg,True,"하천–범람원 교환 개념도. 개발 완료된 연계 기능의 교환 원리를 나타내며, 실제 유역은 지형·수위·물수지를 함께 검토합니다."
+ko/index.html,programs,img,src,../assets/diagrams/program-workflow-ko.svg,True,프로그램의 역할과 데이터 교환 관계.
+media.html,,img,src,assets/kdrum-symbol.png,True,
+media.html,main,video,poster,media/2026-10-27-opening/KDRUM_OpeningTitle_v1.1_poster.jpg,True,
+media.html,main,source,src,media/2026-10-27-opening/KDRUM_OpeningTitle_v1.1_web.mp4,True,
+media.html,gallery-ko,img,src,assets/presentation/2026-09-12-p18/01_model_overview.jpg,True,K-DRUM 모형 개요
+media.html,gallery-ko,img,src,assets/presentation/2026-09-12-p18/02_water_cycle.jpg,True,유역 물순환
+media.html,gallery-ko,img,src,assets/presentation/2026-09-12-p18/03_spatial_heterogeneity.jpg,True,공간 이질성
+media.html,gallery-ko,img,src,assets/presentation/2026-09-12-p18/04_end_to_end_workflow.jpg,True,입력-계산-출력 체계
+media.html,gallery-ko,img,src,assets/presentation/2026-09-12-p18/05_rainfall_input.jpg,True,강우 공간입력
+media.html,gallery-ko,img,src,assets/presentation/2026-09-12-p18/06_snow_processes.jpg,True,적설·융설
+media.html,gallery-ko,img,src,assets/presentation/2026-09-12-p18/07_continuous_hydrology.jpg,True,연속 수문모의
+media.html,gallery-ko,img,src,assets/presentation/2026-09-12-p18/08_initial_state_adjustment.jpg,True,초기상태 안정화
+media.html,gallery-ko,img,src,assets/presentation/2026-09-12-p18/09_hot_start.jpg,True,상태 저장·재시작 (Hot Start)
+media.html,gallery-ko,img,src,assets/presentation/2026-09-12-p18/10_runoff_routing.jpg,True,유출 전달
+media.html,gallery-ko,img,src,assets/presentation/2026-09-12-p18/11_subbasin_calibration.jpg,True,소유역·다지점 평가 및 보정
+media.html,gallery-ko,img,src,assets/presentation/2026-09-12-p18/12_solver_hierarchy.jpg,True,수리해석 방법 체계
+media.html,gallery-ko,img,src,assets/presentation/2026-09-12-p18/13_river_structures_operations.jpg,True,하천·댐·구조물 운영
+media.html,gallery-ko,img,src,assets/presentation/2026-09-12-p18/14_flood_1d_2d.jpg,True,1D-2D 홍수범람
+media.html,gallery-ko,img,src,assets/presentation/2026-09-12-p18/15_sediment_tracer_particles.jpg,True,유사·추적물질·입자
+media.html,gallery-ko,img,src,assets/presentation/2026-09-12-p18/16_parallel_computing.jpg,True,대유역·병렬계산
+media.html,gallery-ko,img,src,assets/presentation/2026-09-12-p18/17_outputs_verification.jpg,True,결과·물수지·검증
+media.html,gallery-ko,img,src,assets/presentation/2026-09-12-p18/18_core_value_integration.jpg,True,K-DRUM 핵심가치와 확장
+media.html,gallery-en,img,src,assets/presentation/2026-09-12-p18/01_model_overview.jpg,True,Model overview
+media.html,gallery-en,img,src,assets/presentation/2026-09-12-p18/02_water_cycle.jpg,True,Watershed water cycle
+media.html,gallery-en,img,src,assets/presentation/2026-09-12-p18/03_spatial_heterogeneity.jpg,True,Spatial heterogeneity
+media.html,gallery-en,img,src,assets/presentation/2026-09-12-p18/04_end_to_end_workflow.jpg,True,End-to-end workflow
+media.html,gallery-en,img,src,assets/presentation/2026-09-12-p18/05_rainfall_input.jpg,True,Rainfall input
+media.html,gallery-en,img,src,assets/presentation/2026-09-12-p18/06_snow_processes.jpg,True,Snow processes
+media.html,gallery-en,img,src,assets/presentation/2026-09-12-p18/07_continuous_hydrology.jpg,True,Continuous hydrology
+media.html,gallery-en,img,src,assets/presentation/2026-09-12-p18/08_initial_state_adjustment.jpg,True,Initial-state stabilization
+media.html,gallery-en,img,src,assets/presentation/2026-09-12-p18/09_hot_start.jpg,True,Hot Start
+media.html,gallery-en,img,src,assets/presentation/2026-09-12-p18/10_runoff_routing.jpg,True,Runoff routing
+media.html,gallery-en,img,src,assets/presentation/2026-09-12-p18/11_subbasin_calibration.jpg,True,Sub-basin evaluation & calibration
+media.html,gallery-en,img,src,assets/presentation/2026-09-12-p18/12_solver_hierarchy.jpg,True,Hydraulic solver hierarchy
+media.html,gallery-en,img,src,assets/presentation/2026-09-12-p18/13_river_structures_operations.jpg,True,Structures & operations
+media.html,gallery-en,img,src,assets/presentation/2026-09-12-p18/14_flood_1d_2d.jpg,True,1D-2D flood analysis
+media.html,gallery-en,img,src,assets/presentation/2026-09-12-p18/15_sediment_tracer_particles.jpg,True,Sediment & tracers
+media.html,gallery-en,img,src,assets/presentation/2026-09-12-p18/16_parallel_computing.jpg,True,Parallel computing
+media.html,gallery-en,img,src,assets/presentation/2026-09-12-p18/17_outputs_verification.jpg,True,Outputs & verification
+media.html,gallery-en,img,src,assets/presentation/2026-09-12-p18/18_core_value_integration.jpg,True,K-DRUM value & integration
+seo-kdrum.html,,img,src,assets/kdrum-symbol.png,True,
