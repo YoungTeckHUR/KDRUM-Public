@@ -57,7 +57,7 @@ function diagram(name,lang){
  if(name==='rainfall-coverage'){
   let body=box(350,194,500,106,L('강우자료의 시간 구간','Time intervals in rainfall inputs'));
   body+=route('M600 301V326H225V352')+route('M600 301V352')+route('M600 326H975V352');
-  const items=[[L('관측','Observed'),L('관측자료가 있는 기간','Observed intervals'),'#e2f1fa'],[L('예측','Forecast'),L('예측자료가 있는 기간','Forecast intervals'),'#e7f3ed'],[L('결측','Missing'),L('입력자료가 없는 기간','Intervals without inputs'),'url(#missing)']];
+  const items=[[L('관측','Observed'),L('0 mm도 유효 관측','0 mm is a valid reading'),'#e2f1fa'],[L('예측','Forecast'),L('예측자료가 있는 기간','Forecast intervals'),'#e7f3ed'],[L('결측','Missing'),L('기록 없음 · 값 미상','No record · value unknown'),'url(#missing)']];
   items.forEach(([title,desc,color],i)=>{const x=60+i*375;body+=box(x,370,330,134,title,[desc],color);});
   body+=route('M225 506V537H600',false)+route('M600 506V565')+route('M975 506V537H600',false);
   body+=text(600,609,L('유형별 시간수 집계 → 실행 결과요약','Hours by category → execution report'),29,700,'middle');
@@ -83,7 +83,7 @@ function diagram(name,lang){
   route('M374 287H403V333H430')+route('M374 472H403V377H430')+
   box(440,268,300,210,L('반복 계산 · 비교','Run and compare'),[L('동일한 목표지점','Same target location'),L('조합별 결과','Results for each case')])+
   line(754,356,805,356,undefined,true)+box(820,268,320,210,L('성능지표 평가','Evaluate metrics'),['NSE · KGE','PBIAS · RMSE'],'#ecf6f3')+
-  text(600,610,L('선정 결과의 적용 범위는 자료와 평가 조건에 따릅니다.','Applicability depends on the data and evaluation conditions.'),25,400,'middle'));
+  rect(60,574,505,66,'#e2f1fa')+text(312,616,L('보정기간 · 매개변수 선정','Calibration · select parameters'),25,600,'middle')+line(575,607,624,607,undefined,true)+rect(640,574,500,66,'#ecf6f3')+text(890,616,L('별도 검증기간 · 선정값 고정','Validation · keep parameters fixed'),25,600,'middle'));
  if(name==='result-lifecycle')return frame(name,lang,L('실행 기록과 출력 무결성','Run records and output integrity'),L('결과의 생성 조건과 결과 분석 준비 상태를 함께 확인합니다.','Review how results were produced and whether outputs are usable.'),
   box(60,218,310,220,L('실행 조건 기록','Record run context'),[L('입력 · 실행방식','Inputs · run mode'),L('초기상태','Initial states'),L('진단 · 경고','Diagnostics · warnings'),L('계산시간','Computation time')])+
   line(384,325,425,325,undefined,true)+box(440,218,310,220,L('결과 파일 생성','Write result files'),['NetCDF · '+L('결과요약','reports'),L('생성과 정상 종료','Creation and closure')])+

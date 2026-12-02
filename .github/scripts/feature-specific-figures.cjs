@@ -81,7 +81,7 @@ function diagram(id,lang){const L=(k,e)=>lang==='ko'?k:e;let body,title,subtitle
  }
  if(id==='netcdf'){
   title=L('결과 파일을 비교하기 전 확인할 축','Check the axes before comparing files');subtitle=L('형식은 같아도 파일별 격자와 저장 시각은 다를 수 있습니다.','A common format can contain different grids and output times.');
-  body=box(60,210,510,260,L('유역 격자 결과','Watershed-grid output'),[L('좌표 · 계산격자','Coordinates · model grid'),L('실제 저장 시각','Actual output timestamps'),L('변수 이름 · 단위','Variable names · units')])+box(630,210,510,260,L('범람 결과','Flood output'),[L('좌표 · 범람격자','Coordinates · flood grid'),L('별도 출력 간격 가능','May use a different interval'),L('사용 가능한 수리 변수','Available hydraulic variables')],'#ecf6f3');
+  body=box(60,210,510,260,L('유역 격자 결과','Watershed-grid output'),[L('MPI 다중 rank · 부분 격자 병합','MPI ranks · merge grid partitions'),'KDRUM_GRID.nc',L('격자 좌표 · 저장 시각','Grid coordinates · output times')])+box(630,210,510,260,L('범람 결과','Flood output'),[L('좌표 · 범람격자','Coordinates · flood grid'),L('별도 출력 간격 가능','May use a different interval'),L('사용 가능한 수리 변수','Available hydraulic variables')],'#ecf6f3');
   body+=route('M315 482V522H600V550')+route('M885 482V522H610',false)+text(600,601,L('위치·시간 정렬 → 변수·단위 확인 → 비교','Align location/time → check variables/units → compare'),28,600,'middle');
  }
  if(id==='viewer'){
