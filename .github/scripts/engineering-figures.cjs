@@ -112,7 +112,10 @@ function diagram(type,lang){const L=(a,b)=>lang==='ko'?a:b;let s='';
   s+=poly(slope?'M70 280L1120 480V500L70 300Z':'M70 285H1120V455Q850 420 560 440T70 440Z',c.water,c.blue);
   for(let i=0;i<23;i++){const x=110+i*43,y=slope?295+i*8.1:350+Math.sin(i*.9)*36;s+=dot(x,y,tracer?5:4,tracer?c.teal:c.orange);}
   for(let x of [220,530,840])s+=arrow(x,slope?240+(x-220)*.18:310,x+140,slope?265+(x-220)*.18:310);
-  if(!tracer){s+=arrow(300,slope?350:450,300,slope?310:390,c.orange)+arrow(850,slope?440:385,850,slope?480:440,c.orange)+label(150,555,'침식·재부유','Erosion / entrainment',21)+label(820,555,'퇴적','Deposition',21);}
+  if(!tracer){
+   s+=slope ? line(1050,430,1050,510,c.ink,2)+label(925,422,'하천 진입','Channel entry',18) :
+    line(120,285,120,441,c.ink,2)+line(1070,285,1070,448,c.ink,2)+label(95,263,'상류 유입','Upstream input',18)+label(946,263,'하류 유출','Export',18)+arrow(575,230,575,285,c.orange)+label(609,258,'측방 유입','Lateral input',18);
+   s+=arrow(300,slope?350:450,300,slope?310:390,c.orange)+arrow(850,slope?440:385,850,slope?480:440,c.orange)+label(150,555,'침식·재부유','Erosion / entrainment',21)+label(820,555,'퇴적','Deposition',21);}
   else{s+=arrow(650,315,650,415,c.teal,true)+label(685,405,'분산·혼합','Dispersion / mixing',21)+label(100,555,'유입 질량 − 유출 질량 = 저장 질량 변화','Input mass − output mass = change in stored mass',22);}
   s+=label(90,190,tracer?'수량 플럭스와 농도에 따른 질량 전달':'유수에 의한 입자의 이송',tracer?'Mass transport uses water flux and concentration':'Particles transported by flowing water',26);
   s+=note(tracer?'보존성 물질은 반응 소멸항이 없는 경우를 뜻합니다. 점은 개념 표현이며 계산된 입자 궤적이 아닙니다.':'입경·유속·경사와 활성 계산기법에 따라 이송·침식·퇴적을 계산합니다. 점은 설명용입니다.',tracer?'Conservative transport has no reactive decay term. Dots are conceptual, not computed particle trajectories.':'Transport, erosion and deposition depend on grain size, flow and the active method. Dots are illustrative.');

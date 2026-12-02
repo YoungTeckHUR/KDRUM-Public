@@ -129,14 +129,14 @@
       "language": "ko",
       "title": "제방을 넘는 물과 되돌아오는 물",
       "alt": "같은 제방 단면에서 하천 수위가 높으면 하천에서 범람원으로, 범람원 수위가 높고 연결부가 잠겨 있으면 반대로 흐릅니다. 한 시간단계의 수락 체적 ΔV를 한쪽에서 빼고 다른 쪽에 더합니다. 수평 2D 국부관성 연계의 예입니다.",
-      "caption": "같은 제방 단면에서 하천 수위가 높으면 하천에서 범람원으로, 범람원 수위가 높고 연결부가 잠겨 있으면 반대로 흐릅니다. 한 시간단계의 수락 체적 ΔV를 한쪽에서 빼고 다른 쪽에 더합니다. 수평 2D 국부관성 연계의 예입니다.",
+      "caption": "하천 수면이 제방 마루를 넘고 범람원 수면보다 높으면 물이 범람원으로 흐릅니다. 연결부에 물이 있고 범람원 수면이 더 높으면 하천으로 되돌아옵니다. 한 계산 단계에서 한쪽이 잃은 물의 체적 ΔV만큼 다른 쪽이 얻습니다.",
       "anchors": [
         "cap-coupling"
       ],
       "width": 680,
       "height": 490,
-      "bytes": 4270,
-      "sha256": "143cf1e60a7e5765342c7526ac340f1d54881116ba6dd1a1540e4e5cc4eb8a62"
+      "bytes": 4433,
+      "sha256": "371017ec00b911383a23098f2add5d4c4c961dccf5f1f99124555c32d7681344"
     },
     {
       "topic": "local-inertia",
@@ -189,14 +189,14 @@
       "language": "ko",
       "title": "D층 물이 격자 사이를 이동하는 경로",
       "alt": "C→D 함양 후 흐름방향도가 지정하는 하류 이웃 D층으로 전달될 수 있습니다. 수위차와 설정이 전달을 제어하며 D→C 복류 후 C층에서 하천으로 유출됩니다.",
-      "caption": "C→D 함양 후 흐름방향도가 지정하는 하류 이웃 D층으로 전달될 수 있습니다. 수위차와 설정이 전달을 제어하며 D→C 복류 후 C층에서 하천으로 유출됩니다.",
+      "caption": "C층에서 아래로 스며든 물이 D층을 채웁니다. 격자 간 이동을 켜면 수위차에 따라 흐름방향도가 지정한 하류 격자의 D층으로 물이 이동할 수 있습니다. D층에서 C층으로 돌아온 물은 C층의 측방유출을 통해 하천에 이릅니다.",
       "anchors": [
         "cap-dlayer"
       ],
       "width": 680,
       "height": 462,
-      "bytes": 3634,
-      "sha256": "e074c2a61241058cb22f3a395f9ba5788c42ec49354a36a40c0d8e01421f78f2"
+      "bytes": 3722,
+      "sha256": "4764477160e0050f82bb8aed73d182e299bce92c379f19be18160b1accbc3c1c"
     },
     {
       "topic": "river-infil",
@@ -264,14 +264,14 @@
       "language": "ko",
       "title": "통합 실행 결과요약 읽기",
       "alt": "보고서 판독 안내도. 단계별 상태에서 완료 여부를 확인하고 경고와 물수지를 검토한 뒤 전체 경과시간을 읽습니다. 실제 실행 로그나 성공 사례를 재현한 화면이 아닙니다.",
-      "caption": "보고서 판독 안내도. 단계별 상태에서 완료 여부를 확인하고 경고와 물수지를 검토한 뒤 전체 경과시간을 읽습니다. 실제 실행 로그나 성공 사례를 재현한 화면이 아닙니다.",
+      "caption": "실행 보고서에서 먼저 각 계산 단계의 완료 여부를 확인합니다. 이어서 경고 메시지와 물수지 오차를 살펴보고 전체 소요시간을 확인합니다.",
       "anchors": [
         "cap-run-report"
       ],
       "width": 680,
       "height": 470,
-      "bytes": 2208,
-      "sha256": "97fe48dd3aebdd88b9e893345c8df18f0799cf248958e7e76a460219ea8c9ea2"
+      "bytes": 2166,
+      "sha256": "cd8978c446a9bbd71cb7b6898b4d84716fdfcb729705eb269404e4f92d603512"
     },
     {
       "topic": "subbasin-report",
@@ -279,14 +279,14 @@
       "language": "ko",
       "title": "소유역 집계와 출구 지점 비교",
       "alt": "각 소유역의 깊이 값은 면적가중으로 집계합니다. 출구 유량은 상류 기여를 포함하므로 집수면적과 시각을 맞춰 관측값과 비교하고 누적유량을 재합산하지 않습니다.",
-      "caption": "각 소유역의 깊이 값은 면적가중으로 집계합니다. 출구 유량은 상류 기여를 포함하므로 집수면적과 시각을 맞춰 관측값과 비교하고 누적유량을 재합산하지 않습니다.",
+      "caption": "소유역 평균 강우량은 격자별 강우량을 면적으로 가중해 구합니다. 하류 출구 유량에는 상류의 기여가 포함됩니다. 관측값과 비교할 때는 집수범위와 시각을 맞추고 상류 출구 유량을 중복해 더하지 않습니다.",
       "anchors": [
         "cap-subbasin-report"
       ],
       "width": 680,
       "height": 490,
-      "bytes": 2562,
-      "sha256": "b6e3e64f9cf0bafa197cf034f971d69c197c9b54d9ae761dbf4364c7dcb9972c"
+      "bytes": 2618,
+      "sha256": "026221aa0561933fee82aac51a8275c4943345a70191390f55dd97d1371597ee"
     },
     {
       "topic": "coupling",
@@ -294,14 +294,14 @@
       "language": "en",
       "title": "Water exchange across a levee",
       "alt": "At a submerged crest, the higher stage sets the direction. Each step subtracts the accepted volume ΔV from the donor and adds it to the receiver. This example uses horizontal 2D local inertia.",
-      "caption": "At a submerged crest, the higher stage sets the direction. Each step subtracts the accepted volume ΔV from the donor and adds it to the receiver. This example uses horizontal 2D local inertia.",
+      "caption": "Water spills onto the floodplain when river stage exceeds the crest and the floodplain water level. Flow can return when the connection is wet and the floodplain water level is higher. The volume lost on one side equals the volume gained on the other during the same time step.",
       "anchors": [
         "cap-coupling"
       ],
       "width": 680,
       "height": 490,
-      "bytes": 4137,
-      "sha256": "f05af4f772788ce5d21ccfd3411042a7518496178019f05fefa3eabb829798db"
+      "bytes": 4387,
+      "sha256": "131c3ac3d4c5cc9d4f997064eee019958a89b79f17582e07f96c489e803f3592"
     },
     {
       "topic": "local-inertia",
@@ -354,14 +354,14 @@
       "language": "en",
       "title": "How deep storage connects cells",
       "alt": "Recharge enters D from C. Flow direction selects the downstream neighbour, and head difference controls transfer when enabled. Return flow enters C before reaching the stream.",
-      "caption": "Recharge enters D from C. Flow direction selects the downstream neighbour, and head difference controls transfer when enabled. Return flow enters C before reaching the stream.",
+      "caption": "Percolation from layer C recharges layer D. When intercell transfer is enabled, the head difference controls transfer to layer D in the downstream cell selected by the flow-direction map. Water returning to layer C can reach the river through lateral flow.",
       "anchors": [
         "cap-dlayer"
       ],
       "width": 680,
       "height": 462,
-      "bytes": 3557,
-      "sha256": "02997e657271f22052b44c311c6e5cea1f094761281d794960717ad65a06bab7"
+      "bytes": 3638,
+      "sha256": "53ff9eaf4e75e98cb9d40ad5e9f37f53b75e34410100b99e5f2223b697a75711"
     },
     {
       "topic": "river-infil",
@@ -429,14 +429,14 @@
       "language": "en",
       "title": "Reading the integrated run report",
       "alt": "A reading guide. Check completion by stage, inspect warnings and water balance, then read elapsed time. No run values are shown.",
-      "caption": "A reading guide. Check completion by stage, inspect warnings and water balance, then read elapsed time. No run values are shown.",
+      "caption": "In the run report, first check which stages completed. Then review warnings, water-balance errors and total elapsed time.",
       "anchors": [
         "cap-run-report"
       ],
       "width": 680,
       "height": 470,
-      "bytes": 2093,
-      "sha256": "ed43f4371e2d64d1d9646f9ab8109d8288ad5599fe6a17d2404a0ccefbd3f0d2"
+      "bytes": 2086,
+      "sha256": "5cf62a993533ad65ca97bc36b3dde306a89320d90e027ec60dda1dfe581672dc"
     },
     {
       "topic": "subbasin-report",
@@ -444,14 +444,14 @@
       "language": "en",
       "title": "Subbasins and the outlet gauge",
       "alt": "Depths are area-weighted within each subbasin. Outlet discharge includes upstream contributions. Match drainage area and time before comparing to observations, and avoid summing cumulative flows twice.",
-      "caption": "Depths are area-weighted within each subbasin. Outlet discharge includes upstream contributions. Match drainage area and time before comparing to observations, and avoid summing cumulative flows twice.",
+      "caption": "Compute mean subbasin rainfall by weighting cell rainfall by area. Discharge at a downstream outlet includes upstream contributions. Match the contributing area and time when comparing with observations, and avoid counting upstream discharge twice.",
       "anchors": [
         "cap-subbasin-report"
       ],
       "width": 680,
       "height": 490,
-      "bytes": 2507,
-      "sha256": "3e93c9d8ae2783981a0fd8593f859ec6bb5d8a387e24c44c22b4912b59be6878"
+      "bytes": 2554,
+      "sha256": "61f311949680f53323a0f4e92f32c22f51fc35ca72e955f2c190476e685800ba"
     },
     {
       "topic": "subcal",
@@ -459,14 +459,14 @@
       "language": "ko",
       "title": "소유역·목표지점 평가 및 보정",
       "alt": "G 상류의 예시 유역에서 사선 영역의 후보 매개변수를 조정한다. G의 관측·모의 유량을 같은 기간에 비교하고 별도 기간에 다시 평가한다.",
-      "caption": "G 상류의 예시 유역에서 사선 영역의 후보 매개변수를 조정한다. G의 관측·모의 유량을 같은 기간에 비교하고 별도 기간에 다시 평가한다. 가상 유역과 예시 곡선입니다.",
+      "caption": "빗금은 매개변수를 조정할 구역이고 G는 평가 지점입니다. 보정기간에 G의 관측유량과 모의유량을 비교해 매개변수를 선정합니다. 별도 검증기간에는 선정값을 고정해 성능을 확인합니다. 유역과 곡선은 설명용 예시입니다.",
       "anchors": [
         "cap-subcal"
       ],
       "width": 600,
       "height": 510,
-      "bytes": 2830,
-      "sha256": "e598ba8eed792f3483ec7c5a2becb55cc9d8a1980c5defd9b5a22e5ca5e2505d"
+      "bytes": 2943,
+      "sha256": "1efab0a2f6ce7b1e5a239824a289c29c22b1932d116734f7d931c275f922719e"
     },
     {
       "topic": "subcal",
@@ -474,14 +474,14 @@
       "language": "en",
       "title": "Subbasin and target-gauge calibration",
       "alt": "In the example basin upstream of G, candidate parameters apply in the hatched area. Compare observed and simulated discharge at G over matching times and evaluate a separate period.",
-      "caption": "In the example basin upstream of G, candidate parameters apply in the hatched area. Compare observed and simulated discharge at G over matching times and evaluate a separate period. Illustrative basin and curves.",
+      "caption": "Hatching marks the area where parameters are adjusted. At gauge G, compare observed and simulated discharge during calibration. Keep the selected parameters fixed during validation. The basin and curves are illustrative.",
       "anchors": [
         "cap-subcal"
       ],
       "width": 600,
       "height": 510,
-      "bytes": 2785,
-      "sha256": "c27299b177f905fd3cbc0534a219820cf93694e706795bb0a704bdbb70d10317"
+      "bytes": 2824,
+      "sha256": "bb7db95bb63b850c039e7483e2fb0065ad053d071904fb18e66d52f580ce21b2"
     }
   ],
   "reused": [
