@@ -2,6 +2,9 @@
 
 **검토일 / Reviewed: 2026-11-30**
 
+**2026-12-13 개발 현황 / Development update:** [Core 개발 정본 및 검증 범위 / Core baseline and validation scope](DEVELOPMENT_UPDATE_20261213.md).
+
+
 1D 하천망 수리, 분기·합류, 2D 국부관성 범람과 양방향 1D–2D 연계는 **개발 완료** 기능입니다. Full SWE는 독립·선택형 경로의 격자·경계 조건에 맞춰 사용하는 **개발 완료·선택 적용** 기능입니다. 기능 개선이나 새로운 유역 검증이 계속된다는 이유로 완료된 기능을 개발 중으로 되돌리지 않습니다.
 
 **1D river-network hydraulics, junctions, 2D local-inertial inundation and two-way 1D–2D exchange are development-complete.** Full SWE is complete for supported standalone/selectable configurations; latest 1D–Full SWE bilateral coupling remains a future extension. Continued refinement and basin-specific evaluation do not change implementation completion into an unfinished capability.
@@ -104,7 +107,7 @@ Implementation completion, application/observation-based validation and official
 | [하천 유사이송 / River sediment transport](https://youngteckhur.github.io/KDRUM-Public/ko/#cap-sed-river) | **구현 · 조건부 적용 / Implemented · conditional use** | 기존 운동파 유사 계산의 지원 범위입니다. 최신 LI/DW native 유사 및 완전한 하상변동은 지원 완료로 안내하지 않으며, 관측 검보정과 독립 유사 질량수지 검증은 별도입니다. / Supported legacy kinematic-wave sediment scope. Native LI/DW sediment and complete morphodynamics are not advertised as completed; observation calibration and independent sediment mass balance remain separate. |
 | [보존성 물질·염료 추적 / Conservative material & dye tracking](https://youngteckhur.github.io/KDRUM-Public/ko/#cap-dye) | **구현 완료 / Implemented** | 섬진강 장시간 하천 결합운영 및 재시작, 남강댐 선택형 추적자 출력 시험을 확인했습니다. 전체 추적자 질량수지와 관측 농도 정확도는 별도 평가합니다. / Selected long Seomjin coupled operation/restart and Namgang tracer-output trials were checked. Full tracer mass closure and observed concentration accuracy require separate assessment. |
 | [수질 과정 모듈 / Water-quality process module](https://youngteckhur.github.io/KDRUM-Public/ko/#cap-wq) | **비활성 · 재개발 대상 / Disabled · redevelopment** | 코드의 보존 여부와 현재 계산 가능 여부를 구분하며, 수질 결과를 기대하는 사용자는 기능 활성 범위를 먼저 확인해야 합니다. / Distinguish retained historical code from active capability before expecting quality outputs. |
-| [Estuary2DV 종·연직 2차원 하구 해석 / Estuary2DV longitudinal–vertical estuary hydraulics](https://youngteckhur.github.io/KDRUM-Public/ko/#cap-estuary) | **구현 완료 · 정식 배포 예정 / Implemented · official distribution planned** | 최신 Core 소스에 통합되었으며 섬진강 순차 연계와 낙동강 하구 계산·재시작 시험을 수행했습니다. 관측 검보정, 장기 성능 및 최신 실행파일 배포는 별도입니다. / Integrated in the current Core source; bounded Seomjin sequential coupling and Nakdong estuary calculation/restart trials have been performed. Observation-based calibration, long-duration performance and distribution of the latest executable remain separate. |
+| [Estuary2DV 종·연직 2차원 하구 해석 / Estuary2DV longitudinal–vertical estuary hydraulics](https://youngteckhur.github.io/KDRUM-Public/ko/#cap-estuary) | **구현 완료 · 정식 배포 예정 / Implemented · official distribution planned** | Core에 통합하여 단일 유지관리하는 선택형 모듈입니다. 섬진강 순차 연계와 낙동강 하구 계산·재시작 시험을 수행했습니다. 관측 검보정, 장기 성능 및 공식 배포는 별도입니다. / An optional module maintained within Core. Bounded Seomjin sequential coupling and Nakdong estuary calculation/restart trials have been performed. Observation-based calibration, long-duration performance and official distribution remain separate. |
 
 ## 입력·실행·결과도구 / Input, execution & result tools
 

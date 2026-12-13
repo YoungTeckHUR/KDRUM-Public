@@ -393,8 +393,8 @@
         {
           "headingKo": "순차 연계와 적용 범위",
           "headingEn": "Sequential coupling and application scope",
-          "textKo": "최신 Core 소스에 통합되었으며 섬진강 순차 연계와 낙동강 하구 계산·재시작 시험을 수행했습니다. 관측 검보정, 장기 성능 및 최신 실행파일 배포는 별도입니다. 1D→2DV의 순차 해석은 수평 1D–2D 양방향 범람 연계와 구분합니다.",
-          "textEn": "Integrated in the current Core source; bounded Seomjin sequential coupling and Nakdong estuary calculation/restart trials have been performed. Observation-based calibration, long-duration performance and distribution of the latest executable remain separate. Sequential 1D-to-2DV analysis is distinct from bidirectional horizontal 1D–2D flood coupling.",
+          "textKo": "Core에 통합하여 단일 유지관리하는 선택형 모듈입니다. 섬진강 순차 연계와 낙동강 하구 계산·재시작 시험을 수행했습니다. 관측 검보정, 장기 성능 및 공식 배포는 별도입니다. 1D→2DV의 순차 해석은 수평 1D–2D 양방향 범람 연계와 구분합니다.",
+          "textEn": "An optional module maintained within Core. Bounded Seomjin sequential coupling and Nakdong estuary calculation/restart trials have been performed. Observation-based calibration, long-duration performance and official distribution remain separate. Sequential 1D-to-2DV analysis is distinct from bidirectional horizontal 1D–2D flood coupling.",
           "equation": "",
           "unitsKo": "",
           "unitsEn": ""

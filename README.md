@@ -41,9 +41,9 @@ The current generation builds on the established rainfall-runoff core and organi
 
 Current hydraulic capabilities include completed 1D networks, branch/confluence hydraulics, 2D local-inertial inundation and bidirectional dynamic-wave 1D/local-inertial 2D exchange, plus Full SWE within supported configurations. Structure, reservoir, state/output and water-balance functions are implemented. See [current implementation scope](DEVELOPMENT_STATUS.md) and [theory/methods](TECHNICAL_METHODS.md).
 
-## Research extensions
+## Integrated extension
 
-- **K-DRUM Estuary2DV** — separate experimental longitudinal-vertical estuary hydrodynamics and salinity research model; not a standard Core production function
+- **K-DRUM Estuary2DV** — optional longitudinal–vertical estuary hydraulics and thermohaline module maintained within Core; application validation and official distribution remain separate
 
 ## Publicly documented application themes
 
@@ -93,11 +93,11 @@ The current canonical expansion used by this public site is **K-water Distribute
 ---
 
 **Canonical model name:** K-DRUM  
-**Current technical review:** v3.x / 2026-11-30. Implementation, validation and distribution are tracked separately.
+**Current development baseline:** Core v3.0.5.20 / 2026-12-13. Implementation, validation and distribution are tracked separately. [Development update](DEVELOPMENT_UPDATE_20261213.md).
 
 ## Soil and river temperature / 토양온도·하천수온
 
-Optional coupled A/B/C/D soil and 1D river-temperature calculations are implemented in canonical development Core v3.0.5.18. The 335-hour coupled Seomjin run completed with a documented 2.416% water-balance warning; observation-based thermal accuracy and inclusion in the MyWater installer are not established. Official distribution is planned. [Trial evidence and limitations](THERMAL_VALIDATION.md) · [Latest development status](DEVELOPMENT_UPDATE_20261113.md).
+Optional coupled A/B/C/D soil and 1D river-temperature calculations are implemented in canonical development Core v3.0.5.18. The 335-hour coupled Seomjin run completed with a documented 2.416% water-balance warning; observation-based thermal accuracy and inclusion in the MyWater installer are not established. Official distribution is planned. [Trial evidence and limitations](THERMAL_VALIDATION.md) · [Earlier development status](DEVELOPMENT_UPDATE_20261113.md).
 
 ## 2026-11-30 release review
 
