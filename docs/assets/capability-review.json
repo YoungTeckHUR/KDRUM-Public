@@ -1165,7 +1165,7 @@
         "inputs": "실측 횡단면, 고정 표고층, 상류 유량·수위·수온, 하류 조위·염분 및 초기상태.",
         "mechanism": "실측 단면 폭과 고정 표고층의 부분 셀로 습윤 체적을 계산합니다. 정수압·Boussinesq 근사, 선택형 EOS-80 밀도와 경압력, 보존형 열·염분 수송을 사용합니다. 선택형 염분 FCT는 보정 플럭스를 제한하며 Richardson 수 기반 혼합은 지원 조건에서 적용합니다. 반음해 자유수면 및 분산 GMRES 경로를 구분하고 실행 방식에 맞는 출력·재시작을 사용합니다. 1D 완료 결과를 경계로 읽는 순차 해석이며 결과를 Core로 되돌리지 않습니다.",
         "outputs": "종·연직 수위·유속·수온·염분·밀도와 성층·보존수지.",
-        "check": "최신 Core 소스에 통합되었으며 섬진강 순차 연계와 낙동강 하구 계산·재시작 시험을 수행했습니다. 관측 검보정, 장기 성능 및 최신 실행파일 배포는 별도입니다.",
+        "check": "Core에 통합하여 단일 유지관리하는 선택형 모듈입니다. 섬진강 순차 연계와 낙동강 하구 계산·재시작 시험을 수행했습니다. 관측 검보정, 장기 성능 및 공식 배포는 별도입니다.",
         "symbols": "V [m³], C: 수온 또는 염분 등 상태량, F: 체적유량×공여측 상태량 [m³·C/s], S_C: 같은 단위의 소스. 열량은 ρc 환산을 별도로 적용합니다."
       },
       "en": {
@@ -1173,7 +1173,7 @@
         "inputs": "Measured sections, fixed-elevation layers, upstream flow/stage/temperature, downstream tide/salinity and initial state.",
         "mechanism": "Compute wet volumes using measured section widths and fixed-elevation partial cells. Use hydrostatic/Boussinesq assumptions, selectable EOS-80 density/baroclinic pressure and conservative heat/salt transport. Optional salt FCT limits correction fluxes; Richardson-number mixing is configuration dependent. Distinguish semi-implicit free-surface and distributed GMRES paths and use matching output/restart support. Sequential domains read completed 1D results as boundaries without returning results to Core.",
         "outputs": "Longitudinal–vertical stage, velocity, temperature, salinity, density, stratification and conservation balances.",
-        "check": "Integrated in the current Core source; bounded Seomjin sequential coupling and Nakdong estuary calculation/restart trials have been performed. Observation-based calibration, long-duration performance and distribution of the latest executable remain separate.",
+        "check": "An optional module maintained within Core. Bounded Seomjin sequential coupling and Nakdong estuary calculation/restart trials have been performed. Observation-based calibration, long-duration performance and official distribution remain separate.",
         "symbols": "V [m³]; C: temperature, salinity or another state; F: volume flow × donor state [m³·C/s]; S_C: matching source units. Heat requires separate ρc conversion."
       },
       "equation": "d(VC)/dt = ΣF_in − ΣF_out + S_C",

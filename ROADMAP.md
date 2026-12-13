@@ -8,11 +8,11 @@
 
 1D 하천수리·2D 국부관성 범람·양방향 연계는 완료 기능이며 향후 개발 예정 항목으로 다시 표시하지 않습니다. Full SWE는 지원 구성 안에서 선택합니다.
 
-## 2026-11-13 development snapshot / 최신 개발 현황
+## 2026-12-13 development snapshot / 최신 개발 현황
 
-See [development and validation update](DEVELOPMENT_UPDATE_20261113.md) for the separately scoped Core, Viewer, Studio and 2DV results.
+See the [current Core development and validation update](DEVELOPMENT_UPDATE_20261213.md); the [previous snapshot](DEVELOPMENT_UPDATE_20261113.md) retains its historical scope.
 
-최신 Core·Viewer·Studio·2DV의 구현과 조건부 검증은 [최신 개발·검증 현황](DEVELOPMENT_UPDATE_20261113.md)에서 확인합니다.
+[최신 Core 개발·검증 현황](DEVELOPMENT_UPDATE_20261213.md)과 [이전 개발 기록](DEVELOPMENT_UPDATE_20261113.md)을 구분합니다.
 
 ## Further work / 후속 개선
 
@@ -22,7 +22,7 @@ Refine computational performance and diagnostics without conflating speed with n
 
 ## Research / 연구 기능
 
-Sediment/tracer and the independent Estuary2DV model retain explicit research scope. The inactive water-quality process module requires separate redevelopment before it is described as available.
+Sediment/tracer remain research functions; the optional Core-integrated 2DV module is implemented, with observation-based validation and official distribution assessed separately. The inactive water-quality process module requires separate redevelopment before it is described as available.
 
 ## Publication / 공개
 
