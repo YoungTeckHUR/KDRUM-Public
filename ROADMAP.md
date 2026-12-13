@@ -22,7 +22,7 @@ Refine computational performance and diagnostics without conflating speed with n
 
 ## Research / 연구 기능
 
-Sediment/tracer remain research functions; the optional Core-integrated 2DV module is implemented, with observation-based validation and official distribution assessed separately. The inactive water-quality process module requires separate redevelopment before it is described as available.
+Sediment is conditionally supported in the existing kinematic-wave path; conservative tracer transport is implemented; the optional Core-integrated 2DV module is implemented, with observation-based validation and official distribution assessed separately. The inactive water-quality process module requires separate redevelopment before it is described as available.
 
 ## Publication / 공개
 

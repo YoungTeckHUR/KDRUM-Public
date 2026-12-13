@@ -835,7 +835,7 @@ Representative Govers-family capacity relation; a separate Everaert-family path 
 
 입력 / Inputs: 토양 침식특성, 경사, 유출량·유속, 유사 공급·저장. / Soil erodibility, slope, runoff/velocity and sediment supply/storage.
 
-산출물 / Outputs: 사면에서는 침식된 토사가 물을 따라 이동해 일부가 퇴적되고 일부가 하천에 도달합니다. / On hillslopes, eroded sediment moves with runoff. Some settles and some reaches the channel.
+산출물 / Outputs: 지원되는 운동파 유사 계산에서 사면의 침식·퇴적과 하천으로 유입되는 유사량을 분석합니다. / Within the supported kinematic-wave sediment path, assess hillslope erosion, deposition and sediment delivered to channels.
 
 적용 조건 / Check: 기존 운동파 유사 계산의 지원 범위입니다. 최신 LI/DW native 유사 및 완전한 하상변동은 지원 완료로 안내하지 않으며, 관측 검보정과 독립 유사 질량수지 검증은 별도입니다. / Supported legacy kinematic-wave sediment scope. Native LI/DW sediment and complete morphodynamics are not advertised as completed; observation calibration and independent sediment mass balance remain separate.
 
@@ -873,7 +873,7 @@ M_s: 유사질량 [kg], F_in·F_out·E·D: 유입·유출·발생·퇴적률 [kg
 
 **구현 완료 / Implemented**
 
-하천의 수락 물량과 보존성 질량을 연결해 농도를 계산하는 수송 경로입니다. 사면·토양 전체 반응성 수질 및 다중입도 유사와 구분합니다.
+수리계산에서 확정된 물의 이동량을 이용하여 보존성 물질의 질량을 수송하고 농도를 계산합니다. 사면·토양 전체 반응성 수질 및 다중입도 유사와 구분합니다.
 
 Transport conservative mass using accepted river water transfers to compute concentration; distinguish full soil/slope transport, reactive water quality and multi-size sediment.
 
@@ -911,9 +911,9 @@ Legacy reactive water quality is not advertised as active supported functionalit
 
 **구현 완료 · 정식 배포 예정 / Implemented · official distribution planned**
 
-실측 단면 폭과 고정 표고층의 부분 셀로 습윤 체적을 계산합니다. 정수압·Boussinesq 근사, 선택형 EOS-80 밀도와 경압력, 보존형 열·염분 수송을 사용합니다. 선택형 염분 FCT는 보정 플럭스를 제한하며 Richardson 수 기반 혼합은 지원 조건에서 적용합니다. 반음해 자유수면 및 분산 GMRES 경로를 구분하고 실행 방식에 맞는 출력·재시작을 사용합니다. 1D 완료 결과를 경계로 읽는 순차 해석이며 결과를 Core로 되돌리지 않습니다.
+실측 단면 폭과 고정 표고층의 부분 셀로 습윤 체적을 계산합니다. 정수압·Boussinesq 근사, 선택형 EOS-80 밀도와 경압력, 보존형 열·염분 수송을 사용합니다. 선택형 염분 FCT는 보정 플럭스를 제한하며 Richardson 수 기반 혼합은 지원 조건에서 적용합니다. 반음해 자유수면 및 분산 GMRES 경로를 구분하고 실행 방식에 맞는 출력·재시작을 사용합니다. 1D 계산 결과를 경계조건으로 사용하는 순차 해석이며 2DV 계산 결과는 1D 수리 계산에 되먹임하지 않습니다.
 
-Compute wet volumes using measured section widths and fixed-elevation partial cells. Use hydrostatic/Boussinesq assumptions, selectable EOS-80 density/baroclinic pressure and conservative heat/salt transport. Optional salt FCT limits correction fluxes; Richardson-number mixing is configuration dependent. Distinguish semi-implicit free-surface and distributed GMRES paths and use matching output/restart support. Sequential domains read completed 1D results as boundaries without returning results to Core.
+Compute wet volumes using measured section widths and fixed-elevation partial cells. Use hydrostatic/Boussinesq assumptions, selectable EOS-80 density/baroclinic pressure and conservative heat/salt transport. Optional salt FCT limits correction fluxes; Richardson-number mixing is configuration dependent. Distinguish semi-implicit free-surface and distributed GMRES paths and use matching output/restart support. Sequential 2DV uses completed 1D results as boundary conditions; 2DV results do not feed back into 1D hydraulics.
 
 입력 / Inputs: 실측 횡단면, 고정 표고층, 상류 유량·수위·수온, 하류 조위·염분 및 초기상태. / Measured sections, fixed-elevation layers, upstream flow/stage/temperature, downstream tide/salinity and initial state.
 
