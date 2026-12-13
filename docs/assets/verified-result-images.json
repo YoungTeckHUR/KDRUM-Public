@@ -1,7 +1,66 @@
 {
   "schema": "KDRUM_PUBLIC_RESULT_IMAGES_V1",
-  "revision": "2026-11-30",
+  "revision": "2026-12-14",
   "items": [
+    {
+      "id": "viewer-profile-computed",
+      "asset_path": "assets/results-20261214/viewer-profile-computed.png",
+      "features": [
+        "dwnet",
+        "river-viewer"
+      ],
+      "captionKo": "1D Viewer · 본류·지류의 실제 모의수위 종단면",
+      "captionEn": "1D Viewer · computed main-channel and tributary water-surface profiles",
+      "conditionsKo": "2026년 9월 보관된 섬진강 부분기간 해석의 35시간 저장 시각(2020-07-30 11:00). 본류와 지류의 하상 및 모의수위를 나타낸 실제 Viewer 그래프 영역입니다. 전체 모의는 71시간 40분에서 중지된 과거 시험이며 최신 72시간 완료 사례 또는 관측 검증 자료가 아닙니다.",
+      "conditionsEn": "Actual Viewer plot canvas at hour 35 (30 July 2020, 11:00) from a Seomjin partial-period trial archived in September 2026. Bed elevations and computed stages of the main channel and tributary are shown. This historical run stopped at 71 h 40 min; it is not the later completed 72 h benchmark or observation-based validation.",
+      "kind": "verified-software-screenshot",
+      "source": "Original historical Seomjin Viewer canvas capture, archived September 2026",
+      "original_sha256": "bdce6649e84161fb5ac7d557cec56c4122d7f82186e27cf4ef07cedd577a5e9c",
+      "sha256": "bdce6649e84161fb5ac7d557cec56c4122d7f82186e27cf4ef07cedd577a5e9c",
+      "bytes": 74005,
+      "width": 1532,
+      "height": 740,
+      "observationValidation": "not-established-by-this-image",
+      "publicReview": "screened-for-requested-website-draft",
+      "reviewDate": "2026-12-14",
+      "reviewFindings": [
+        "Original Viewer canvas PNG copied byte for byte",
+        "Axes, units, legends, scale and computed values preserved",
+        "No private paths, commit identifiers, personal identifiers or observed reservoir operating series visible",
+        "Caption identifies the historical partial-period trial, not the current completed benchmark"
+      ],
+      "replacement": "Retain historical provenance; replace only with reviewed originals showing the corresponding result and a documented simulation period."
+    },
+    {
+      "id": "viewer-flood-depth-detail",
+      "asset_path": "assets/results-20261214/viewer-flood-depth-detail.png",
+      "features": [
+        "local-inertia",
+        "viewer",
+        "coupling"
+      ],
+      "captionKo": "FloodViewer · 하천 주변 범람수심 확대",
+      "captionEn": "FloodViewer · enlarged river-adjacent inundation depth",
+      "conditionsKo": "2026년 9월 보관된 섬진강 부분기간 해석의 마지막 완전한 2D 저장 시각인 71시간에서 실제 Viewer 지도 영역을 확대해 캡처한 원본입니다. 격자별 수심(m), 하천망, 축척을 확인할 수 있습니다. 71시간 40분에서 중지된 과거 시험으로 최신 완료 사례 및 관측 침수 검증과 구분합니다.",
+      "conditionsEn": "Original enlarged Viewer map canvas at the last complete 2D saved time of 71 h in a Seomjin partial-period trial archived in September 2026. The grid depths (m), river network and scale are retained. This historical run stopped at 71 h 40 min and is separate from the later completed trial and observed-inundation validation.",
+      "kind": "verified-software-screenshot",
+      "source": "Original historical Seomjin Viewer canvas capture, archived September 2026",
+      "original_sha256": "cb6f82cc931dc73b1587c87237426a9b465e8a98c806b0707804ab297d7a86bc",
+      "sha256": "cb6f82cc931dc73b1587c87237426a9b465e8a98c806b0707804ab297d7a86bc",
+      "bytes": 35315,
+      "width": 1299,
+      "height": 759,
+      "observationValidation": "not-established-by-this-image",
+      "publicReview": "screened-for-requested-website-draft",
+      "reviewDate": "2026-12-14",
+      "reviewFindings": [
+        "Original Viewer canvas PNG copied byte for byte",
+        "Axes, units, legends, scale and computed values preserved",
+        "No private paths, commit identifiers, personal identifiers or observed reservoir operating series visible",
+        "Caption identifies the historical partial-period trial, not the current completed benchmark"
+      ],
+      "replacement": "Retain historical provenance; replace only with reviewed originals showing the corresponding result and a documented simulation period."
+    },
     {
       "id": "viewer-1d-profile",
       "asset_path": "assets/results-20261130/viewer-1d-profile.png",
