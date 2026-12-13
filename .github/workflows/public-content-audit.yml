@@ -45,6 +45,16 @@ jobs:
                   'magic': b'RIFF',
                   'sha256': 'e0e732709285a3265b3f044caaeb9e58c2c8bb90ee861aba1ae68619b3fe2f1f',
               },
+              'docs/assets/results-20261214/viewer-profile-computed.png': {
+                  'max_bytes': 74005,
+                  'magic': b'\x89PNG\r\n\x1a\n',
+                  'sha256': 'bdce6649e84161fb5ac7d557cec56c4122d7f82186e27cf4ef07cedd577a5e9c',
+              },
+              'docs/assets/results-20261214/viewer-flood-depth-detail.png': {
+                  'max_bytes': 35315,
+                  'magic': b'\x89PNG\r\n\x1a\n',
+                  'sha256': 'cb6f82cc931dc73b1587c87237426a9b465e8a98c806b0707804ab297d7a86bc',
+              },
               'docs/assets/results-20261130/viewer-1d-profile.png': {
                   'max_bytes': 112477,
                   'magic': b'\x89PNG\r\n\x1a\n',
