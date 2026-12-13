@@ -35,7 +35,7 @@ data.media.featureStatus=[
  ['1D river hydraulics: development complete','1D 하천수리 개발 완료'],
  ['Structure and reservoir operation implemented','구조물·저수지 운영 구현'],
  ['2D inundation and 1D–2D exchange complete','2D 범람·1D–2D 연계 개발 완료'],
- ['Sediment and tracer research functions','유사·추적물질 연구 기능'],
+ ['Sediment: conditional · tracer: implemented','유사 조건부 적용 · 추적물질 구현'],
  ['Parallel execution implemented · performance refinement','병렬계산 구현 · 성능 개선'],
  ['Result output and water-balance analysis implemented','결과 출력·물수지 분석 구현'],
  ['Hydrology/hydraulics implemented · tools and research separate','수문·수리 구현 · 도구·연구 기능 별도']

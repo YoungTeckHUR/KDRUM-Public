@@ -971,7 +971,7 @@
         "summary": "사면의 토양조건·유출과 운반능을 이용해 침식·유사 이동·퇴적을 연구합니다.",
         "inputs": "토양 침식특성, 경사, 유출량·유속, 유사 공급·저장.",
         "mechanism": "Govers 계열의 대표 운반능 관계입니다. Everaert 계열의 별도 경로와 침강 계산도 존재합니다. 입경·단위·적용 조건을 구분하며 기존 운동파 유사 범위로 한정합니다.",
-        "outputs": "사면에서는 침식된 토사가 물을 따라 이동해 일부가 퇴적되고 일부가 하천에 도달합니다.",
+        "outputs": "지원되는 운동파 유사 계산에서 사면의 침식·퇴적과 하천으로 유입되는 유사량을 분석합니다.",
         "check": "기존 운동파 유사 계산의 지원 범위입니다. 최신 LI/DW native 유사 및 완전한 하상변동은 지원 완료로 안내하지 않으며, 관측 검보정과 독립 유사 질량수지 검증은 별도입니다.",
         "symbols": "ω·ω_c: 단위수류력과 임계값(계산 경로의 단위계), α·β: 입경 등에 의존하는 경험계수. C_cap 단위는 선택식에 따르므로 SI식으로 임의 혼용하지 않습니다."
       },
@@ -979,7 +979,7 @@
         "summary": "Represents hillslope detachment, sediment transport and deposition using soil and runoff conditions.",
         "inputs": "Soil erodibility, slope, runoff/velocity and sediment supply/storage.",
         "mechanism": "Representative Govers-family capacity relation; a separate Everaert-family path and settling calculation also exist. Distinguish grain-size units and applicability; limited to legacy kinematic-wave sediment.",
-        "outputs": "On hillslopes, eroded sediment moves with runoff. Some settles and some reaches the channel.",
+        "outputs": "Within the supported kinematic-wave sediment path, assess hillslope erosion, deposition and sediment delivered to channels.",
         "check": "Supported legacy kinematic-wave sediment scope. Native LI/DW sediment and complete morphodynamics are not advertised as completed; observation calibration and independent sediment mass balance remain separate.",
         "symbols": "ω/ω_c: unit stream power and threshold in the selected law’s units; α/β: empirical grain-dependent coefficients. C_cap units follow that law; do not mix legacy and SI conventions."
       },
@@ -1018,7 +1018,7 @@
       "ko": {
         "summary": "주입한 보존성 물질의 질량이 흐름과 저장에 따라 이동하는 과정을 추적합니다.",
         "inputs": "주입 위치·시각·질량, 하천 저장량·상하류 유량, 초기 농도.",
-        "mechanism": "하천의 수락 물량과 보존성 질량을 연결해 농도를 계산하는 수송 경로입니다. 사면·토양 전체 반응성 수질 및 다중입도 유사와 구분합니다.",
+        "mechanism": "수리계산에서 확정된 물의 이동량을 이용하여 보존성 물질의 질량을 수송하고 농도를 계산합니다. 사면·토양 전체 반응성 수질 및 다중입도 유사와 구분합니다.",
         "outputs": "지점별 농도 시계열에서 물질의 도달 시각과 최고 농도를 확인합니다. 유입·유출 질량과 하천에 남은 질량을 함께 비교할 수 있습니다.",
         "check": "섬진강 장시간 하천 결합운영 및 재시작, 남강댐 선택형 추적자 출력 시험을 확인했습니다. 전체 추적자 질량수지와 관측 농도 정확도는 별도 평가합니다.",
         "symbols": "M·ΔM [kg], V [m³], C [kg/m³]로 설명한 보존성 질량수지. 실제 입력 농도의 단위 변환을 확인합니다."
@@ -1161,17 +1161,17 @@
       "status": "IMPLEMENTED / RELEASE PLANNED",
       "basis": "current-implementation",
       "ko": {
-        "summary": "폭평균 종·연직 격자에서 수위·유속·수온·염분·밀도 및 성층을 계산하는 선택형 모듈입니다.",
+        "summary": "Core에 통합된 선택형 종·연직 2차원 모듈로, 폭평균 수리와 수온·염분·밀도 성층을 해석합니다.",
         "inputs": "실측 횡단면, 고정 표고층, 상류 유량·수위·수온, 하류 조위·염분 및 초기상태.",
-        "mechanism": "실측 단면 폭과 고정 표고층의 부분 셀로 습윤 체적을 계산합니다. 정수압·Boussinesq 근사, 선택형 EOS-80 밀도와 경압력, 보존형 열·염분 수송을 사용합니다. 선택형 염분 FCT는 보정 플럭스를 제한하며 Richardson 수 기반 혼합은 지원 조건에서 적용합니다. 반음해 자유수면 및 분산 GMRES 경로를 구분하고 실행 방식에 맞는 출력·재시작을 사용합니다. 1D 완료 결과를 경계로 읽는 순차 해석이며 결과를 Core로 되돌리지 않습니다.",
+        "mechanism": "실측 단면 폭과 고정 표고층의 부분 셀로 습윤 체적을 계산합니다. 정수압·Boussinesq 근사, 선택형 EOS-80 밀도와 경압력, 보존형 열·염분 수송을 사용합니다. 선택형 염분 FCT는 보정 플럭스를 제한하며 Richardson 수 기반 혼합은 지원 조건에서 적용합니다. 반음해 자유수면 및 분산 GMRES 경로를 구분하고 실행 방식에 맞는 출력·재시작을 사용합니다. 1D 계산 결과를 경계조건으로 사용하는 순차 해석이며 2DV 계산 결과는 1D 수리 계산에 되먹임하지 않습니다.",
         "outputs": "종·연직 수위·유속·수온·염분·밀도와 성층·보존수지.",
         "check": "Core에 통합하여 단일 유지관리하는 선택형 모듈입니다. 섬진강 순차 연계와 낙동강 하구 계산·재시작 시험을 수행했습니다. 관측 검보정, 장기 성능 및 공식 배포는 별도입니다.",
         "symbols": "V [m³], C: 수온 또는 염분 등 상태량, F: 체적유량×공여측 상태량 [m³·C/s], S_C: 같은 단위의 소스. 열량은 ρc 환산을 별도로 적용합니다."
       },
       "en": {
-        "summary": "Selectable width-averaged longitudinal–vertical module for stage, velocity, temperature, salinity, density and stratification.",
+        "summary": "Optional Core-integrated longitudinal–vertical module for width-averaged hydraulics, temperature, salinity and density stratification.",
         "inputs": "Measured sections, fixed-elevation layers, upstream flow/stage/temperature, downstream tide/salinity and initial state.",
-        "mechanism": "Compute wet volumes using measured section widths and fixed-elevation partial cells. Use hydrostatic/Boussinesq assumptions, selectable EOS-80 density/baroclinic pressure and conservative heat/salt transport. Optional salt FCT limits correction fluxes; Richardson-number mixing is configuration dependent. Distinguish semi-implicit free-surface and distributed GMRES paths and use matching output/restart support. Sequential domains read completed 1D results as boundaries without returning results to Core.",
+        "mechanism": "Compute wet volumes using measured section widths and fixed-elevation partial cells. Use hydrostatic/Boussinesq assumptions, selectable EOS-80 density/baroclinic pressure and conservative heat/salt transport. Optional salt FCT limits correction fluxes; Richardson-number mixing is configuration dependent. Distinguish semi-implicit free-surface and distributed GMRES paths and use matching output/restart support. Sequential 2DV uses completed 1D results as boundary conditions; 2DV results do not feed back into 1D hydraulics.",
         "outputs": "Longitudinal–vertical stage, velocity, temperature, salinity, density, stratification and conservation balances.",
         "check": "An optional module maintained within Core. Bounded Seomjin sequential coupling and Nakdong estuary calculation/restart trials have been performed. Observation-based calibration, long-duration performance and official distribution remain separate.",
         "symbols": "V [m³]; C: temperature, salinity or another state; F: volume flow × donor state [m³·C/s]; S_C: matching source units. Heat requires separate ρc conversion."

@@ -27,7 +27,7 @@ Terrain, land cover, soil/depth, forcing and initial states define the hydrologi
 
 ## Tools and research / 도구·연구 구분
 
-Existing InputStudio prepares model inputs; new K-DRUM Studio is separate integrated project/control/run/analysis development. The 1D river viewer is development-complete, with official distribution planned. FloodViewer has its own release readiness. Sediment/tracer functions remain research-specific, water-quality processes are disabled/redevelopment, and Estuary2DV is an optional longitudinal–vertical module maintained within Core, with sequential coupling and separate application validation.
+Existing InputStudio prepares model inputs; new K-DRUM Studio is separate integrated project/control/run/analysis development. The 1D river viewer is development-complete, with official distribution planned. FloodViewer has its own release readiness. Sediment is conditionally supported in the existing kinematic-wave path, conservative tracer transport is implemented, water-quality processes are disabled/redevelopment, and Estuary2DV is an optional longitudinal–vertical module maintained within Core, with sequential coupling and separate application validation.
 
 ## Distribution / 배포
 
