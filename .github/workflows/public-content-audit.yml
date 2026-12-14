@@ -35,6 +35,21 @@ jobs:
           }
 
           approved_binary_assets = {
+              'docs/assets/results-20261214/seomjin-viewer-map.png': {
+                  'max_bytes': 306005,
+                  'magic': b'\x89PNG\r\n\x1a\n',
+                  'sha256': '6c4dc0a3f31a1162d22d6605245a50720cbf072da9cbffcfeece610bac8e43dd',
+              },
+              'docs/assets/results-20261214/nakdong-peak-events.png': {
+                  'max_bytes': 101741,
+                  'magic': b'\x89PNG\r\n\x1a\n',
+                  'sha256': '97d447216c85acfe46bd5f934b5a71ba4913c6fec140caa46b3105d0d73c228d',
+              },
+              'docs/assets/results-20261214/nakdong-stratification.png': {
+                  'max_bytes': 217976,
+                  'magic': b'\x89PNG\r\n\x1a\n',
+                  'sha256': '7dc0137e7d70f780be2302bae2423a522a80a3e4817cc0e710de4d890d8dee70',
+              },
               'docs/assets/diagrams/visual-review-20261201/snowmelt-1280.webp': {
                   'max_bytes': 378694,
                   'magic': b'RIFF',
