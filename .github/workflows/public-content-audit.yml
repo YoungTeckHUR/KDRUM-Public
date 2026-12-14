@@ -35,6 +35,66 @@ jobs:
           }
 
           approved_binary_assets = {
+              'docs/assets/results-20261214/basin-0.jpg': {
+                  'max_bytes': 64444,
+                  'magic': b'\xff\xd8\xff',
+                  'sha256': '49d7b992116589588e5079c007133ca9597a93a8c53b2d7e1db5bf5e5afcbdd6',
+              },
+              'docs/assets/results-20261214/basin-1.jpg': {
+                  'max_bytes': 51993,
+                  'magic': b'\xff\xd8\xff',
+                  'sha256': 'd1d31630beaacec0e46e4175b6fc5c664ea67e7ffb2e76dce6c6b963d81cde3f',
+              },
+              'docs/assets/results-20261214/basin-2.jpg': {
+                  'max_bytes': 57926,
+                  'magic': b'\xff\xd8\xff',
+                  'sha256': '4ad3d668d3da93b0f4c122aa6e235b45b136722265d762df422cb01f73ca439a',
+              },
+              'docs/assets/results-20261214/fl0.png': {
+                  'max_bytes': 28919,
+                  'magic': b'\x89PNG\r\n\x1a\n',
+                  'sha256': 'a1617bf6c4fcface1491989fcbbf7fc2bbcd87abd87cad3708dfba431e59d77a',
+              },
+              'docs/assets/results-20261214/fl36.png': {
+                  'max_bytes': 30330,
+                  'magic': b'\x89PNG\r\n\x1a\n',
+                  'sha256': '06f60fac09c66685718e6654e1298d825d92a987d513bdba13374791576c3ff1',
+              },
+              'docs/assets/results-20261214/fl71.png': {
+                  'max_bytes': 30468,
+                  'magic': b'\x89PNG\r\n\x1a\n',
+                  'sha256': '54c66075daadff294d9608338b8be77a4799e429edebcf4c2a8c2f29fb083516',
+              },
+              'docs/assets/results-20261214/parallel-en.mp4': {
+                  'max_bytes': 245951,
+                  'magic': b'\x00\x00\x00 ftyp',
+                  'sha256': 'ceb404aea4fcde929cdbb3e2c5b72edd2ca051701ae58fc3f347d5cd06ab13fe',
+              },
+              'docs/assets/results-20261214/parallel-ko.mp4': {
+                  'max_bytes': 244586,
+                  'magic': b'\x00\x00\x00 ftyp',
+                  'sha256': '80a964c25ae1ab2277a64b78116bbe6793562d214e4381d8657dbb0b9953d69e',
+              },
+              'docs/assets/results-20261214/pro0.png': {
+                  'max_bytes': 78445,
+                  'magic': b'\x89PNG\r\n\x1a\n',
+                  'sha256': '075a20cbe518341f9bda29a10b1a36afb50b7b6d3b41a046f2845b3858a0cbfd',
+              },
+              'docs/assets/results-20261214/pro70.png': {
+                  'max_bytes': 74329,
+                  'magic': b'\x89PNG\r\n\x1a\n',
+                  'sha256': '297dbf4ef1f5b91d0a9f99a5fbeae20ac28b232981c10bfb7bf904c7079cb64e',
+              },
+              'docs/assets/results-20261214/viewer-flood-depth-detail.png': {
+                  'max_bytes': 35315,
+                  'magic': b'\x89PNG\r\n\x1a\n',
+                  'sha256': 'cb6f82cc931dc73b1587c87237426a9b465e8a98c806b0707804ab297d7a86bc',
+              },
+              'docs/assets/results-20261214/viewer-profile-computed.png': {
+                  'max_bytes': 74005,
+                  'magic': b'\x89PNG\r\n\x1a\n',
+                  'sha256': 'bdce6649e84161fb5ac7d557cec56c4122d7f82186e27cf4ef07cedd577a5e9c',
+              },
               'docs/assets/results-20261214/seomjin-viewer-map.png': {
                   'max_bytes': 306005,
                   'magic': b'\x89PNG\r\n\x1a\n',
