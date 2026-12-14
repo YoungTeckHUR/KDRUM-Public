@@ -1,46 +1,51 @@
 'use strict';
-/* Full-basin representative performance; focused regression examples excluded from the public catalogue. */
-const benchmark={
-  "cases": [
-    {
-      "id": "namgang",
-      "grid": 500,
-      "active": 9147,
-      "area": 2286.75,
-      "hours": 168,
-      "wall": 23.36,
-      "range": [
-        23.2,
-        24.33
-      ],
-      "steps": 504
-    },
-    {
-      "id": "seomjin",
-      "grid": 250,
-      "active": 78619,
-      "area": 4913.6875,
-      "hours": 335,
-      "wall": 125.06,
-      "range": [
-        124.61,
-        125.11
-      ],
-      "steps": 1005
-    }
-  ],
-  "namgang250": {
-    "grid": 250,
-    "active": 36508,
-    "area": 2281.75
+/* Curated real-basin case navigation and scoped, reviewed result assets. */
+const caseMetadata={
+  "date": "2026-12-14",
+  "ng250": {
+    "area": 2281.75,
+    "cells": 36508,
+    "hours": 311,
+    "dt": 1200,
+    "wall": 41.65,
+    "steps": 933,
+    "residual": -404.7512074112892,
+    "pct": -0.0000311836729043515
   }
 };
-function renderBenchmarks(lang,pre,b){
- const ko=lang==="ko",L=(k,e)=>ko?k:e,esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),fmt=n=>Number(n).toLocaleString("en-US",{maximumFractionDigits:2});
- const labels=[L("남강댐 유역 · 500 m","Namgang Dam basin · 500 m"),L("섬진강 전체 시험유역 · 250 m","Seomjin full test basin · 250 m")];
- const common=L("공간 강우 배분, 토양수분 초기화, 분포형 수문, 운동파 사면·하도 유출추적, 저수지 운영, 물수지, 시간별 NetCDF 출력","Spatial rainfall mapping, soil-state initialization, distributed hydrology, kinematic hillslope/channel routing, reservoir operation, water balance and hourly NetCDF output");
- const cards=b.cases.map((c,i)=>`<article class="intro-block"><p class="eyebrow">${L("실제 실행 측정","Measured run")}</p><h4>${labels[i]}</h4><p><strong>${i===0?L("7일","7 days"):L("13일 23시간","13 days 23 h")} (${c.hours} h) → ${c.wall.toFixed(2)} s</strong></p><p><strong>${L("계산영역 면적","Modeled area")}:</strong> ${fmt(c.area)} km²<br><strong>${L("수문 격자","Hydrologic grid")}:</strong> ${c.grid} m · ${fmt(c.active)} ${L("활성 셀","active cells")}<br><strong>DT:</strong> 1,200 s (${L("20분","20 min")}) · ${fmt(c.steps)} ${L("시간 단계","steps")}</p><p><strong>${L("적용 기능","Active processes")}:</strong> ${common}</p><p class="small">${L("전체 실행시간 3회 중앙값","Median of three end-to-end runs")} · ${c.range[0].toFixed(2)}–${c.range[1].toFixed(2)} s</p></article>`).join("");
- const graphs=b.cases.map((c,i)=>{const src=pre+"assets/results-20261214/"+c.id+"-outlet-"+lang+".svg",caption=ko?`${c.hours}시간 운동파 모의 · 1시간 간격 실제 계산값`:`${c.hours} h kinematic-wave run · actual hourly outputs`,title=labels[i]+L(" 출구 유량"," outlet discharge");return `<figure class="figure"><h4>${title}</h4><a href="${src}" data-enlarge data-caption="${esc(caption)}"><img src="${src}" width="1000" height="420" alt="${esc(title)}" loading="lazy" decoding="async"></a><figcaption><span>${caption}</span><a href="${src}" data-enlarge data-caption="${esc(caption)}">${L("그림 확대","Enlarge")} ↗</a></figcaption></figure>`}).join("");
- return `<div class="diagram-panel research-evidence" data-public-evidence="measured-benchmarks"><h3>${L("실유역 모의 성능 · 실제 실행 기록","Measured performance on real-basin test cases")}</h3><p>${L("K-DRUM Core v3.0.5.20 계열의 2026년 12월 13일 실행 기록입니다. Windows 노트북, Intel Fortran Release x64, OpenMP 4스레드, 1시간 결과 출력 조건입니다. 전체 실행시간은 입력 준비·초기화·본모의·결과 기록을 포함합니다.","Measured on 13 December 2026 with the Core v3.0.5.20 development line, using a Windows laptop, Intel Fortran Release x64, four OpenMP threads and hourly outputs. Wall times include setup, initialization, simulation and output.")}</p><div class="feature-reading">${cards}</div><p class="small">${L("면적은 활성 수문격자 수 × 격자면적으로 산정했습니다. 두 사례는 당시 개발 빌드의 운동파 모의이며 실제 증발산은 0이고 수온·용질·1D/2D 수리 계산은 제외했습니다. 두 사례 모두 물수지 기준을 통과했습니다. 타 모형 대비 우위 또는 관측 정확도는 별도 검증 사항입니다.","Areas are active hydrologic cell counts multiplied by cell area. Both cases use the earlier development build with kinematic routing; actual ET is zero and heat, solute and 1D/2D hydraulic solvers are excluded. Both passed their water-balance checks. Cross-model comparisons and observation-based accuracy require separate assessment.")} <a href="https://github.com/YoungTeckHUR/KDRUM-Public/blob/main/PERFORMANCE_RESULTS_20261214.md">${L("시험조건 및 결과 설명","Benchmark conditions and results")} ↗</a></p></div><div class="diagram-panel research-evidence" data-public-evidence="representative-domains"><h3>${L("고해상도 유역 및 하구 적용","High-resolution basin and estuary applications")}</h3><div class="feature-reading"><article class="intro-block"><h4>${L("남강댐 유역 · 250 m","Namgang Dam basin · 250 m")}</h4><p><strong>${fmt(b.namgang250.area)} km² · ${fmt(b.namgang250.active)} ${L("활성 수문격자","active hydrologic cells")}</strong></p><p>${L("고해상도 유역 수문 및 하천 수리·물질수송 시험용 실유역 입력입니다. 500 m 시험의 계산시간과 결과를 이 입력의 성과로 혼용하지 않습니다.","High-resolution real-basin inputs for hydrology, river hydraulics and transport testing. Results and timing from the 500 m grid are not attributed to this case.")}</p><p><a href="#cap-dwnet">${L("하천수리 기능","River hydraulics")} →</a></p></article><article class="intro-block"><h4>${L("낙동강 하구부","Nakdong River estuary")}</h4><p><strong>${L("종·연직 2DV 수리·열염분 해석","Longitudinal–vertical 2DV hydraulics and thermohaline transport")}</strong></p><p>${L("전체 단면 해석 사례와 근사 지형을 이용한 연구계산을 구분합니다. 기존 염분·유속 그림에는 해당 연구 조건을 표시하며, 전체 단면의 성능은 같은 입력·실행조건이 확인된 기록으로 제시합니다.","Distinguish full-section analysis from research runs using approximate geometry. Existing salinity and velocity figures retain their own research conditions. Full-section performance requires matched input and run evidence.")}</p><p><a href="#cap-estuary">${L("하구 수리·수온·염분 결과","Estuary hydraulics, temperature and salinity")} →</a></p></article></div></div><div class="diagram-panel research-evidence" data-public-evidence="latest-hydrographs"><h3>${L("실제 시간별 모의 결과","Actual hourly simulation results")}</h3><p>${L("전체 시험유역의 보관된 실제 시간별 모의값으로 작성한 수문곡선입니다. 임의로 평활화하거나 보정하지 않았습니다.","Hydrographs use archived hourly outputs from the full-basin runs, without smoothing or adjustment.")}</p>${graphs}<p class="small">${L("모의값이며 관측자료 또는 실시간 예보가 아닙니다.","These are simulation outputs, not observations or live forecasts.")}</p></div>`;
+function makeHelpers(lang,pre){
+ const ko=lang==="ko",L=(k,e)=>ko?k:e,esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ function figure(name,w,h,title,caption){const src=pre+"assets/results-20261214/"+name;return `<figure class="figure application-figure"><a href="${src}" data-enlarge data-caption="${esc(title+" — "+caption)}" aria-label="${esc(L("그림 확대: ","Enlarge: ")+title)}"><img src="${src}" width="${w}" height="${h}" loading="lazy" decoding="async" alt="${esc(title)}"></a><figcaption><p><strong>${esc(title)}</strong><br>${esc(caption)}</p><a href="${src}" data-enlarge data-caption="${esc(title+" — "+caption)}">${L("그림 확대","Enlarge")} ↗</a></figcaption></figure>`;}
+ const fig={
+  sjFlow:()=>figure("seomjin-outlet-"+lang+".svg",1000,420,L("섬진강 전체 시험유역 출구 유량","Outlet discharge, full Seomjin test basin"),L("335시간 운동파 모의의 시간별 계산값. 관측유량과 구분합니다.","Hourly simulated discharge for the 335 h kinematic-wave case; not observed flow.")),
+  ng500Flow:()=>figure("namgang-outlet-"+lang+".svg",1000,420,L("남강댐 500m 유역 출구 유량","Namgang 500 m outlet discharge"),L("168시간 운동파 모의의 시간별 계산값입니다.","Hourly simulated discharge from the 168 h kinematic-wave run.")),
+  ng250Balance:()=>figure("namgang250-balance-"+lang+".svg",1200,480,L("남강댐 250m 물수지","Namgang 250 m water balance"),L("311시간 모의의 실제 물리구간 적분값입니다. 500m 사례와 별개입니다.","Actual physical-interval integrals for the 311 h run; separate from the 500 m case.")),
+  sjMap:()=>figure("seomjin-viewer-map.png",895,822,L("섬진강 전체 유역의 Viewer 수위 분포","Viewer stage distribution over the full Seomjin basin"),L("2026-12-11 검증 화면의 지도 부분. 12시간 수온 연계 시험의 첫 기록입니다. 좌우 조작창·깨진 제목을 제외한 발췌본이며 계산장, 지점 표시, 범례 및 축척은 원본 픽셀을 유지했습니다.","Map excerpt from the 11 Dec 2026 verified Viewer screen, first output of a separate 12 h thermal-coupling test. Side panels and malformed heading are omitted; the computed field, site labels, legend and scale retain original pixels.")),
+  sjThermal:()=>figure("seomjin-station-"+lang+".svg",1200,840,L("섬진강댐 지점의 수위·유입량·수온","Stage, inflow and temperature at the Seomjin Dam location"),L("Viewer에서 원본과 대조한 12시간 실제 모의값입니다. 연속 12시간과 6+6시간 재시작의 36개 값이 정확히 일치합니다. 관측 정확도 검증이 아닙니다.","Twelve hourly model samples checked against the original file in Viewer. All 36 values match between the continuous 12 h and 6+6 h restart runs; this is not observed accuracy.")),
+  estuaryPeak:()=>figure("nakdong-peak-events.png",1920,1008,L("낙동강 하구의 염수 침입과 상·하층 반대 흐름","Salt intrusion and opposing surface/bottom flows in the Nakdong estuary"),L("72시간 연구계산 중 28시간의 저층 역류, 67시간의 5 PSU 연결 전선 최대 시각의 원본 결과. 좌안 근사 및 합성 외해 조건을 사용했습니다.","Original plots of bottom reversal at 28 h and the farthest connected 5 PSU front at 67 h in the 72 h research run; approximate left-channel geometry and synthetic offshore conditions.")),
+  estuaryStrat:()=>figure("nakdong-stratification.png",1568,1103,L("염수 침입 거리와 밀도 성층의 시간 변화","Time variation of intrusion distance and density stratification"),L("같은 72시간 연구계산의 시간별 원본 그래프입니다. 현장 관측·운영 조건 검증과 구분합니다.","Original hourly results from the same 72 h research run, distinct from field observation and operational validation."))
+ };
+ return {ko,L,esc,fig};
 }
-module.exports={render:(lang,pre)=>renderBenchmarks(lang,pre,benchmark)};
+function renderCases(lang,pre,meta){
+ const {ko,L,esc,fig}=makeHelpers(lang,pre),head=L("대표 실유역 적용사례","Representative real-basin applications");
+ const link=(id,k,e)=>`<a href="#cap-${id}">${L(k,e)} →</a>`,refs=(arr)=>`<div class="resource-links">${arr.join("")}</div>`,metaLine=(area,grid,cells,dt,h,wall)=>`<dl class="application-facts"><div><dt>${L("계산영역","Modeled area")}</dt><dd>${area}</dd></div><div><dt>${L("격자 해상도","Grid spacing")}</dt><dd>${grid}</dd></div><div><dt>${L("활성 수문격자","Active cells")}</dt><dd>${cells}</dd></div><div><dt>DT / ${L("기간","Duration")}</dt><dd>${dt} / ${h}</dd></div><div><dt>${L("전체 실행시간","Wall time")}</dt><dd>${wall}</dd></div></dl>`;
+ const data=[
+ {id:"seomjin",title:L("섬진강 전체 시험유역","Seomjin full test basin"),summary:L("250m · 78,619격자 · 335시간","250 m · 78,619 cells · 335 h"),content:`${metaLine("4,913.69 km²","250 m","78,619","1,200 s","335 h","125.06 s")}<p>${L("운동파 기반 유역 수문·사면·하도 유출추적, 저수지 운영, 시간별 NetCDF 출력. 12월 13일 OMP 4스레드, 3회 실행시간 중앙값(124.61–125.11초)입니다.","Distributed hydrology and kinematic hillslope/channel routing, reservoir operation and hourly NetCDF output. Median of three OMP4 runs on 13 Dec (124.61–125.11 s).")}</p>${fig.sjFlow()}<h4>${L("하천수리·수온 및 재시작 검증","River hydraulics, temperature and restart verification")}</h4><p>${L("별도의 12시간 모의에서 운동파 유출 후 1D 동역학파·하천수온을 해석했습니다. 수위·유입량·수온의 연속모의와 6+6시간 재시작 결과가 동일했습니다. 아래 결과는 335시간 성능 측정과 다른 시험입니다.","A separate 12 h run used post-kinematic 1D dynamic-wave hydraulics with river temperature. Continuous and 6+6 h restarted stage, inflow and temperature agreed. These results are not the 335 h performance benchmark.")}</p><div class="application-visual-pair">${fig.sjMap()}${fig.sjThermal()}</div><p class="small">${L("수평 1D–2D 국부관성 연계는 전체 유역 입력을 이용한 별도 1시간 기능시험에서 교환과 수치 일관성을 확인했습니다. 장기간 범람 모의와 관측 침수범위 평가로 확대해 해석하지 않습니다.","A separate 1 h local-inertial 1D–2D feature test using full-basin inputs checked exchange and numerical consistency; it is not long-duration inundation or observed flood-extent validation.")}</p>${refs([link("dwnet","1D 하천수리","1D hydraulics"),link("coupling","1D–2D 연계","1D–2D coupling"),link("temperature","수온 모의","Temperature"),link("hotstart","재시작","Restart"),link("wb","물수지","Water balance")])}`},
+ {id:"namgang500",title:L("남강댐 유역 · 500m","Namgang Dam basin · 500 m"),summary:L("9,147격자 · 168시간 · 23.36초","9,147 cells · 168 h · 23.36 s"),content:`${metaLine("2,286.75 km²","500 m","9,147","1,200 s","168 h","23.36 s")}<p>${L("공간 강우, 분포형 수문과 운동파 유출추적, 저수지 운영을 이용한 신속 모의입니다. 12월 13일 OMP 4스레드, 전체 실행시간 3회 중앙값(23.20–24.33초).","Fast simulation with spatial rainfall, distributed hydrology, kinematic routing and reservoir operation. OMP4, 13 Dec; median of three end-to-end runs (23.20–24.33 s).")}</p>${fig.ng500Flow()}${refs([link("rain-spatial","공간 강우","Spatial rainfall"),link("runoff","유출 해석","Runoff"),link("dam-operation","댐 운영","Reservoir operation"),link("parallel","병렬계산","Parallel execution")])}`},
+ {id:"namgang250",title:L("남강댐 유역 · 250m","Namgang Dam basin · 250 m"),summary:L("36,508격자 · 311시간 · 41.65초","36,508 cells · 311 h · 41.65 s"),content:`${metaLine("2,281.75 km²","250 m","36,508","1,200 s","311 h","41.65 s")}<p>${L("12월 10일의 별도 운동파 전체 유역 시험입니다. 기존 상태에서 시작한 OMP 4스레드 단일 실행이며 933개 물리 시간단계와 시간별 출력을 포함합니다. 500m 모의와 입력·기간·초기화가 다르므로 두 실행시간을 직접 비교하지 않습니다.","Separate full-basin kinematic-wave run on 10 Dec. Single OMP4 run starting from a retained initial state, 933 physical steps and hourly output. Different input, period and initialization from the 500 m run; no direct speed comparison.")}</p>${fig.ng250Balance()}<p>${L("같은 고해상도 유역 자료를 이용한 별도 유사·추적자 및 수온 기능시험도 수행했습니다. 유사 전체 질량수지 및 관측자료 검증은 별도입니다.","Separate sediment, tracer and temperature feature tests used the high-resolution basin inputs. Full sediment mass closure and observational validation remain separate.")}</p>${refs([link("wb","물수지","Water balance"),link("sed-hill","사면 유사","Hillslope sediment"),link("sed-river","하천 유사","River sediment"),link("dye","보존성 물질","Conservative tracer")])}`},
+ {id:"nakdong",title:L("낙동강 하구부","Nakdong River estuary"),summary:L("종·연직 2DV · 72시간 연구계산","Longitudinal–vertical 2DV · 72 h research"),content:`<dl class="application-facts"><div><dt>${L("해석 영역","Domain")}</dt><dd>${L("하구 연구용 형상","Research geometry")}</dd></div><div><dt>${L("계산 격자 배열","Grid array")}</dt><dd>184 × 24</dd></div><div><dt>${L("모의기간","Duration")}</dt><dd>72 h</dd></div><div><dt>${L("시간간격","Time stepping")}</dt><dd>${L("가변 · 평균","Adaptive · mean")} 9.57 s</dd></div><div><dt>${L("병렬·프로세스 실행시간","Parallel / process wall")}</dt><dd>MPI 2 × OMP 4 · 498.90 s</dd></div></dl><p>${L("2026년 11월 29일 연구계산은 종방향·연직 수리와 수온·염분·밀도를 함께 해석했습니다. 184×24는 배열 크기이며 전체 습윤 활성 셀 수와 같지 않습니다. 실행시간은 MPI 프로세스 시작부터 종료까지이며, 입력 준비 및 필수 검증 포함 시간은 513.80초입니다.","The 29 Nov 2026 research run simulated longitudinal–vertical hydraulics, temperature, salinity and density. 184×24 is the array size, not the wet active-cell count. Process wall time is MPI start to exit; including input preparation and required numerical checks gives 513.80 s.")}</p>${fig.estuaryPeak()}${fig.estuaryStrat()}<p class="small">${L("좌안 근사·합성 외해·연구용 경계조건을 사용한 과거 연구계산이며 현행 Core 통합 전체단면의 신규 72시간 검증 결과가 아닙니다. 실제 지리·관측 검보정은 별도입니다.","Archived research calculation with approximate left-channel geometry, synthetic offshore extension and research boundaries. It is not a new full-section 72 h validation of the integrated Core; geographic and observational calibration remain separate.")}</p>${refs([link("estuary","종·연직 2DV","Longitudinal–vertical 2DV")])}`}
+ ];
+ const nav=`<nav class="application-nav" aria-label="${L("대표 적용사례 선택","Choose an application")}">${data.map(x=>`<a href="#case-${x.id}"><strong>${x.title}</strong><span>${x.summary}</span></a>`).join("")}</nav>`;
+ const cases=data.map((x,i)=>`<details class="application-case" id="case-${x.id}"${i===0?" open":""}><summary><h3>${x.title}</h3><span>${x.summary}</span></summary><div class="application-body">${x.content}</div></details>`).join("");
+ return `<div class="research-evidence" data-public-evidence="measured-benchmarks"><h3>${head}</h3><p>${L("대표 유역별 계산 규모, 실제 모의 결과와 검증 범위를 확인할 수 있습니다. 아래에서 사례를 선택하세요.","Select a basin to see its actual model outputs, simulation scale and verification scope.")}</p>${nav}${cases}<p class="small">${L("유역 면적은 활성 수문격자 수 × 격자면적입니다. 운동파 시험의 실제 증발산은 0이며 수온·용질·1D/2D 수리 성능은 별도 시험과 구분합니다. Windows 노트북·Intel Fortran Release x64에서 측정한 사례별 실측시간이며, 계산조건·초기화·출력 범위가 서로 다릅니다. 수치검증은 관측 정확도 및 공식 운영 승인과 구분합니다.","Watershed areas use active hydrologic cell count × cell area. Actual ET is zero in the kinematic-wave trials; thermal, solute and hydraulic performance is separately tested. Times are measured on a Windows laptop with Intel Fortran Release x64 under case-specific initialization and output conditions. Numerical verification is distinct from observed accuracy and operational approval.")} <a href="https://github.com/YoungTeckHUR/KDRUM-Public/blob/main/PERFORMANCE_RESULTS_20261214.md">${L("시험조건 및 검증 근거","Benchmark conditions and verification")} ↗</a></p></div>`;
+}
+function related(id,lang,pre){
+ const {L,fig}=makeHelpers(lang,pre);
+ const maps={ "rain-spatial":["namgang500","seomjin"],"rain-methods":["namgang500"],"ga":["namgang500","namgang250"],"runoff":["seomjin","namgang500"],"continuous":["seomjin"],"warmup":["namgang500","namgang250"],"hotstart":["seomjin"],"kw-hill":["namgang500","namgang250"],"kw-river":["namgang500","seomjin"],"wb":["seomjin","namgang250"],"run-report":["seomjin"],"dwnet":["seomjin"],"junction":["seomjin"],"structures":["seomjin"],"dam-operation":["namgang500","namgang250"],"coupling":["seomjin"],"local-inertia":["seomjin"],"sed-hill":["namgang250"],"sed-river":["namgang250"],"dye":["namgang250"],"parallel":["namgang500","seomjin","nakdong"],"netcdf":["seomjin","namgang500"],"viewer":["seomjin"],"river-viewer":["seomjin"],"inputstudio":["seomjin","namgang250"],"temperature":["seomjin","nakdong"],"estuary":["nakdong"]};
+ const selected=maps[id];if(!selected)return "";
+ const names={seomjin:L("섬진강 전체 유역","Seomjin full basin"),namgang500:L("남강댐 500m","Namgang 500 m"),namgang250:L("남강댐 250m","Namgang 250 m"),nakdong:L("낙동강 하구","Nakdong estuary")};
+ const pic=id==="temperature"?fig.sjThermal():id==="viewer"?fig.sjMap():id==="estuary"?fig.estuaryPeak():"";
+ return `<div class="application-related"><h4>${L("관련 실제 적용사례","Related applications")}</h4>${pic}<p>${selected.map(k=>`<a href="#case-${k}">${names[k]} →</a>`).join(" · ")}</p><p class="small">${L("각 사례에서 실제로 활성화한 기능과 시험조건을 확인합니다.","See each case for the functions actually enabled and the test conditions.")}</p></div>`;
+}
+module.exports={render:(lang,pre)=>renderCases(lang,pre,caseMetadata),related};

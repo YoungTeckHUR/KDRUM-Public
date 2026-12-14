@@ -27,6 +27,7 @@
   if(id==='capabilities'){id='cap-'+activeFeature;target=document.getElementById(id);}
   if(target?.matches('.capability')){feature=target;activeFeature=target.dataset.feature;page='model';view=document.getElementById('capabilities');}
   else if(target?.closest('[data-model-view]')){page='model';view=target.closest('[data-model-view]');}
+  else if(target?.closest('[data-workspace-page="research"]'))page='research';
   else if(['programs','research','download','community'].includes(id))page=id;
   else{id='home';target=document.getElementById('home');}
   document.querySelectorAll('[data-workspace-page]').forEach(el=>el.hidden=el.dataset.workspacePage!==page);
@@ -44,7 +45,9 @@
   if(matchMedia('(max-width:679px)').matches)menu.open=false;
   updateLanguageLinks(id);
   if(target?.matches('.numerical-topic'))target.open=true;
-  if(focus){content.scrollTop=0;const heading=feature?.querySelector('h3')||target?.querySelector('h1,h2,h3')||target;heading?.setAttribute('tabindex','-1');heading?.focus({preventScroll:true});window.scrollTo({top:0,behavior:'instant'});if(id.startsWith('concept-')||target?.matches('.numerical-topic'))target.scrollIntoView({block:'start',behavior:'instant'});}
+  if(target?.matches('.application-case')){document.querySelectorAll('.application-case').forEach(el=>el.open=el===target);}
+  document.querySelectorAll('.application-nav a').forEach(a=>{if(a.getAttribute('href')==='#'+id)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current');});
+  if(focus){content.scrollTop=0;const heading=feature?.querySelector('h3')||target?.querySelector('h1,h2,h3')||target;heading?.setAttribute('tabindex','-1');heading?.focus({preventScroll:true});window.scrollTo({top:0,behavior:'instant'});if(id.startsWith('concept-')||target?.matches('.numerical-topic,.application-case'))target.scrollIntoView({block:'start',behavior:'instant'});}
  }
  if(workspace){
   document.documentElement.classList.add('workspace-ready');document.querySelector('.workspace-search').hidden=false;
