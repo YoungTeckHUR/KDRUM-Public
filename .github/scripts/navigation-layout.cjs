@@ -51,9 +51,9 @@ function resultExample(item,lang,pre=''){
  if(item.id!=='wb')return '';
  const ko=lang==='ko';
  const src=pre+'assets/diagrams/feature-specific/'+(ko?'wb-result-bars-ko.svg':'wb-result-bars-en.svg');
- const caption=ko?'섬진강 Stage4 검증자료를 이용해 물수지 결과를 막대형으로 요약한 예시입니다.':'A bar-based water-balance summary using verified Seomjin Stage4 results.';
- const alt=ko?'강우 입력이 유역 출구 유출, 저장 변화, 실제 증발산과 외부 손실로 배분되고 1D-2D 교환량을 함께 보여주는 물수지 결과 예시':'Verified water-balance result example showing outlet, storage change, actual evapotranspiration, external loss and 1D-2D exchange';
- const note=ko?'실제 섬진강 Stage4 검증자료 기반 결과 예시 · 현재는 설명용 구성 예시이며 자동 생성 운영 리포트 화면은 아닙니다.':'Verified Seomjin Stage4 result example · presentation layout only, not yet an automatically generated production report.';
+ const caption=ko?'섬진강 전체 시험유역 250 m·335시간 운동파 모의의 물리구간 적분 물수지입니다.':'Physical-interval water balance for the full Seomjin test basin, 250 m and 335 h kinematic-wave simulation.';
+ const alt=ko?'섬진강 전체 시험유역의 강우, 적분 유출, 저장 변화 및 물수지 잔차를 비교한 실제 결과':'Full Seomjin test basin: simulated rainfall input, integrated outlet volume, storage change and balance residual';
+ const note=ko?'섬진강 전체 시험유역의 실제 물수지 결과 · 물리구간 적분값 기반 설명용 그래프':'Actual full-basin Seomjin balance · presentation graph based on physical-interval integrated quantities';
  const label=ko?'그림 확대: 실제 검증자료 기반 물수지 결과 예시':'Enlarge: verified water-balance result example';
  const more=ko?'확대해서 보기 ↗':'Enlarge ↗';
  return `<figure class="figure result-example"><a class="result-example-image" href="${src}" data-enlarge data-caption="${esc(caption)}" aria-label="${esc(label)}"><img src="${src}" alt="${esc(alt)}" width="1200" height="720" loading="lazy" decoding="async"></a><figcaption><small>${esc(note)}</small><a href="${src}" data-enlarge data-caption="${esc(caption)}">${more}</a></figcaption></figure>`;
