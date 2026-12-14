@@ -5,6 +5,25 @@ const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('n
 const data=require('../../docs/assets/site-content.json'),guidance=require('./capability-guidance.cjs'),layout=require('./navigation-layout.cjs');
 const base=(process.env.BASE_URL||'http://127.0.0.1:8000').replace(/\/$/,'');
 const home=lang=>base+(lang==='ko'?'/ko/':'/')+(base.startsWith('file:')?'index.html':'');
+// A visible element can still be far below the viewport. Browser-native lazy
+// loading can defer its request forever if the audit never scrolls that far.
+async function decodeVisible(page,label){
+ const count=await page.locator('main img:visible').evaluateAll(async images=>{
+  await Promise.all(images.map(async image=>{
+   image.loading='eager';
+   let timer;
+   try{
+    await Promise.race([image.decode(),new Promise((_,reject)=>{
+     timer=setTimeout(()=>reject(new Error('Image decode timeout')),20000);
+    })]);
+    if(!image.naturalWidth||!image.naturalHeight)throw new Error('Empty image');
+   }catch(e){throw new Error(image.src+' — '+e.message);}
+   finally{clearTimeout(timer);}
+  }));
+  return images.length;
+ });
+ console.log('Decoded',count,'visible images',label);
+}
 async function bounds(page,label){
  const errors=await page.evaluate(()=>({overflow:document.documentElement.scrollWidth>innerWidth+1,clipped:[...document.querySelectorAll('h1,h2,h3,h4,p,li,figcaption')].filter(e=>e.getClientRects().length&&getComputedStyle(e).display!=='none'&&e.scrollWidth>e.clientWidth+2).map(e=>e.textContent.slice(0,80))}));
  assert.equal(errors.overflow,false,label+' page overflow');assert.deepEqual(errors.clipped,[],label+' clipped text');
@@ -77,7 +96,10 @@ async function navigation(page,lang,width){
   await page.locator('#feature-search').fill('');
   await page.locator('#cap-ga .technical-details>summary').click();
  }
- const language=page.locator('.language a[lang="'+(lang==='ko'?'en':'ko')+'"]');assert.ok((await language.getAttribute('href')).endsWith('#cap-ga'));await language.click();assert.equal(await page.locator('html').getAttribute('lang'),lang==='ko'?'en':'ko');assert.ok(await page.locator('#cap-ga').isVisible());await ready(page,home(lang)+'#cap-ga');
+ const language=page.locator('.language a[lang="'+(lang==='ko'?'en':'ko')+'"]');assert.ok((await language.getAttribute('href')).endsWith('#cap-ga'));await language.click();
+ await page.waitForFunction(expected=>document.documentElement.lang===expected&&document.documentElement.dataset.siteReady==='true',lang==='ko'?'en':'ko');
+ await page.locator('#cap-ga').waitFor({state:'visible'});
+ assert.equal(await page.locator('html').getAttribute('lang'),lang==='ko'?'en':'ko');assert.ok(await page.locator('#cap-ga').isVisible());await ready(page,home(lang)+'#cap-ga');
  await page.evaluate(()=>Object.defineProperty(navigator,'clipboard',{configurable:true,value:{writeText:async value=>{window.copiedFeature=value;}}}));await page.locator('#cap-ga .feature-share').click();assert.ok((await page.evaluate(()=>window.copiedFeature)).endsWith('#cap-ga'));
  await page.evaluate(()=>Object.defineProperty(navigator,'clipboard',{configurable:true,value:{writeText:async()=>{throw Error('Denied');}}}));await page.locator('#cap-ga .feature-share').click();assert.equal(await page.locator('#cap-ga .feature-share-status').innerText(),lang==='ko'?'주소창의 링크를 복사해 주세요.':'Copy the link from the address bar.');
  await page.locator('#cap-ga .technical-details>summary').focus();await page.keyboard.press('Enter');assert.ok(await page.locator('#cap-ga .technical-details').evaluate(e=>e.open));await page.keyboard.press('Enter');
@@ -132,7 +154,7 @@ async function run(mode='navigation'){
     for(const item of data.items){await choose(page,item);await inspectFeature(page,item,lang,width);if(process.env.AUDIT_SCREENSHOTS!=='0'){const card=page.locator('#cap-'+item.id);await card.locator('.technical-details>summary').click();await card.screenshot({path:path.join(out,lang+'-'+width+'-'+item.id+'.png')});await card.locator('.technical-details>summary').click();}results.push({lang,width,id:item.id,status:'PASS'});}
    }else{
     for(const id of ['overview','cap-ga','cap-input-precheck','cap-fullswe','programs','research','download','community','grid-hydrology-concepts','results']){
-     await ready(page,home(lang)+'#'+id);for(const img of await page.locator('main img:visible').all())await img.evaluate(i=>i.decode());await bounds(page,lang+' '+width+' '+id);
+     await ready(page,home(lang)+'#'+id);await decodeVisible(page,lang+' '+width+' '+id);await bounds(page,lang+' '+width+' '+id);
      if(id.startsWith('cap-')){await page.locator('#'+id+' .technical-details>summary').click();await bounds(page,id+' expanded');await page.locator('#'+id+' .technical-details>summary').click();}
     }
    }
