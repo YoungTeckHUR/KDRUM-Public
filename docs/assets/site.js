@@ -52,13 +52,13 @@
  if(workspace){
   document.documentElement.classList.add('workspace-ready');document.querySelector('.workspace-search').hidden=false;
   const header=document.querySelector('.site-header');
-  function sizeWorkspace(){menu.parentElement.style.setProperty('--header-height',Math.ceil(header.getBoundingClientRect().height)+'px');}
+  function sizeWorkspace(){document.documentElement.style.setProperty('--header-height',Math.ceil(header.getBoundingClientRect().height)+'px');}
   sizeWorkspace();
   if(window.ResizeObserver)new ResizeObserver(sizeWorkspace).observe(header);
   query.addEventListener('compositionstart',()=>composing=true);
   query.addEventListener('compositionend',()=>{composing=false;filter();});
   query.addEventListener('input',event=>{if(!composing&&!event.isComposing)filter();});
-  document.getElementById('feature-reset').addEventListener('click',()=>{query.value='';composing=false;filter();query.focus();});
+  document.getElementById('feature-reset').addEventListener('click',()=>{query.value='';composing=false;filter();query.focus({preventScroll:true});});
   groups.forEach(group=>group.addEventListener('toggle',()=>{if(group.open&&!query.value)groups.forEach(other=>{if(other!==group)other.open=false;});}));
   menu.open=!matchMedia('(max-width:679px)').matches;
   matchMedia('(max-width:679px)').addEventListener('change',event=>menu.open=!event.matches);
@@ -91,7 +91,7 @@
   img.classList.toggle('fit-image',scale===1);
   if(scale===1)pan.scrollTo(0,0);
  };
- zoom.addEventListener('input',applyZoom);document.addEventListener('click',event=>{const a=event.target.closest('a[data-enlarge]');if(!a||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;event.preventDefault();lastFocus=a;img.src=a.href;img.alt=a.dataset.caption||a.textContent.trim();zoom.value='1';applyZoom();document.getElementById('image-caption').textContent=img.alt;dialog.showModal();dialog.querySelector('button').focus();});dialog.querySelector('button').addEventListener('click',()=>dialog.close());dialog.addEventListener('click',event=>{if(event.target===dialog)dialog.close();});dialog.addEventListener('close',()=>lastFocus?.focus());}
+ zoom.addEventListener('input',applyZoom);document.addEventListener('click',event=>{const a=event.target.closest('a[data-enlarge]');if(!a||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;event.preventDefault();lastFocus=a;img.src=a.href;img.alt=a.dataset.caption||a.textContent.trim();zoom.value='1';applyZoom();document.getElementById('image-caption').textContent=img.alt;dialog.showModal();dialog.querySelector('button').focus();});dialog.querySelector('button').addEventListener('click',()=>dialog.close());dialog.addEventListener('click',event=>{if(event.target===dialog)dialog.close();});dialog.addEventListener('close',()=>lastFocus?.focus({preventScroll:true}));}
  // The bilingual media document has a complete static Korean default.
  const media=document.querySelector('[data-media-page]');
  if(media){const lang=new URLSearchParams(location.search).get('lang')==='en'?'en':'ko';document.documentElement.lang=lang;document.querySelectorAll('[data-language]').forEach(el=>{el.hidden=el.dataset.language!==lang;});document.querySelectorAll('[data-media-lang]').forEach(a=>{if(a.dataset.mediaLang===lang)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});document.querySelectorAll('[data-media-home]').forEach(a=>{a.href=lang==='ko'?'ko/':'./';});if(dialog){dialog.querySelector('.dialog-head>strong').textContent=lang==='ko'?'그림 확대':'Image detail';dialog.querySelector('.zoom-control span').textContent=lang==='ko'?'배율':'Zoom';dialog.querySelector('input').setAttribute('aria-label',lang==='ko'?'그림 확대 배율':'Image zoom level');dialog.querySelector('button').setAttribute('aria-label',lang==='ko'?'닫기':'Close');dialog.querySelector('.image-pan').setAttribute('aria-label',lang==='ko'?'확대 그림, 방향키로 이동':'Enlarged image, scroll with arrow keys');}
