@@ -10,7 +10,7 @@
     ? ['K-water 개발','물리적 기반','격자단위 분포형','연속·홍수사상 모의','하천수리·범람 확장']
     : ['Developed by K-water','Physically based','Grid-unit distributed','Continuous & event simulation','River and flood extensions']);
   const programDefs=[
-    ['core',/K-DRUM Core/i,'engine'],['authoring',/InputStudio/i,'input'],
+    ['core',/K-DRUM Core/i,'engine'],['authoring',/K-DRUM Studio/i,'input'],
     ['floodviewer',/FloodViewer/i,'viewer'],['geometry',/ChannelBed/i,'terrain'],
     ['output',/통합 결과출력|Integrated output/i,'netcdf'],
     ['viewer1d',/1차원 하천수리 결과 뷰어|1D River Hydraulics Results Viewer/i,'viewer1d'],

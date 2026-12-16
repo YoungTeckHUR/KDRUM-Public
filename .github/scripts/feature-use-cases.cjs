@@ -44,7 +44,7 @@ const cases={
 'parallel':['계산 자원에 맞는 실행 방식을 검토할 때','When choosing an execution mode for available computing resources'],
 'netcdf':['다른 분석 도구에서 결과 변수와 공간·시간 좌표를 읽을 때','When reading output variables, coordinates and times in other tools'],
 'viewer':['계산 결과의 공간 분포와 시간 변화를 함께 살펴볼 때','When exploring spatial patterns and time series in model output'],
-'inputstudio':['여러 입력자료를 계산용 프로젝트로 구성할 때','When assembling source data into a model-input project'],
+'inputstudio':['유역 자료를 편집하고 모의 조건을 설정해 계산을 실행할 때','When editing basin data, setting simulation conditions and running the model'],
 'estuary':['하구의 종·연직 흐름과 염분 분포를 연구할 때','When researching longitudinal and vertical estuarine flow and salinity'],
 'river-viewer':['하천의 종단·횡단과 시계열 결과를 비교할 때','When comparing longitudinal profiles, cross sections and time series']
 };

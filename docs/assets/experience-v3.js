@@ -28,7 +28,7 @@
   };
   const programRoles=[
     {role:'core',match:/K-DRUM Core/i,labelKo:'해석 엔진',labelEn:'Simulation engine',code:'CORE'},
-    {role:'authoring',match:/InputStudio/i,labelKo:'입력자료 작성',labelEn:'Project authoring',code:'INPUT'},
+    {role:'authoring',match:/K-DRUM Studio/i,labelKo:'입력자료 작성',labelEn:'Project authoring',code:'INPUT'},
     {role:'floodviewer',match:/FloodViewer/i,labelKo:'통합 결과분석',labelEn:'Integrated results',code:'MAP'},
     {role:'geometry',match:/ChannelBed/i,labelKo:'지형·하상 작성',labelEn:'Terrain & channel bed',code:'BED'},
     {role:'output',match:/통합 결과출력|Integrated output/i,labelKo:'자료교환',labelEn:'Data exchange',code:'NC'},
@@ -99,7 +99,7 @@
     if(role==='viewer1d')return 'viewer1d';
     if(role==='research')return 'estuary';
     const h=card.querySelector('h3')?.textContent||'';
-    if(/InputStudio/i.test(h))return 'input';
+    if(/K-DRUM Studio/i.test(h))return 'input';
     if(/FloodViewer/i.test(h))return 'viewer';
     if(/ChannelBed/i.test(h))return 'terrain';
     if(/NetCDF|출력|output/i.test(h))return 'data';

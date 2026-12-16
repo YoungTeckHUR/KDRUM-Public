@@ -258,10 +258,10 @@
     "exampleEn": "Canonical rc2.21 includes VWorld-related fixes and Windows portable packaging. Live satellite/hybrid delivery, user-PC execution and broad result compatibility require separate verification."
   },
   "inputstudio": {
-    "principleKo": "입력자료 탐색·편집·검사와 모의 실행·결과 연계를 지원하는 별도 도구입니다. 정식 배포 및 실제 통합시험 범위를 구분합니다.",
-    "principleEn": "Separate tool for input browsing, editing, validation, run launch and result linkage; distinguish official release and tested integration.",
-    "exampleKo": "새 K-DRUM Studio P11.10.11-dev는 공간정보 범례·실측단면–DEM 비교와 지도 캐시 보완의 후보 검사·Windows 빌드를 마쳤지만, Draft 상태로 정본에 병합되지 않았습니다. 기존 InputStudio와 정식 배포를 혼동하지 않습니다.",
-    "exampleEn": "The new Studio P11.10.11-dev candidate passed scoped legend, surveyed-section/DEM comparison, map-cache and Windows build checks, but remains an unmerged draft. Distinguish it from the existing InputStudio and official releases."
+    "principleKo": "지형, 하천 단면, 관측 시계열을 프로젝트에 연결합니다. 입력자료의 일관성을 점검한 뒤 K-DRUM Core로 모의를 실행합니다.",
+    "principleEn": "Link terrain, river cross sections and observed time series to a project. Check the inputs for consistency before running K-DRUM Core.",
+    "exampleKo": "모의 기간과 입력자료의 시간 범위가 맞는지 확인하세요. 사용 가능한 기능은 K-DRUM Studio의 버전과 배포 문서에서 확인할 수 있습니다.",
+    "exampleEn": "Check that the input data cover the simulation period. Consult the release notes for the features available in your version of K-DRUM Studio."
   },
   "estuary": {
     "principleKo": "실측 단면 폭과 고정 표고층의 부분 셀로 습윤 체적을 계산합니다. 정수압·Boussinesq 근사, 선택형 EOS-80 밀도와 경압력, 보존형 열·염분 수송을 사용합니다. 선택형 염분 FCT는 보정 플럭스를 제한하며 Richardson 수 기반 혼합은 지원 조건에서 적용합니다. 반음해 자유수면 및 분산 GMRES 경로를 구분하고 실행 방식에 맞는 출력·재시작을 사용합니다. 1D 계산 결과를 경계조건으로 사용하는 순차 해석이며 2DV 계산 결과는 1D 수리 계산에 되먹임하지 않습니다.",

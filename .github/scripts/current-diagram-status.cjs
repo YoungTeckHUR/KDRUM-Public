@@ -50,8 +50,8 @@ const descriptions={
  "model-workflow-en.svg": "Rainfall, terrain, soil and initial states feed distributed hydrology and kinematic routing. Completed 1D river and 2D inundation modules with two-way exchange provide discharge, stage and flood-depth analysis.",
  "river-floodplain-ko.svg": "1D 하천과 2D 범람원 사이의 양방향 체적 교환을 평면도와 단면도로 설명한다. 하천수리, 범람 및 양방향 교환은 개발 완료된 기능이다. 동일한 교환체적을 두 영역에 반대 부호로 반영한다.",
  "river-floodplain-en.svg": "Plan and cross-section views illustrate completed 1D river, 2D inundation and two-way exchange functions. The same exchanged volume is applied with opposite signs to the river and floodplain.",
- "program-workflow-ko.svg": "InputStudio로 입력을 작성하고 K-DRUM Core의 수문·1D·2D 계산 결과를 NetCDF 등으로 출력하여 FloodViewer로 해석한다. 입력 GUI와 통합 작업환경은 개발 중이고, FloodViewer는 공개 준비 중이다. ChannelBed는 선택적 지형 보완 기능, 1D 결과 뷰어는 개발 완료·정식 배포 예정이며 Estuary2DV는 Core에 통합되며, 1D 계산 결과를 경계조건으로 사용해 순차 해석한다.",
- "program-workflow-en.svg": "InputStudio authors inputs; Core computes hydrology and 1D/2D hydraulics; implemented NetCDF output feeds result analysis. Authoring and integrated GUI tools remain in development and FloodViewer is a release candidate. ChannelBed provides selective terrain support, the 1D viewer is complete with official distribution planned, and Estuary2DV is an optional Core-integrated sequential module driven by completed 1D results."
+ "program-workflow-ko.svg": "K-DRUM Studio에서 입력을 작성하고 K-DRUM Core의 수문·1D·2D 계산 결과를 NetCDF 등으로 출력하여 Flood Viewer로 해석한다. K-DRUM Studio는 개발 중이고, Flood Viewer는 공개 준비 중이다. ChannelBed는 선택적 지형 보완 기능, River Viewer는 개발 완료·정식 배포 예정이며 Estuary2DV는 Core에 통합되며, 1D 계산 결과를 경계조건으로 사용해 순차 해석한다.",
+ "program-workflow-en.svg": "K-DRUM Studio prepares inputs. Core computes hydrology and 1D/2D hydraulics; implemented NetCDF output feeds result analysis. K-DRUM Studio is in development and Flood Viewer is a release candidate. ChannelBed provides selective terrain support, River Viewer is complete with official distribution planned, and Estuary2DV is an optional Core-integrated sequential module driven by completed 1D results."
 };
 for(const [file,pairs] of Object.entries(changes)){
  if(file.startsWith('model-workflow'))continue;

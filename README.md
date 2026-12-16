@@ -33,8 +33,7 @@ Public K-DRUM research supports the following high-level capabilities:
 The current generation builds on the established rainfall-runoff core and organizes K-DRUM as a connected analysis environment:
 
 - **K-DRUM Core** — distributed rainfall-runoff, river-hydraulic and flood-inundation simulation engine
-- **K-DRUM Studio (in development)** — separate new integrated project/control/run/analysis development, not simply a renamed InputStudio or an official consolidated release.
-- **K-DRUM InputStudio** — spatial-input construction, guided project authoring, time series, terrain/river geometry, hydraulic structures, scenarios, consistency checks, and controlled engine-input generation
+- **K-DRUM Studio (in development)** — prepare spatial data and time series, edit terrain, river geometry and hydraulic structures, check inputs, configure scenarios, run K-DRUM Core and review results.
 - **K-DRUM FloodViewer** — integrated map and time-series analysis of hydrologic and hydraulic simulation results
 - **1D River Hydraulics Results Viewer** — development complete; links network, longitudinal/cross-section and time-series results. Official distribution is planned.
 - **K-DRUM ChannelBed** — reusable high-resolution terrain, river-geometry, and virtual channel-bed processing

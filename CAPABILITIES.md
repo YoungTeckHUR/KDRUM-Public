@@ -985,19 +985,19 @@ Analyze horizontal hydraulic outputs through spatial fields, inundation depth an
 
 [Unidata: NetCDF data model](https://docs.unidata.ucar.edu/netcdf-c/current/netcdf_data_model.html)
 
-### InputStudio 입력자료 작성·점검 / InputStudio input authoring & checks
+### K-DRUM Studio
 
 **도구 개발 중 / Tool in development**
 
-입력자료 탐색·편집·검사와 모의 실행·결과 연계를 지원하는 별도 도구입니다. 정식 배포 및 실제 통합시험 범위를 구분합니다.
+지형, 하천 단면, 관측 시계열을 프로젝트에 연결합니다. 입력자료의 일관성을 점검한 뒤 K-DRUM Core로 모의를 실행합니다.
 
-Separate tool for input browsing, editing, validation, run launch and result linkage; distinguish official release and tested integration.
+Link terrain, river cross sections and observed time series to a project. Check the inputs for consistency before running K-DRUM Core.
 
 입력 / Inputs: DEM·토지피복·토양·토심, 강우·기상, 하천·단면·구조물·경계. / Terrain, land cover, soil/depth, forcing, rivers, sections, structures and boundaries.
 
 산출물 / Outputs: 입력 프로젝트, 검사 결과와 엔진용 입력자료. / Authored projects, diagnostics and engine-compatible inputs.
 
-적용 조건 / Check: 새 K-DRUM Studio P11.10.11-dev는 공간정보 범례·실측단면–DEM 비교와 지도 캐시 보완의 후보 검사·Windows 빌드를 마쳤지만, Draft 상태로 정본에 병합되지 않았습니다. 기존 InputStudio와 정식 배포를 혼동하지 않습니다. / The new Studio P11.10.11-dev candidate passed scoped legend, surveyed-section/DEM comparison, map-cache and Windows build checks, but remains an unmerged draft. Distinguish it from the existing InputStudio and official releases.
+적용 조건 / Check: 모의 기간과 입력자료의 시간 범위가 맞는지 확인하세요. 사용 가능한 기능은 K-DRUM Studio의 버전과 배포 문서에서 확인할 수 있습니다. / Check that the input data cover the simulation period. Consult the release notes for the features available in your version of K-DRUM Studio.
 
 [K-DRUM: current capability status and scope](https://github.com/YoungTeckHUR/KDRUM-Public/blob/main/DEVELOPMENT_STATUS.md)
 

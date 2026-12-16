@@ -1137,19 +1137,19 @@
       "status": "ACTIVE DEVELOPMENT",
       "basis": "current-implementation",
       "ko": {
-        "summary": "기존 InputStudio는 공간입력·프로젝트 작성과 실행 전 정합성 점검을 담당합니다.",
+        "summary": "K-DRUM Studio에서 유역 자료를 편집하고 모의 조건을 설정한 뒤 계산을 실행하고 결과를 확인합니다.",
         "inputs": "DEM·토지피복·토양·토심, 강우·기상, 하천·단면·구조물·경계.",
-        "mechanism": "입력자료 탐색·편집·검사와 모의 실행·결과 연계를 지원하는 별도 도구입니다. 정식 배포 및 실제 통합시험 범위를 구분합니다.",
+        "mechanism": "지형, 하천 단면, 관측 시계열을 프로젝트에 연결합니다. 입력자료의 일관성을 점검한 뒤 K-DRUM Core로 모의를 실행합니다.",
         "outputs": "입력 프로젝트, 검사 결과와 엔진용 입력자료.",
-        "check": "새 K-DRUM Studio P11.10.11-dev는 공간정보 범례·실측단면–DEM 비교와 지도 캐시 보완의 후보 검사·Windows 빌드를 마쳤지만, Draft 상태로 정본에 병합되지 않았습니다. 기존 InputStudio와 정식 배포를 혼동하지 않습니다.",
+        "check": "모의 기간과 입력자료의 시간 범위가 맞는지 확인하세요. 사용 가능한 기능은 K-DRUM Studio의 버전과 배포 문서에서 확인할 수 있습니다.",
         "symbols": ""
       },
       "en": {
-        "summary": "The existing InputStudio focuses on spatial-input/project authoring and pre-run consistency.",
+        "summary": "Use K-DRUM Studio to edit basin data, configure and run simulations, and review results.",
         "inputs": "Terrain, land cover, soil/depth, forcing, rivers, sections, structures and boundaries.",
-        "mechanism": "Separate tool for input browsing, editing, validation, run launch and result linkage; distinguish official release and tested integration.",
+        "mechanism": "Link terrain, river cross sections and observed time series to a project. Check the inputs for consistency before running K-DRUM Core.",
         "outputs": "Authored projects, diagnostics and engine-compatible inputs.",
-        "check": "The new Studio P11.10.11-dev candidate passed scoped legend, surveyed-section/DEM comparison, map-cache and Windows build checks, but remains an unmerged draft. Distinguish it from the existing InputStudio and official releases.",
+        "check": "Check that the input data cover the simulation period. Consult the release notes for the features available in your version of K-DRUM Studio.",
         "symbols": ""
       },
       "equation": "",

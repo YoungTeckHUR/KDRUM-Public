@@ -183,12 +183,12 @@
     {
       "id": "related-tools",
       "ko": {
-        "question": "K-DRUM 계산엔진, InputStudio, FloodViewer와 Estuary2DV는 어떤 관계인가요?",
-        "answer": "K-DRUM Core는 유역 수문·1D 하천수리·2D 범람·양방향 연계를 계산합니다. 기존 InputStudio는 입력자료·프로젝트 구축을 담당하며 새 K-DRUM Studio는 프로젝트·제어·실행·분석을 통합하는 별도 개발 작업입니다. 1차원 하천 뷰어는 개발 완료되었으며 정식 배포 예정입니다. FloodViewer와 1D Viewer는 각각 평면·시계열 및 종단·횡단 결과분석 도구로, 엔진 개발 완료와 도구 공개 상태는 구분됩니다. NetCDF는 이미 사용하는 결과 저장 형식이고 Estuary2DV는 Core에 통합된 종·연직 2차원 하구 해석 모듈입니다."
+        "question": "K-DRUM Studio, Core, 두 뷰어와 Estuary2DV는 각각 어떤 역할을 하나요?",
+        "answer": "K-DRUM Studio에서 입력자료와 모의 조건을 편집하고 계산을 실행합니다. K-DRUM Core는 유역 수문, 하천 흐름과 범람을 계산합니다. Estuary2DV는 Core에 통합된 하구 종·연직 해석 모듈입니다. River Viewer에서는 하천 단면과 하구의 연직 분포를, Flood Viewer에서는 침수 범위와 수심을 확인합니다. 공식 배포 여부는 프로그램별로 확인하세요."
       },
       "en": {
-        "question": "How do the K-DRUM simulation engine, InputStudio, FloodViewer and Estuary2DV relate?",
-        "answer": "K-DRUM Core computes watershed hydrology, 1D hydraulics, 2D flooding and two-way exchange. Existing InputStudio prepares inputs/projects; new K-DRUM Studio is separate integrated project/control/run/analysis development. The 1D river viewer is development-complete, with official distribution planned. FloodViewer and the 1D Viewer interpret plan-view/time-series and profile/section results; engine completion and tool-release status are distinct. NetCDF is an implemented output format; Estuary2DV is an optional longitudinal–vertical estuary module maintained within Core."
+        "question": "How do K-DRUM Studio, Core, the two viewers and Estuary2DV work together?",
+        "answer": "Use K-DRUM Studio to edit inputs, set simulation conditions and run the model. K-DRUM Core computes watershed hydrology, river flow and flooding. Estuary2DV is the longitudinal and vertical estuary module in Core. River Viewer displays river sections and vertical estuary profiles. Flood Viewer maps flood extent and depth. Check the release status of each program."
       },
       "sources": [
         "development-status",
