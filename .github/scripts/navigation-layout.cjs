@@ -113,6 +113,6 @@ function compose(html,lang,{data}){
  resources=resources.replace('</ol><div class="resource-links">',`</ol><div class="resource-links"><a href="${pre}media.html?lang=${lang}">${L('발표자료·영상·이미지','Presentation, video and images')} ↗</a>`);
  const start=html.slice(0,html.indexOf('<header class="site-header">')).replace('<body>','<body data-navigation-layout="workspace">');
  const end=html.slice(html.indexOf('</main>')+7);
- return start.replace('</head>',`<link rel="stylesheet" href="${pre}assets/seomjin-preview/preview.css"><script defer src="${pre}assets/seomjin-preview/preview.js"></script></head>`)+header+'<main id="main">'+home+seomjin(L,pre)+model+programs.replace('<section ','<section data-workspace-page="programs" ')+s.research.replace('<section ','<section data-workspace-page="research" ')+resources.replace('<section ','<section data-workspace-page="download" ')+community.render(lang)+'\n</main>'+end;
+ return start.replace('</head>',`<link rel="stylesheet" href="${pre}assets/seomjin-preview/preview.css?v=training1"><script defer src="${pre}assets/seomjin-preview/preview.js"></script></head>`)+header+'<main id="main">'+home+seomjin(L,pre)+model+programs.replace('<section ','<section data-workspace-page="programs" ')+s.research.replace('<section ','<section data-workspace-page="research" ')+resources.replace('<section ','<section data-workspace-page="download" ')+community.render(lang)+'\n</main>'+end;
 }
 module.exports={capability,compose,asset,validateAssets};

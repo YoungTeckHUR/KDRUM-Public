@@ -61,3 +61,21 @@ body:has(#seomjin[open]){overflow:hidden}
  #home .hero .lead{margin-top:9px}
  #home .hero .actions{margin-top:14px}
 }
+
+#download {padding-block:clamp(28px,3.3vw,50px)}
+#download .download-layout {align-items:start;gap:clamp(28px,4.5vw,72px)}
+#download :is(p,li,h3,summary),.studio-development-note {word-break:keep-all;overflow-wrap:anywhere}
+#download .training-note {margin-top:24px;padding:20px 22px;background:#fff;border:1px solid #bfd9e1;border-left:4px solid #007974;border-radius:10px}
+#download .training-label {display:flex;align-items:center;flex-wrap:wrap;gap:6px 12px;font-size:14px;font-weight:700;color:#006962}
+#download .training-label span {border-radius:6px;background:#fff1d8;color:#784000;font-size:13px;padding:3px 9px}
+#download .training-note h3 {margin:10px 0 8px;font-size:clamp(19px,1.6vw,23px);line-height:1.4}
+#download .training-note p,#download .training-note li {font-size:15px;color:#324e62;line-height:1.65;margin:0}
+#download .training-note .training-use {margin-top:10px;color:#133e51;font-weight:600}
+#download .training-note details {margin-top:14px;border-top:1px solid #cddfe6}
+#download .training-note summary,.training-link {color:#005b8e;font-weight:700;font-size:15px;cursor:pointer}
+#download .training-note summary {padding:12px 0 0;min-height:40px}
+#download .training-note ul {margin:10px 0 0;padding-left:19px}
+#download .training-note li+li {margin-top:6px}
+.training-link {display:inline-block;margin-top:8px;text-underline-offset:4px}
+#download .training-note summary:focus-visible,.training-link:focus-visible {outline:3px solid #00747c;outline-offset:3px}
+@media(max-width:900px){#download .download-layout{grid-template-columns:minmax(0,1fr)}#download .training-note{margin-top:18px;padding:16px}#download .section-heading{margin-bottom:16px}}

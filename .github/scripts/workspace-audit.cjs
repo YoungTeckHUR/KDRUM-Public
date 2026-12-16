@@ -105,6 +105,20 @@ async function navigation(page,lang,width){
  await page.locator('#cap-ga .technical-details>summary').focus();await page.keyboard.press('Enter');assert.ok(await page.locator('#cap-ga .technical-details').evaluate(e=>e.open));await page.keyboard.press('Enter');
  await zoom(page,page.locator('#cap-ga .feature-reference-image'));
  for(const id of ['programs','research','download','community','home']){await page.locator('.workspace-nav [data-page-link="'+id+'"]').click();await page.locator('[data-workspace-page="'+id+'"]').waitFor({state:'visible'});assert.equal(await page.locator('[data-workspace-page]:visible').count(),1);assert.ok(await page.locator('[data-workspace-page="'+id+'"]').isVisible());if(id==='community'){assert.ok(await page.locator('#community .community-notice').isVisible());assert.equal(await page.locator('#community form').count(),0);assert.equal(await page.locator('#community .community-forum-link').getAttribute('href'),'https://github.com/YoungTeckHUR/KDRUM-Public/discussions');assert.equal(await page.locator('#community .community-forum-link').getAttribute('rel'),'noopener noreferrer');}await bounds(page,lang+' '+width+' '+id);}
+
+ await ready(page,home(lang)+'#programs');
+ await page.locator('#programs .training-link').click();
+ const training=page.locator('#download .training-note');
+ await training.waitFor({state:'visible'});
+ assert.ok((await training.innerText()).includes(lang==='ko'?'실자료 기반 가상 시험유역':'A synthetic basin based on real data'));
+ assert.ok((await training.locator('.training-use').innerText()).includes(lang==='ko'?'공식 관측값':'official observations'));
+ assert.equal(await training.locator('a[download]').count(),0);
+ await training.locator('summary').focus();
+ await page.keyboard.press('Enter');
+ assert.equal(await training.locator('li:visible').count(),4);
+ await bounds(page,'training data '+lang+' '+width);
+ await page.keyboard.press('Enter');
+ assert.equal(await training.locator('li:visible').count(),0);
  await ready(page,home(lang)+'#case-seomjin');assert.ok(await page.locator('#research').isVisible());assert.equal(await page.locator('#case-seomjin').evaluate(el=>el.open),true);assert.equal(await page.locator('#case-namgang500').evaluate(el=>el.open),false);assert.equal(await page.locator('.application-nav a').count(),4);await page.locator('.application-nav a[href="#case-namgang250"]').click();await page.waitForFunction(()=>document.getElementById('case-namgang250').open);assert.equal(await page.locator('#case-seomjin').evaluate(el=>el.open),false);
  const fine=page.locator('#case-namgang250');
  assert.equal(await page.locator('.practice-note').count(),47);
