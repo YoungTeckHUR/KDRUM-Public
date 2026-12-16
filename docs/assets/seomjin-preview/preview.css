@@ -1,4 +1,4 @@
-#home .hero{background:radial-gradient(ellipse at 77% 54%,#11485a,transparent 55%),linear-gradient(120deg,#091f36,#092a41) #091f36;color:#fff;padding:28px 0}
+#home .hero{background:radial-gradient(ellipse at 77% 54%,#11485a,transparent 55%),linear-gradient(120deg,#091f36,#092a41) #091f36;color:#fff;padding:18px 0}
 #home .hero-grid{align-items:center;gap:20px}
 #home .hero h1{color:#fff;margin:9px 0;line-height:1.23;letter-spacing:-.04em;font-size:clamp(30px,3.4vw,49px)}
 #home .hero h1 span,#home .hero .eyebrow{color:#68e7cf}
@@ -11,7 +11,7 @@
 #home .hero .primary:hover{background:#a0ffed}
 #home .hero .small a{color:#bce9ff}
 #home .hero .hero-image{position:relative;margin:0;text-align:center;min-width:0}
-#home .hero .hero-image img{display:block;width:100%;height:auto;max-height:350px;object-fit:contain;background:none}
+#home .hero .hero-image img{display:block;width:100%;height:auto;max-height:322px;object-fit:contain;background:none}
 #home .hero .hero-image figcaption{color:#c3dfec;margin:0;line-height:1.45;font-size:13px}
 #home #show-seomjin{display:inline-flex;align-items:center;gap:10px;padding:9px 17px;min-height:44px;border-radius:8px;background:#e3faf6;color:#09354a;font-weight:700;text-decoration:none;box-shadow:0 5px 14px #00172144;margin:0 0 6px}
 #home #show-seomjin:hover{background:white}
@@ -54,4 +54,10 @@ body:has(#seomjin[open]){overflow:hidden}
  html[lang=en] #home .hero h1{font-size:clamp(21px,6.8vw,29px)}
  html[lang=en] #home .hero .button{font-size:13px;padding-inline:7px}
  html[lang=en] #home .hero .actions{gap:6px}
+}
+@media(min-width:1024px){
+ html[lang=en] #home .hero h1{font-size:clamp(32px,3vw,42px)}
+ #home .home-topics article{padding-block:14px}
+ #home .hero .lead{margin-top:9px}
+ #home .hero .actions{margin-top:14px}
 }
