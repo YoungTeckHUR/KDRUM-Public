@@ -16,7 +16,7 @@ const sets=[{"t0":"2020-07-29T01:00:00","obs":[182.2,218.9,556.5,893.6,1157.1,76
 function install(id,k){
  const c=document.querySelector('#case-'+id+' .application-body');if(!c)return;
  const m=sets[k],tabs=[[0,1,2,3,4,5],[0,1,2],[6,2],[7,8,9,10]][k];
- let tab=tabs[0],dt=1200,zoom=0,si=0,unit=0,frame=0;
+ let tab=tabs[0],dt=1200,zoom=0,si=0,unit=0,frame=0,cursor=null,peakStart=0;
  const app=document.createElement('div');app.className='br';
  const archive=document.createElement('details');archive.className='br-archive';
  archive.innerHTML='<summary>'+L('기존 결과 그림과 검증 범위','Reference plots and verification scope')+'</summary>';
@@ -24,27 +24,31 @@ function install(id,k){
  while(app.nextElementSibling&&!app.nextElementSibling.matches('.resource-links'))archive.append(app.nextElementSibling);
  app.after(archive);
  function map(){
-  const caption=L('유역도','Basin map'),p=tab===1?1:tab===6?si:0;
+  const caption=L('유역도','Basin map');
   const labels=sites.slice();if(!k)labels[0]=L('섬진강댐','Seomjin Dam');
-  const options=k===0?[0,1]:k===2?[2,3,p<2?p:0]:[p];
-  const markers=options.map(j=>{const [x,y]=m.loc[j];return '<div class="br-place" style="left:'+x+'%;top:'+y+'%">'+action('pin',j,labels[j],p===j,'class="br-pin br-p'+j+'"')+'</div>'}).join('');
+  const markers=m.loc.map(([x,y],j)=>'<div class="br-place" style="left:'+x+'%;top:'+y+'%">'+action('pin',j,labels[j],false,'class="br-pin br-p'+j+'"')+'</div>').join('');
   return '<aside class="br-map"><strong>'+caption+' · '+[250,500,250][k]+' m</strong><div><span>N ↑</span><div class="br-terrain" style="--ratio:'+m.aspect+'"><img src="'+dir+'basin-'+k+'.jpg" loading="lazy" alt="'+L('지형 음영과 누적면적별 하천망','Relief and drainage network')+'">'+markers+'<div class="br-scale" style="width:'+2000/m.span+'%">20 km</div></div></div>'+note(L('음영은 지형, 파란 선은 상류 면적 10 km² 이상인 흐름 경로입니다.','Relief and flow paths draining at least 10 km².'))+'</aside>'
+ }
+ function hydroTitle(){return tab===0?L((k?'남강댐':'섬진강댐')+' 유입량', (k?'Namgang':'Seomjin')+' Dam inflow'):L('유역 출구 모의유량','Simulated basin outlet')}
+ function hydroControls(){
+  return '<div class="br-controls"><label>'+L('계산 간격','Model step')+' <select aria-label="'+L('계산 간격','Model step')+'">'+[600,1200,1800,3600].map(t=>'<option value="'+t+'" '+(dt===t?'selected':'')+'>'+F(t)+' s</option>').join('')+'</select></label>'+picks('zoom',L(['전체','첨두 48시간'],['Full','Peak 48 h']),zoom)+'</div>'+note(L('저장된 시험 결과를 전환합니다. 위의 실행시간은 1,200초 기준입니다.','Switch between existing runs. The timing above applies to 1,200 s.'));
  }
  function hydro(){
   const obs=tab===0,s=m.stats[dt],d=obs?m.sim[dt]:m.out[dt],b=obs?m.obs:[],n=d.length,pk=obs?s.q:s.r;
-  const start=zoom?Math.min(n-16-(k===0?1:0),Math.max(0,Math.floor(pk/3)-8)):0,end=zoom?start+15:n-1;
+  const start=zoom?peakStart:0,end=zoom?start+15:n-1;
+  const selected=cursor!==null&&cursor>=start&&cursor<=end?cursor:Math.floor(pk/3);
   const series=d.slice(start,end+1).concat(b.slice(start,end+1)),mx=Math.max(1,...series),tick=Math.pow(10,Math.floor(Math.log10(mx/4))),top=4*tick*Math.ceil(mx/4/tick);
   const left=68,rgt=654,bottom=228,X=j=>left+(j-start)*(rgt-left)/(end-start),Y=v=>bottom-v*186/top;
   const axis=(x,y,s,align='middle')=>'<text x="'+x+'" y="'+y+'" text-anchor="'+align+'">'+s+'</text>';
   const line=(a,o)=>'<polyline fill="none" stroke="'+(o?'#ab4919':'#00679b')+'" stroke-width="3.5" '+(o?'stroke-dasharray="7 4"':'')+' points="'+a.slice(start,end+1).map((v,j)=>X(j+start).toFixed(2)+','+Y(v).toFixed(2)).join(' ')+'"/>';
   const last=j=>Math.min(hours[k]-1,j*3+2);
-  const key=L('모의','Model'),ref=L('관측','Observed'),desc=obs?L((k?'남강댐':'섬진강댐')+' 유입량', (k?'Namgang':'Seomjin')+' Dam inflow'):L('유역 출구 모의유량','Simulated basin outlet');
+  const key=L('모의','Model'),ref=L('관측','Observed');
   let svg=axis(left,20,'m³/s','start')+axis(rgt,20,L('구간 종료 시각','Interval end')+' · KST','end');
   for(let j=0;j<=4;j++){const y=Y(top*j/4);svg+='<path d="M68 '+y+'H654" stroke="#c8d9e2"/>'+axis(61,y+6,F(top*j/4,top<4?2:top<40?1:0),'end')}
   for(let j=0;j<=3;j++){const h=start+Math.round(j*(end-start)/3);svg+=axis(X(h),258,stamp(m,last(h)).slice(0,8)+'h',j===0?'start':j===3?'end':'middle')}
   const stats=obs?readout([['RMSE',F(s.rmse,2)+' m³/s'],['NSE',F(s.nse,3)],[L('첨두 시차','Peak lag'),(s.diff>0?'+':'')+s.diff+' h']]):readout([[L('시간별 모의 첨두 시각','Hourly peak time'),stamp(m,s.r)+' KST'],[L('모의기간','Duration'),hours[k]+' h']]);
   const details=obs?note(L('시간별 '+hours[k]+'쌍으로 계산한 유입량 지표입니다. 첨두 시차는 모의 시각에서 관측 시각을 뺀 값입니다. 관측값 0인 '+(k?25:2)+'건을 포함하며 0값의 의미는 확인이 필요합니다.','Inflow scores use '+hours[k]+' hourly pairs. Peak lag is simulated minus observed time. The '+(k?25:2)+' reported zeros are included and require quality review.'))+note(k?L('NSE가 음수입니다. 이 기간에는 관측 평균을 적용할 때보다 모의값의 제곱오차 합이 큽니다.','Negative NSE indicates more squared error than using the observed mean during this period.'):L('별도 수위 비교의 RMSE는 '+F(s.stage,2)+' m입니다. 초기 수위와 저류량의 일관성을 점검해야 합니다.','Stage RMSE is '+F(s.stage,2)+' m. The initial stage and storage need a consistency check.')):note(L('출구 유량은 댐 유입량과 다른 지점의 모의 결과입니다.','The basin outlet and dam inflow refer to different locations.'));
-  return '<h4>'+desc+'</h4><div class="br-controls"><label>'+L('계산 간격','Model step')+' <select aria-label="'+L('계산 간격','Model step')+'">'+[600,1200,1800,3600].map(t=>'<option value="'+t+'" '+(dt===t?'selected':'')+'>'+F(t)+' s</option>').join('')+'</select></label>'+picks('zoom',L(['전체','첨두 48시간'],['Full','Peak 48 h']),zoom)+'</div>'+note(L('저장된 시험 결과를 전환합니다. 위의 실행시간은 1,200초 기준입니다.','Switch between existing runs. The timing above applies to 1,200 s.'))+'<div class="br-legend"><b>━ '+key+'</b>'+(obs?'<b>┄ '+ref+'</b>':'')+L('3시간 평균','3 h means')+(!zoom&&!k?L(' (마지막 2시간)',' (last bin 2 h)'):'')+'</div><svg class="br-chart" role="img" aria-label="'+desc+'" viewBox="0 0 675 270">'+svg+line(d,false)+(obs?line(b,true):'')+'<path class="br-hair" stroke="#18374a" stroke-dasharray="4 2"/><circle r="5" fill="#00679b"/>'+(obs?'<circle r="5" fill="#ab4919"/>':'')+'</svg><input type="range" min="'+start+'" max="'+end+'" value="'+Math.floor(pk/3)+'" aria-label="'+L('시각 선택','Select time')+'"><div class="br-read"></div>'+stats+details;
+  return '<div class="br-legend"><b>━ '+key+'</b>'+(obs?'<b>┄ '+ref+'</b>':'')+L('3시간 평균','3 h means')+(!zoom&&!k?L(' (마지막 2시간)',' (last bin 2 h)'):'')+'</div><svg class="br-chart" role="img" aria-label="'+hydroTitle()+'" viewBox="0 0 675 270">'+svg+line(d,false)+(obs?line(b,true):'')+'<path class="br-hair" stroke="#18374a" stroke-dasharray="4 2"/><circle r="5" fill="#00679b"/>'+(obs?'<circle r="5" fill="#ab4919"/>':'')+'</svg><input type="range" min="'+start+'" max="'+end+'" value="'+selected+'" aria-label="'+L('시각 선택','Select time')+'"><div class="br-read"></div>'+stats+details;
  }
  function track(){
   const range=app.querySelector('input'),svg=app.querySelector('svg'),lo=+range.min,hi=+range.max;
@@ -56,18 +60,22 @@ function install(id,k){
    const s=stamp(m,Math.min(hours[k]-1,j*3+2))+' KST  ·  '+L('모의 ','Model ')+F(a[j],1)+(b.length?L('  /  관측 ','  /  Observed ')+F(b[j],1):'')+' m³/s';
    app.querySelector('.br-read').textContent=s;range.setAttribute('aria-valuetext',s)
   }
-  range.oninput=move;move();
-  svg.onpointerdown=e=>{const rect=svg.getBoundingClientRect();range.value=lo+Math.round(((e.clientX-rect.left)/rect.width*675-68)*(hi-lo)/586);move()};
+  function selectTime(){cursor=+range.value;move()}
+  range.oninput=selectTime;move();
+  svg.onpointerdown=e=>{const rect=svg.getBoundingClientRect();range.value=lo+Math.round(((e.clientX-rect.left)/rect.width*675-68)*(hi-lo)/586);selectTime()};
+ }
+ function balanceControls(){
+  return '<h4>'+L('유역 물수지','Basin water balance')+' · '+hours[k]+' h</h4>'+picks('unit',L(['백만 m³','평균 수심 mm'],['Million m³','Mean depth mm']),unit);
  }
  function balance(){
   const [r,o,s,res]=m.wb,div=unit?areas[k]*1000:1e6;
   const labels=L(['유역 강우','출구 유출','저류량 변화'],['Precipitation','Outflow','Storage change']);
-  return '<h4>'+L('유역 물수지','Basin water balance')+' · '+hours[k]+' h</h4>'+picks('unit',L(['백만 m³','평균 수심 mm'],['Million m³','Mean depth mm']),unit)+[r,o,s].map((v,j)=>'<div class="br-volume"><span>'+labels[j]+'</span><strong>'+F(v/div,3)+'</strong></div><div class="br-bar"><i style="width:'+v/r*100+'%;background:'+['#23475f','#0874ab','#14806e'][j]+'"></i></div>').join('')+readout([[L('계산 잔차','Residual'),F(res,2)+' m³'],[L('강우량 대비','Of rainfall'),F(100*res/r,6)+'%']])+note(L('이 시험에서 잔차는 강우 체적에서 출구 유출체적과 저류량 변화를 뺀 값입니다. 시간단계별 적분값을 사용하며 막대는 반올림했습니다.','For this run the residual is precipitation minus outflow minus storage change. It uses step-integrated volumes before display rounding.'))
+  return [r,o,s].map((v,j)=>'<div class="br-volume"><span>'+labels[j]+'</span><strong>'+F(v/div,3)+'</strong></div><div class="br-bar"><i style="width:'+v/r*100+'%;background:'+['#23475f','#0874ab','#14806e'][j]+'"></i></div>').join('')+readout([[L('계산 잔차','Residual'),F(res,2)+' m³'],[L('강우량 대비','Of rainfall'),F(100*res/r,6)+'%']])+note(L('이 시험에서 잔차는 강우 체적에서 출구 유출체적과 저류량 변화를 뺀 값입니다. 시간단계별 적분값을 사용하며 막대는 반올림했습니다.','For this run the residual is precipitation minus outflow minus storage change. It uses step-integrated volumes before display rounding.'))
  }
  function peaks(){
   return '<h4>'+L('2025년 7월 19일 시간별 모의 첨두','Hourly simulated peaks on 19 July 2025')+'</h4>'+m.peaks.map((r,j)=>action('station',j,sites[j]+' · '+r[2].slice(6)+' KST <b>'+F(r[1],2)+' m³/s</b><i style="width:'+90*r[1]/m.peaks[0][1]+'%"></i>',si===j,'class="br-station"')).join('')+note(L('지점 선택 시 유역도에서 위치를 확인할 수 있습니다. 댐과 출구는 인접해 선택한 지점만 표시합니다. 이 시험은 동일 기간 관측자료와의 비교를 포함하지 않습니다.','Select a station to locate it on the map. Closely spaced dam and outlet markers alternate. This run has no matched observation comparison.'))
  }
- function images(){
+ function images(controlsOnly=false){
   const f=frame;let src='',buttons='',intro='',desc='',facts='';
   if(tab===3||tab===4){
    const pro=tab===3;
@@ -86,26 +94,82 @@ function install(id,k){
    intro=L('좌안 근사 지형과 합성 외해 경계조건을 사용한 72시간 연구계산입니다. 실제 하구 전체 단면과 관측자료에 대한 검증은 별도입니다.','The 72 h study used approximate left-bank geometry and a synthetic offshore boundary. Full-section and field validation are separate tasks.');
    desc=L(['24, 48, 72시간의 염분 분포입니다. 왼쪽은 전체 구간, 오른쪽은 하구 확대도입니다.','양의 유속은 하류 방향, 음의 유속은 상류 방향입니다. 같은 시각의 표층과 저층을 비교합니다.','28시간과 67시간의 염수 침입 범위와 저층 역류를 비교합니다.','72시간 동안 염수 침입 거리와 상·하층의 밀도 차이가 어떻게 변했는지 보여 줍니다.'],['Salinity at 24, 48 and 72 h. Full reach at left, estuary detail at right.','Positive velocities point downstream. Compare surface and bottom flow at matching times.','Compare salt intrusion and bottom flow reversal at 28 and 67 h.','Intrusion length and the surface-to-bottom density difference over 72 h.'])[tab-7];
   }
+  if(controlsOnly)return '<h4>'+vars[tab]+'</h4>'+note(intro)+buttons;
   const title=vars[tab]+' · '+desc;
-  return '<h4>'+vars[tab]+'</h4>'+note(intro)+buttons+'<a class="br-image" data-enlarge data-caption="'+title+'" href="'+src+'"><img src="'+src+'" alt="'+title+'">'+L('그림 확대','Enlarge')+' ↗</a>'+facts+note(desc)
+  return '<a class="br-image" data-enlarge data-caption="'+title+'" href="'+src+'"><img src="'+src+'" alt="'+title+'">'+L('그림 확대','Enlarge')+' ↗</a>'+facts+note(desc)
  }
- function render(){
-  const plain=tab<3||tab===6;
-  app.innerHTML='<div class="br-tabs" role="group" aria-label="'+L('결과 선택','Choose result')+'">'+tabs.map(t=>action('tab',t,vars[t],t===tab)).join('')+'</div>'+(plain?'<div class="br-date">'+dates[k]+' KST · '+hours[k]+' h · DT '+F(tab<2?dt:1200)+' s</div><div class="br-layout">'+map()+'<div class="br-panel">'+(tab<2?hydro():tab===2?balance():peaks())+'</div></div>':'<div class="br-panel">'+images()+'</div>');
-  if(tab<2)track()
+ // The tabs, map and active controls stay mounted while the result changes.
+ const plain=t=>t<3||t===6;
+ app.innerHTML='<div class="br-tabs" role="group" aria-label="'+L('결과 선택','Choose result')+'">'+tabs.map(t=>action('tab',t,vars[t],t===tab)).join('')+'</div>';
+ const date=document.createElement('div'),layout=document.createElement('div'),panel=document.createElement('div');
+ date.className='br-date';panel.className='br-panel';
+ if(k!==3)layout.innerHTML=map();
+ const terrain=layout.querySelector('.br-map');
+ layout.append(panel);app.append(date,layout);
+ function mark(mode,value){
+  for(const b of app.querySelectorAll('[data-mode="'+mode+'"]'))b.setAttribute('aria-pressed',String(+b.dataset.choice===value));
+ }
+ function updateStation(){
+  const active=tab===6?si:tab===1?1:0;
+  mark('pin',active);mark('station',si);
+  for(const pin of layout.querySelectorAll('.br-pin')){
+   const n=+pin.dataset.choice;
+   // Nearby dam and outlet markers overlap on the Namgang maps.
+   if(k===1)pin.parentElement.hidden=n!==active;
+   if(k===2&&n<2)pin.parentElement.hidden=n!==(active===1?1:0);
+  }
+ }
+ function updateResult(){
+  if(plain(tab))date.textContent=dates[k]+' KST · '+hours[k]+' h · DT '+F(tab<2?dt:1200)+' s';
+  const result=panel.querySelector('.br-result');
+  if(!result)return;
+  result.innerHTML=tab<2?hydro():tab===2?balance():images();
+  if(tab<2)track();
+ }
+ function peakWindow(){
+  const pk=tab===0?m.stats[dt].q:m.stats[dt].r;
+  return Math.min(m.sim[dt].length-16-(k===0?1:0),Math.max(0,Math.floor(pk/3)-8));
+ }
+ function showTab(){
+  if(tab<2&&zoom)peakStart=peakWindow();
+  mark('tab',tab);
+  layout.classList.toggle('br-layout',plain(tab));
+  date.hidden=!plain(tab);
+  if(terrain)terrain.hidden=!plain(tab);
+  let controls;
+  if(tab<2){
+   const title=hydroTitle();
+   controls='<h4>'+title+'</h4>'+hydroControls();
+  }else if(tab===2)controls=balanceControls();
+  else if(tab===6)controls=peaks();
+  else controls=images(true);
+  panel.innerHTML=controls+(tab===6?'':'<div class="br-result"></div>');
+  updateStation();updateResult();
  }
  app.onclick=e=>{
   const btn=e.target.closest('button[data-mode]');if(!btn)return;
   const key=btn.dataset.mode,n=+btn.dataset.choice;
-  if(key==='tab'){tab=n;frame=0;zoom=0}
-  if(key==='zoom')zoom=n;
+  if(key==='tab'||key==='pin'||key==='station'){
+   const next=key==='tab'?n:k===2?6:n;
+   if(key!=='tab'&&k===2)si=n;
+   if(next===tab){updateStation();return}
+   tab=next;frame=0;showTab();return;
+  }
+  if(btn.getAttribute('aria-pressed')==='true')return;
+  if(key==='zoom'){
+   zoom=n;
+   if(zoom)peakStart=peakWindow();
+  }
   if(key==='frame')frame=n;
   if(key==='unit')unit=n;
-  if(key==='station'||key==='pin'){if(k===2){si=n;tab=6}else tab=n}
-  render();app.querySelector('[data-mode="'+key+'"][data-choice="'+n+'"]')?.focus({preventScroll:true});
+  mark(key,n);updateResult();
  };
- app.onchange=e=>{if(e.target.matches('select')){dt=+e.target.value;render();app.querySelector('select').focus({preventScroll:true})}};
- render()
+ app.onchange=e=>{
+  if(!e.target.matches('select')||dt===+e.target.value)return;
+  cursor=+panel.querySelector('input[type="range"]').value;
+  dt=+e.target.value;updateResult();
+ };
+ showTab()
 }
 ['seomjin','namgang500','namgang250','nakdong'].forEach(install);
 const stop=()=>document.querySelectorAll('.practice-note video').forEach(v=>{if(!v.closest('details').open||v.closest('.capability').hidden)v.pause()});

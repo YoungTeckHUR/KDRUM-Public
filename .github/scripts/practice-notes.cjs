@@ -65,5 +65,5 @@ exports.apply=(html,lang)=>{
   return prefix+'<details class="practice-note"'+(more[id]?' open':'')+'><summary><span>'+L('개발자 기술 해설','Engineering notes')+'</span> '+escape(heading)+'</summary><div><p>'+escape(body)+'</p>'+(more[id]?'<p>'+more[id]+'</p>':'')+clip+'</div></details>';
  });
  if(seen.size!==rows.size||rows.size!==47)throw Error('Feature coverage');
- return out.replace('href="#overview">'+L('모형과 기능 살펴보기','Explore the model')+' →</a></div>',m=>m.slice(0,-6)+'<a class="button" href="#research">'+L('실유역 적용사례','Basin applications')+' →</a></div>').replaceAll('?v=cases1','?v=practice1').replace('</head>','<script defer src="'+pre+'assets/basin-results.js?v=1"></script></head>');
+ return out.replace('href="#overview">'+L('모형과 기능 살펴보기','Explore the model')+' →</a></div>',m=>m.slice(0,-6)+'<a class="button" href="#research">'+L('실유역 적용사례','Basin applications')+' →</a></div>').replaceAll('?v=cases1','?v=basin2').replace('</head>','<script defer src="'+pre+'assets/basin-results.js?v=2"></script></head>');
 };
