@@ -36,7 +36,7 @@
     '지표수·지하수 연계':['RESEARCH APPLICATION','연구 적용'],
     '산불·극한호우':['RESEARCH APPLICATION','연구 적용'],
     'K-DRUM Core':['MIXED MATURITY','통합 개발'],
-    'InputStudio':['ACTIVE DEVELOPMENT','개발 중'],
+    'K-DRUM Studio':['ACTIVE DEVELOPMENT','개발 중'],
     'ChannelBed':['ACTIVE DEVELOPMENT','개발 중'],
     '통합 출력':['ACTIVE DEVELOPMENT','개발 중'],
     'Estuary2DV':['EXPERIMENTAL','실험 연구'],

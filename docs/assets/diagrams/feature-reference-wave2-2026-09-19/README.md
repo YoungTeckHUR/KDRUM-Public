@@ -53,7 +53,7 @@ The bilingual homepage now provides an inline reference for 26 capabilities, rel
 | ST, OpenMP & MPI execution (`parallel`) | inline | parallel-computation |
 | NetCDF integrated output (`netcdf`) | linked | @program-workflow |
 | FloodViewer (`viewer`) | linked | @program-workflow |
-| InputStudio (`inputstudio`) | linked | @program-workflow |
+| K-DRUM Studio (`inputstudio`) | linked | @program-workflow |
 | Estuary2DV (`estuary`) | inline | estuary-vertical-section |
 | 1D River Hydraulics Results Viewer (`river-viewer`) | inline | river-result-views |
 

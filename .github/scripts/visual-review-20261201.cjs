@@ -237,8 +237,6 @@ function makeAPI(D,featureMap,galleryMap,directory,correctCopy){
    const title=old.match(/<h3>([\s\S]*?)<\/h3>/)[1],a=image(key,lang,pre);
    html=html.replace(re,`<article class="media-card concept-card reviewed-figure" id="concept-${id}" data-reviewed-visual="${key}"><a href="${a.src}" ${attr(a)} aria-label="${esc(L("그림 크게 보기","Enlarge diagram"))}">${img(a)}</a><div class="media-body"><h3>${title}</h3><p>${esc(a.caption)}</p><div class="concept-links"><a href="${a.src}" ${attr(a)}>${L("크게 보기 ↗","Enlarge ↗")}</a><a href="#cap-${id}">${L("관련 기능 →","Capability →")}</a></div></div></article>`);
   }
-  // Use the reviewed alt text as the short reading cue, the full caption is already visible under the figure.
-  html=html.split(/(?=<details class="capability" id="cap-)/).map(part=>{const id=part.match(/^<details class="capability" id="cap-([^"]+)"/)?.[1];if(!featureMap[id])return part;const a=asset(id,lang,pre);return part.replace(/(<div class="figure-reading"><h4>[^<]*<\/h4><p>)[\s\S]*?(<\/p><\/div>)/,(_,x,y)=>x+esc(a.alt)+y);}).join("");
   // Backwater is a distinct explanation, not an assertion about model validation.
   const back=ko?"배수위 영향과 역류는 다릅니다":"Backwater does not necessarily imply reverse flow";
   const needle=new RegExp("(<h3>"+back+"<\\/h3><p>[\\s\\S]*?<\\/p>)");

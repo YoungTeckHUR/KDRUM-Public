@@ -928,8 +928,8 @@
     },
     {
       "id": "inputstudio",
-      "titleKo": "InputStudio 입력자료 작성·점검",
-      "titleEn": "InputStudio input authoring & checks",
+      "titleKo": "K-DRUM Studio",
+      "titleEn": "K-DRUM Studio",
       "equation": "",
       "equationType": "not-applicable",
       "family": "support",
@@ -941,8 +941,8 @@
       "wetdry": "Not independently applicable / 독립 적용 없음",
       "conservation": "Preserve units, domains, time and ledger meaning / 단위·영역·시간·수지 의미 보존",
       "parallel": "Tool-specific; not inferred from Core parallel build / 도구별, Core 빌드에서 추정하지 않음",
-      "activationKo": "입력자료 탐색·편집·검사와 모의 실행·결과 연계를 지원하는 별도 도구입니다. 정식 배포 및 실제 통합시험 범위를 구분합니다.",
-      "activationEn": "Separate tool for input browsing, editing, validation, run launch and result linkage; distinguish official release and tested integration.",
+      "activationKo": "지형, 하천 단면, 관측 시계열을 프로젝트에 연결합니다. 입력자료의 일관성을 점검한 뒤 K-DRUM Core로 모의를 실행합니다.",
+      "activationEn": "Link terrain, river cross sections and observed time series to a project. Check the inputs for consistency before running K-DRUM Core.",
       "reviewLevel": "website description checked; external application source NOT VERIFIED",
       "runtimeValidation": "NOT RUN in this website audit; prior trials are not universal field validation",
       "distribution": "NOT VERIFIED against the current official installer"

@@ -53,8 +53,8 @@
       "id": "platform",
       "ko": "입력·실행·결과도구",
       "en": "Input, execution & result tools",
-      "descKo": "InputStudio의 공간입력 구축·프로젝트 작성·점검, 병렬실행, NetCDF 출력과 결과 Viewer를 하나의 사용자 작업흐름으로 연결합니다.",
-      "descEn": "Connect InputStudio spatial-input construction, project authoring and checks, execution modes, NetCDF output and result viewers as one user workflow."
+      "descKo": "K-DRUM Studio에서 입력자료를 준비하고 모의를 실행한 뒤 뷰어에서 NetCDF 결과를 확인합니다.",
+      "descEn": "Prepare inputs and run simulations in K-DRUM Studio, then explore NetCDF results in the viewers."
     }
   ],
   "items": [
@@ -1305,10 +1305,10 @@
       "s": "ACTIVE DEVELOPMENT",
       "kind": "platform",
       "v": "studio",
-      "ko": "InputStudio 입력자료 작성·점검",
-      "en": "InputStudio input authoring & checks",
-      "sumKo": "기존 InputStudio는 공간입력·프로젝트 작성과 실행 전 정합성 점검을 담당합니다.",
-      "sumEn": "The existing InputStudio focuses on spatial-input/project authoring and pre-run consistency.",
+      "ko": "K-DRUM Studio",
+      "en": "K-DRUM Studio",
+      "sumKo": "K-DRUM Studio에서 유역 자료를 편집하고 모의 조건을 설정한 뒤 계산을 실행하고 결과를 확인합니다.",
+      "sumEn": "Use K-DRUM Studio to edit basin data, configure and run simulations, and review results.",
       "stepsKo": [
         "원자료",
         "프로젝트 작성·점검",
@@ -1319,14 +1319,14 @@
         "project authoring + checks",
         "K-DRUM inputs"
       ],
-      "nowKo": "InputStudio 입력자료 작성·점검: 도구 개발 중.",
-      "nowEn": "InputStudio input authoring & checks: Tool in development.",
-      "detailKo": "입력자료 탐색·편집·검사와 모의 실행·결과 연계를 지원하는 별도 도구입니다. 정식 배포 및 실제 통합시험 범위를 구분합니다.",
-      "detailEn": "Separate tool for input browsing, editing, validation, run launch and result linkage; distinguish official release and tested integration.",
+      "nowKo": "K-DRUM Studio: 도구 개발 중.",
+      "nowEn": "K-DRUM Studio: Tool in development.",
+      "detailKo": "지형, 하천 단면, 관측 시계열을 프로젝트에 연결합니다. 입력자료의 일관성을 점검한 뒤 K-DRUM Core로 모의를 실행합니다.",
+      "detailEn": "Link terrain, river cross sections and observed time series to a project. Check the inputs for consistency before running K-DRUM Core.",
       "diagram": null,
       "diagramCaptionKo": null,
       "diagramCaptionEn": null,
-      "searchTerms": "시나리오 scenario base domain face mask"
+      "searchTerms": "스튜디오 입력자료 작성 점검 입력편집 모의 실행 input authoring checks scenario 시나리오 base domain face mask"
     },
     {
       "id": "estuary",

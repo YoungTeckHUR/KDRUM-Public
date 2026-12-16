@@ -22,3 +22,15 @@ require('./current-content.cjs').validate(data);
 assert.ok(fs.readFileSync(path.join(root,'DEVELOPMENT_STATUS.md'),'utf8').includes(require('../../docs/assets/capability-review.json').revision));
 require('./current-content-audit.cjs');
 console.log('PASS static routes, local assets, stable capability IDs/statuses, reviewed public labels/groups, bilingual descriptions, separate unpublished viewer, 47 entries, 12 diagrams, one runtime');
+
+// Studio branding. Keep the lowercase inputstudio identifier for existing deep links.
+const studio=data.items.find(item=>item.id==='inputstudio');
+for(const lang of ['ko','en']){
+ assert.equal(studio[lang],'K-DRUM Studio');
+ const html=fs.readFileSync(path.join(docs,lang==='ko'?'ko/index.html':'index.html'),'utf8');
+ assert.ok(html.includes('id="cap-inputstudio"')&&html.includes('href="#cap-inputstudio"'));
+ const diagram=fs.readFileSync(path.join(docs,'assets/diagrams/program-workflow-'+lang+'.svg'),'utf8');
+ assert.ok(diagram.includes('>K-DRUM Studio</text>'));
+ assert.doesNotMatch(html+diagram,/Input[ _-]*[Ss]tudio|INPUT[ _-]*STUDIO|K-DRUM K-DRUM/);
+}
+assert.doesNotMatch(fs.readFileSync(path.join(docs,'seo-kdrum.html'),'utf8'),/Input[ _-]*[Ss]tudio|INPUT[ _-]*STUDIO/);

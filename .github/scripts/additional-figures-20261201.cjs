@@ -20,9 +20,6 @@ function makeAPI(metadata){
    const re=/<figure class="figure feature-reference(?: [^"]*)?"[^>]*>[\s\S]*?<\/figure>/;
    if(re.test(part)){part=part.replace(re,()=>replacement);}
    else{const marker=/<div class="feature-answer">[\s\S]*?<\/div>/;if(!["dam-scenario","junction","rain-qc","run-report","subcal"].includes(id)||!marker.test(part))throw Error("Expected existing primary figure: "+id);part=part.replace(marker,s=>s+replacement);}
-   const reading=/<div class="figure-reading"><h4>[^<]*<\/h4><p>[\s\S]*?<\/p><\/div>/;
-   const cue=`<div class="figure-reading"><h4>${ko?"그림에서 볼 부분":"Reading the illustration"}</h4><p>${esc(a.alt)}</p></div>`;
-   if(reading.test(part))part=part.replace(reading,()=>cue);else{const intro=/<details class="technical-details"><summary>[^<]*<\/summary>/;if(!intro.test(part))throw Error("Missing technical details: "+id);part=part.replace(intro,s=>s+cue);}
    return part;
   }).join("");
   for(const id of ids)if(counts[id]!==1)throw Error("Missing or duplicate capability "+id);

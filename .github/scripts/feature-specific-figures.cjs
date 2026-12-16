@@ -4,12 +4,12 @@ const {frame,text,rect,line,route,box}=require('./build-feature-reference-svg.cj
 const directory='assets/diagrams/feature-specific/';
 const captions={
  'finite-volume':['셀의 저장 변화는 경계 유량과 소스의 합으로 결정됩니다. 내부 경계의 같은 유량이 이웃 셀에 반대 부호로 작용합니다.','Cell storage changes with face discharges and sources. A shared internal discharge has opposite signs in neighboring cells.'],
- 'flood-extras':['왼쪽은 계산 셀의 포함 여부, 오른쪽은 포함된 셀 사이의 연결 조건입니다. 같은 활성 셀도 경계 조건에 따라 연결이 달라집니다. 벽·개방만 표시한 개념 예시이며 지원 조건은 해석 경로마다 확인합니다.','The left panel selects computational cells; the right sets connections between active cells. The same cells can have different edge conditions. Wall/open examples are conceptual; check support for the selected solver.'],
- 'rain-methods':['관측소 강우를 IDW 거리 가중으로 계산격자에 배분하는 과정을 설명합니다. 실제 관측값·계산값은 표시하지 않습니다.','Illustrates station rainfall mapped to model cells with IDW distance weighting; no observed or calculated values are shown.'],
- 'wb-1d2d':['같은 교환량이 두 영역에 반대 부호로 기록되는 관계입니다. 월류와 복귀를 나누어 읽으세요.','Read opposite signed entries for the same exchange volume, separating overflow and return flow.'],
- netcdf:['파일별 좌표·시간·변수·단위를 확인한 뒤 비교합니다. 공통 파일 형식이 같은 격자나 시각을 뜻하지는 않습니다.','Inspect coordinates, times, variables and units per file. A shared format does not imply a shared grid or timestamps.'],
- viewer:['평면 지도에서 고른 위치와 시간 변화를 연결해 읽는 개념입니다. 실제 화면이나 계산 결과는 아닙니다.','Connect a location on a plan-view map with its time variation. This is not a software screenshot or a simulation result.'],
- inputstudio:['원자료를 프로젝트로 구성하고 검사한 뒤 엔진 입력으로 전달하는 역할입니다. 실제 편집 화면은 아닙니다.','Organize source data into a project, check it and prepare engine inputs. This is not an editor screenshot.']
+ 'flood-extras':['왼쪽은 계산에 포함할 격자, 오른쪽은 격자 사이의 연결을 나타냅니다. 경계를 벽으로 설정하거나 열어 두면 물의 이동 경로가 달라집니다. 지원하는 경계 조건은 해법에 따라 다릅니다.','The left panel shows active cells. The right shows how walls and open boundaries change the flow paths between them. Available conditions depend on the solver.'],
+ 'rain-methods':['격자에 가까운 관측소일수록 강우량 계산에 더 큰 가중치를 둡니다.','Inverse distance weighting gives nearby stations more influence on rainfall in each grid cell.'],
+ 'wb-1d2d':['물이 하천에서 범람원으로 넘어가면 하천에는 유출로, 범람원에는 유입으로 기록됩니다. 되돌아올 때는 부호가 바뀝니다.','Overflow counts as a loss from the river and a gain to the floodplain. Return flow reverses the signs.'],
+ netcdf:['같은 NetCDF 형식이라도 격자와 시각이 다를 수 있어 좌표, 시간, 변수와 단위를 먼저 비교합니다.','NetCDF files may use different grids and times. Compare coordinates, times, variables and units before combining results.'],
+ viewer:['지도에서 지점을 선택하면 해당 위치의 값이 시간에 따라 어떻게 변하는지 그래프로 확인할 수 있습니다.','Selecting a location on the map shows how its value changes over time.'],
+ inputstudio:['원자료를 프로젝트에 모아 오류를 점검하고 모의에 필요한 입력파일을 만듭니다.','Studio organizes the source data into a project, checks for errors and prepares the simulation inputs.']
 };
 function diagram(id,lang){const L=(k,e)=>lang==='ko'?k:e;let body,title,subtitle;
  if(id==='finite-volume'){

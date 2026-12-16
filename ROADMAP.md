@@ -16,9 +16,9 @@ See the [current Core development and validation update](DEVELOPMENT_UPDATE_2026
 
 ## Further work / 후속 개선
 
-Refine computational performance and diagnostics without conflating speed with numerical accuracy. Expand basin-specific application evidence through measured geometry, observed stage/flow and inundation comparisons. Improve user-facing setup, error recovery and result interpretation in the new K-DRUM Studio, keeping prior InputStudio and separate Viewer provenance clear.
+Refine computational performance and diagnostics without conflating speed with numerical accuracy. Expand basin-specific application evidence through measured geometry, observed stage/flow and inundation comparisons. Improve user-facing setup, error recovery and result interpretation in K-DRUM Studio and keep the two viewers available as separate applications.
 
-계산 효율·진단·사용성을 개선하고 유역별 단면·관측자료·침수 비교 사례를 확충합니다. 새 K-DRUM Studio의 프로젝트·제어·실행·분석 연결은 별도 도구 개발 과제입니다.
+계산 효율·진단·사용성을 개선하고 유역별 단면·관측자료·침수 비교 사례를 확충합니다. K-DRUM Studio에서 프로젝트 작성부터 모의 실행과 결과 확인까지 이어지는 과정을 개선합니다.
 
 ## Research / 연구 기능
 

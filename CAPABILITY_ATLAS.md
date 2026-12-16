@@ -94,16 +94,16 @@ Implementation completion, application/observation-based validation and official
 | [단일·병렬계산(OpenMP·MPI)](https://youngteckhur.github.io/KDRUM-Public/ko/#cap-parallel) / [Serial & parallel execution (OpenMP/MPI)](https://youngteckhur.github.io/KDRUM-Public/#cap-parallel) | 구현 · 성능 개선 / Implemented · performance refinement | 계산 작업을 병렬 배분하고 실행 경로별 결과 일관성과 성능을 비교합니다. / Distributes computational work and compares consistency and performance across execution paths. |
 | [NetCDF 통합 결과 출력](https://youngteckhur.github.io/KDRUM-Public/ko/#cap-netcdf) / [Integrated NetCDF output](https://youngteckhur.github.io/KDRUM-Public/#cap-netcdf) | 구현 완료 / Implemented | 수문·수리 결과를 변수·단위·좌표·시간 정보와 함께 NetCDF로 기록합니다. / Stores hydrologic/hydraulic outputs in NetCDF with variables, units, coordinates and time metadata. |
 | [FloodViewer 결과 분석](https://youngteckhur.github.io/KDRUM-Public/ko/#cap-viewer) / [FloodViewer result analysis](https://youngteckhur.github.io/KDRUM-Public/#cap-viewer) | 공개 준비 중 / Release candidate | 계산 결과의 지도와 시계열을 연결해 침수 전개·수심·유속을 읽습니다. / Links result maps and time series to examine inundation, depth and velocity. |
-| [InputStudio 입력자료 작성·점검](https://youngteckhur.github.io/KDRUM-Public/ko/#cap-inputstudio) / [InputStudio input authoring & checks](https://youngteckhur.github.io/KDRUM-Public/#cap-inputstudio) | 도구 개발 중 / Tool in development | 기존 InputStudio는 공간입력·프로젝트 작성과 실행 전 정합성 점검을 담당합니다. / The existing InputStudio focuses on spatial-input/project authoring and pre-run consistency. |
+| [K-DRUM Studio (한국어)](https://youngteckhur.github.io/KDRUM-Public/ko/#cap-inputstudio) / [English](https://youngteckhur.github.io/KDRUM-Public/#cap-inputstudio) | 도구 개발 중 / Tool in development | K-DRUM Studio에서 유역 자료를 편집하고 모의 조건을 설정한 뒤 계산을 실행하고 결과를 확인합니다. / Use K-DRUM Studio to edit basin data, configure and run simulations, and review results. |
 | [1D 하천수리 결과 분석 Viewer](https://youngteckhur.github.io/KDRUM-Public/ko/#cap-river-viewer) / [1D river-hydraulics results viewer](https://youngteckhur.github.io/KDRUM-Public/#cap-river-viewer) | 개발 완료 · 정식 배포 예정 / Complete · official distribution planned | 개발 완료된 1차원 하천 뷰어로 하천망·종단면·횡단면·시계열을 연동하여 결과를 분석합니다. 정식 배포는 예정입니다. / The completed 1D river viewer links network, profile, cross-section and time-series results. Official distribution is planned. |
 
 ## 함께 읽기 / Related information
 
 [이론·방법론](TECHNICAL_METHODS.md) · [상태와 적용 범위](DEVELOPMENT_STATUS.md) · [공식 다운로드 목록](https://www.water.or.kr/kor/board/index.do?bid=BD_00026&menuId=15_126_128&mode=list)
 
-새 K-DRUM Studio는 기존 InputStudio의 단순 명칭 변경이 아니라 별도 통합 작업환경 개발입니다. 입력도구·Viewer의 개발/공개 상태와 수리엔진의 개발 완료를 혼동하지 않습니다.
+K-DRUM Studio와 두 뷰어는 각각 실행할 수 있습니다. 공식 배포 여부는 프로그램별로 확인하세요.
 
-New K-DRUM Studio is separate integrated-workflow development, not a renaming of InputStudio. GUI/public-release status is independent from hydraulic-engine completion.
+K-DRUM Studio and the two viewers run independently. Check the release status of each program.
 
 ## Thermal extension / 수온 확장
 
