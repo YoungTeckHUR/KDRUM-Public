@@ -1,4 +1,4 @@
-#home .hero{background:radial-gradient(ellipse at 77% 54%,#11485a,transparent 55%),linear-gradient(120deg,#091f36,#092a41);color:#fff;padding:28px 0}
+#home .hero{background:radial-gradient(ellipse at 77% 54%,#11485a,transparent 55%),linear-gradient(120deg,#091f36,#092a41) #091f36;color:#fff;padding:28px 0}
 #home .hero-grid{align-items:center;gap:20px}
 #home .hero h1{color:#fff;margin:9px 0;line-height:1.23;letter-spacing:-.04em;font-size:clamp(30px,3.4vw,49px)}
 #home .hero h1 span,#home .hero .eyebrow{color:#68e7cf}
