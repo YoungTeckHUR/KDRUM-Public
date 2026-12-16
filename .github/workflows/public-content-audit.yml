@@ -35,6 +35,41 @@ jobs:
           }
 
           approved_binary_assets = {
+              'docs/assets/seomjin-preview/terrain.webp': {
+                  'max_bytes': 126274,
+                  'magic': b'RIFF',
+                  'sha256': 'b29bb99a8b60db60d9c69509c59f418ae6a51c207b38e6563a98afee300bd522',
+              },
+              'docs/assets/seomjin-preview/basin.png': {
+                  'max_bytes': 168659,
+                  'magic': b'\x89PNG\r\n\x1a\n',
+                  'sha256': '27eb728986c836e6354b6acc60c2e65db8e599886da6d94d380b0ccfdc7f5c20',
+              },
+              'docs/assets/seomjin-preview/river.png': {
+                  'max_bytes': 111554,
+                  'magic': b'\x89PNG\r\n\x1a\n',
+                  'sha256': '9b6954c2e081feac6ca1155135391855eaf6c0d2d303ae8f42489d2a24baf6cf',
+              },
+              'docs/assets/seomjin-preview/heat.png': {
+                  'max_bytes': 237128,
+                  'magic': b'\x89PNG\r\n\x1a\n',
+                  'sha256': '7fd8ceaa1472c572cb4f140e58b8785a3fe4e08c3b15f0c665e54cb585239594',
+              },
+              'docs/assets/seomjin-preview/temperature.png': {
+                  'max_bytes': 58124,
+                  'magic': b'\x89PNG\r\n\x1a\n',
+                  'sha256': 'eedd9bce8e614305cbc1c3c15b2340b815204470e31482a41f301872f1adb158',
+              },
+              'docs/assets/seomjin-preview/salt.png': {
+                  'max_bytes': 48900,
+                  'magic': b'\x89PNG\r\n\x1a\n',
+                  'sha256': 'dd73f32cb948a403cb1af0f06a88f843aa6c3a8e8385ab043a998c983a720516',
+              },
+              'docs/assets/seomjin-preview/flood.png': {
+                  'max_bytes': 325785,
+                  'magic': b'\x89PNG\r\n\x1a\n',
+                  'sha256': 'a353db17f58d10e40d368bcb32c17a7f5ef5c8e700a964ec469ddbfbb808f251',
+              },
               'docs/assets/results-20261214/basin-0.jpg': {
                   'max_bytes': 64444,
                   'magic': b'\xff\xd8\xff',
