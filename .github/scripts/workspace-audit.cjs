@@ -136,6 +136,11 @@ async function navigation(page,lang,width){
  await ready(page,home(lang)+'#programs');
  await page.locator('#programs .training-link').click();
  const training=page.locator('#download .training-note');
+ const month=lang==='ko'?'2027년 1월 공개 예정':'Planned for January 2027';
+ assert.ok((await page.locator('#programs .training-link').textContent()).includes(month));
+ assert.ok((await training.locator('.training-label').textContent()).includes(month));
+ assert.ok((await training.locator('.release-plan').textContent()).includes('K-DRUM Studio'));
+ assert.ok((await training.locator('details').textContent()).includes(lang==='ko'?'한 사례씩':'one at a time'));
  await training.waitFor({state:'visible'});
  assert.ok((await training.innerText()).includes(lang==='ko'?'실자료 기반 가상 시험유역':'A synthetic basin based on real data'));
  assert.ok((await training.locator('.training-use').innerText()).includes(lang==='ko'?'공식 관측값':'official observations'));
