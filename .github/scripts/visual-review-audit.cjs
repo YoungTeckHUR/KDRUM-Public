@@ -78,7 +78,7 @@ async function main() {
     const image=page.locator('#estuary .zoom img[src*="'+topic+'-"]');
     await image.click();
     await page.locator('#modal img').evaluate(i=>i.decode());
-    assert.equal(await page.locator('#modal img').getAttribute('src'),await image.getAttribute('src'));
+    assert.equal(await page.locator('#modal img').evaluate(i=>i.src),await image.evaluate(i=>i.src));
     await page.keyboard.press('Escape');
     assert.ok(await page.locator('#modal').isHidden());
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'guide overflow '+lang+' '+width);

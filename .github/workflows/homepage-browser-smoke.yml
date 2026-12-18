@@ -45,7 +45,7 @@ jobs:
           cat /tmp/kdrum-http.log
           exit 1
 
-      - name: Verify reviewed assets and salinity explorer
+      - name: Verify reviewed figures and bilingual estuary concepts
         env:
           BASE_URL: http://127.0.0.1:8000/KDRUM-Public
         run: node .github/scripts/visual-review-audit.cjs

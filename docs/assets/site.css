@@ -435,3 +435,5 @@ body main a:focus-visible,body main button:focus-visible,body main summary:focus
 .research-list li a{display:block;padding:14px 0}
 @media(max-width:850px){.timing-row{grid-template-columns:1fr}.timing-row dl{grid-template-columns:repeat(2,minmax(0,1fr))}.research-list ul{grid-template-columns:1fr}}
 @media(max-width:550px){#home .hero .hero-image img{max-height:210px}.timing{padding:16px}.home-topics article{min-width:0}}
+
+.lifecycle-status dd.interpretation-check,.lifecycle-status dd.interpretation-check p{margin:0;padding:0}
