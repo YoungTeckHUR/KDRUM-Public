@@ -34,7 +34,7 @@
   if(page!=='home')document.querySelectorAll('.home-introduction video').forEach(video=>video.pause());
   document.querySelectorAll('[data-model-view]').forEach(el=>el.hidden=el!==view);
   cards.forEach(card=>{card.hidden=card!==feature;card.open=card===feature;});
-  if(feature){query.value='';filter();}
+  if(feature || query.value){query.value='';filter();}
   links.forEach(a=>{if(feature&&a.dataset.featureLink===activeFeature)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current');});
   const groupTitle=feature?groups.find(g=>g.dataset.group===feature.dataset.group)?.querySelector('summary').textContent:'';
   const viewLabels=ko?{overview:'모형 개요','numerical-methods':'방정식·수치기법',results:'결과 해석 안내','grid-hydrology-concepts':'수문 개념도'}:{overview:'Model overview','numerical-methods':'Equations & numerics',results:'Reading model results','grid-hydrology-concepts':'Hydrology illustrations'};
@@ -43,8 +43,17 @@
   document.querySelectorAll('[data-page-link]').forEach(a=>{if(a.dataset.pageLink===(page==='model'?'capabilities':page))a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
   document.querySelector('.model-overview-link').toggleAttribute('data-current',id==='overview');
   if(matchMedia('(max-width:679px)').matches)menu.open=false;
+  const next=document.querySelector('.model-next');
+  next.querySelector('a[href="#results"]').hidden=view?.id==='results';
+  next.querySelector('[data-from-results]').hidden=view?.id!=='results';
   updateLanguageLinks(id);
   if(target?.matches('.numerical-topic'))target.open=true;
+  if(feature&&menu.open){
+   const active=menu.querySelector('[data-feature-link][aria-current]');
+   if(active){const box=menu.getBoundingClientRect(),r=active.getBoundingClientRect();
+    if(r.top<box.top||r.bottom>box.bottom)menu.scrollTop+=r.top-box.top-Math.max(0,(menu.clientHeight-r.height)/2);
+   }
+  }
   if(focus){content.scrollTop=0;const heading=feature?.querySelector('h3')||target?.querySelector('h1,h2,h3')||target;heading?.setAttribute('tabindex','-1');heading?.focus({preventScroll:true});window.scrollTo({top:0,behavior:'instant'});if(id.startsWith('concept-')||target?.matches('.numerical-topic'))target.scrollIntoView({block:'start',behavior:'instant'});}
  }
  if(workspace){
@@ -53,6 +62,21 @@
   function sizeWorkspace(){document.documentElement.style.setProperty('--header-height',Math.ceil(header.getBoundingClientRect().height)+'px');}
   sizeWorkspace();
   if(window.ResizeObserver)new ResizeObserver(sizeWorkspace).observe(header);
+  query.addEventListener('keydown',event=>{
+   if(event.isComposing||composing||event.keyCode===229||!query.value.trim())return;
+   if(event.key==='Escape'){
+    event.preventDefault();query.value='';filter();return;
+   }
+   if(event.key!=='Enter')return;
+   const matches=links.filter(a=>!a.hidden);
+   if(!matches.length)return;
+   const key=normalize(query.value).replace(/\s/g,'');
+   const hit=matches.find(a=>normalize(a.dataset.featureLink)===normalize(query.value))
+    || matches.find(a=>normalize(a.textContent).replace(/\s/g,'')===key)
+    || matches.find(a=>normalize(a.textContent).replace(/\s/g,'').includes(key))
+    || matches[0];
+   event.preventDefault();hit.click();
+  });
   query.addEventListener('compositionstart',()=>composing=true);
   query.addEventListener('compositionend',()=>{composing=false;filter();});
   query.addEventListener('input',event=>{if(!composing&&!event.isComposing)filter();});
@@ -81,6 +105,20 @@
   const href=a.getAttribute('href')||'';if(!workspace||!href.startsWith('#')||!document.getElementById(href.slice(1)))return;
   event.preventDefault();if(location.hash!==href)location.hash=href;else route(true);
  });
+ const faq=document.querySelector('.faq-layout');
+ if(faq){
+  const readFaq=()=>{
+   const id=location.hash.substring(1);
+   if(id!=='faq-en'&&id!=='faq-ko')return;
+   const group=document.getElementById(id);
+   group.querySelectorAll('details.faq').forEach(el=>el.open=true);
+   document.querySelectorAll('.header-links .language a').forEach(a=>{
+    if(a.hash===location.hash)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');
+   });
+   group.scrollIntoView({block:'start',behavior:'instant'});
+  };
+  window.addEventListener('hashchange',readFaq);readFaq();
+ }
  const dialog=document.getElementById('image-viewer');let lastFocus;
  if(dialog){const zoom=dialog.querySelector('input');const img=dialog.querySelector('img');const pan=dialog.querySelector('.image-pan');
  const applyZoom=()=>{
@@ -93,11 +131,8 @@
  // The bilingual media document has a complete static Korean default.
  const media=document.querySelector('[data-media-page]');
  if(media){const lang=new URLSearchParams(location.search).get('lang')==='en'?'en':'ko';document.documentElement.lang=lang;document.querySelectorAll('[data-language]').forEach(el=>{el.hidden=el.dataset.language!==lang;});document.querySelectorAll('[data-media-lang]').forEach(a=>{if(a.dataset.mediaLang===lang)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});document.querySelectorAll('[data-media-home]').forEach(a=>{a.href=lang==='ko'?'ko/':'./';});if(dialog){dialog.querySelector('.dialog-head>strong').textContent=lang==='ko'?'그림 확대':'Image detail';dialog.querySelector('.zoom-control span').textContent=lang==='ko'?'배율':'Zoom';dialog.querySelector('input').setAttribute('aria-label',lang==='ko'?'그림 확대 배율':'Image zoom level');dialog.querySelector('button').setAttribute('aria-label',lang==='ko'?'닫기':'Close');dialog.querySelector('.image-pan').setAttribute('aria-label',lang==='ko'?'확대 그림, 방향키로 이동':'Enlarged image, scroll with arrow keys');}
-  const patchCard=(file,koBadge,enBadge)=>{document.querySelectorAll(`a[href$="/${file}"]`).forEach(a=>{const card=a.closest('.media-card');if(!card)return;const cardLang=card.closest('[data-language]')?.dataset.language||lang;const badge=card.querySelector('.badge');const title=card.querySelector('h3')?.textContent.trim()||'';const label=cardLang==='ko'?koBadge:enBadge;if(badge)badge.textContent=label;if(a.hasAttribute('data-caption'))a.dataset.caption=`${title} · ${label}`;card.querySelectorAll('a[data-enlarge]').forEach(link=>{link.dataset.caption=`${title} · ${label}`;});});};
-  patchCard('02_water_cycle.jpg','Core 확립 · 기존 D층 확장 구현','Established Core · existing D-layer extension implemented');
-  patchCard('07_continuous_hydrology.jpg','Core 확립 · 기존 D층 확장 구현','Established Core · existing D-layer extension implemented');
-  document.querySelectorAll('a[href$="/04_end_to_end_workflow.jpg"]').forEach(a=>{const card=a.closest('.media-card');if(!card||card.querySelector('[data-water-quality-note]'))return;const cardLang=card.closest('[data-language]')?.dataset.language||lang;const note=document.createElement('p');note.dataset.waterQualityNote='true';note.className='media-status-note';note.textContent=cardLang==='ko'?'수질 출력은 그림에 포함된 확장 개념이며, 현재 공개 버전에서는 비활성·재개발 후보입니다.':'Water-quality output is an illustrated extension concept; it is disabled in the current public version and remains a redevelopment candidate.';card.querySelector('.media-body')?.append(note);});
-  document.title=lang==='ko'?'K-DRUM 시각자료 | p18 공개 갤러리':'K-DRUM Visual Guide | p18 publication gallery';}
+  document.title=lang==='ko'?'K-DRUM 소개 영상과 기능별 그림':'K-DRUM video and illustrated guide';
+ }
  // Optional analytics bootstrap. Existing site behavior is unchanged when analytics is disabled.
  const self=document.currentScript;
  if(self?.src){

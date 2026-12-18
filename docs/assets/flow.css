@@ -40,3 +40,18 @@ a.tech{display:inline-block;padding:8px 12px;border-radius:6px;background:#edf6f
 footer a{font-weight:650}section{scroll-margin-top:8px}
 @media(max-width:550px){.top a,.top .lang{font-size:14px}.top a:first-child{font-size:17px}.jump{gap:2px 16px}.pair>*{min-width:0}.zoom{max-width:100%}h2{font-size:24px}.nav label{padding:7px 10px}.top{gap:6px 10px}}
 @media print{.top,.nav,.jump,.zoom:after,#modal,.tech,.aslink{display:none!important}.panel{display:block!important}figure,.pair{break-inside:avoid}}
+
+/* Keep the same seven topics in reach while reading a long section. */
+.jump{display:flex;position:sticky;top:0;z-index:8;flex-wrap:wrap;align-items:center;background:#fff;border-bottom:1px solid #b9d1d8;padding:5px 0;gap:2px 10px}
+.jump a{display:inline-flex;align-items:center;flex-shrink:0;min-height:42px;border-radius:5px;padding:6px 12px;font-size:16px}
+.jump a[aria-current]{color:#fff;background:#075d71;text-decoration:none}
+article section{scroll-margin-top:var(--jump-offset,80px)}
+.top a:hover,.top a:focus-visible{color:#113344;background:#e1f4f4}
+.zoom{padding-bottom:24px}
+.zoom:after{content:'Enlarge ↗';bottom:1px;right:0;border:1px solid #c2d6dd;background:#edf6f8;color:#07556d;font-size:13px;line-height:19px;padding:1px 7px}
+.zoom:lang(ko):after{content:'그림 확대 ↗'}
+.zoom:is(:focus-visible,:hover):after{background:#07556d;color:#fff}
+.tabs .radio:focus-visible~.nav label.focused-choice{outline:3px solid #db8527;outline-offset:2px}
+.nav label{min-height:42px;display:inline-flex;align-items:center}
+@media(max-width:980px){.jump{gap:3px;flex-wrap:nowrap;overflow-x:auto;overscroll-behavior-x:contain}.jump a{font-size:15px;padding:6px 10px}}
+@media print{.jump,.zoom:after{display:none}.zoom{padding-bottom:0}}

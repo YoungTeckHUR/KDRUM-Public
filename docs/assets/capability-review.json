@@ -161,7 +161,7 @@
       "status": "IMPLEMENTED",
       "basis": "current-implementation",
       "ko": {
-        "summary": "모의기간의 관측·예측·결측 구성을 집계해 강우자료의 완전성을 확인합니다.",
+        "summary": "모의 기간에 사용한 관측 강우와 예측 강우의 비중, 자료가 빠진 구간을 확인합니다.",
         "inputs": "모의 시작·종료 시각, 자료 종류, 시계열 간격과 유효 여부.",
         "mechanism": "기대 시간축을 기준으로 유효·결측·관측·예측 자료를 구분해 집계합니다. 결측은 정상적인 무강우와 동일시하지 않습니다.",
         "outputs": "관측·예측 강우의 적용 기간과 자료가 누락된 시간대",
@@ -185,7 +185,7 @@
       "status": "IMPLEMENTED",
       "basis": "current-implementation",
       "ko": {
-        "summary": "공간·시간·연결성·값 범위를 검사하여 실행 전에 입력 불일치를 찾습니다.",
+        "summary": "계산 전에 입력자료의 시간 범위와 격자 위치, 하천망 연결에 오류가 있는지 점검합니다.",
         "inputs": "격자·하천망·단면·경계·구조물, 제어자료, 강우·기상 시계열.",
         "mechanism": "격자 크기·좌표·식별자·시간 범위·필수 입력을 단계적으로 검사합니다. 물리적 타당성 평가와 파일 형식 검사를 구분합니다.",
         "outputs": "입력자료 간 연결 상태와 실행 전에 확인할 오류·경고 목록",
@@ -234,7 +234,7 @@
       "status": "ESTABLISHED",
       "basis": "current-implementation",
       "ko": {
-        "summary": "각 격자의 지표와 토양층 저장·층간 이동·측방유출을 연결해 유출을 생성합니다.",
+        "summary": "사면에 내린 비가 지표를 따라 흐르거나 얕은 토양층을 거쳐 하도로 모이는 과정을 계산합니다.",
         "inputs": "침투·강우·융설수, A/B/C/D층 상태, 토양·토심·경사 및 유출 연결.",
         "mechanism": "A/B/C/D층의 저장량과 층간 전달을 연결합니다. B/C층은 저장 상태에 따른 전달과 용량 초과량을 처리하고, 사면의 포화·지표 흐름은 비선형 유량 관계로 계산합니다. 식생의 저장용량과 강우 공급량으로 차단량을 제한하고 차단수 증발을 계산합니다. 선택형 지연 배수는 보유량을 초과한 물을 시간에 따라 지표로 전달합니다. 선택형 지표 요지저류와 투수·불투수 분리를 통해 침투 공급 및 지표유출을 구분합니다. 세부 활성 조건은 적용 설정에 따릅니다.",
         "outputs": "지표·지표하 유출량, 토양층별 저장량과 하천 유입량",
@@ -282,7 +282,7 @@
       "status": "ESTABLISHED",
       "basis": "current-implementation",
       "ko": {
-        "summary": "기상에 따른 증발산 수요를 식생·뿌리 분포와 실제 토양 가용수로 제한합니다.",
+        "summary": "기상 조건과 식생, 토양에 남은 물의 양에 따라 증발산량이 달라집니다.",
         "inputs": "기상자료, 토지피복·계절별 LAI, 뿌리 깊이와 층별 수분상태.",
         "mechanism": "기상 입력을 공간배분하고 기온 등의 고도 차이를 보정한 뒤 FAO-56 Penman–Monteith 계산 경로를 사용합니다. 시간·일 단위 계산과 실제 증발산의 가용수량 제한을 구분합니다.",
         "outputs": "실제 증발산량과 토양층별 수분 변화",
@@ -379,7 +379,7 @@
       "status": "IMPLEMENTED",
       "basis": "current-implementation",
       "ko": {
-        "summary": "D층에 저장된 지하수는 C층을 거쳐 뒤늦게 하천으로 유출되어 기저유출에 기여합니다. 설정에 따라 심부 손실도 계산합니다.",
+        "summary": "D층의 물은 설정에 따라 하류 격자의 D층으로 이동하거나 C층으로 서서히 돌아옵니다. 하천에는 C층을 거쳐 유입됩니다.",
         "inputs": "D층 저장, 상부층 유입, 지연 복귀·심부손실 설정, 하류 수위 조건.",
         "mechanism": "유효 복귀계수 k_eff, 활성 저장량 및 저장비에 따라 계산하고 단계별 최대 복귀량을 제한합니다. 선택형 심부손실과 구분합니다.",
         "outputs": "D층 저장량 변화, C층을 거쳐 하천으로 유출되는 양과 선택한 조건에 따른 심부 손실량",
@@ -387,7 +387,7 @@
         "symbols": "q_r [m/s], k_eff [1/s], S_active·S_D·S_max [m], m [무차원]. 시간당 계수를 사용할 때 초 단위로 환산합니다."
       },
       "en": {
-        "summary": "Connects the existing D-layer deep store with delayed return, baseflow response and optional losses.",
+        "summary": "Depending on the settings, groundwater moves to the D layer of a downstream cell or returns gradually to layer C. It reaches the channel through layer C.",
         "inputs": "D-layer storage, inflow from upper layers, delayed-return/deep-loss settings and downstream-stage conditions.",
         "mechanism": "Compute return using effective rate k_eff, active storage and storage ratio, then limit per-step return. Distinguish optional deep loss.",
         "outputs": "Deep-storage change, delayed return/baseflow contribution and deep loss.",
@@ -452,7 +452,7 @@
       "status": "ESTABLISHED",
       "basis": "current-implementation",
       "ko": {
-        "summary": "상류와 측방 유입을 합쳐 하도망을 따라 유량을 보존형으로 추적합니다.",
+        "summary": "상류에서 내려온 유량과 주변 사면에서 들어온 유량을 합쳐 하류로 전달합니다.",
         "inputs": "상류 유량·측방유입, 하도 폭·길이·경사·조도, 흐름방향.",
         "mechanism": "하도 운동파는 중력·마찰 균형에 기반한 유량–단면 관계와 연속식을 결합합니다. 하천망 방향을 따라 상류·측방 유입을 전달합니다.",
         "outputs": "하도 구간별 유량과 저류량, 소유역·전체 유역 출구의 유량수문곡선",
@@ -501,7 +501,7 @@
       "status": "IMPLEMENTED / SELECTIVE",
       "basis": "current-implementation",
       "ko": {
-        "summary": "DEM에서 부족한 수중 하상 정보를 단면·중심선 자료와 결합해 보완합니다.",
+        "summary": "수치표고모형(DEM)에 충분히 나타나지 않는 물속 지형을 하천 단면과 중심선 자료로 보완합니다.",
         "inputs": "DEM, 하천 중심선, 실측·설계 횡단면, 하상고·좌우안 위치·표고 기준.",
         "mechanism": "실측 단면과 종단 하상고, 주변 DEM을 정합시키는 지형 보완입니다. 관측되지 않은 하상 형상을 자동으로 사실화하지 않습니다.",
         "outputs": "하상 지형을 보완한 수리 해석용 지형자료와 단면·수치표고모형의 정합성 점검 결과",
@@ -598,7 +598,7 @@
       "status": "IMPLEMENTED",
       "basis": "current-implementation",
       "ko": {
-        "summary": "유역을 소유역·목표지점으로 나눠 기여량과 모의반응을 비교합니다.",
+        "summary": "소유역마다 발생한 유출량과 주요 지점의 유량 변화를 함께 비교합니다.",
         "inputs": "소유역 구분·연결, 평가 지점, 강우·유출·저장 등 집계 결과.",
         "mechanism": "소유역별 면적가중 집계와 하천망 누적 출구유량을 구분합니다.",
         "outputs": "소유역별 강우량·유출량과 평가 지점 유량에 대한 상류 유역의 기여",
@@ -719,7 +719,7 @@
       "status": "COMPLETED",
       "basis": "owner-confirmation-and-current-source",
       "ko": {
-        "summary": "분기·합류 접합부의 저장과 유출입을 연결하여 하천망 전체 수리상태를 계산합니다.",
+        "summary": "하천이 갈라지거나 합쳐지는 지점에서 유입량과 유출량, 저장량 변화를 함께 계산합니다.",
         "inputs": "하천망 위상, 접합부 연결·기하, 연결 하도의 수위·유량과 외부 유입.",
         "mechanism": "접합부 유입·유출 방향과 저장량, 연결 경계의 수량을 일관되게 처리합니다. 해법별 운동량 표현과 단순 유량 합을 구분합니다.",
         "outputs": "분기·합류부의 수위와 저류량, 연결 구간별 유량",
@@ -915,7 +915,7 @@
       "status": "IMPLEMENTED / SELECTIVE",
       "basis": "current-implementation",
       "ko": {
-        "summary": "관심영역은 원지형 해상도를 유지하고 배경영역을 묶어 계산량을 조절합니다.",
+        "summary": "관심 구간의 지형 해상도는 유지하고 주변 격자를 묶어 계산량을 줄입니다. 적용 범위는 해석 방식에 따라 달라집니다.",
         "inputs": "원지형 격자, 관심영역 지정·추천, 병합 규칙과 수리 연결.",
         "mechanism": "배경 격자와 세밀한 관심영역의 수위–저장 관계 및 공유 경계 교환을 연결합니다. 해법별 지원 구성을 확인합니다.",
         "outputs": "관심 구간의 상세 격자와 주변의 통합 격자, 해상도에 따른 결과와 계산량 비교",
@@ -1109,7 +1109,7 @@
       "status": "RELEASE CANDIDATE",
       "basis": "current-implementation",
       "ko": {
-        "summary": "계산 결과의 지도와 시계열을 연결해 침수 전개·수심·유속을 읽습니다.",
+        "summary": "Flood Viewer에서 계산 시각을 바꿔 가며 침수 범위와 수심, 유속의 변화를 살펴볼 수 있습니다.",
         "inputs": "지원 결과파일, 공간좌표·시간축·변수, 관심지점·영역.",
         "mechanism": "공간 분포·침수심·시계열 조회 및 계산 시각 연계를 통해 수평 수리 결과를 분석합니다. Viewer 표시와 실제 수치해석은 구분합니다.",
         "outputs": "침수 범위와 최대 수심 분포, 관심 지점의 수심 시계열",
@@ -1133,7 +1133,7 @@
       "status": "ACTIVE DEVELOPMENT",
       "basis": "current-implementation",
       "ko": {
-        "summary": "K-DRUM Studio에서 유역 자료를 편집하고 모의 조건을 설정한 뒤 계산을 실행하고 결과를 확인합니다.",
+        "summary": "K-DRUM Studio에서 유역과 하천 자료를 편집하고 계산 조건을 설정해 Core를 실행합니다.",
         "inputs": "DEM·토지피복·토양·토심, 강우·기상, 하천·단면·구조물·경계.",
         "mechanism": "지형, 하천 단면, 관측 시계열을 프로젝트에 연결합니다. 입력자료의 일관성을 점검한 뒤 K-DRUM Core로 모의를 실행합니다.",
         "outputs": "모의 프로젝트, 입력자료 점검 결과와 Core 실행용 파일",
@@ -1157,7 +1157,7 @@
       "status": "IMPLEMENTED / RELEASE PLANNED",
       "basis": "current-implementation",
       "ko": {
-        "summary": "Core에 통합된 선택형 종·연직 2차원 모듈로, 폭평균 수리와 수온·염분·밀도 성층을 해석합니다.",
+        "summary": "1차원 하천 계산 결과를 이용해 하구의 흐름과 수온·염분 분포를 하천 길이 방향과 수심 방향으로 해석합니다.",
         "inputs": "실측 횡단면, 고정 표고층, 상류 유량·수위·수온, 하류 조위·염분 및 초기상태.",
         "mechanism": "실측 단면 폭과 고정 표고층의 부분 셀로 습윤 체적을 계산합니다. 정수압·Boussinesq 근사, 선택형 EOS-80 밀도와 경압력, 보존형 열·염분 수송을 사용합니다. 선택형 염분 FCT는 보정 플럭스를 제한하며 Richardson 수 기반 혼합은 지원 조건에서 적용합니다. 반음해 자유수면 및 분산 GMRES 경로를 구분하고 실행 방식에 맞는 출력·재시작을 사용합니다. 1D 계산 결과를 경계조건으로 사용하는 순차 해석이며 2DV 계산 결과는 1D 수리 계산에 되먹임하지 않습니다.",
         "outputs": "하구의 수위와 종·연직 유속·수온·염분·밀도 분포, 성층과 보존수지",
@@ -1165,7 +1165,7 @@
         "symbols": "V [m³], C: 수온 또는 염분 등 상태량, F: 체적유량×공여측 상태량 [m³·C/s], S_C: 같은 단위의 소스. 열량은 ρc 환산을 별도로 적용합니다."
       },
       "en": {
-        "summary": "Optional Core-integrated longitudinal–vertical module for width-averaged hydraulics, temperature, salinity and density stratification.",
+        "summary": "The optional longitudinal–vertical module uses completed 1D results to calculate flow, temperature and salinity along the estuary and through its depth.",
         "inputs": "Measured sections, fixed-elevation layers, upstream flow/stage/temperature, downstream tide/salinity and initial state.",
         "mechanism": "Compute wet volumes using measured section widths and fixed-elevation partial cells. Use hydrostatic/Boussinesq assumptions, selectable EOS-80 density/baroclinic pressure and conservative heat/salt transport. Optional salt FCT limits correction fluxes; Richardson-number mixing is configuration dependent. Distinguish semi-implicit free-surface and distributed GMRES paths and use matching output/restart support. Sequential 2DV uses completed 1D results as boundary conditions; 2DV results do not feed back into 1D hydraulics.",
         "outputs": "Longitudinal–vertical stage, velocity, temperature, salinity, density, stratification and conservation balances.",
@@ -1181,7 +1181,7 @@
       "status": "COMPLETED / RELEASE PLANNED",
       "basis": "developer-confirmed-2026-11-03",
       "ko": {
-        "summary": "개발 완료된 1차원 하천 뷰어로 하천망·종단면·횡단면·시계열을 연동하여 결과를 분석합니다. 정식 배포는 예정입니다.",
+        "summary": "River Viewer에서 하천망의 지점을 선택하고 종단면과 횡단면, 시간별 수위와 유량을 함께 확인합니다.",
         "inputs": "1D 하천망·단면 결과, 수위·유량 시계열, 관측자료와 표시 설정.",
         "mechanism": "종단·횡단·시계열을 단면 식별자와 계산 시각으로 연결하여 1D 결과를 확인합니다. 지원되는 연직 결과 형식과 배포 범위는 별도로 확인합니다.",
         "outputs": "하천 종·횡단면의 수위와 지점별 수문곡선",
@@ -1189,7 +1189,7 @@
         "symbols": ""
       },
       "en": {
-        "summary": "The completed 1D river viewer links network, profile, cross-section and time-series results. Official distribution is planned.",
+        "summary": "Select a reach in River Viewer to compare longitudinal profiles, cross sections and time series of stage and discharge.",
         "inputs": "1D network/section results, stage/flow series, observations and display settings.",
         "mechanism": "Link longitudinal, cross-section and time-series views by section identity and simulation time; verify supported vertical-output formats and distribution separately.",
         "outputs": "Longitudinal/cross-section levels, site hydrographs and synchronized comparisons.",

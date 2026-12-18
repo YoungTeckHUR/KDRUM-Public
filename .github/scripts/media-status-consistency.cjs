@@ -21,10 +21,13 @@ const waterQualityDisabled=items.some(item=>
 );
 
 assert(waterQualityDisabled,'water-quality capability remains explicitly disabled/redevelopment');
-assert(siteJs.includes("patchCard('02_water_cycle.jpg','Core 확립 · 기존 D층 확장 구현','Established Core · existing D-layer extension implemented')"),'gallery 02 distinguishes established Core from existing D-layer and its extension');
-assert(siteJs.includes("patchCard('07_continuous_hydrology.jpg','Core 확립 · 기존 D층 확장 구현','Established Core · existing D-layer extension implemented')"),'gallery 07 distinguishes established Core from existing D-layer and its extension');
-assert(siteJs.includes('수질 출력은 그림에 포함된 확장 개념이며, 현재 공개 버전에서는 비활성·재개발 후보입니다.'),'gallery 04 carries adjacent Korean water-quality status clarification');
-assert(siteJs.includes('Water-quality output is an illustrated extension concept; it is disabled in the current public version and remains a redevelopment candidate.'),'gallery 04 carries adjacent English water-quality status clarification');
-
+const html=fs.readFileSync(path.join(root,'docs/media.html'),'utf8');
+assert((html.match(/data-water-quality-note/g)||[]).length===2,'bilingual status shown even without scripting');
+for(const lang of ['ko','en']){
+ const gallery=html.split('id="gallery-'+lang+'"')[1].split('</article>');
+ for(const i of [1,6])assert(gallery[i].includes(lang==='ko'?'D층 저장·지연 복귀 구현':'D-layer storage and delayed return implemented'),'D-layer extension in '+lang+' illustration '+(i+1));
+ assert(gallery[3].includes(lang==='ko'?'반응성 수질 항목은 현재 비활성':'Reactive water-quality outputs shown in the diagram are disabled'),'water-quality status beside diagram in '+lang);
+ for(let i=0;i<18;i++)assert(gallery[i].includes('class="gallery-topic"'),'link from '+lang+' illustration '+(i+1));
+}
 if(process.exitCode) process.exit(process.exitCode);
 console.log('Media maturity/status consistency checks passed.');

@@ -106,11 +106,11 @@
       "id": "model-definition",
       "ko": {
         "question": "K-DRUM은 어떤 모형인가요?",
-        "answer": "K-DRUM은 K-water가 자체 개발한 물리적 기반의 격자단위 분포형 강우유출모형입니다. 격자별 강우·침투·증발산·적설·층별 저장·유출을 계산하고 하천망으로 전달합니다. 현행 계산엔진에는 개발 완료된 1D 하천수리, 2D 범람과 양방향 연계가 포함되어 유역에서 하천·범람원까지 연결해 해석합니다. 공식 영문 명칭은 K-water Distributed Rainfall-runoff Model입니다."
+        "answer": "K-DRUM은 K-water가 개발한 물리 기반 분포형 강우유출모형입니다. 유역을 격자로 나누고 각 격자에서 강수, 침투, 증발산, 적설과 융설, 저장량 변화를 계산합니다. 사면과 하도에서 운동파 기법으로 유출을 추적하며, 목적에 따라 하천수리와 범람, 하구 해석을 추가할 수 있습니다."
       },
       "en": {
-        "question": "What is K-DRUM?",
-        "answer": "K-DRUM is K-water’s physically based grid-distributed rainfall–runoff model. It computes cell rainfall, infiltration, ET, snow, layered storage and runoff and routes water to rivers. The current engine includes completed 1D river hydraulics, 2D inundation and bidirectional coupling from watershed to river and floodplain. Its official English name is K-water Distributed Rainfall-runoff Model."
+        "question": "What does K-DRUM calculate?",
+        "answer": "K-DRUM is a physically based distributed rainfall–runoff model developed by K-water. It calculates precipitation, infiltration, evapotranspiration, snow accumulation and melt, and storage changes by grid cell. Kinematic waves route runoff over hillslopes and along channels. Users can add river, floodplain and estuary calculations as needed."
       },
       "sources": [
         "model-card",
@@ -121,12 +121,12 @@
     {
       "id": "inputs-outputs",
       "ko": {
-        "question": "K-DRUM의 주요 입력자료와 산출물은 무엇인가요?",
-        "answer": "강우와 DEM·토지피복·토양·토심, 기상·초기상태가 유역 수문 입력입니다. 1D 수리는 하천 연결·횡단면·조도·경계·구조물 자료를, 2D 범람은 수리 지형·격자·경계·교환 위치 자료를 사용합니다. 산출물은 유량·수위·토양수분·증발산·적설·물수지, 수심·유속·침수 범위와 시간 변화입니다. 실제 기록 변수와 저장 간격은 선택한 계산 방식과 출력 설정에 따릅니다."
+        "question": "어떤 자료를 입력하고 어떤 결과를 얻나요?",
+        "answer": "기상자료와 지형·토양·토지피복 자료를 이용해 유량과 토양수분, 증발산량, 유역 물수지를 계산합니다. 하천 수위와 유량을 구할 때는 실측 또는 가상 횡단면과 구조물 자료, 경계조건을 추가합니다. 범람원의 수심과 유속을 구하려면 수치표고모형(DEM)과 제방, 하천과 범람원을 연결할 위치도 필요합니다."
       },
       "en": {
-        "question": "What are K-DRUM's main inputs and outputs?",
-        "answer": "Hydrology inputs include rainfall, DEM, land cover, soils/depth, meteorology and initial states. 1D hydraulics uses connectivity, sections, roughness, boundaries and structures; 2D flooding uses hydraulic terrain/grids, boundaries and exchange locations. Outputs include flow, stage, soil water, ET, snow, balance, depth, velocity and inundation evolution. Recorded variables and intervals follow solver/output settings."
+        "question": "Which inputs and outputs are needed?",
+        "answer": "Meteorological, terrain, soil and land cover data support calculations of runoff, soil moisture, evapotranspiration and basin water balance. River hydraulics also uses measured or synthetic cross sections, structure data and boundary conditions. Flood depth and velocity calculations require terrain elevations, levee data and river–floodplain exchange locations."
       },
       "sources": [
         "capabilities",
@@ -137,12 +137,12 @@
     {
       "id": "maturity",
       "ko": {
-        "question": "완료된 기능과 개발·연구 기능은 어떻게 구분하나요?",
-        "answer": "1D 하천망 수리, 분기·합류, 2D 국부관성 범람과 양방향 1D–2D 연계는 개발 완료 기능입니다. Full SWE는 지원 조건에 맞춰 선택하는 완료 기능입니다. 강우유출·침투·적설·융설은 확립되어 있으며, 물수지·상태 저장·출력·구조물 기능도 구현되어 있습니다. GUI 도구는 개발 중이며, 유사는 기존 운동파 계산 범위에서 조건부 적용합니다. 보존성 물질추적과 Core 통합 종·연직 2DV는 구현되어 있으며 반응성 수질 모듈은 비활성 상태입니다. 개발 완료, 유역별 적용 검증과 MyWater 공식 배포는 서로 다른 상태입니다."
+        "question": "‘개발 완료’는 실제 유역에서 검증했다는 뜻인가요?",
+        "answer": "‘개발 완료’는 개발 버전에 해당 계산 기능을 구현했다는 뜻입니다. 예측 정확도는 대상 유역의 관측자료와 비교해 평가합니다. 1차원 하천과 2차원 범람원의 양방향 연계에는 국부관성 해법을 사용합니다. 완전 천수방정식(Full SWE)은 선택한 2차원 영역에 적용하며, 이 방식의 1차원 동역학파 양방향 연계는 지원하지 않습니다."
       },
       "en": {
-        "question": "How are completed capabilities distinguished from tools and research in progress?",
-        "answer": "1D river networks, junction hydraulics, 2D local-inertial inundation and bidirectional 1D–2D exchange are development-complete. Full SWE is complete for supported configurations. Core hydrology, infiltration and snow are established; balance, state/output and structure functions are implemented. GUI tools remain in development; sediment is conditionally supported in the existing kinematic-wave path. Conservative tracer transport and Core-integrated longitudinal–vertical 2DV are implemented; reactive water quality is inactive. Completion is distinct from basin-specific validation and MyWater distribution."
+        "question": "Does development complete mean a model has been validated for my basin?",
+        "answer": "A completed feature has been implemented in the development version. Accuracy must be evaluated against observations for the basin of interest. Two-way river–floodplain exchange uses the 2D local-inertia solver. Full shallow water equations (Full SWE) are available for selected 2D domains without two-way coupling to the 1D dynamic-wave solver."
       },
       "sources": [
         "development-status"
@@ -151,12 +151,12 @@
     {
       "id": "download",
       "ko": {
-        "question": "K-DRUM의 배포 경로와 버전 범위는 무엇인가요?",
-        "answer": "이 홈페이지는 K-DRUM의 기술 개발 현황과 주요 기능을 소개합니다. 현재 개발 정본은 Core v3.0.5.20이며 실행파일을 직접 배포하지 않습니다. 공식 프로그램은 MyWater K-Series 배포 목록에서 K-DRUM을 찾아 다운로드할 수 있으며, 이용조건과 실제 배포 버전은 MyWater의 최신 안내를 확인해야 합니다. 개발·시험 기능은 공식 배포본과 포함 범위 및 업데이트 시점이 다를 수 있습니다."
+        "question": "공식 설치 파일과 지원 기능은 어디에서 확인하나요?",
+        "answer": "MyWater의 K-Series 배포 목록에서 K-DRUM 게시물을 열어 설치 파일과 동봉 문서를 확인하세요. 이 홈페이지에는 개발 버전에서 구현한 기능도 소개하므로, 설치한 버전에 따라 사용할 수 있는 기능이 다릅니다."
       },
       "en": {
-        "question": "Where is K-DRUM distributed, and which version does it cover?",
-        "answer": "This website presents K-DRUM development and technical capabilities. The current development baseline is Core v3.0.5.20; executables are not distributed directly here. The official program is listed through MyWater K-Series, where users should check the current K-DRUM package and usage terms. Development and test features may differ from the officially distributed version."
+        "question": "Where can I find official software and check available features?",
+        "answer": "Open the K-DRUM entry in the MyWater K-Series release list for the installer and its documentation. This site also describes development features, so availability depends on the installed version."
       },
       "sources": [
         "mywater-k-series",
@@ -168,12 +168,12 @@
     {
       "id": "concept-media",
       "ko": {
-        "question": "소개 영상과 개념도는 실제 K-DRUM 계산 결과인가요?",
-        "answer": "소개 영상은 물순환과 디지털 해석을 설명하는 AI 개념영상이며 실제 K-DRUM 수치모의 결과가 아닙니다. 개념도는 계산 구조와 결과의 의미를 설명하는 자료입니다. 영상과 개념도에 표현된 과정 자체는 기능의 출시 여부나 검증 수준을 나타내지 않습니다. 각 자료의 표시와 개발 현황에 기능 상태가 명시되어 있습니다."
+        "question": "소개 영상과 그림은 실제 홍수를 재현한 결과인가요?",
+        "answer": "소개 영상은 인공지능으로 만든 가상 장면입니다. 해석 안내의 도식은 물이 이동하는 원리를 설명하며, 추적자와 댐 방류 예시는 가정한 조건으로 계산합니다. 특정 지점의 홍수 예측이나 실제 방류 결정에는 사용할 수 없습니다."
       },
       "en": {
-        "question": "Are the introductory video and concept diagrams actual K-DRUM results?",
-        "answer": "The introductory video is an AI-generated concept visualization of the water cycle and digital modeling, not a K-DRUM numerical simulation result. Concept diagrams describe model structure and the meaning of results. Illustrated processes do not establish release availability or validation. Each asset's label and the development status specify the relevant capability status."
+        "question": "Do the video and diagrams reproduce an actual flood?",
+        "answer": "The introductory video depicts an AI-generated landscape. The diagrams illustrate how water moves, and the tracer and release examples use hypothetical conditions. They cannot support site-specific flood forecasts or operational release decisions."
       },
       "sources": [
         "visual-guide",
@@ -183,12 +183,12 @@
     {
       "id": "related-tools",
       "ko": {
-        "question": "K-DRUM Studio, Core, 두 뷰어와 Estuary2DV는 각각 어떤 역할을 하나요?",
-        "answer": "K-DRUM Studio에서 입력자료와 모의 조건을 편집하고 계산을 실행합니다. K-DRUM Core는 유역 수문, 하천 흐름과 범람을 계산합니다. Estuary2DV는 Core에 통합된 하구 종·연직 해석 모듈입니다. River Viewer에서는 하천 단면과 하구의 연직 분포를, Flood Viewer에서는 침수 범위와 수심을 확인합니다. 공식 배포 여부는 프로그램별로 확인하세요."
+        "question": "Studio와 Core, 두 뷰어는 어떻게 사용하나요?",
+        "answer": "Studio에서 입력자료와 모의 조건을 준비하고 Core로 계산합니다. River Viewer에서는 하천 단면과 유량·수위 시계열을, Flood Viewer에서는 침수 범위와 수심을 확인합니다. 선택형 하구 모듈 Estuary2DV는 완료된 1차원 하천 계산 결과를 받아 수심별 수온과 염분을 구합니다."
       },
       "en": {
-        "question": "How do K-DRUM Studio, Core, the two viewers and Estuary2DV work together?",
-        "answer": "Use K-DRUM Studio to edit inputs, set simulation conditions and run the model. K-DRUM Core computes watershed hydrology, river flow and flooding. Estuary2DV is the longitudinal and vertical estuary module in Core. River Viewer displays river sections and vertical estuary profiles. Flood Viewer maps flood extent and depth. Check the release status of each program."
+        "question": "How do Studio, Core and the two viewers work together?",
+        "answer": "Studio prepares inputs and run settings. Core performs the calculations. River Viewer displays cross sections and time series of stage and discharge. Flood Viewer displays inundation extent and depth. The optional Estuary2DV module uses completed 1D river results to calculate temperature and salinity profiles."
       },
       "sources": [
         "development-status",

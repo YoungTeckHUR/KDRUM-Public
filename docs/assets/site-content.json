@@ -150,7 +150,7 @@
       "v": "rainbars",
       "ko": "강우자료 완전성 점검",
       "en": "Rainfall data completeness check",
-      "sumKo": "모의기간의 관측·예측·결측 구성을 집계해 강우자료의 완전성을 확인합니다.",
+      "sumKo": "모의 기간에 사용한 관측 강우와 예측 강우의 비중, 자료가 빠진 구간을 확인합니다.",
       "sumEn": "Summarizes observed, forecast and missing intervals over the simulation period.",
       "stepsKo": [
         "관측·예측·결측 기간",
@@ -178,7 +178,7 @@
       "v": "checklist",
       "ko": "입력자료 사전점검·정합성",
       "en": "Input precheck & consistency",
-      "sumKo": "공간·시간·연결성·값 범위를 검사하여 실행 전에 입력 불일치를 찾습니다.",
+      "sumKo": "계산 전에 입력자료의 시간 범위와 격자 위치, 하천망 연결에 오류가 있는지 점검합니다.",
       "sumEn": "Checks spatial, temporal, connectivity and value-range consistency before a run.",
       "stepsKo": [
         "입력자료",
@@ -236,7 +236,7 @@
       "v": "layers",
       "ko": "지표·지표하 유출",
       "en": "Surface & subsurface runoff",
-      "sumKo": "각 격자의 지표와 토양층 저장·층간 이동·측방유출을 연결해 유출을 생성합니다.",
+      "sumKo": "사면에 내린 비가 지표를 따라 흐르거나 얕은 토양층을 거쳐 하도로 모이는 과정을 계산합니다.",
       "sumEn": "Generates runoff through surface/soil storage, vertical transfer and lateral flow in each cell.",
       "stepsKo": [
         "토양저류",
@@ -294,7 +294,7 @@
       "v": "et",
       "ko": "증발산·토양수분",
       "en": "Evapotranspiration & soil water",
-      "sumKo": "기상에 따른 증발산 수요를 식생·뿌리 분포와 실제 토양 가용수로 제한합니다.",
+      "sumKo": "기상 조건과 식생, 토양에 남은 물의 양에 따라 증발산량이 달라집니다.",
       "sumEn": "Combines atmospheric evaporative demand with vegetation/root distribution and available soil water.",
       "stepsKo": [
         "기상·토양",
@@ -437,8 +437,8 @@
       "v": "groundwater",
       "ko": "D층 지하수 저장·장기유출",
       "en": "D-layer groundwater storage & long-term runoff",
-      "sumKo": "D층에 저장된 지하수는 C층을 거쳐 뒤늦게 하천으로 유출되어 기저유출에 기여합니다. 설정에 따라 심부 손실도 계산합니다.",
-      "sumEn": "Connects the existing D-layer deep store with delayed return, baseflow response and optional losses.",
+      "sumKo": "D층의 물은 설정에 따라 하류 격자의 D층으로 이동하거나 C층으로 서서히 돌아옵니다. 하천에는 C층을 거쳐 유입됩니다.",
+      "sumEn": "Depending on the settings, groundwater moves to the D layer of a downstream cell or returns gradually to layer C. It reaches the channel through layer C.",
       "stepsKo": [
         "심부 저장",
         "지연 복귀·손실",
@@ -522,7 +522,7 @@
       "v": "riverroute",
       "ko": "하도 운동파 추적",
       "en": "Channel kinematic routing",
-      "sumKo": "상류와 측방 유입을 합쳐 하도망을 따라 유량을 보존형으로 추적합니다.",
+      "sumKo": "상류에서 내려온 유량과 주변 사면에서 들어온 유량을 합쳐 하류로 전달합니다.",
       "sumEn": "Conservatively routes upstream and lateral inflows through the channel network.",
       "stepsKo": [
         "측방유입",
@@ -578,7 +578,7 @@
       "v": "channelbed",
       "ko": "수리해석 지형·하상 보완(ChannelBed)",
       "en": "Hydraulic terrain & channel-bed representation (ChannelBed)",
-      "sumKo": "DEM에서 부족한 수중 하상 정보를 단면·중심선 자료와 결합해 보완합니다.",
+      "sumKo": "수치표고모형(DEM)에 충분히 나타나지 않는 물속 지형을 하천 단면과 중심선 자료로 보완합니다.",
       "sumEn": "Supplements submerged channel terrain that a DEM alone cannot resolve using sections and centerline data.",
       "stepsKo": [
         "DEM·중심선",
@@ -690,7 +690,7 @@
       "v": "subbasin",
       "ko": "소유역 결과요약",
       "en": "Subbasin result summary",
-      "sumKo": "유역을 소유역·목표지점으로 나눠 기여량과 모의반응을 비교합니다.",
+      "sumKo": "소유역마다 발생한 유출량과 주요 지점의 유량 변화를 함께 비교합니다.",
       "sumEn": "Compares contributions and model response by subbasin and target location.",
       "stepsKo": [
         "전체 유역",
@@ -830,7 +830,7 @@
       "v": "junction",
       "ko": "하천 분기·합류 수리해석",
       "en": "Branch & confluence hydraulics",
-      "sumKo": "분기·합류 접합부의 저장과 유출입을 연결하여 하천망 전체 수리상태를 계산합니다.",
+      "sumKo": "하천이 갈라지거나 합쳐지는 지점에서 유입량과 유출량, 저장량 변화를 함께 계산합니다.",
       "sumEn": "Connects storage and inflow/outflow at branches and confluences in a hydraulic network.",
       "stepsKo": [
         "분기·합류 연결과 구간 수리상태",
@@ -1054,7 +1054,7 @@
       "v": "nestedgrid",
       "ko": "다중해상도·관심영역(Patch) 2D",
       "en": "Multi-resolution & local-area (Patch) 2D",
-      "sumKo": "관심영역은 원지형 해상도를 유지하고 배경영역을 묶어 계산량을 조절합니다.",
+      "sumKo": "관심 구간의 지형 해상도는 유지하고 주변 격자를 묶어 계산량을 줄입니다. 적용 범위는 해석 방식에 따라 달라집니다.",
       "sumEn": "Retains original terrain resolution in selected patches while aggregating the background domain.",
       "stepsKo": [
         "원지형 격자",
@@ -1279,7 +1279,7 @@
       "v": "viewer",
       "ko": "FloodViewer 결과 분석",
       "en": "FloodViewer result analysis",
-      "sumKo": "계산 결과의 지도와 시계열을 연결해 침수 전개·수심·유속을 읽습니다.",
+      "sumKo": "Flood Viewer에서 계산 시각을 바꿔 가며 침수 범위와 수심, 유속의 변화를 살펴볼 수 있습니다.",
       "sumEn": "Links result maps and time series to examine inundation, depth and velocity.",
       "stepsKo": [
         "NetCDF",
@@ -1307,7 +1307,7 @@
       "v": "studio",
       "ko": "K-DRUM Studio",
       "en": "K-DRUM Studio",
-      "sumKo": "K-DRUM Studio에서 유역 자료를 편집하고 모의 조건을 설정한 뒤 계산을 실행하고 결과를 확인합니다.",
+      "sumKo": "K-DRUM Studio에서 유역과 하천 자료를 편집하고 계산 조건을 설정해 Core를 실행합니다.",
       "sumEn": "Use K-DRUM Studio to edit basin data, configure and run simulations, and review results.",
       "stepsKo": [
         "원자료",
@@ -1336,8 +1336,8 @@
       "v": "estuary",
       "ko": "Estuary2DV 종·연직 2차원 하구 해석",
       "en": "Estuary2DV longitudinal–vertical estuary hydraulics",
-      "sumKo": "Core에 통합된 선택형 종·연직 2차원 모듈로, 폭평균 수리와 수온·염분·밀도 성층을 해석합니다.",
-      "sumEn": "Optional Core-integrated longitudinal–vertical module for width-averaged hydraulics, temperature, salinity and density stratification.",
+      "sumKo": "1차원 하천 계산 결과를 이용해 하구의 흐름과 수온·염분 분포를 하천 길이 방향과 수심 방향으로 해석합니다.",
+      "sumEn": "The optional longitudinal–vertical module uses completed 1D results to calculate flow, temperature and salinity along the estuary and through its depth.",
       "stepsKo": [
         "상류·조위·수온·염분",
         "종·연직 수리·열염분 수송",
@@ -1362,8 +1362,8 @@
       "s": "COMPLETED / RELEASE PLANNED",
       "ko": "1D 하천수리 결과 분석 Viewer",
       "en": "1D river-hydraulics results viewer",
-      "sumKo": "개발 완료된 1차원 하천 뷰어로 하천망·종단면·횡단면·시계열을 연동하여 결과를 분석합니다. 정식 배포는 예정입니다.",
-      "sumEn": "The completed 1D river viewer links network, profile, cross-section and time-series results. Official distribution is planned.",
+      "sumKo": "River Viewer에서 하천망의 지점을 선택하고 종단면과 횡단면, 시간별 수위와 유량을 함께 확인합니다.",
+      "sumEn": "Select a reach in River Viewer to compare longitudinal profiles, cross sections and time series of stage and discharge.",
       "stepsKo": [
         "1D 계산 결과",
         "단면·시계열 분석",
@@ -1494,21 +1494,21 @@
             "Hydraulic solver hierarchy",
             "수리해석 방법 체계",
             "Established kinematic routing and completed 1D hydraulic formulations",
-            "확립된 운동파 흐름추적과 개발 완료된 1D 하천수리"
+            "운동파 유출추적과 1차원 동역학파 해석의 차이"
           ],
           [
             12,
             "Structures & operations",
             "하천·댐·구조물 운영",
             "Implemented river structures, reservoir operation and gate-flow calculations",
-            "구현된 하천 수리구조물·저수지 운영·수문 유량 계산"
+            "보와 수문을 통과하는 유량 및 저수지 운영 조건"
           ],
           [
             13,
             "1D-2D flood analysis",
             "1D-2D 홍수범람",
             "Completed 1D–2D coupling and 2D inundation; multi-resolution is selectively supported",
-            "개발 완료된 1D–2D 연계·2D 범람과 선택 적용되는 다중해상도 해석"
+            "하천과 범람원 사이의 물 이동과 관심 구간의 격자 해상도"
           ]
         ]
       ],
@@ -1557,10 +1557,10 @@
     ],
     "txt": {
       "ko": {
-        "title": "K-DRUM 기능별 갤러리",
-        "intro": "K-DRUM은 분포형 수문·수리 모형을 통해 자연계의 물과 물질 순환을 디지털로 해석합니다. 시각자료는 주요 기능을 영상과 발표자료 이미지로 구성한 개요입니다.",
-        "videoTitle": "자연계 → 디지털 해석",
-        "videoText": "강우·강설·적설·융설·침투·유출·댐 방류·범람·하구 흐름·유사 이동을 하나의 유역 흐름으로 표현한 모형 소개용 AI 개념영상입니다. 실제 K-DRUM 수치모의 결과 영상은 아닙니다.",
+        "title": "K-DRUM 소개 영상과 기능별 그림",
+        "intro": "빗물이 하천으로 모이는 과정부터 하구 해석까지 영상과 그림 18점으로 살펴봅니다. 그림을 누르면 확대되고, 아래의 주제 링크를 누르면 해당 기능 설명으로 이동합니다.",
+        "videoTitle": "산지에서 하구까지 물의 이동",
+        "videoText": "빗물과 눈 녹은 물이 하천에 모여 하구로 흐르는 과정을 그린 모형 소개용 AI 개념영상입니다. 실제 K-DRUM 수치모의 결과 영상은 아닙니다.",
         "pdf": "발표자료 PDF 보기",
         "video": "영상 파일 열기",
         "resources": "공개 자료",
@@ -1570,14 +1570,16 @@
         "rVideoText": "K-DRUM 타이틀로 시작하는 약 24초 개념영상입니다.",
         "rImage": "디지털 해석 대표 이미지",
         "rImageText": "자연계 물순환에서 격자 기반 디지털 해석으로 전환하는 개념 이미지.",
-        "note": "기능의 구현 상태, 적용 검증과 공식 배포 여부는 서로 구분합니다. 2026년 9월의 원본 그림은 보존하고 현재 상태를 옆에 안내합니다.",
-        "foot": "공개용 시각자료 · 2026-09-12 p18 기준. 편집 가능한 PPT 원본은 공개 배포본에 포함되지 않습니다."
+        "note": "2026년 9월 발표자료의 원본 그림과 현재 기능 설명을 함께 실었습니다. 설치한 버전에서 사용할 수 있는 기능은 배포 문서를 확인하세요.",
+        "foot": "그림은 2026년 9월 발표자료에서 발췌했습니다.",
+        "development": "개발 현황",
+        "features": "기능별 안내"
       },
       "en": {
-        "title": "K-DRUM Visual Guide · Feature Gallery",
-        "intro": "K-DRUM represents natural water and material movement through distributed hydrologic and hydraulic modeling. The Visual Guide presents an overview of its capabilities through a video and presentation images.",
-        "videoTitle": "Nature → Digital Interpretation",
-        "videoText": "AI-generated concept visualization for model introduction, illustrating rainfall, snowmelt, infiltration, runoff, dam release, flooding, estuary discharge and sediment transport across one watershed. It is not a direct K-DRUM numerical simulation result.",
+        "title": "K-DRUM video and illustrated guide",
+        "intro": "Follow runoff from the hillslope to the estuary in a video and 18 illustrations. Select an image to enlarge it or use the topic link below it to open the corresponding feature.",
+        "videoTitle": "From hillslope to estuary",
+        "videoText": "This AI-generated concept visualization follows rain and snowmelt to the estuary. It is not a direct K-DRUM numerical simulation result.",
         "pdf": "Open presentation PDF",
         "video": "Open video file",
         "resources": "Public resources",
@@ -1587,8 +1589,10 @@
         "rVideoText": "An approximately 24-second concept video opening on the K-DRUM title.",
         "rImage": "Digital interpretation reference",
         "rImageText": "Concept image connecting natural watershed processes to grid-based digital interpretation.",
-        "note": "Implementation, application validation and official distribution are distinct. Original September 2026 illustrations are preserved with current adjacent status labels.",
-        "foot": "Public visual reference · 2026-09-12 p18. Editable PPT source is not included in the public website package."
+        "note": "The original September 2026 illustrations are paired with current feature descriptions. Check the documentation for your installed release.",
+        "foot": "Illustrations from the September 2026 presentation.",
+        "development": "Development status",
+        "features": "Capabilities"
       }
     },
     "featureFiles": [
@@ -1614,19 +1618,19 @@
     "featureStatus": [
       [
         "Implemented hydrology and hydraulics · research separated",
-        "수문·수리 구현 · 연구 기능 별도"
+        "유역 수문·하천수리"
       ],
       [
-        "Established Core · existing D-layer extension implemented",
-        "Core 확립 · 기존 D층 확장 구현"
+        "D-layer storage and delayed return implemented",
+        "D층 저장·지연 복귀 구현"
       ],
       [
         "Established spatially distributed hydrology",
-        "분포형 수문 확립"
+        "분포형 수문 해석"
       ],
       [
         "Input/output implementation · GUI integration in progress",
-        "입력·출력 구현 · GUI 통합 개발"
+        "입출력 기능 구현 · Studio 개발 중"
       ],
       [
         "Rainfall forcing and input quality checks implemented",
@@ -1634,11 +1638,11 @@
       ],
       [
         "Established snow accumulation and melt",
-        "적설·융설 확립"
+        "적설·융설 구현"
       ],
       [
-        "Established Core · existing D-layer extension implemented",
-        "Core 확립 · 기존 D층 확장 구현"
+        "D-layer storage and delayed return implemented",
+        "D층 저장·지연 복귀 구현"
       ],
       [
         "Warm-up implementation",
@@ -1682,7 +1686,7 @@
       ],
       [
         "Hydrology/hydraulics implemented · tools and research separate",
-        "수문·수리 구현 · 도구·연구 기능 별도"
+        "하구 해석 선택 가능"
       ]
     ]
   },
