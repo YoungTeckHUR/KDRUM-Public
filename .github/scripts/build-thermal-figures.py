@@ -1,43 +1,13 @@
-"""Reproduce the public thermal figures from documented endpoint values, not time series."""
+"""Render the two public thermal process schematics without publishing trial data."""
 from pathlib import Path
-import json,html
-import matplotlib
-matplotlib.use('Agg')
-import matplotlib.pyplot as plt
-from matplotlib import font_manager
+import html
+
 root=Path(__file__).resolve().parents[2]
-out=root/'docs/assets/diagrams/thermal';out.mkdir(parents=True,exist_ok=True)
-# Optional local Korean font. SVG text stays editable and uses Korean system fonts in browsers.
-import os
-font_path=os.environ.get('THERMAL_FONT_PATH')
-if font_path:
- font_manager.fontManager.addfont(font_path)
- plt.rcParams['font.family']=font_manager.FontProperties(fname=font_path).get_name()
-plt.rcParams.update({'svg.fonttype':'none','svg.hashsalt':'kdrum-thermal-20261105','font.size':16,'axes.spines.top':False,'axes.spines.right':False,'axes.spines.left':False,'axes.labelcolor':'#243c50','text.color':'#143a53','axes.edgecolor':'#c7d8e1','xtick.color':'#243c50','ytick.color':'#486171'})
-data={'reviewed':'2026-11-05','trial_period':'2020-07-29 00:00–12:00','metric':'warm minus baseline at 12 h, deg C','forcing':'post-initial air temperature and dewpoint +15 deg C; first record retained','soil_cell_output_position_1based':60,'soil':{'A':5.6757965,'B':1.3896446,'C':0.2219543,'D':0.000816345},'river_cell_output_position_1based':49434,'river_cell':0.4426861,'river_mean_548_wet_cells':2.9064604,'source':'THERMAL_VALIDATION.md; recorded Seomjin trials; no observed-temperature accuracy claim'}
-(out/'endpoint-data.json').write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
+out=root/'docs/assets/diagrams/thermal'
+out.mkdir(parents=True,exist_ok=True)
 for lang in ['ko','en']:
- ko=lang=='ko';L=lambda k,e:k if ko else e
- for name in ['soil-response','river-response']:
-  fig,ax=plt.subplots(figsize=(12,7.2),dpi=100);fig.patch.set_facecolor('white')
-  fig.subplots_adjust(left=.13,right=.94,bottom=.25,top=.71)
-  soil=name=='soil-response'
-  vals=list(data['soil'].values()) if soil else [data['river_cell'],data['river_mean_548_wet_cells']]
-  labs=['A','B','C','D'] if soil else [L('한 하천격자','One river cell'),L('548개 하천격자 평균','Mean of 548 river cells')]
-  bars=ax.bar(labs,vals,color=['#0077a5','#168d9b','#48a7a6','#a5c5c1'] if soil else ['#0077a5','#279a8d'],width=.56,zorder=3)
-  ymax=6.6 if soil else 3.5;ax.set_ylim(0,ymax);ax.set_yticks([0,2,4,6] if soil else [0,1,2,3]);ax.grid(axis='y',color='#e3ebf0',zorder=0)
-  ax.tick_params(axis='both',length=0,pad=12);ax.set_ylabel(L('온도 차이 [°C]','Temperature difference [°C]'),labelpad=16)
-  for b,v in zip(bars,vals):ax.text(b.get_x()+b.get_width()/2,v+ymax*.035,'+'+(f'{v:.4f}' if v<.001 else f'{v:.3f}'),ha='center',va='bottom',fontsize=18,fontweight='bold')
-  fig.text(.08,.92,L('기온 상승에 대한 토양층별 반응','Soil-layer response to warmer air') if soil else L('기온 상승에 대한 하천수온 반응','River-temperature response to warmer air'),fontsize=25,weight='bold')
-  fig.text(.08,.85,L('섬진강 · 12시간 말 · 고온 조건 − 기준 조건','Seomjin · endpoint at 12 h · warm − baseline'),fontsize=17,color='#486171')
-  fig.text(.08,.17,L('본모의 기온·이슬점 +15°C · 첫 기상기록 유지','Production air temperature and dewpoint +15°C; first record retained'),fontsize=14)
-  fig.text(.08,.115,L('동일 토양격자 · 층마다 깊이·열적 반응이 다름','One fixed soil cell · layers have different depths and thermal responses') if soil else L('한 격자와 공간 산술평균의 비교 · 서로 다른 공간 통계','Point response versus spatial arithmetic mean · different spatial statistics'),fontsize=14,color='#486171')
-  fig.text(.08,.06,L('실제 모의값 · 관측 정확도 평가가 아닌 민감도 시험','Actual simulated values · sensitivity trial, not observed-accuracy validation'),fontsize=13,color='#486171')
-  fig.savefig(out/(name+'-'+lang+'.svg'),metadata={'Date':None,'Creator':'K-DRUM public thermal figures'})
-  if os.environ.get('THERMAL_PREVIEW_DIR'):
-   preview=Path(os.environ['THERMAL_PREVIEW_DIR']);preview.mkdir(parents=True,exist_ok=True)
-   fig.savefig(preview/(name+'-'+lang+'.png'),dpi=120)
-  plt.close(fig)
+ ko=lang=='ko'
+ L=lambda k,e:k if ko else e
  # Exact process topology rendered in SVG, keeping labels editable.
  parts=['<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img"><title>'+L('토양온도와 하천수온의 연결','Linking soil and river temperature')+'</title><defs><marker id="arr" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#168c9b"/></marker></defs><rect width="1200" height="720" rx="18" fill="#fff"/>']
  def txt(x,y,s,size=22,color='#143a53',weight=500,anchor='start'):
