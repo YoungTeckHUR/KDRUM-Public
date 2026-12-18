@@ -183,6 +183,8 @@ async function run(mode='navigation'){
    assert.deepEqual(await page.evaluate(()=>{const ids=[...document.querySelectorAll('[id]')].map(e=>e.id);return ids.filter((id,i)=>ids.indexOf(id)!==i);}),[]);
    assert.deepEqual(await page.evaluate(()=>[...document.querySelectorAll('a[href^="#"]')].map(a=>a.getAttribute('href').slice(1)).filter(id=>!document.getElementById(id))),[]);
    await page.locator('.hero-image img').evaluate(i=>i.decode());await bounds(page,'home '+lang+' '+width);const colors=await contrast(page);
+   if(lang==='ko')assert.ok(await page.locator('#home .hero h1 span').evaluate(e=>e.getClientRects().length===1&&e.getBoundingClientRect().right<=innerWidth),'Keep Korean hero line together');
+   assert.equal(await page.locator('figcaption p .zoom-title').count(),0,'Keep long explanations outside linked titles');
    const homeHeight=await page.locator('#home').evaluate(e=>e.getBoundingClientRect().height);if(width>=1024)assert.ok(homeHeight<1100,'Short desktop homepage: '+homeHeight);
    if(process.env.AUDIT_SCREENSHOTS!=='0'&&[1440,390].includes(width))await page.screenshot({path:path.join(out,lang+'-'+width+'-home.png'),fullPage:true});
    if(mode==='navigation')await navigation(page,lang,width);

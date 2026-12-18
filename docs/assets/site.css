@@ -443,3 +443,10 @@ body main a:focus-visible,body main button:focus-visible,body main summary:focus
 main .media-body h3 .zoom-title{display:inline;cursor:zoom-in;line-height:1.6}
 main .media-body h3 .zoom-title::after{content:' ⤢';white-space:nowrap}
 main .figure figcaption .zoom-title,main .media-body h3 .zoom-title{padding-block:3px}
+
+#home .hero h1:lang(ko) span{font-size:min(.83em,6.7vw);white-space:nowrap}
+#home :is(h1,h2,p,a):lang(ko),.practice-note summary:lang(ko),.figure figcaption:lang(ko){word-break:keep-all;overflow-wrap:anywhere}
+main .figure figcaption:has(.zoom-title){display:grid;grid-template-columns:minmax(0,1fr);justify-items:start;gap:6px}
+main .figure figcaption .zoom-title{font-size:1rem;line-height:1.6}
+main .figure figcaption .zoom-title::after,main .media-card h3 .zoom-title::after{content:' ⤢'}
+@media(max-width:600px){.cap-detail .practice-note>summary span{display:block;margin-bottom:4px}}
