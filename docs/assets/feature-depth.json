@@ -6,9 +6,9 @@
     "exampleEn": "Align time zone, accumulation-window convention, mm versus mm/h and the valid spatial footprint."
   },
   "rain-methods": {
-    "principleKo": "현재 공개 지원하는 관측소 공간배분은 IDW와 고도보정 IDW입니다. 유효 관측점의 거리 가중치를 정규화하며 관측소와 계산격자 위치가 일치하는 경우를 별도로 처리합니다. 레이더 등 격자 강우는 공간 정합을 거칩니다.",
+    "principleKo": "관측소 강우량은 역거리가중법(IDW)으로 격자에 배분합니다. 관측소와 격자의 거리가 가까울수록 큰 가중치를 부여하고, 관측소가 격자 계산 지점과 일치할 때는 해당 관측값을 사용합니다. 필요에 따라 표고 차이를 보정합니다. 레이더 강우와 같은 격자자료는 계산 격자에 맞춰 사용합니다.",
     "principleEn": "The currently supported public station-mapping methods are IDW and elevation-corrected IDW. Normalize distance weights of valid stations and handle coincident station and grid locations separately. Gridded rainfall such as radar is spatially aligned.",
-    "exampleKo": "관측소가 없는 지역의 분포는 관측망 배치에 민감합니다. 고도보정과 거리 가중 효과를 구분해 비교합니다.",
+    "exampleKo": "관측소가 드문 지역에서는 관측망 배치에 따라 결과가 달라집니다. 표고 보정 전후의 격자 강우량을 비교하세요.",
     "exampleEn": "Unsampled areas are sensitive to station layout. Evaluate elevation correction separately from distance weighting."
   },
   "rain-qc": {
@@ -72,7 +72,7 @@
     "exampleEn": "Match the saved-state format, initial conditions and restart time when comparing continuous and resumed runs. Repeat the check for each basin and execution mode."
   },
   "dlayer": {
-    "principleKo": "유효 복귀계수 k_eff, 활성 저장량 및 저장비에 따라 계산하고 단계별 최대 복귀량을 제한합니다. 선택형 심부손실과 구분합니다.",
+    "principleKo": "D층에서 C층으로 돌아오는 양은 유효 복귀계수(k_eff), 유출에 기여할 수 있는 저장량과 저장 비율로 구합니다. 각 계산 단계에서 복귀량의 상한을 적용합니다. 하류 격자의 D층으로 이동한 물과 모의 영역 밖으로 빠져나간 심부 손실량은 따로 계산합니다.",
     "principleEn": "Compute return using effective rate k_eff, active storage and storage ratio, then limit per-step return. Distinguish optional deep loss.",
     "exampleKo": "강우가 그친 뒤 관측유량과 모의유량이 감소하는 속도를 비교합니다. D층 계수를 조정할 때는 장기 물수지도 함께 확인합니다.",
     "exampleEn": "Do not treat the D layer itself as newly introduced. Assess basin-specific response using recession curves and long-term balance."
@@ -96,7 +96,7 @@
     "exampleEn": "Do not use a single kinematic rating to explain backwater reaches where the same discharge can occur at different stages."
   },
   "river-infil": {
-    "principleKo": "하천 물 공급과 침투 가능량 및 심부층 수용능을 함께 제한하고 내부 교환을 물수지에 대응시킵니다.",
+    "principleKo": "하천에서 침투한 물 중 모의 영역 안에 저장된 양은 하천의 유출과 지하수층의 유입에 각각 반영합니다. 침투량은 하천에서 공급할 수 있는 양과 하상의 침투능, 지하수층의 남은 저장 공간을 넘지 않도록 제한합니다.",
     "principleEn": "Limit exchange by river-water availability, infiltration capacity and deep-storage capacity, accounting for internal transfer in the water balance.",
     "exampleKo": "모의영역에 남아 있는 물과 영역 밖 손실을 구분하고, 내부 이동을 유역 전체 손실에 다시 더하지 않습니다.",
     "exampleEn": "Separate retained internal transfer from loss outside the domain to avoid double counting."
@@ -174,15 +174,15 @@
     "exampleEn": "Align release-ramp units [(m³/s)/h] with timestep; simulated operations are not direct control commands to real infrastructure."
   },
   "dam-forecast": {
-    "principleKo": "누적된 유입의 이동 구간을 이용하는 rolling 경로와 사전 계산한 미래 유입을 읽는 prepass 경로를 구분합니다. 목표 저류량과 계획 기간으로 방류 후보를 계산하고 수위 규칙·준비시간·방류 변화율을 반영합니다. 미래 유입이 없는 rolling 계산을 완전한 미래예측 최적화로 설명하지 않습니다.",
+    "principleKo": "최근 일정 기간의 유입량을 이용하는 방식(rolling)과 미리 계산한 예측 유입량을 이용하는 방식(prepass)이 있습니다. 목표 저수량과 계획 기간을 바탕으로 방류 대안을 만들고, 수위 기준과 방류 준비 시간, 방류량 변화율을 반영합니다. 최근 유입량만 사용한 대안에는 이후의 예측 유입량이 반영되지 않습니다.",
     "principleEn": "Distinguish rolling estimates from accumulated inflow and prepass estimates using previously calculated future inflows. Form release candidates from target storage and planning horizon, then apply level rules, lead time and ramp constraints. Rolling calculations without future inflows are not a full forecast optimization.",
-    "exampleKo": "동일 초기상태·예측기간으로 대안을 비교하고 예측 수정 시 판단도 다시 수행합니다.",
+    "exampleKo": "같은 초기 저수량과 예측 기간으로 대안을 비교하세요. 유입량 예측이 바뀌면 방류 대안도 다시 평가해야 합니다.",
     "exampleEn": "Compare alternatives from the same initial state/horizon and reassess when forecasts change."
   },
   "dam-scenario": {
-    "principleKo": "댐·합류·하류 관리지점을 네트워크로 구성해 복수 방류 대안을 추적합니다. 도달시간·감쇠·저류 변화와 하류 유량을 평가하며 후보별 초과량, 방류 변화 및 저류 관련 평가량을 비교합니다. 이는 선택된 추적 경로에 따른 시나리오 평가이며 모든 대안을 완전 동역학파로 재계산하거나 전역 최적해를 보장하는 것은 아닙니다. 실제 운영규칙·목적함수 가중치는 공개 대상이 아닙니다.",
+    "principleKo": "여러 댐에서 방류한 물이 합류부와 하류 관리 지점에 도달하는 시각, 유량의 감쇠와 저수량 변화를 추적합니다. 대안별로 기준 유량 초과량과 방류량 변화, 저수량을 비교합니다. 선택한 추적 방식에 따라 결과가 달라지며, 비교 대상 밖의 대안까지 포함한 최적해를 보장하지 않습니다. 실제 운영 규칙과 목적함수 가중치는 공개 범위에서 제외합니다.",
     "principleEn": "Represent dams, junctions and downstream control points as a network and route alternative releases. Evaluate travel time, attenuation, storage change and downstream flow, and compare exceedance, release-change and storage-related metrics. This is scenario evaluation under the selected routing path, not necessarily full dynamic-wave reruns of every alternative or a global optimum. Actual operating rules and objective weights are outside public scope.",
-    "exampleKo": "기준안과 시나리오의 파일·입력·평가기간을 구분하고 운영 대안이 원본 결과를 덮어쓰지 않도록 합니다.",
+    "exampleKo": "동일한 기간에 대해 기준안과 각 대안의 결과를 비교하세요. 원래의 계산 결과를 보존하려면 대안마다 결과 파일을 분리해 저장하세요.",
     "exampleEn": "Keep baseline/scenario inputs, files and periods distinct so alternatives do not overwrite source results."
   },
   "coupling": {
@@ -198,10 +198,10 @@
     "exampleEn": "Assess local-inertial assumptions where advection or rapid transitions matter, together with wet/dry, roughness, timestep sensitivity and balance."
   },
   "fullswe": {
-    "principleKo": "수심과 두 방향 운동량을 보존형으로 갱신하며 HLL 계열 플럭스, 지형·마찰 소스, 마름·젖음과 선택형 공간/시간 기법을 사용합니다. 수심과 두 방향 운동량을 보존변수로 사용합니다. 정수압과 이류 운동량을 각 방향 플럭스에 포함하고 지형·마찰·외부 소스를 별도로 처리합니다. HLL, HLLC 및 HLLC-Hybrid 계산 경로가 구현되어 있습니다. Hybrid는 면 상태에 따라 HLL 또는 HLLC를 선택합니다. 실제 지원 격자·경계·연계 조합은 별도 확인합니다.",
+    "principleKo": "수심과 두 수평 방향의 운동량을 보존하는 형태로 계산합니다. 격자 경계의 플럭스에는 정수압과 흐름에 의한 운동량 수송을 포함하고, 지형과 마찰의 영향은 별도로 반영합니다. HLL, HLLC 또는 격자 경계의 상태에 따라 두 방법을 선택하는 HLLC-Hybrid를 사용합니다. 마름과 젖음의 전환, 공간 차분과 시간 적분은 지원하는 설정을 따릅니다.",
     "principleEn": "Conservatively advance depth and both momentum components using HLL-family fluxes, terrain/friction sources, wet/dry treatment and selectable space/time methods. Use depth and both horizontal momenta as conserved variables. Directional fluxes include hydrostatic pressure and advective momentum, with separate terrain, friction and external sources. HLL, HLLC and HLLC-Hybrid flux paths are implemented. The hybrid selects HLL or HLLC according to interface conditions; supported grid, boundary and coupling combinations remain scoped.",
-    "exampleKo": "작은 격자와 빠른 유속은 시간간격을 제한합니다. 국부관성 결과와 비교할 때 입력·경계·해상도를 동일하게 놓습니다. 최신 1D 동역학파–Full SWE 양방향 연계는 향후 확장 범위입니다.",
-    "exampleEn": "Small cells and high velocities constrain the timestep. Compare against local inertia using matched inputs, boundaries and resolution. Latest 1D dynamic-wave–Full SWE bilateral coupling remains a future extension."
+    "exampleKo": "격자가 작고 유속이 빠를수록 계산 간격에 제약이 커집니다. 국부관성 해법과 비교할 때는 입력자료와 경계조건, 격자 해상도를 일치시키세요. 이 버전은 Full SWE와 1차원 동역학파의 양방향 연계를 지원하지 않습니다.",
+    "exampleEn": "Smaller cells and faster flows constrain the time step. Match inputs, boundary conditions and grid spacing when comparing with local inertia. This version does not support two-way coupling between Full SWE and the 1D dynamic-wave solver."
   },
   "multires": {
     "principleKo": "배경 격자와 세밀한 관심영역의 수위–저장 관계 및 공유 경계 교환을 연결합니다. 해법별 지원 구성을 확인합니다.",
@@ -234,10 +234,10 @@
     "exampleEn": "Compare the injected and incoming mass with the change in storage plus exported mass. Evaluate concentrations separately against observations."
   },
   "wq": {
-    "principleKo": "기존 반응성 수질 경로는 현재 활성 지원 기능으로 안내하지 않습니다. 보존성 Dye 및 수온·염분 수송과 구별합니다.",
-    "principleEn": "Legacy reactive water quality is not advertised as active supported functionality; distinguish it from conservative Dye and thermohaline transport.",
-    "exampleKo": "코드의 보존 여부와 현재 계산 가능 여부를 구분하며, 수질 결과를 기대하는 사용자는 기능 활성 범위를 먼저 확인해야 합니다.",
-    "exampleEn": "Distinguish retained historical code from active capability before expecting quality outputs."
+    "principleKo": "반응성 수질 모의에는 물질의 생성·소멸을 나타내는 반응식과 매개변수가 필요합니다. 현재 지원하는 보존성 물질 추적과 수온·염분 수송은 이러한 수질 반응을 계산하지 않습니다.",
+    "principleEn": "Reactive water quality requires equations and parameters for sources and sinks. The supported conservative tracer and temperature and salinity calculations do not simulate these reactions.",
+    "exampleKo": "염료의 농도 변화를 질소·인 농도나 생화학적 산소요구량(BOD)의 변화로 해석할 수 없습니다.",
+    "exampleEn": "Dye concentrations cannot be interpreted as nitrogen, phosphorus or biochemical oxygen demand (BOD)."
   },
   "parallel": {
     "principleKo": "공유메모리 OpenMP와 프로세스 분할 MPI에서 상하류 의존성·경계 동기화·출력 집계를 고려합니다. 시간과 결과 재현성은 동일 조건으로 비교합니다.",
@@ -254,8 +254,8 @@
   "viewer": {
     "principleKo": "공간 분포·침수심·시계열 조회 및 계산 시각 연계를 통해 수평 수리 결과를 분석합니다. Viewer 표시와 실제 수치해석은 구분합니다.",
     "principleEn": "Analyze horizontal hydraulic outputs through spatial fields, inundation depth and synchronized time-series views; visualization is not a solver.",
-    "exampleKo": "rc2.21 정본에 VWorld 관련 수정과 Windows 포터블 패키징이 반영되었습니다. 실제 위성·Hybrid 지도 수신, 사용자 PC 실행 및 전체 결과 호환성은 별도로 확인해야 합니다.",
-    "exampleEn": "Canonical rc2.21 includes VWorld-related fixes and Windows portable packaging. Live satellite/hybrid delivery, user-PC execution and broad result compatibility require separate verification."
+    "exampleKo": "Flood Viewer rc2.21에는 VWorld 지도 관련 수정 사항과 Windows용 포터블 패키지가 반영됐습니다. 사용할 PC에서 위성·하이브리드 지도가 표시되고 결과 파일이 올바르게 열리는지 확인하세요.",
+    "exampleEn": "Flood Viewer rc2.21 includes VWorld map fixes and a portable Windows package. Check satellite and hybrid map display and result-file compatibility on your computer."
   },
   "inputstudio": {
     "principleKo": "지형, 하천 단면, 관측 시계열을 프로젝트에 연결합니다. 입력자료의 일관성을 점검한 뒤 K-DRUM Core로 모의를 실행합니다.",
@@ -270,15 +270,15 @@
     "exampleEn": "Align the time references for river discharge, tide, temperature and salinity at the open boundary. Check profiles against observations at corresponding depths."
   },
   "river-viewer": {
-    "principleKo": "종단·횡단·시계열을 단면 식별자와 계산 시각으로 연결하여 1D 결과를 확인합니다. 지원되는 연직 결과 형식과 배포 범위는 별도로 확인합니다.",
+    "principleKo": "하천 단면 번호와 계산 시각을 기준으로 종단면, 횡단면, 시계열을 연결합니다. 하구 결과를 볼 때는 사용 중인 버전에서 지원하는 연직 자료 형식을 확인하세요.",
     "principleEn": "Link longitudinal, cross-section and time-series views by section identity and simulation time; verify supported vertical-output formats and distribution separately.",
-    "exampleKo": "v3.5.2 정본에 공간지도·VWorld 및 Windows 포터블 배포 구성이 반영되었습니다. 개발 완료·정식 배포 예정이며 사용자 PC의 실제 데이터·배경지도 호환성은 별도로 확인합니다.",
-    "exampleEn": "Canonical v3.5.2 includes spatial/VWorld and Windows portable-package work. Development is complete with official distribution planned; real-data and basemap compatibility on user machines remain to be checked."
+    "exampleKo": "River Viewer v3.5.2는 VWorld 배경지도와 Windows용 포터블 패키지를 지원합니다. 사용할 PC에서 결과 파일과 배경지도가 함께 표시되는지 확인하세요.",
+    "exampleEn": "River Viewer v3.5.2 includes VWorld basemaps and a portable Windows package. Check result-file and map compatibility on your computer."
   },
   "temperature": {
     "principleKo": "토양의 열전도와 하천의 수량 기반 현열수송을 구분합니다. 기상·수분·적설 조건과 대기 열교환을 반영하며 선택한 1D 결과는 2DV 경계로 전달할 수 있습니다. 토양층 열전도와 수리계산의 물 이동에 따른 현열이동을 구분하고 대기 열교환을 적용합니다. 토양층의 수분 상태에 따른 열물성을 사용하고 적설층 및 토양층의 열저항을 연결하여 대기–토양 경계의 열전달을 계산합니다. 운동파·국부관성파·동역학파의 수락된 물 이동량을 이용해 현열 재고와 유입·유출을 연결합니다. 대기와의 선형 열교환을 포함하며 완전한 복사·잠열 수지와 구분합니다.",
     "principleEn": "Distinguish soil heat conduction from accepted-water-volume river heat transport. Account for meteorology, moisture, snow and atmospheric exchange; selected 1D results can drive 2DV boundaries. Separate soil-layer conduction from water-borne heat transport and atmospheric exchange. Moisture-dependent thermal properties and combined snow/soil thermal resistances determine atmospheric–soil heat transfer. Accepted water transfers from kinematic, local-inertial and dynamic-wave routes link sensible-heat inventories to inflows/outflows. Linear atmospheric exchange is distinct from a complete radiative/latent heat budget.",
-    "exampleKo": "수온을 해석하기 전에 물수지 경고와 초기 온도 조건을 확인합니다. 연계 시험에서 물수지 경고가 발생했으며, 관측 수온에 대한 정확도는 별도 평가가 필요합니다.",
+    "exampleKo": "연계 시험에서 물수지 경고가 발생한 이력이 있습니다. 먼저 물수지와 초기 온도 조건을 점검한 뒤, 계산한 수온을 동일 지점과 시각의 관측값과 비교하세요.",
     "exampleEn": "Check water balance warnings and initial temperatures before interpreting results. A coupled test raised a water balance warning. Temperature accuracy requires comparison with observations."
   }
 }
