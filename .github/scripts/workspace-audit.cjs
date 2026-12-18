@@ -52,9 +52,19 @@ async function inspectFeature(page,item,lang,width){
  assert.equal(await card.locator(':scope>summary p').innerText(),require('./feature-use-cases.cjs').get(item.id,lang));assert.equal(await card.locator('.feature-answer p').innerText(),guide.goal);
  assert.equal(await card.locator('.feature-reference').count(),pic?1:0);
  assert.equal(await card.locator('.technical-details .figure-reading').count(),0);
- if(pic){const caption=card.locator('.feature-reference figcaption > p');assert.equal(await caption.count(),1);assert.ok((await caption.textContent()).trim());const img=card.locator('.feature-reference img');await img.evaluate(i=>i.decode());assert.deepEqual(await img.evaluate(i=>[i.naturalWidth,i.naturalHeight]),[pic.width,pic.height]);assert.ok((await img.getAttribute('src')).endsWith(pic.src));if(pic.reviewed)assert.equal(await img.getAttribute('alt'),pic.alt);else assert.ok((await img.getAttribute('alt')).startsWith(require('./engineering-figures.cjs').asset(item,lang)?.caption||require('./feature-specific-figures.cjs').get(item.id,lang)?.caption||guide.figure));await zoom(page,card.locator('.feature-reference-image'));}
- else { assert.ok(item.id==='wq'||require('./feature-reference-images.cjs').linkedConcepts[item.id],item.id+' has explicit reference links'); }
+ // Warm-up and flood extras keep their detailed image inside this disclosure.
+ // Reveal it before decoding so native lazy loading can actually start.
  const technical=card.locator('.technical-details');assert.equal(await technical.evaluate(e=>e.open),false);await technical.locator(':scope>summary').click();
+ if(pic){const caption=card.locator('.feature-reference figcaption > p');assert.equal(await caption.count(),1);assert.ok((await caption.textContent()).trim());const img=card.locator('.feature-reference img');
+  await img.scrollIntoViewIfNeeded({timeout:10000});
+  await img.evaluate(async i=>{
+   i.loading='eager';
+   let timer;
+   try {await Promise.race([i.decode(),new Promise((_,reject)=>{timer=setTimeout(()=>reject(Error('Image timeout: '+i.src)),15000)})]);}
+   finally{clearTimeout(timer);}
+  });
+  assert.deepEqual(await img.evaluate(i=>[i.naturalWidth,i.naturalHeight]),[pic.width,pic.height]);assert.ok((await img.getAttribute('src')).endsWith(pic.src));if(pic.reviewed)assert.equal(await img.getAttribute('alt'),pic.alt);else assert.ok((await img.getAttribute('alt')).startsWith(require('./engineering-figures.cjs').asset(item,lang)?.caption||require('./feature-specific-figures.cjs').get(item.id,lang)?.caption||guide.figure));await zoom(page,card.locator('.feature-reference-image'));}
+ else { assert.ok(item.id==='wq'||require('./feature-reference-images.cjs').linkedConcepts[item.id],item.id+' has explicit reference links'); }
  assert.equal(await card.locator('.detail-overview').innerText(),item['detail'+suffix]);const current=require('./current-content.cjs'),reviewed=current.review.items[item.id],status=card.locator('.detail-status.lifecycle-status');
  assert.equal(await status.getAttribute('data-review-date'),current.review.revision,item.id+' review date');
  assert.deepEqual(await status.locator('dt').allTextContents(),lang==='ko'?['현재 구현','적용 시 확인','공식 배포']:['Current implementation','Application check','Official distribution'],item.id+' lifecycle axes');
@@ -65,7 +75,7 @@ async function inspectFeature(page,item,lang,width){
  assert.equal(await card.locator('.interpretation-check p').innerText(),guide.check);
  assert.deepEqual(await card.locator('ol li').allTextContents(),item['steps'+suffix].map((s,i)=>(lang==='ko'?['입력·상태','처리·계산','결과·활용']:['Input / state','Processing','Output / use'])[i]+' — '+s));
  assert.deepEqual(await card.locator('.related-capabilities a').evaluateAll(els=>els.map(e=>e.getAttribute('href'))),guide.related.map(id=>'#cap-'+id));
- for(const a of await technical.locator('[data-enlarge]').all())await zoom(page,a);
+ for(const a of await technical.locator('[data-enlarge]:not(.feature-reference-image)').all())await zoom(page,a);
  await bounds(page,lang+' '+width+' '+item.id);await technical.locator(':scope>summary').click();
 }
 async function navigation(page,lang,width){
@@ -190,7 +200,7 @@ async function run(mode='navigation'){
    if(mode==='navigation')await navigation(page,lang,width);
    else if(mode==='details'){
     await page.locator('.workspace-nav [data-page-link="capabilities"]').click();
-    for(const item of data.items){await choose(page,item);await inspectFeature(page,item,lang,width);if(process.env.AUDIT_SCREENSHOTS!=='0'){const card=page.locator('#cap-'+item.id);await card.locator('.technical-details>summary').click();await card.screenshot({path:path.join(out,lang+'-'+width+'-'+item.id+'.png')});await card.locator('.technical-details>summary').click();}results.push({lang,width,id:item.id,status:'PASS'});}
+    for(const item of data.items){console.log('Inspect',lang,width,item.id);await choose(page,item);await inspectFeature(page,item,lang,width);if(process.env.AUDIT_SCREENSHOTS!=='0'){const card=page.locator('#cap-'+item.id);await card.locator('.technical-details>summary').click();await card.screenshot({path:path.join(out,lang+'-'+width+'-'+item.id+'.png')});await card.locator('.technical-details>summary').click();}results.push({lang,width,id:item.id,status:'PASS'});}
    }else{
     for(const id of ['overview','cap-ga','cap-input-precheck','cap-fullswe','programs','research','download','community','grid-hydrology-concepts','results']){
      await ready(page,home(lang)+'#'+id);await decodeVisible(page,lang+' '+width+' '+id);await bounds(page,lang+' '+width+' '+id);
