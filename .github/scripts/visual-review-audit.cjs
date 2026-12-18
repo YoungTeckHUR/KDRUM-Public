@@ -48,13 +48,11 @@ async function main() {
      assert.equal(await card.locator('[data-reference-target="rain-spatial"]').count(),1);
      assert.equal(await card.locator('[data-reference-target="input-precheck"]').count(),1);
     }
-    if(id==='temperature'){
-     assert.equal(await card.locator('.thermal-evidence figure').count(),2);
-     assert.ok(await card.evaluate(c=>Boolean(c.querySelector('.feature-reference').compareDocumentPosition(c.querySelector('.thermal-evidence')) & Node.DOCUMENT_POSITION_FOLLOWING)));
-    }
-    if(id==='junction'){
-     assert.equal(await card.locator('[data-result-id="viewer-network"]').count(),1);
-     assert.ok(await card.evaluate(c=>Boolean(c.querySelector('.feature-reference').compareDocumentPosition(c.querySelector('[data-result-id="viewer-network"]')) & Node.DOCUMENT_POSITION_FOLLOWING)));
+    if(['temperature','junction'].includes(id)){
+     const target=id==='temperature'?'estuary':'river';
+     const link=card.locator('.flow-entry a');
+     assert.equal(await link.getAttribute('href'),'flow.html#'+target);
+     assert.ok(await card.evaluate(c=>Boolean(c.querySelector('.feature-reference').compareDocumentPosition(c.querySelector('.flow-entry')) & Node.DOCUMENT_POSITION_FOLLOWING)));
     }
     if(id==='dam-scenario')assert.equal(await card.locator('[data-reference-target="dam-forecast"]').count(),1);
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'page overflow '+id);
@@ -70,33 +68,26 @@ async function main() {
    const home=base+(lang==='ko'?'/ko/':'/');
    await page.goto(home+'#cap-estuary');
    await page.waitForFunction(()=>document.documentElement.dataset.siteReady==='true');
-   const link=page.locator('a[href*="result-detail/estuary-salinity.html"]:visible');
-   assert.equal(await link.count(),1);
+   const link=page.locator('#cap-estuary .flow-entry a');
    await link.click();
-   await page.waitForURL('**/result-detail/estuary-salinity.html*');
+   await page.waitForURL('**/flow.html#estuary');
    assert.equal(await page.locator('html').getAttribute('lang'),lang);
-   await page.locator('#fullimg').evaluate(i=>i.decode());
-   assert.deepEqual(await page.locator('#fullimg').evaluate(i=>[i.naturalWidth,i.naturalHeight]),[1873,1227]);
-   assert.equal(await page.locator('#source').getAttribute('href'),'../assets/results-20261130/estuary-research-salinity.png');
-   const views=new Set();
-   for(const hour of [24,48,72]) for(const area of ['full','estuary']) {
-    await page.locator('[data-hour="'+hour+'"]').click();
-    await page.locator('[data-area="'+area+'"]').click();
-    assert.equal(await page.locator('[data-hour="'+hour+'"]').getAttribute('aria-pressed'),'true');
-    assert.equal(await page.locator('[data-area="'+area+'"]').getAttribute('aria-pressed'),'true');
-    views.add(await page.locator('#panel').getAttribute('viewBox'));
-    assert.ok(await page.locator('#selection').innerText());
-    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'page overflow '+lang+' '+width);
+   const figs=page.locator('#estuary .zoom');
+   assert.equal(await figs.count(),2);
+   for(const topic of ['salinity','temperature']){
+    const image=page.locator('#estuary .zoom img[src*="'+topic+'-"]');
+    await image.click();
+    await page.locator('#modal img').evaluate(i=>i.decode());
+    assert.equal(await page.locator('#modal img').evaluate(i=>i.src),await image.evaluate(i=>i.src));
+    await page.keyboard.press('Escape');
+    assert.ok(await page.locator('#modal').isHidden());
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'guide overflow '+lang+' '+width);
    }
-   assert.equal(views.size,6);
-   await page.locator('#open').click();assert.equal(await page.locator('#original').evaluate(d=>d.open),true);
-   await page.locator('#scale').click();assert.ok(await page.locator('.pan').evaluate(e=>e.classList.contains('native')));
-   await page.locator('#scale').click();assert.ok(await page.locator('.pan').evaluate(e=>!e.classList.contains('native')));
-   await page.keyboard.press('Escape');await page.waitForFunction(()=>!document.querySelector('#original').open&&document.activeElement.id==='open');
-   await page.locator('[data-lang="'+(lang==='ko'?'en':'ko')+'"]').click();
+   await page.locator('a.lang').click();
+   await page.waitForURL('**/flow.html#estuary');
    assert.equal(await page.locator('html').getAttribute('lang'),lang==='ko'?'en':'ko');
    assert.deepEqual(errors,[]);
-   console.log('PASS salinity detail',lang,width,'six panels, original, bilingual, overflow');
+   console.log('PASS estuary concepts, zoom and language',lang,width);
    await page.close();
   }
  } finally {await browser.close();}

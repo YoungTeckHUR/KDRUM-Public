@@ -25,9 +25,11 @@ jobs:
           import re
 
           base = 'https://youngteckhur.github.io/KDRUM-Public/'
-          pages = {'': 'index.html', 'ko/': 'ko/index.html',
+          pages = {'flow.html': 'flow.html', 'ko/flow.html': 'ko/flow.html', '': 'index.html', 'ko/': 'ko/index.html',
                    'media.html': 'media.html', 'seo-kdrum.html': 'seo-kdrum.html'}
           cluster = {'en': base, 'ko': base + 'ko/', 'x-default': base}
+
+          flow = {'en': base + 'flow.html', 'ko': base + 'ko/flow.html'}
 
           class Metadata(HTMLParser):
               def __init__(self, html):
@@ -57,7 +59,7 @@ jobs:
           for suffix, filename in pages.items():
               meta = Metadata((Path('docs') / filename).read_text(encoding='utf-8'))
               assert meta.canonical == [base + suffix], (filename, meta.canonical)
-              expected = cluster if suffix in ('', 'ko/') else {}
+              expected = cluster if suffix in ('', 'ko/') else flow if suffix.endswith('flow.html') else {}
               assert len(meta.alternates) == len(expected), filename
               assert dict(meta.alternates) == expected, filename
 
@@ -81,9 +83,9 @@ jobs:
               assert re.fullmatch(r'\d{4}-\d{2}-\d{2}', modified)
               assert date.fromisoformat(modified) <= datetime.now(timezone(timedelta(hours=9))).date()
               links = entry.findall('x:link', ns)
-              expected = cluster if url in (base, base + 'ko/') else {}
+              expected = cluster if url in (base, base + 'ko/') else flow if url.endswith('flow.html') else {}
               assert len(links) == len(expected)
               assert all(link.get('rel') == 'alternate' for link in links)
               assert {link.get('hreflang'): link.get('href') for link in links} == expected
-          print('PASS: four public sitemap URLs, self-canonicals, reciprocal home language cluster, UTF-8/XML and lastmod')
+          print('PASS: six public sitemap URLs, self-canonicals, reciprocal home language cluster, UTF-8/XML and lastmod')
           PY

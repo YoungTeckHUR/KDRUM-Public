@@ -28,18 +28,6 @@
       "asset_path": null
     },
     {
-      "id": "river-dw-seomjin-result",
-      "feature": "dwnet",
-      "kind": "verified-simulation-output",
-      "format": "png",
-      "status": "awaiting-source-clearance",
-      "public": false,
-      "alt_ko": "섬진강 1D 동역학파 실제 수위 및 유량 계산 결과",
-      "caption_ko": "실제 모의 결과: 계산 설정·검증 범위를 명시",
-      "source": null,
-      "asset_path": null
-    },
-    {
       "id": "river-dw-viewer",
       "feature": "river-viewer",
       "kind": "verified-software-screenshot",
@@ -2554,34 +2542,6 @@
       "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
     },
     {
-      "id": "assets-diagrams-feature-specific-wb-result-bars-en-svg",
-      "asset_path": "assets/diagrams/feature-specific/wb-result-bars-en.svg",
-      "kind": "verified-simulation-output",
-      "usedBy": [
-        "index.html"
-      ],
-      "sha256": "4677f46975320bda86a2e2bfb7df1c57cb4e8e5bb63158cacda4d1324b7a8f90",
-      "bytes": 4856,
-      "status": "existing-public-result-reference",
-      "provenance": "Existing published water-balance example; no new private basin data imported",
-      "verification": "Original private run was not rerun in website QA; do not extrapolate accuracy",
-      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
-    },
-    {
-      "id": "assets-diagrams-feature-specific-wb-result-bars-ko-svg",
-      "asset_path": "assets/diagrams/feature-specific/wb-result-bars-ko.svg",
-      "kind": "verified-simulation-output",
-      "usedBy": [
-        "ko/index.html"
-      ],
-      "sha256": "9e85da7ca461d166d6ede0ca2c5e25b1067ce67002d3c8be34835fa3216fbc1e",
-      "bytes": 4878,
-      "status": "existing-public-result-reference",
-      "provenance": "Existing published water-balance example; no new private basin data imported",
-      "verification": "Original private run was not rerun in website QA; do not extrapolate accuracy",
-      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
-    },
-    {
       "id": "assets-diagrams-grid-hydrology-dlayer-delayed-baseflow-ko-webp",
       "asset_path": "assets/diagrams/grid-hydrology/dlayer-delayed-baseflow-ko.webp",
       "kind": "physical-concept",
@@ -2799,62 +2759,6 @@
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
-      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
-    },
-    {
-      "id": "assets-diagrams-thermal-river-response-en-svg",
-      "asset_path": "assets/diagrams/thermal/river-response-en.svg",
-      "kind": "verified-simulation-output",
-      "usedBy": [
-        "index.html"
-      ],
-      "sha256": "ba784fd60a7bda7e77b16e4777c0225b5ddd732bf0bd7a045738649281abca7a",
-      "bytes": 6289,
-      "status": "existing-public-result-reference",
-      "provenance": "THERMAL_VALIDATION.md and assets/diagrams/thermal/endpoint-data.json",
-      "verification": "Original private run was not rerun in website QA; do not extrapolate accuracy",
-      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
-    },
-    {
-      "id": "assets-diagrams-thermal-river-response-ko-svg",
-      "asset_path": "assets/diagrams/thermal/river-response-ko.svg",
-      "kind": "verified-simulation-output",
-      "usedBy": [
-        "ko/index.html"
-      ],
-      "sha256": "f1dc27eea40c0c9808fbe352bedcb6b8e90cf39adad971282e60fb163d058bc8",
-      "bytes": 6281,
-      "status": "existing-public-result-reference",
-      "provenance": "THERMAL_VALIDATION.md and assets/diagrams/thermal/endpoint-data.json",
-      "verification": "Original private run was not rerun in website QA; do not extrapolate accuracy",
-      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
-    },
-    {
-      "id": "assets-diagrams-thermal-soil-response-en-svg",
-      "asset_path": "assets/diagrams/thermal/soil-response-en.svg",
-      "kind": "verified-simulation-output",
-      "usedBy": [
-        "index.html"
-      ],
-      "sha256": "667156c16840fbeac93201de9c4f7d4aae9f8253ac41240d86f4b7a0cba6ad70",
-      "bytes": 7620,
-      "status": "existing-public-result-reference",
-      "provenance": "THERMAL_VALIDATION.md and assets/diagrams/thermal/endpoint-data.json",
-      "verification": "Original private run was not rerun in website QA; do not extrapolate accuracy",
-      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
-    },
-    {
-      "id": "assets-diagrams-thermal-soil-response-ko-svg",
-      "asset_path": "assets/diagrams/thermal/soil-response-ko.svg",
-      "kind": "verified-simulation-output",
-      "usedBy": [
-        "ko/index.html"
-      ],
-      "sha256": "06a2f414af4461cd614f31c07138ae011fd440260b52d90278765b953ab0ccca",
-      "bytes": 7608,
-      "status": "existing-public-result-reference",
-      "provenance": "THERMAL_VALIDATION.md and assets/diagrams/thermal/endpoint-data.json",
-      "verification": "Original private run was not rerun in website QA; do not extrapolate accuracy",
       "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
     },
     {
@@ -3718,231 +3622,6 @@
       "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
     },
     {
-      "conditions": {
-        "ko": "낙동강 하구를 대상으로 한 72시간 연구계산의 24·48·72 h 저장장. 좌안 근사와 합성 외해·연구용 경계를 포함합니다. 실제 지리·관측 검보정과 Studio/Viewer 통합은 미검증이며 현장 예측·운영 승인 자료가 아닙니다.",
-        "en": "24/48/72 h fields from a 72-hour Nakdong-estuary research calculation using a left-channel approximation, synthetic offshore extension and research boundaries. Geographic/observational calibration and Studio/Viewer integration are unverified; this is not an approved field forecast or operating study."
-      },
-      "caption": {
-        "ko": "연직 2DV 연구계산의 염분 분포",
-        "en": "Salinity in a longitudinal–vertical research run"
-      },
-      "resolution": {
-        "width": 1873,
-        "height": 1227
-      },
-      "publicReview": "screened-for-requested-website-draft",
-      "id": "assets-results-20261130-estuary-research-salinity-png",
-      "asset_path": "assets/results-20261130/estuary-research-salinity.png",
-      "kind": "verified-simulation-output",
-      "usedBy": [
-        "index.html",
-        "ko/index.html",
-        "result-detail/estuary-salinity.html"
-      ],
-      "sha256": "a2d0142eec0bf398a130db0c4784b0666dfb31b10bc3ed046dfeda4df241738f",
-      "bytes": 129777,
-      "status": "reviewed-original-for-user-review",
-      "provenance": "Estuary original archived numerical-output figure",
-      "verification": "Byte-identical source image; caption and public-suitability review in resultImages; no new model run",
-      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
-    },
-    {
-      "conditions": {
-        "ko": "낙동강 하구를 대상으로 한 72시간 연구계산의 24·48·72 h 저장장. 좌안 근사와 합성 외해·연구용 경계를 포함합니다. 실제 지리·관측 검보정과 Studio/Viewer 통합은 미검증이며 현장 예측·운영 승인 자료가 아닙니다. 양의 유속은 하류 방향입니다.",
-        "en": "24/48/72 h fields from a 72-hour Nakdong-estuary research calculation using a left-channel approximation, synthetic offshore extension and research boundaries. Geographic/observational calibration and Studio/Viewer integration are unverified; this is not an approved field forecast or operating study. Positive velocity is downstream."
-      },
-      "caption": {
-        "ko": "같은 연구계산의 종방향 유속",
-        "en": "Longitudinal velocity from the same research run"
-      },
-      "resolution": {
-        "width": 1873,
-        "height": 1227
-      },
-      "publicReview": "screened-for-requested-website-draft",
-      "id": "assets-results-20261130-estuary-research-velocity-png",
-      "asset_path": "assets/results-20261130/estuary-research-velocity.png",
-      "kind": "verified-simulation-output",
-      "usedBy": [
-        "index.html",
-        "ko/index.html"
-      ],
-      "sha256": "432d15fe00058df2f3f94a7ba713d746fbd4a2fd8ad193ed14e241df241295d2",
-      "bytes": 148536,
-      "status": "reviewed-original-for-user-review",
-      "provenance": "Estuary original archived numerical-output figure",
-      "verification": "Byte-identical source image; caption and public-suitability review in resultImages; no new model run",
-      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
-    },
-    {
-      "conditions": {
-        "ko": "기존 native GUI 시험의 FLOOD 최종 저장 프레임(2.67 h). 지형 위 결과 표시와 범례를 보이는 소프트웨어 시험이며 관측 침수범위 검증은 아닙니다.",
-        "en": "Final retained FLOOD frame (2.67 h) from native GUI acceptance. This shows terrain/result display and its legend, not validation against observed inundation."
-      },
-      "caption": {
-        "ko": "FloodViewer의 수평 결과 표시 화면",
-        "en": "Horizontal-result display in FloodViewer"
-      },
-      "resolution": {
-        "width": 1482,
-        "height": 864
-      },
-      "publicReview": "screened-for-requested-website-draft",
-      "id": "assets-results-20261130-floodviewer-native-png",
-      "asset_path": "assets/results-20261130/floodviewer-native.png",
-      "kind": "verified-software-screenshot",
-      "usedBy": [
-        "index.html",
-        "ko/index.html"
-      ],
-      "sha256": "5ce6a8c0f2e0a65f76199230ac5ee1e7d82ae3ea10ec4b8249313a7e758bbb6d",
-      "bytes": 508087,
-      "status": "reviewed-original-for-user-review",
-      "provenance": "Flood original archived application capture",
-      "verification": "Byte-identical source image; caption and public-suitability review in resultImages; no new model run",
-      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
-    },
-    {
-      "conditions": {
-        "ko": "실유역 입력과 저장 유량 재생에 합성 오리피스 제원을 추가한 제한 시험. 현장 수문 성능·운영 개도·홍수위 관측 검증 자료가 아닙니다.",
-        "en": "Limited replay test with basin inputs and synthetic orifice dimensions. It is not field gate calibration, an operating schedule or observed flood-level validation."
-      },
-      "caption": {
-        "ko": "고정 오리피스 시험의 양측 수위·유량",
-        "en": "Head and discharge in a fixed-orifice test"
-      },
-      "resolution": {
-        "width": 1320,
-        "height": 820
-      },
-      "publicReview": "screened-for-requested-website-draft",
-      "id": "assets-results-20261130-structure-orifice-replay-png",
-      "asset_path": "assets/results-20261130/structure-orifice-replay.png",
-      "kind": "verified-software-screenshot",
-      "usedBy": [
-        "index.html",
-        "ko/index.html"
-      ],
-      "sha256": "08128340dce5dca0b0e27d041391bbfd00846b6c7e4ae8f045f24175eba337a3",
-      "bytes": 104094,
-      "status": "reviewed-original-for-user-review",
-      "provenance": "Core original archived application capture",
-      "verification": "Byte-identical source image; caption and public-suitability review in resultImages; no new model run",
-      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
-    },
-    {
-      "conditions": {
-        "ko": "기존 Studio 수용시험의 입력자료 편집 화면. 지도상 추정 단면과 원본 측점의 차이는 화면에 표시된 설명을 따르며, 실제 측량 또는 모의 완료 결과로 해석하지 않습니다.",
-        "en": "Input-editing screen from retained Studio acceptance. Respect the displayed distinction between approximate map sections and source points; this is not a survey or completed simulation result."
-      },
-      "caption": {
-        "ko": "Studio 공간자료와 단면 편집 화면",
-        "en": "Spatial data and section editing in Studio"
-      },
-      "resolution": {
-        "width": 1920,
-        "height": 1080
-      },
-      "publicReview": "screened-for-requested-website-draft",
-      "id": "assets-results-20261130-studio-spatial-editor-png",
-      "asset_path": "assets/results-20261130/studio-spatial-editor.png",
-      "kind": "verified-software-screenshot",
-      "usedBy": [
-        "index.html",
-        "ko/index.html"
-      ],
-      "sha256": "9dd0bfcfc6e550409af2b88b88e47da9c92760303d06f4f15866fb5c5de2e7aa",
-      "bytes": 349622,
-      "status": "reviewed-original-for-user-review",
-      "provenance": "Studio original archived application capture",
-      "verification": "Byte-identical source image; caption and public-suitability review in resultImages; no new model run",
-      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
-    },
-    {
-      "conditions": {
-        "ko": "보존된 1D 단일시각 입력자료를 읽은 실제 프로그램 화면. 2020-07-29 01:00의 초기 수위를 표시하며 시간 변화나 관측 정확도를 검증한 결과가 아닙니다.",
-        "en": "Actual application rendering of a retained single-time 1D fixture. Initial water level at 2020-07-29 01:00; this does not demonstrate temporal dynamics or observation-based accuracy."
-      },
-      "caption": {
-        "ko": "1D Viewer의 종단면 표시",
-        "en": "Longitudinal profile in the 1D Viewer"
-      },
-      "resolution": {
-        "width": 1918,
-        "height": 986
-      },
-      "publicReview": "screened-for-requested-website-draft",
-      "id": "assets-results-20261130-viewer-1d-profile-png",
-      "asset_path": "assets/results-20261130/viewer-1d-profile.png",
-      "kind": "verified-software-screenshot",
-      "usedBy": [
-        "index.html",
-        "ko/index.html"
-      ],
-      "sha256": "ea20de800a7a4be04db02b5cdc34e5d07c749b1c3b599da59182abf6824cba19",
-      "bytes": 112477,
-      "status": "reviewed-original-for-user-review",
-      "provenance": "River original archived application capture",
-      "verification": "Byte-identical source image; caption and public-suitability review in resultImages; no new model run",
-      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
-    },
-    {
-      "conditions": {
-        "ko": "보존된 1D 단일시각 입력자료를 읽은 실제 프로그램 화면. 2020-07-29 01:00의 초기 수위를 표시하며 시간 변화나 관측 정확도를 검증한 결과가 아닙니다.",
-        "en": "Actual application rendering of a retained single-time 1D fixture. Initial water level at 2020-07-29 01:00; this does not demonstrate temporal dynamics or observation-based accuracy."
-      },
-      "caption": {
-        "ko": "1D Viewer의 선택 횡단면",
-        "en": "Selected cross section in the 1D Viewer"
-      },
-      "resolution": {
-        "width": 1918,
-        "height": 986
-      },
-      "publicReview": "screened-for-requested-website-draft",
-      "id": "assets-results-20261130-viewer-1d-section-png",
-      "asset_path": "assets/results-20261130/viewer-1d-section.png",
-      "kind": "verified-software-screenshot",
-      "usedBy": [
-        "index.html",
-        "ko/index.html"
-      ],
-      "sha256": "6b417e1c870ced3dfaa4a288ef9d2603c477fc9e591c931d1adcf66cbd763de4",
-      "bytes": 120199,
-      "status": "reviewed-original-for-user-review",
-      "provenance": "River original archived application capture",
-      "verification": "Byte-identical source image; caption and public-suitability review in resultImages; no new model run",
-      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
-    },
-    {
-      "conditions": {
-        "ko": "보존된 1D 단일시각 입력자료를 읽은 실제 프로그램 화면. 2020-07-29 01:00의 초기 수위를 표시하며 시간 변화나 관측 정확도를 검증한 결과가 아닙니다.",
-        "en": "Actual application rendering of a retained single-time 1D fixture. Initial water level at 2020-07-29 01:00; this does not demonstrate temporal dynamics or observation-based accuracy."
-      },
-      "caption": {
-        "ko": "1D Viewer의 하천망 표시",
-        "en": "River-network display in the 1D Viewer"
-      },
-      "resolution": {
-        "width": 1918,
-        "height": 986
-      },
-      "publicReview": "screened-for-requested-website-draft",
-      "id": "assets-results-20261130-viewer-network-png",
-      "asset_path": "assets/results-20261130/viewer-network.png",
-      "kind": "verified-software-screenshot",
-      "usedBy": [
-        "index.html",
-        "ko/index.html"
-      ],
-      "sha256": "4a018874af13eb916dc63b4250c8c56f7cd51b4f253bfd5f34fff261259b26c5",
-      "bytes": 116752,
-      "status": "reviewed-original-for-user-review",
-      "provenance": "River original archived application capture",
-      "verification": "Byte-identical source image; caption and public-suitability review in resultImages; no new model run",
-      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
-    },
-    {
       "id": "assets-visuals-explainers-01-grid-distributed-jpg",
       "asset_path": "assets/visuals/explainers/01-grid-distributed.jpg",
       "kind": "physical-concept",
@@ -4297,235 +3976,7 @@
     }
   ],
   "inventoryNote": "Four technical kinds: physical-concept, numerical-architecture, verified-simulation-output, verified-software-screenshot. Branding and QR assets are separately identified. Pending actual results/screenshots remain public:false and are not substituted with synthetic results.",
-  "resultImages": [
-    {
-      "id": "viewer-1d-profile",
-      "asset_path": "assets/results-20261130/viewer-1d-profile.png",
-      "features": [
-        "river-viewer",
-        "dwnet"
-      ],
-      "kind": "verified-software-screenshot",
-      "source": "River original archived application capture",
-      "original_sha256": "ea20de800a7a4be04db02b5cdc34e5d07c749b1c3b599da59182abf6824cba19",
-      "sha256": "ea20de800a7a4be04db02b5cdc34e5d07c749b1c3b599da59182abf6824cba19",
-      "bytes": 112477,
-      "width": 1918,
-      "height": 986,
-      "captionKo": "1D Viewer의 종단면 표시",
-      "captionEn": "Longitudinal profile in the 1D Viewer",
-      "conditionsKo": "보존된 1D 단일시각 입력자료를 읽은 실제 프로그램 화면. 2020-07-29 01:00의 초기 수위를 표시하며 시간 변화나 관측 정확도를 검증한 결과가 아닙니다.",
-      "conditionsEn": "Actual application rendering of a retained single-time 1D fixture. Initial water level at 2020-07-29 01:00; this does not demonstrate temporal dynamics or observation-based accuracy.",
-      "observationValidation": "not-established-by-this-image",
-      "publicReview": "screened-for-requested-website-draft",
-      "reviewDate": "2026-11-30",
-      "reviewFindings": [
-        "Original pixels, axes, units and values preserved byte for byte",
-        "No credentials, personal identifiers or workstation paths visible",
-        "Caption separates application/experiment evidence from observation-based accuracy",
-        "Final website publication remains subject to user review"
-      ],
-      "replacement": "Replace the independent original file only after provenance and public-suitability review; update hash, dimensions, bilingual captions and the safety allowlist."
-    },
-    {
-      "id": "viewer-1d-section",
-      "asset_path": "assets/results-20261130/viewer-1d-section.png",
-      "features": [
-        "river-viewer",
-        "dwnet"
-      ],
-      "kind": "verified-software-screenshot",
-      "source": "River original archived application capture",
-      "original_sha256": "6b417e1c870ced3dfaa4a288ef9d2603c477fc9e591c931d1adcf66cbd763de4",
-      "sha256": "6b417e1c870ced3dfaa4a288ef9d2603c477fc9e591c931d1adcf66cbd763de4",
-      "bytes": 120199,
-      "width": 1918,
-      "height": 986,
-      "captionKo": "1D Viewer의 선택 횡단면",
-      "captionEn": "Selected cross section in the 1D Viewer",
-      "conditionsKo": "보존된 1D 단일시각 입력자료를 읽은 실제 프로그램 화면. 2020-07-29 01:00의 초기 수위를 표시하며 시간 변화나 관측 정확도를 검증한 결과가 아닙니다.",
-      "conditionsEn": "Actual application rendering of a retained single-time 1D fixture. Initial water level at 2020-07-29 01:00; this does not demonstrate temporal dynamics or observation-based accuracy.",
-      "observationValidation": "not-established-by-this-image",
-      "publicReview": "screened-for-requested-website-draft",
-      "reviewDate": "2026-11-30",
-      "reviewFindings": [
-        "Original pixels, axes, units and values preserved byte for byte",
-        "No credentials, personal identifiers or workstation paths visible",
-        "Caption separates application/experiment evidence from observation-based accuracy",
-        "Final website publication remains subject to user review"
-      ],
-      "replacement": "Replace the independent original file only after provenance and public-suitability review; update hash, dimensions, bilingual captions and the safety allowlist."
-    },
-    {
-      "id": "viewer-network",
-      "asset_path": "assets/results-20261130/viewer-network.png",
-      "features": [
-        "junction"
-      ],
-      "kind": "verified-software-screenshot",
-      "source": "River original archived application capture",
-      "original_sha256": "4a018874af13eb916dc63b4250c8c56f7cd51b4f253bfd5f34fff261259b26c5",
-      "sha256": "4a018874af13eb916dc63b4250c8c56f7cd51b4f253bfd5f34fff261259b26c5",
-      "bytes": 116752,
-      "width": 1918,
-      "height": 986,
-      "captionKo": "1D Viewer의 하천망 표시",
-      "captionEn": "River-network display in the 1D Viewer",
-      "conditionsKo": "보존된 1D 단일시각 입력자료를 읽은 실제 프로그램 화면. 2020-07-29 01:00의 초기 수위를 표시하며 시간 변화나 관측 정확도를 검증한 결과가 아닙니다.",
-      "conditionsEn": "Actual application rendering of a retained single-time 1D fixture. Initial water level at 2020-07-29 01:00; this does not demonstrate temporal dynamics or observation-based accuracy.",
-      "observationValidation": "not-established-by-this-image",
-      "publicReview": "screened-for-requested-website-draft",
-      "reviewDate": "2026-11-30",
-      "reviewFindings": [
-        "Original pixels, axes, units and values preserved byte for byte",
-        "No credentials, personal identifiers or workstation paths visible",
-        "Caption separates application/experiment evidence from observation-based accuracy",
-        "Final website publication remains subject to user review"
-      ],
-      "replacement": "Replace the independent original file only after provenance and public-suitability review; update hash, dimensions, bilingual captions and the safety allowlist."
-    },
-    {
-      "id": "structure-orifice-replay",
-      "asset_path": "assets/results-20261130/structure-orifice-replay.png",
-      "features": [
-        "structures"
-      ],
-      "kind": "verified-software-screenshot",
-      "source": "Core original archived application capture",
-      "original_sha256": "08128340dce5dca0b0e27d041391bbfd00846b6c7e4ae8f045f24175eba337a3",
-      "sha256": "08128340dce5dca0b0e27d041391bbfd00846b6c7e4ae8f045f24175eba337a3",
-      "bytes": 104094,
-      "width": 1320,
-      "height": 820,
-      "captionKo": "고정 오리피스 시험의 양측 수위·유량",
-      "captionEn": "Head and discharge in a fixed-orifice test",
-      "conditionsKo": "실유역 입력과 저장 유량 재생에 합성 오리피스 제원을 추가한 제한 시험. 현장 수문 성능·운영 개도·홍수위 관측 검증 자료가 아닙니다.",
-      "conditionsEn": "Limited replay test with basin inputs and synthetic orifice dimensions. It is not field gate calibration, an operating schedule or observed flood-level validation.",
-      "observationValidation": "not-established-by-this-image",
-      "publicReview": "screened-for-requested-website-draft",
-      "reviewDate": "2026-11-30",
-      "reviewFindings": [
-        "Original pixels, axes, units and values preserved byte for byte",
-        "No credentials, personal identifiers or workstation paths visible",
-        "Caption separates application/experiment evidence from observation-based accuracy",
-        "Final website publication remains subject to user review"
-      ],
-      "replacement": "Replace the independent original file only after provenance and public-suitability review; update hash, dimensions, bilingual captions and the safety allowlist."
-    },
-    {
-      "id": "floodviewer-native",
-      "asset_path": "assets/results-20261130/floodviewer-native.png",
-      "features": [
-        "viewer",
-        "local-inertia"
-      ],
-      "kind": "verified-software-screenshot",
-      "source": "Flood original archived application capture",
-      "original_sha256": "5ce6a8c0f2e0a65f76199230ac5ee1e7d82ae3ea10ec4b8249313a7e758bbb6d",
-      "sha256": "5ce6a8c0f2e0a65f76199230ac5ee1e7d82ae3ea10ec4b8249313a7e758bbb6d",
-      "bytes": 508087,
-      "width": 1482,
-      "height": 864,
-      "captionKo": "FloodViewer의 수평 결과 표시 화면",
-      "captionEn": "Horizontal-result display in FloodViewer",
-      "conditionsKo": "기존 native GUI 시험의 FLOOD 최종 저장 프레임(2.67 h). 지형 위 결과 표시와 범례를 보이는 소프트웨어 시험이며 관측 침수범위 검증은 아닙니다.",
-      "conditionsEn": "Final retained FLOOD frame (2.67 h) from native GUI acceptance. This shows terrain/result display and its legend, not validation against observed inundation.",
-      "observationValidation": "not-established-by-this-image",
-      "publicReview": "screened-for-requested-website-draft",
-      "reviewDate": "2026-11-30",
-      "reviewFindings": [
-        "Original pixels, axes, units and values preserved byte for byte",
-        "No credentials, personal identifiers or workstation paths visible",
-        "Caption separates application/experiment evidence from observation-based accuracy",
-        "Final website publication remains subject to user review"
-      ],
-      "replacement": "Replace the independent original file only after provenance and public-suitability review; update hash, dimensions, bilingual captions and the safety allowlist."
-    },
-    {
-      "id": "studio-spatial-editor",
-      "asset_path": "assets/results-20261130/studio-spatial-editor.png",
-      "features": [
-        "inputstudio"
-      ],
-      "kind": "verified-software-screenshot",
-      "source": "Studio original archived application capture",
-      "original_sha256": "9dd0bfcfc6e550409af2b88b88e47da9c92760303d06f4f15866fb5c5de2e7aa",
-      "sha256": "9dd0bfcfc6e550409af2b88b88e47da9c92760303d06f4f15866fb5c5de2e7aa",
-      "bytes": 349622,
-      "width": 1920,
-      "height": 1080,
-      "captionKo": "Studio 공간자료와 단면 편집 화면",
-      "captionEn": "Spatial data and section editing in Studio",
-      "conditionsKo": "기존 Studio 수용시험의 입력자료 편집 화면. 지도상 추정 단면과 원본 측점의 차이는 화면에 표시된 설명을 따르며, 실제 측량 또는 모의 완료 결과로 해석하지 않습니다.",
-      "conditionsEn": "Input-editing screen from retained Studio acceptance. Respect the displayed distinction between approximate map sections and source points; this is not a survey or completed simulation result.",
-      "observationValidation": "not-established-by-this-image",
-      "publicReview": "screened-for-requested-website-draft",
-      "reviewDate": "2026-11-30",
-      "reviewFindings": [
-        "Original pixels, axes, units and values preserved byte for byte",
-        "No credentials, personal identifiers or workstation paths visible",
-        "Caption separates application/experiment evidence from observation-based accuracy",
-        "Final website publication remains subject to user review"
-      ],
-      "replacement": "Replace the independent original file only after provenance and public-suitability review; update hash, dimensions, bilingual captions and the safety allowlist."
-    },
-    {
-      "id": "estuary-research-salinity",
-      "asset_path": "assets/results-20261130/estuary-research-salinity.png",
-      "features": [
-        "estuary"
-      ],
-      "kind": "verified-simulation-output",
-      "source": "Estuary original archived numerical-output figure",
-      "original_sha256": "a2d0142eec0bf398a130db0c4784b0666dfb31b10bc3ed046dfeda4df241738f",
-      "sha256": "a2d0142eec0bf398a130db0c4784b0666dfb31b10bc3ed046dfeda4df241738f",
-      "bytes": 129777,
-      "width": 1873,
-      "height": 1227,
-      "captionKo": "연직 2DV 연구계산의 염분 분포",
-      "captionEn": "Salinity in a longitudinal–vertical research run",
-      "conditionsKo": "낙동강 하구를 대상으로 한 72시간 연구계산의 24·48·72 h 저장장. 좌안 근사와 합성 외해·연구용 경계를 포함합니다. 실제 지리·관측 검보정과 Studio/Viewer 통합은 미검증이며 현장 예측·운영 승인 자료가 아닙니다.",
-      "conditionsEn": "24/48/72 h fields from a 72-hour Nakdong-estuary research calculation using a left-channel approximation, synthetic offshore extension and research boundaries. Geographic/observational calibration and Studio/Viewer integration are unverified; this is not an approved field forecast or operating study.",
-      "observationValidation": "not-established-by-this-image",
-      "publicReview": "screened-for-requested-website-draft",
-      "reviewDate": "2026-11-30",
-      "reviewFindings": [
-        "Original pixels, axes, units and values preserved byte for byte",
-        "No credentials, personal identifiers or workstation paths visible",
-        "Caption separates application/experiment evidence from observation-based accuracy",
-        "Final website publication remains subject to user review"
-      ],
-      "replacement": "Replace the independent original file only after provenance and public-suitability review; update hash, dimensions, bilingual captions and the safety allowlist."
-    },
-    {
-      "id": "estuary-research-velocity",
-      "asset_path": "assets/results-20261130/estuary-research-velocity.png",
-      "features": [
-        "estuary"
-      ],
-      "kind": "verified-simulation-output",
-      "source": "Estuary original archived numerical-output figure",
-      "original_sha256": "432d15fe00058df2f3f94a7ba713d746fbd4a2fd8ad193ed14e241df241295d2",
-      "sha256": "432d15fe00058df2f3f94a7ba713d746fbd4a2fd8ad193ed14e241df241295d2",
-      "bytes": 148536,
-      "width": 1873,
-      "height": 1227,
-      "captionKo": "같은 연구계산의 종방향 유속",
-      "captionEn": "Longitudinal velocity from the same research run",
-      "conditionsKo": "낙동강 하구를 대상으로 한 72시간 연구계산의 24·48·72 h 저장장. 좌안 근사와 합성 외해·연구용 경계를 포함합니다. 실제 지리·관측 검보정과 Studio/Viewer 통합은 미검증이며 현장 예측·운영 승인 자료가 아닙니다. 양의 유속은 하류 방향입니다.",
-      "conditionsEn": "24/48/72 h fields from a 72-hour Nakdong-estuary research calculation using a left-channel approximation, synthetic offshore extension and research boundaries. Geographic/observational calibration and Studio/Viewer integration are unverified; this is not an approved field forecast or operating study. Positive velocity is downstream.",
-      "observationValidation": "not-established-by-this-image",
-      "publicReview": "screened-for-requested-website-draft",
-      "reviewDate": "2026-11-30",
-      "reviewFindings": [
-        "Original pixels, axes, units and values preserved byte for byte",
-        "No credentials, personal identifiers or workstation paths visible",
-        "Caption separates application/experiment evidence from observation-based accuracy",
-        "Final website publication remains subject to user review"
-      ],
-      "replacement": "Replace the independent original file only after provenance and public-suitability review; update hash, dimensions, bilingual captions and the safety allowlist."
-    }
-  ],
+  "resultImages": [],
   "engineeringIllustrations": {
     "generator": ".github/scripts/engineering-figures.cjs",
     "directory": "assets/diagrams/engineering-20261130",
@@ -5986,9 +5437,326 @@
       "provenance": "2026-12-01 supplied bilingual scientific comparison schematic; detail follow-up integrated 2026-12-02"
     }
   ],
-  "resultDetail": {
-    "asset_path": "result-detail/estuary-salinity.html",
-    "source": "assets/results-20261130/estuary-research-salinity.png",
-    "purpose": "Select 24/48/72 h and full domain/estuary detail while preserving original image, scale, axes and original view; no new model run."
-  }
+  "flowGuide": [
+    {
+      "asset_path": "assets/flow/banks-en.svg",
+      "bytes": 2004,
+      "sha256": "6276508ec556bb11fc2adbe9ad92bf085617a9d675b18934f91e85deacae4a84"
+    },
+    {
+      "asset_path": "assets/flow/banks-ko.svg",
+      "bytes": 2018,
+      "sha256": "a63a83eebe8aa925c21c3ad108d4266e2199e9343b8cbd693ac29469fa48b06e"
+    },
+    {
+      "asset_path": "assets/flow/cell-en.svg",
+      "bytes": 51398,
+      "sha256": "a9b94b4e3d0163abc0fb68dd6d45fccb1b9ffbc00cd52192d1b899a4f3a5c5c8"
+    },
+    {
+      "asset_path": "assets/flow/cell-ko.svg",
+      "bytes": 51423,
+      "sha256": "57793f4329a39e558562bbe0fae09e68a8c241cd9fea01f6e4363bf10291a858"
+    },
+    {
+      "asset_path": "assets/flow/channel-en.svg",
+      "bytes": 76341,
+      "sha256": "9b0403f825dc8ad7dab1c4e60df736d5f77aa6298ff221a116758d9ab422b88b"
+    },
+    {
+      "asset_path": "assets/flow/channel-ko.svg",
+      "bytes": 76372,
+      "sha256": "30a9fe5bfac8ad2b8bb18b85e7a4402ce792a2e4a74a8941f0e5011ee469c5a1"
+    },
+    {
+      "asset_path": "assets/flow/connections-en.svg",
+      "bytes": 5862,
+      "sha256": "d0b56e5a5173c3bae6fa63a9fbb71ffd50450bcb095c56ac129744f98b26c54e"
+    },
+    {
+      "asset_path": "assets/flow/connections-ko.svg",
+      "bytes": 5955,
+      "sha256": "54fd69e559319522dc8626405a86b776b82069dff8712a3b3f8af18cdeb917ff"
+    },
+    {
+      "asset_path": "assets/flow/hillslope-en.svg",
+      "bytes": 19485,
+      "sha256": "26247ade7bcba3ce1228a1e7e3d8bda2641d733e6762bd178f6e99e6376e017a"
+    },
+    {
+      "asset_path": "assets/flow/hillslope-ko.svg",
+      "bytes": 19494,
+      "sha256": "8f4aad23fdf151a7cd836effffda29bff52d8aca45dcc2cdf2a93189ef09b4eb"
+    },
+    {
+      "asset_path": "assets/flow/icon-182f060dd3.svg",
+      "bytes": 443,
+      "sha256": "182f060dd3efc93e3e505733b61f93e6c91fe1179eefc2b05d2adff6a15ad1d4"
+    },
+    {
+      "asset_path": "assets/flow/icon-4222fa5346.svg",
+      "bytes": 486,
+      "sha256": "4222fa53468fc1077b365c3d8f4a04c4929b6c0ae85b8028d9df0d1399b301bd"
+    },
+    {
+      "asset_path": "assets/flow/icon-4c07cdefa5.svg",
+      "bytes": 1254,
+      "sha256": "4c07cdefa5830915f184b02e5cfe02a84bce36777a77f92b5eedccbc56d00389"
+    },
+    {
+      "asset_path": "assets/flow/icon-64174051aa.svg",
+      "bytes": 487,
+      "sha256": "64174051aa86fd3da9407ab6be6a535f268b49985be537a365c5355a17166fb5"
+    },
+    {
+      "asset_path": "assets/flow/icon-6634eb0773.svg",
+      "bytes": 375,
+      "sha256": "6634eb0773e4ee9b032e9edfd9f0232c17a062488d5cb35fc0c6229377420eb1"
+    },
+    {
+      "asset_path": "assets/flow/icon-6842db44c5.svg",
+      "bytes": 479,
+      "sha256": "6842db44c572b5ff0932fd02ea8a1f2f2ace83b8f6b9de5e9f2b9b2750f1ba66"
+    },
+    {
+      "asset_path": "assets/flow/icon-7c2165d4fb.svg",
+      "bytes": 416,
+      "sha256": "7c2165d4fb70e65e3505cf13232ed1be02230e6095f3a6bd845caa6360f39a9e"
+    },
+    {
+      "asset_path": "assets/flow/icon-7d8a2d4f13.svg",
+      "bytes": 561,
+      "sha256": "7d8a2d4f1300595c6e1a5657d5b8f0d78aef35a65bb3b10b8b15519aa42edc5d"
+    },
+    {
+      "asset_path": "assets/flow/icon-d1a36ba436.svg",
+      "bytes": 338,
+      "sha256": "d1a36ba436d482736596307d0f92a8d8c7948f408d57bbed4388017a7e315598"
+    },
+    {
+      "asset_path": "assets/flow/icon-da90dad9b3.svg",
+      "bytes": 423,
+      "sha256": "da90dad9b3e86925355b9d3007e434c33940114c6829d4e44381fb9ca436702a"
+    },
+    {
+      "asset_path": "assets/flow/icon-e656bc9629.svg",
+      "bytes": 342,
+      "sha256": "e656bc9629605ec639d84d3569cfed97d385d40bab9b120f69e1473d8f58e2d2"
+    },
+    {
+      "asset_path": "assets/flow/network-en.svg",
+      "bytes": 5081,
+      "sha256": "098210b869ad3e9bd85518cb8d3bf37edc820a0e293aaa39b12562e05cb23059"
+    },
+    {
+      "asset_path": "assets/flow/network-ko.svg",
+      "bytes": 5133,
+      "sha256": "08f6a17de972d4c7ea74b6a03b845ab15345c0882e199634ceb01de0e4fe13db"
+    },
+    {
+      "asset_path": "assets/flow/overflow-en.svg",
+      "bytes": 2309,
+      "sha256": "34c15a487485eb2375fc52be999bb1d0d43240acfc224d7f6985b2c65461cc29"
+    },
+    {
+      "asset_path": "assets/flow/overflow-ko.svg",
+      "bytes": 2336,
+      "sha256": "8b37422df9bd50b7bb9ae803c0789f71cfcc81e9df19a45ea06c85c0fe34f760"
+    },
+    {
+      "asset_path": "assets/flow/partition-en.svg",
+      "bytes": 76029,
+      "sha256": "0a1c382b16ed08699dc681954488e919be4efe4eb29fecb5a2a86ad378fa15f3"
+    },
+    {
+      "asset_path": "assets/flow/partition-ko.svg",
+      "bytes": 76051,
+      "sha256": "781f0b2bc5c6fea484962e05831545d7305e79b9831414cd0362849c2ce9b40f"
+    },
+    {
+      "asset_path": "assets/flow/release-0-en.svg",
+      "bytes": 5151,
+      "sha256": "f33bdaad67099cf94f15f3d12ec01603f64cc48ae564d9ded92004fd66f8d532"
+    },
+    {
+      "asset_path": "assets/flow/release-0-ko.svg",
+      "bytes": 5190,
+      "sha256": "9641583749deb3ddbc91747546cb30edcc3e1f935f9b24700b6477c2c1219d08"
+    },
+    {
+      "asset_path": "assets/flow/release-1-en.svg",
+      "bytes": 5152,
+      "sha256": "38f8121ec3715d72b8a853140c29fce59785c28435cc72df7a59eeaa10be1bf0"
+    },
+    {
+      "asset_path": "assets/flow/release-1-ko.svg",
+      "bytes": 5191,
+      "sha256": "2ba9a177204acc3309896da3b9fb2093b776fcf651531f62cd107fd77535a4b6"
+    },
+    {
+      "asset_path": "assets/flow/release-2-en.svg",
+      "bytes": 5152,
+      "sha256": "3be335f43e38260d62e13b4c2f7e9169b7d0c0f2975b60b384ca0686d0e06403"
+    },
+    {
+      "asset_path": "assets/flow/release-2-ko.svg",
+      "bytes": 5191,
+      "sha256": "6b7fc838a953e54ce07ebfb8b2da330f90456c7067a127262c4c616cb9f7f115"
+    },
+    {
+      "asset_path": "assets/flow/release-3-en.svg",
+      "bytes": 5152,
+      "sha256": "fb993ea8e71cdb3b6530a22a697c5f82f3fbe74adfdc371803605d09f2c28036"
+    },
+    {
+      "asset_path": "assets/flow/release-3-ko.svg",
+      "bytes": 5191,
+      "sha256": "f734a717da3916a5d536dc641604657df5aef96576f802e6021ce24bb1429364"
+    },
+    {
+      "asset_path": "assets/flow/release-4-en.svg",
+      "bytes": 5153,
+      "sha256": "e9118cbfc01ad7c79104e36f8f5dddfcc290078837534d9f44e17c9a8288766c"
+    },
+    {
+      "asset_path": "assets/flow/release-4-ko.svg",
+      "bytes": 5192,
+      "sha256": "0b027348f9ad50590a6c7a412916850d2f2cad0bca2c185ddad5a9f288bf0cfd"
+    },
+    {
+      "asset_path": "assets/flow/release-point-en.svg",
+      "bytes": 73915,
+      "sha256": "e71c05ff646c583aeb395960e2fd5476b8391b65416a0cb2f3f822f5608bcb8f"
+    },
+    {
+      "asset_path": "assets/flow/release-point-ko.svg",
+      "bytes": 73905,
+      "sha256": "afbed6f4a38a6559d27d0e44b01714f4107bc683e034e392d08084e54afb9fa7"
+    },
+    {
+      "asset_path": "assets/flow/resolution-en.svg",
+      "bytes": 11073,
+      "sha256": "ec07911c45f4ee0287c95fa0ba523f55e5a20e5fc47f1fb4ac429a09347c9d3e"
+    },
+    {
+      "asset_path": "assets/flow/resolution-ko.svg",
+      "bytes": 11096,
+      "sha256": "e88d1ac96cb1b30d139f2f86390530a884ea299cb4ec6ed8bb7b488a853c979d"
+    },
+    {
+      "asset_path": "assets/flow/return-en.svg",
+      "bytes": 2307,
+      "sha256": "4218bff9198a040a6f459ce2e1439ea8e2dc2536caff0b556a05e3dcbfbe00ad"
+    },
+    {
+      "asset_path": "assets/flow/return-ko.svg",
+      "bytes": 2346,
+      "sha256": "0b369a25626f392f2b44117acb65992d3a8c3092aafa043b9ed05f375e5195b1"
+    },
+    {
+      "asset_path": "assets/flow/routing-en.svg",
+      "bytes": 9218,
+      "sha256": "e88e4fb657ec0c7b9b155ed21a7cba34b1327923ce7e6d6a916b6dfc87af9d07"
+    },
+    {
+      "asset_path": "assets/flow/routing-ko.svg",
+      "bytes": 9194,
+      "sha256": "428d78fd0a392a371126e98e6655b21e2b415d34eefacd491b0abd980d1e11af"
+    },
+    {
+      "asset_path": "assets/flow/runoff-en.svg",
+      "bytes": 76695,
+      "sha256": "eca962578e46aaf19cf252604d0d092b809b41ac6b2051cea1e1cc3c9eeaac0d"
+    },
+    {
+      "asset_path": "assets/flow/runoff-ko.svg",
+      "bytes": 76729,
+      "sha256": "0793654cc54f0197514d02655cbf1bfefeaeb0680f5a84fd8f0414dd5897d75b"
+    },
+    {
+      "asset_path": "assets/flow/salinity-en.svg",
+      "bytes": 5850,
+      "sha256": "ad821c9bb31f90310a06973cbd45c422ed2572f72a3fc67753a1603d051ce3ff"
+    },
+    {
+      "asset_path": "assets/flow/salinity-ko.svg",
+      "bytes": 5892,
+      "sha256": "1b35ab6d1416b88e622d666ea297c6ad74ba7b88973b4a9c5ab8fd97a3f15792"
+    },
+    {
+      "asset_path": "assets/flow/temperature-en.svg",
+      "bytes": 6598,
+      "sha256": "58ff4c398c43bf2292c54b70e6e417e0c4e28430cd48851ae4d198808d460c1f"
+    },
+    {
+      "asset_path": "assets/flow/temperature-ko.svg",
+      "bytes": 6679,
+      "sha256": "875041f2a3efec11cd4068bd283c5deb1cb33e1e698abeeadb43436b45271fdb"
+    },
+    {
+      "asset_path": "assets/flow/tracer-0-en.svg",
+      "bytes": 4803,
+      "sha256": "b7b34af1d0e35333f54a9b6131a2f16f2116531da63158bbbdf4a118130da73b"
+    },
+    {
+      "asset_path": "assets/flow/tracer-0-ko.svg",
+      "bytes": 4883,
+      "sha256": "fe1453c94ce69a5457b1758e99f4c04fa93273a017feb96124613befae083ade"
+    },
+    {
+      "asset_path": "assets/flow/tracer-1-en.svg",
+      "bytes": 5238,
+      "sha256": "5c67c682c4207dbd21f3af00946e082b6eb8db9fa09dd1b4dc2ec39ec0429bd9"
+    },
+    {
+      "asset_path": "assets/flow/tracer-1-ko.svg",
+      "bytes": 5318,
+      "sha256": "1e098cd5e3be2d4a97dc559a67b3708ca81cbd107a94e5e5fd9fd7a5a7a97dca"
+    },
+    {
+      "asset_path": "assets/flow/tracer-2-en.svg",
+      "bytes": 5389,
+      "sha256": "02a9dc35c14b4c25cf2cf1e4d33e6c708b414353587153faeff15139b41003de"
+    },
+    {
+      "asset_path": "assets/flow/tracer-2-ko.svg",
+      "bytes": 5469,
+      "sha256": "d6a8336dc8c9eac1d4cc95384e79ff111e45cfad68b4bc9f04196d4852cc5bdf"
+    },
+    {
+      "asset_path": "assets/flow/tracer-3-en.svg",
+      "bytes": 5445,
+      "sha256": "f091824c166a7ce893801846b7c835ceead94d205037070f5fb243114c41eec1"
+    },
+    {
+      "asset_path": "assets/flow/tracer-3-ko.svg",
+      "bytes": 5525,
+      "sha256": "5cea3d645def176d90dc9e3030d35a3d357f708ff0e07a3e5bd2919eccdc7c87"
+    },
+    {
+      "asset_path": "assets/flow/tracer-4-en.svg",
+      "bytes": 5501,
+      "sha256": "3ff09b746702c9b381a0ee7e3f26238766ede33c8ad75885aed856aeee89f94c"
+    },
+    {
+      "asset_path": "assets/flow/tracer-4-ko.svg",
+      "bytes": 5581,
+      "sha256": "86c362024351e9934393f9fae29810e7831293f586b73c49b170570e5be59a91"
+    },
+    {
+      "asset_path": "assets/flow/transfer-en.svg",
+      "bytes": 10771,
+      "sha256": "ff7448181e774a4d6544eeed1f60ee40c7fae2fa0a669ae7e8c204e90813f4f5"
+    },
+    {
+      "asset_path": "assets/flow/transfer-ko.svg",
+      "bytes": 10782,
+      "sha256": "8d222f1781d6768b0e457f66b8f48c5ebf81308ce91f3784d2eac55dafe44325"
+    },
+    {
+      "asset_path": "assets/flow/watershed.webp",
+      "bytes": 467042,
+      "sha256": "fd88d90934b03cf7943d9de850323738915a20837d38786a545d8a48eb5d4306"
+    }
+  ]
 }

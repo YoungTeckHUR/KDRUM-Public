@@ -68,32 +68,6 @@ async function inspectFeature(page,item,lang,width){
  for(const a of await technical.locator('[data-enlarge]').all())await zoom(page,a);
  await bounds(page,lang+' '+width+' '+item.id);await technical.locator(':scope>summary').click();
 }
-async function checkBasinPosition(page){
- const basin=page.locator('#case-seomjin .br');
- const select=basin.locator('select'),range=basin.locator('input[type=range]');
- await range.evaluate(el=>{el.value=4;el.dispatchEvent(new Event('input'))});
- const start=await select.evaluate(el=>{
-  const top=document.querySelector('.site-header').getBoundingClientRect().bottom;
-  window.scrollBy({top:el.getBoundingClientRect().top-top-24,behavior:'instant'});
-  el.focus({preventScroll:true});
-  return [scrollY,el.getBoundingClientRect().top];
- });
- const metric=basin.locator('.br-metrics dd').first();
- const old=await metric.innerText(),handle=await select.elementHandle();
- await page.keyboard.press('ArrowDown');
- await page.waitForFunction(el=>el.value==='1800',handle);
- assert.notEqual(await metric.innerText(),old);
- assert.equal(await range.inputValue(),'4');
- assert.ok(await handle.evaluate(el=>el.isConnected&&document.activeElement===el));
- const next=await select.evaluate(el=>[scrollY,el.getBoundingClientRect().top]);
- assert.ok(next.every((v,i)=>Math.abs(v-start[i])<1),'DT change preserves the chart position');
- const zoom=basin.locator('[data-mode="zoom"][data-choice="1"]');
- await zoom.click();
- const windowBefore=await range.evaluate(el=>[el.min,el.max,el.value]);
- await select.selectOption('1200');
- assert.deepEqual(await range.evaluate(el=>[el.min,el.max,el.value]),windowBefore);
- await handle.dispose();
-}
 async function navigation(page,lang,width){
  await page.locator('.hero .button.primary').click();await page.locator('#overview').waitFor({state:'visible'});assert.equal(await page.locator('.start-guide a').count(),4);assert.equal(await page.locator('[data-feature-link][aria-current]').count(),0);
  assert.ok(await page.locator('.workspace-menu').evaluate(e=>e.getBoundingClientRect().top>=document.querySelector('.site-header').getBoundingClientRect().bottom),'Contents clear the sticky header');
@@ -151,20 +125,35 @@ async function navigation(page,lang,width){
  await bounds(page,'training data '+lang+' '+width);
  await page.keyboard.press('Enter');
  assert.equal(await training.locator('li:visible').count(),0);
- await ready(page,home(lang)+'#case-seomjin');assert.ok(await page.locator('#research').isVisible());assert.equal(await page.locator('#case-seomjin').evaluate(el=>el.open),true);assert.equal(await page.locator('#case-namgang500').evaluate(el=>el.open),false);assert.equal(await page.locator('.application-nav a').count(),4);
- await checkBasinPosition(page);
- await page.locator('.application-nav a[href="#case-namgang250"]').click();await page.waitForFunction(()=>document.getElementById('case-namgang250').open);assert.equal(await page.locator('#case-seomjin').evaluate(el=>el.open),false);
- const fine=page.locator('#case-namgang250');
+ await ready(page,home(lang)+'#research');
+ assert.ok(await page.locator('#research').isVisible());
  assert.equal(await page.locator('.practice-note').count(),47);
- assert.equal(await page.locator('.br-tabs button').count(),15);
  assert.equal(await page.locator('#cap-parallel .method-clip video').count(),1);
- await fine.locator('.br-terrain img').evaluate(img=>img.decode());
- await fine.locator('.br-archive>summary').click();
- await fine.locator('.application-figure img').evaluate(img=>img.decode());
- await fine.locator('.br-archive>summary').click();
- await fine.locator('[data-mode="tab"][data-choice="2"]').click();
- assert.ok(await fine.locator('.br-metrics').isVisible());
- await bounds(page,'representative cases');
+ assert.equal(await page.locator('.application-case,.br,[data-result-id],script[src*="basin-results"]').count(),0);
+ assert.equal(await page.locator('#research .research-list li a').count(),6);
+ const timing=page.locator('#run-time');
+ assert.match(await timing.innerText(),/125[.]06/);
+ assert.doesNotMatch(await page.locator('main').textContent(),/남강|낙동|섬진|Seomjin|Namgang|Nakdong/i);
+ await timing.locator('summary').click();
+ assert.ok((await timing.innerText()).includes('OpenMP'));
+ await bounds(page,'run time and publications');
+ await ready(page,home(lang)+'#cap-ga');
+ await zoom(page,page.locator('#cap-ga figcaption .zoom-title').first());
+ await ready(page,home(lang));
+ await page.locator('.hero .actions a[href="flow.html"]').click();
+ await page.locator('#cell').waitFor();
+ assert.equal(await page.locator('article section').count(),7);
+ for(const [group,n] of [['reach',2],['flood',3],['trace',5],['start',5]]){
+  for(let i=0;i<n;i++){
+   const id=lang+group+i;
+   await page.locator('label[for="'+id+'"]').click();
+   assert.ok(await page.locator('#'+id).isChecked());
+   assert.ok(await page.locator('.p'+id).isVisible());
+   await page.locator('.p'+id+' button.zoom img').first().evaluate(el=>{el.loading='eager';return el.decode()});
+   await bounds(page,'concept '+id);
+  }
+ }
+ await ready(page,home(lang));
  for(const [hash,selector] of [['architecture','#overview'],['features','#cap-ga'],['platform','#programs'],['references','#research'],['concept-ga','#concept-ga'],['results','#results'],['cap-not-real','#home']]){await ready(page,home(lang)+'#'+hash);assert.ok(await page.locator(selector).isVisible(),hash+' resolves');await bounds(page,hash);if(hash==='platform')await diagramScale(page);}
  await ready(page,home(lang)+'#cap-river-viewer');
  await page.waitForFunction(()=>scrollY===0);
@@ -194,6 +183,8 @@ async function run(mode='navigation'){
    assert.deepEqual(await page.evaluate(()=>{const ids=[...document.querySelectorAll('[id]')].map(e=>e.id);return ids.filter((id,i)=>ids.indexOf(id)!==i);}),[]);
    assert.deepEqual(await page.evaluate(()=>[...document.querySelectorAll('a[href^="#"]')].map(a=>a.getAttribute('href').slice(1)).filter(id=>!document.getElementById(id))),[]);
    await page.locator('.hero-image img').evaluate(i=>i.decode());await bounds(page,'home '+lang+' '+width);const colors=await contrast(page);
+   if(lang==='ko')assert.ok(await page.locator('#home .hero h1 span').evaluate(e=>e.getClientRects().length===1&&e.getBoundingClientRect().right<=innerWidth),'Keep Korean hero line together');
+   assert.equal(await page.locator('figcaption p .zoom-title').count(),0,'Keep long explanations outside linked titles');
    const homeHeight=await page.locator('#home').evaluate(e=>e.getBoundingClientRect().height);if(width>=1024)assert.ok(homeHeight<1100,'Short desktop homepage: '+homeHeight);
    if(process.env.AUDIT_SCREENSHOTS!=='0'&&[1440,390].includes(width))await page.screenshot({path:path.join(out,lang+'-'+width+'-home.png'),fullPage:true});
    if(mode==='navigation')await navigation(page,lang,width);
