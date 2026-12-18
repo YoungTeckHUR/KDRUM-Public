@@ -225,11 +225,10 @@ function makeAPI(D,featureMap,galleryMap,directory,correctCopy){
    if(!id&&f.includes(`assets/diagrams/rainfall-grid-${lang}.svg`)){count.overviewRain=(count.overviewRain||0)+1;return fig("rain");}
    if(!id&&f.includes(`assets/diagrams/grid-water-cycle-${lang}.svg`)){count.overviewLayers=(count.overviewLayers||0)+1;return fig("layers",f.includes("concept-master")?"figure concept-master":"figure");}
    if(id==="snow"){count.snow=(count.snow||0)+1;return f+fig("snow","figure snow-illustration");}
-   if(f.includes('data-result-id="estuary-research-salinity"')){count.salinity=(count.salinity||0)+1;return f.replace("</figcaption>",`<p class="salinity-explore"><a class="button primary" href="${pre}result-detail/estuary-salinity.html?lang=${lang}">${L("시각·구간을 골라 염분 분포 보기 →","Explore salinity by time and reach →")}</a></p></figcaption>`);}
    return f;
   });
   for(const id of Object.keys(featureMap))if(count[id]!==1)throw Error("Reviewed capability figure "+id+": "+count[id]);
-  if(count.overviewRain!==1||count.overviewLayers!==2||count.snow!==1||count.salinity!==1)throw Error("Reviewed overview/snow/salinity coverage "+JSON.stringify(count));
+  if(count.overviewRain!==1||count.overviewLayers!==2||count.snow!==1||!html.includes('href="flow.html#estuary"'))throw Error("Reviewed overview/snow/estuary coverage "+JSON.stringify(count));
   // Retain the original gallery titles and related-capability navigation.
   for(const [id,key] of Object.entries(galleryMap)){
    const re=new RegExp('<article class="media-card concept-card" id="concept-'+id+'">[\\s\\S]*?<\\/article>');

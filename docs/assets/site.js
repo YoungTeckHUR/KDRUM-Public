@@ -45,9 +45,7 @@
   if(matchMedia('(max-width:679px)').matches)menu.open=false;
   updateLanguageLinks(id);
   if(target?.matches('.numerical-topic'))target.open=true;
-  if(target?.matches('.application-case')){document.querySelectorAll('.application-case').forEach(el=>el.open=el===target);}
-  document.querySelectorAll('.application-nav a').forEach(a=>{if(a.getAttribute('href')==='#'+id)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current');});
-  if(focus){content.scrollTop=0;const heading=feature?.querySelector('h3')||target?.querySelector('h1,h2,h3')||target;heading?.setAttribute('tabindex','-1');heading?.focus({preventScroll:true});window.scrollTo({top:0,behavior:'instant'});if(id.startsWith('concept-')||target?.matches('.numerical-topic,.application-case'))target.scrollIntoView({block:'start',behavior:'instant'});}
+  if(focus){content.scrollTop=0;const heading=feature?.querySelector('h3')||target?.querySelector('h1,h2,h3')||target;heading?.setAttribute('tabindex','-1');heading?.focus({preventScroll:true});window.scrollTo({top:0,behavior:'instant'});if(id.startsWith('concept-')||target?.matches('.numerical-topic'))target.scrollIntoView({block:'start',behavior:'instant'});}
  }
  if(workspace){
   document.documentElement.classList.add('workspace-ready');document.querySelector('.workspace-search').hidden=false;
