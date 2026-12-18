@@ -52,11 +52,21 @@ theoryDoc+='\n'+c.references.map(id=>{const r=review.references[id];return `[${r
 write('TECHNICAL_METHODS.md',theoryDoc);
 const model=`# K-DRUM Model Card — Current technical summary
 
-${intro}
+**검토일 / Reviewed: ${review.revision}**
+
+**2026-12-13 개발 현황 / Development update:** [Core 개발 정본 및 검증 범위 / Core baseline and validation scope](DEVELOPMENT_UPDATE_20261213.md).
+
+K-DRUM은 1차원 하천망과 2차원 범람원 사이에서 오가는 물의 양을 양쪽 물수지에 반영합니다. 이 양방향 연계에는 2차원 국부관성 해법을 사용합니다. 전체 천수방정식(Full SWE) 해법은 지원하는 격자와 경계조건에서 별도로 선택합니다.
+
+The coupled calculation accounts for the same exchange volume in both the 1D river and 2D floodplain balances. It uses the local-inertial solver on the floodplain. The full shallow-water equations (Full SWE) are available separately for supported grids and boundaries.
+
+유역별 정확도는 관측자료와 비교해 평가합니다. 공식 배포판에 포함된 기능과 이용 조건은 [MyWater K-Series 배포 목록](${release})에서 확인할 수 있습니다.
 
 ## Identity / 모형 구성
 
-K-DRUM: **K-water Distributed Rainfall-runoff Model**. 물리적 기반의 격자단위 분포형 강우유출을 하천망 수리 및 범람원 해석으로 연결합니다. / A physically based grid-distributed rainfall–runoff model connected to river-network and floodplain hydraulics.
+**K-DRUM (K-water Distributed Rainfall-runoff Model)**은 격자별로 계산한 유출량을 하천망 수리 해석과 범람원 해석에 활용하는 물리 기반 분포형 모형입니다.
+
+K-DRUM is a physically based distributed model that connects runoff from individual cells to river and floodplain hydraulics.
 
 ## Main methods / 주요 방법론
 
@@ -68,14 +78,35 @@ Terrain, land cover, soil/depth, forcing and initial states define the hydrologi
 
 ## Tools and research / 도구·연구 구분
 
-Use K-DRUM Studio to edit basin data, configure and run simulations, and review results. The 1D river viewer is development-complete, with official distribution planned. FloodViewer has its own release readiness. Sediment/tracer functions remain research-specific, water-quality processes are disabled/redevelopment, and Estuary2DV is an independent experimental x-z model.
+Estuary2DV is an optional module in K-DRUM Core. It uses completed 1D river results as boundary conditions to calculate flow, water temperature and salinity along the estuary and through the water column. The estuary calculation does not feed back into the 1D solution.
+
+K-DRUM includes conservative tracer transport. Sediment transport is available under specified kinematic-wave conditions. Reactive water-quality processes are disabled. The [program guide](${site}#programs) explains what Studio and the river and floodplain viewers do. Check [official distribution](${site}#download) for availability by release.
 
 ## Distribution / 배포
 
 This public repository shares technical descriptions, not production source or executables. Use [MyWater K-Series](${release}) and its [terms](${terms}). See [current capability scope](DEVELOPMENT_STATUS.md), [methods](TECHNICAL_METHODS.md) and [research references](PUBLICATIONS.md).
 `;
 write('MODEL_CARD.md',model);
-write('docs/overview.md',`# K-DRUM 개요 / Overview\n\n${intro}\n\n${model.split('## Main methods / 주요 방법론')[1].split('## Distribution')[0]}\n\n[한국어 홈페이지](${site}ko/) · [English website](${site})\n`);
+write('docs/overview.md',`# K-DRUM 개요 / Overview
+
+## 한 격자에서 하구까지
+
+K-DRUM은 지형과 토양, 토지 이용 특성을 격자별로 반영합니다. 빗물과 눈 녹은 물 가운데 토양에 스며드는 양을 구하고, 토양과 식생을 통한 증발산량도 계산합니다. 하천으로 흘러든 물은 운동파 기법으로 하류까지 추적합니다.
+
+하천 수위와 유량이 필요하면 실측 또는 가상 횡단면과 구조물 정보를 이용해 1차원 동역학파 해석을 수행합니다. 하천과 범람원을 함께 계산할 때는 월류하거나 하천으로 되돌아온 물의 양을 양쪽 물수지에 반영합니다.
+
+하구에서는 선택 기능인 Estuary2DV가 1차원 하천 계산 결과를 경계조건으로 받아 흐름과 수온·염분 분포를 하천 길이 방향과 수심 방향으로 계산합니다. 하구 계산 결과는 1차원 하천 계산에 다시 전달하지 않습니다.
+
+[그림으로 보는 해석 과정](${site}ko/flow.html) · [모형과 기능](${site}ko/#overview) · [공식 배포 안내](${site}ko/#download)
+
+## From a grid cell to the estuary
+
+K-DRUM calculates infiltration, evapotranspiration, snow accumulation and melt for individual cells. Kinematic-wave routing traces runoff through the river network. Where stage and discharge are needed, the 1D dynamic-wave calculation uses surveyed or synthetic cross sections and hydraulic structures.
+
+The coupled river and floodplain calculation accounts for water that overtops the banks and water that returns to the channel. The optional Estuary2DV module uses completed 1D river results to calculate flow, temperature and salinity along the estuary and with depth. The estuary results do not feed back into the river calculation.
+
+[Illustrated guide](${site}flow.html) · [Model and capabilities](${site}#overview) · [Official distribution](${site}#download)
+`);
 write('ROADMAP.md',`# K-DRUM 개선·확장 계획 / Refinement and extension roadmap
 
 **Reviewed: ${review.revision}**
@@ -86,7 +117,13 @@ write('ROADMAP.md',`# K-DRUM 개선·확장 계획 / Refinement and extension ro
 
 1D 하천수리·2D 국부관성 범람·양방향 연계는 완료 기능이며 향후 개발 예정 항목으로 다시 표시하지 않습니다. Full SWE는 지원 구성 안에서 선택합니다.
 
-## 2026-11-13 development snapshot / 최신 개발 현황\n\nSee [development and validation update](DEVELOPMENT_UPDATE_20261113.md) for the separately scoped Core, Viewer, Studio and 2DV results.\n\n최신 Core·Viewer·Studio·2DV의 구현과 조건부 검증은 [최신 개발·검증 현황](DEVELOPMENT_UPDATE_20261113.md)에서 확인합니다.\n\n## Further work / 후속 개선
+## 2026-12-13 development snapshot / 최신 개발 현황
+
+See the [current Core development and validation update](DEVELOPMENT_UPDATE_20261213.md); the [previous snapshot](DEVELOPMENT_UPDATE_20261113.md) retains its historical scope.
+
+[최신 Core 개발·검증 현황](DEVELOPMENT_UPDATE_20261213.md)과 [이전 개발 기록](DEVELOPMENT_UPDATE_20261113.md)을 구분합니다.
+
+## Further work / 후속 개선
 
 Refine computational performance and diagnostics without conflating speed with numerical accuracy. Expand basin-specific application evidence through measured geometry, observed stage/flow and inundation comparisons. Improve user-facing setup, error recovery and result interpretation in K-DRUM Studio and keep the two viewers available as separate applications.
 
@@ -94,7 +131,7 @@ Refine computational performance and diagnostics without conflating speed with n
 
 ## Research / 연구 기능
 
-Sediment/tracer and the independent Estuary2DV model retain explicit research scope. The inactive water-quality process module requires separate redevelopment before it is described as available.
+Sediment is conditionally supported in the existing kinematic-wave path; conservative tracer transport is implemented; the optional Core-integrated 2DV module is implemented, with observation-based validation and official distribution assessed separately. The inactive water-quality process module requires separate redevelopment before it is described as available.
 
 ## Publication / 공개
 
@@ -105,17 +142,21 @@ const llms=`# K-DRUM — current technical information
 Reviewed ${review.revision}.
 K-DRUM means K-water Distributed Rainfall-runoff Model.
 
-K-DRUM is a physically based, grid-distributed rainfall–runoff model. The current engine includes completed 1D river-network hydraulics, junctions, 2D local-inertial inundation and bidirectional 1D–2D exchange. Full SWE is development-complete for supported configurations; it is not interchangeable with every coupling/grid combination.
+K-DRUM calculates runoff for individual grid cells and routes it through a river network. It supports inverse-distance weighting of gauge rainfall and direct gridded rainfall input, Green–Ampt infiltration, evapotranspiration, snow accumulation and melt, and kinematic-wave routing.
 
-Established hydrology: spatial rainfall/IDW, Green–Ampt infiltration, surface/subsurface runoff, A/B/C/D stores, ET, snow, continuous simulation and kinematic routing. The D layer is an existing storage component, with implemented delayed-return/deep-loss extensions; it is not a spatial aquifer-flow solver.
+A, B and C contribute to the local channel. D-layer water can move to the downstream D layer or return to C with a delay, depending on the configuration. There is no direct D-to-channel outflow.
 
-Current implemented support: warm-up/state save/restart, calibration/evaluation, input/output integrity, structure and reservoir-operation functions, water-balance reporting and NetCDF. Hydrologic warm-up cache and full HotStart have different state coverage.
+The 1D river solver uses surveyed or synthetic cross sections. Two-way exchange with a 2D local-inertial floodplain accounts for overflow and return flow. The full shallow-water equations (Full SWE) have separate grid and boundary requirements.
 
-Implementation completion is separate from basin-specific validation and official distribution. Do not label completed hydraulics as unfinished simply because performance refinement, new validation or GUI work continues.
+Estuary2DV is an optional Core module. It takes boundary conditions from a completed 1D river calculation and resolves flow, temperature and salinity along the estuary and with depth. Estuary results do not feed back into the river solution.
 
-Use K-DRUM Studio to edit basin data, configure and run simulations, and review results. FloodViewer is a release candidate; the 1D river viewer is development-complete, with official distribution planned. Sediment/tracer remain research functions, water-quality processes are disabled/redevelopment, and Estuary2DV is experimental.
+Conservative tracer transport is implemented. Sediment simulation is conditional on the supported kinematic-wave configuration. Reactive water-quality processes are disabled.
 
-Core v3.0.5.18 was reviewed on 2026-11-12: a selected 335-hour coupled run completed with a recorded 2.416% water-balance warning. Studio remains an unmerged candidate. Details: https://github.com/YoungTeckHUR/KDRUM-Public/blob/main/DEVELOPMENT_UPDATE_20261113.md\n\nOfficial executables and terms: ${release}
+Water-balance checks and execution times do not establish predictive accuracy. Accuracy requires comparison with observations. The technical site includes development features. Availability in an official release depends on the package.
+
+Illustrated guide: ${site}flow.html
+Program status: ${site}#programs
+Official executables and terms: ${release}
 This technical repository does not directly distribute production source or executables.
 Korean homepage: ${site}ko/
 English homepage: ${site}
