@@ -84,12 +84,23 @@ async function navigation(page,lang,width){
  await page.locator('.overview-depth>summary').click();assert.ok(await page.locator('.overview-depth .feature-reading').isVisible());await page.locator('.overview-depth>summary').click();
  await page.locator('.start-guide a[href="#cap-rain-spatial"]').click();await page.locator('#cap-rain-spatial').waitFor({state:'visible'});assert.ok((await page.locator('.model-location').innerText()).includes(lang==='ko'?'강우':'Rainfall'));
  await page.locator('.model-next a[href="#results"]').click();await page.locator('#results').waitFor({state:'visible'});assert.equal(await page.locator('[data-feature-link][aria-current]').count(),0);
+ assert.ok(await page.locator('.model-next a[href="#results"]').isHidden());
+ await page.locator('.model-next [data-from-results]').waitFor({state:'visible'});
  await page.locator('.model-next a[href="#download"]').click();await page.locator('#download').waitFor({state:'visible'});
  await page.locator('.workspace-nav [data-page-link="capabilities"]').click();await page.locator('#overview').waitFor({state:'visible'});await choose(page,data.items.find(i=>i.id==='ga'));assert.equal(await page.locator('.capability:visible').count(),1);
  await menuOpen(page);const search=page.locator('#feature-search');await search.fill('zz-no-matching-feature');assert.ok(await page.locator('#no-results').isVisible());assert.equal(await page.locator('[data-feature-link]:visible').count(),0);assert.equal(await page.locator('.capability:visible').count(),1);
  await search.fill('NetCDF');assert.ok(await page.locator('[data-feature-link="netcdf"]').isVisible());await page.locator('[data-feature-link="netcdf"]').click();await page.locator('#cap-netcdf').waitFor({state:'visible'});assert.ok(page.url().endsWith('#cap-netcdf'));assert.equal(await search.inputValue(),'');
  if(width<680)assert.equal(await page.locator('.workspace-menu').evaluate(e=>e.open),false);
  await menuOpen(page);await search.fill('강우');assert.ok(await page.locator('[data-feature-link="rain-spatial"]').isVisible());await page.locator('#feature-reset').click();assert.equal(await search.inputValue(),'');assert.ok(await search.evaluate(e=>e===document.activeElement));
+ await search.fill('estuary');
+ await search.press('Enter');
+ await page.locator('#cap-estuary').waitFor({state:'visible',timeout:5000});
+ const estuary=page.locator('#cap-estuary');
+ await estuary.locator('.technical-details>summary').click();
+ const theoryLink=estuary.locator('.numerical-link');
+ assert.equal(await theoryLink.getAttribute('href'),'#numerical-estuary');
+ await theoryLink.click();
+ await page.locator('#numerical-estuary[open]').waitFor({state:'visible'});
  await choose(page,data.items.find(i=>i.id==='ga'));await page.locator('#cap-ga .related-capabilities a[href="#cap-runoff"]').click();await page.locator('#cap-runoff').waitFor({state:'visible'});assert.ok(page.url().endsWith('#cap-runoff'));await page.goBack();await page.locator('#cap-ga').waitFor({state:'visible'});assert.ok(page.url().endsWith('#cap-ga'));assert.ok(await page.locator('#cap-ga').isVisible());
  if(width>=680){
   await page.locator('#cap-ga .technical-details>summary').click();
@@ -212,7 +223,7 @@ async function run(mode='navigation'){
   }
   if(mode==='navigation'){
    for(const lang of ['ko','en']){const c=await browser.newContext({javaScriptEnabled:false,viewport:{width:390,height:900}}),p=await c.newPage();await p.goto(home(lang)+'#cap-ga');assert.equal(await p.locator('.capability:visible').count(),1);await p.locator('#cap-ga>summary').click();await p.locator('#cap-ga .technical-details>summary').click();assert.ok(await p.locator('#cap-ga .detail-overview').isVisible());assert.ok((await p.locator('#cap-ga .feature-reference-image').getAttribute('href')).match(/\.(webp|svg)$/));await bounds(p,'no-js '+lang);await c.close();}
-   const p=await browser.newPage();await p.goto(base+'/seo-kdrum.html');assert.equal(await p.locator('.faq').count(),12);assert.equal(await p.locator('link[hreflang]').count(),0);await bounds(p,'FAQ');await p.close();
+   const p=await browser.newPage();await p.goto(base+'/seo-kdrum.html');assert.equal(await p.locator('.faq').count(),12);assert.equal(await p.locator('.faq .faq-topic').count(),12);await p.locator('.language a[lang=en]').click();await p.locator('#faq-en details.faq[open]').first().waitFor();assert.equal(await p.locator('link[hreflang]').count(),0);await bounds(p,'FAQ');await p.close();
   }
   if(mode==='details')assert.equal(results.filter(r=>r.id).length,data.items.length * widths.length * 2);
  }finally{fs.writeFileSync(path.join(out,'results.json'),JSON.stringify(results,null,2));await browser.close();}

@@ -8,6 +8,25 @@ const notes={
  17:['estuary','통합 범위','Integration scope','1D 하천수리·2D 범람·양방향 연계는 개발 완료 기능입니다. 원본 통합 그림의 D층은 수문학적 저장층이고 현재 Estuary2DV는 선택형 순차 연직 모듈이며, 수질·도구의 상태는 별도로 확인합니다.','1D hydraulics, 2D inundation and two-way coupling are complete. The historical overview also includes hydrologic D-layer storage, the current optional sequential Estuary2DV module and independently tracked tools/water-quality functions.']
 };
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-function cardNote(id,lang){const n=notes[id];if(!n)return '';const ko=lang==='ko';return `<p class="media-review-note"><strong>${ko?'함께 확인할 내용':'Read with this note'}</strong> ${esc(n[ko?3:4])} <a href="${ko?'ko/':'./'}#cap-${n[0]}">${ko?'기능 설명':'Capability details'} →</a></p>`;}
-function review(lang){const ko=lang==='ko';return `<section class="note content-review" data-language="${lang}" ${ko?'':'hidden'}><h2>${ko?'소개자료 안내':'About the introduction materials'}</h2><p>${ko?'2026년 9월 제작 소개자료는 당시의 설명과 개념도를 담고 있습니다. 현재 기능 범위는 최신 홈페이지의 상세 설명을 참고하세요. 당시 PDF·이미지는 원본으로 보존합니다.':'2026-09-20 · A few expressions in the introduction materials may differ from the current website descriptions or scope. Notes for six items are provided below. The original PDF, video and images are preserved.'}</p><details><summary>${ko?'6개 항목의 안내 보기':'Read notes for six items'}</summary>${Object.entries(notes).map(([id,n])=>`<h3>${esc(n[ko?1:2])}</h3>${cardNote(id,lang)}`).join('')}</details></section>`;}
-module.exports={notes,cardNote,review};
+const topics=[
+ ['overview','모형 개요','Overview'],['grid-hydrology-concepts','격자 물순환','Cell water cycle'],['cap-runoff','격자별 유출','Runoff by cell'],['cap-inputstudio','입력자료 준비','Preparing inputs'],
+ ['cap-rain-spatial','격자 강우','Rainfall grids'],['cap-snow','적설·융설','Snow accumulation and melt'],['cap-continuous','연속모의','Continuous simulation'],['cap-warmup','워밍업','Warm-up'],
+ ['cap-hotstart','계산 재시작','Restarting a run'],['cap-kw-river','하도 유출추적','Channel routing'],['cap-subcal','소유역 보정','Subbasin calibration'],['numerical-methods','수리 해석 기법','Hydraulic methods'],
+ ['cap-structures','하천 구조물','River structures'],['cap-coupling','하천과 범람원 연계','River–floodplain coupling'],['cap-dye','보존성 물질 추적','Conservative tracers'],['cap-parallel','병렬계산','Parallel computing'],
+ ['cap-wb','유역 물수지','Basin water balance'],['cap-estuary','하구 수온과 염분','Estuary temperature and salinity']
+];
+function topicLink(id,lang){
+ const [target,k,e]=topics[id],ko=lang==='ko';
+ return `<a class="gallery-topic" href="${ko?'ko/':'./'}#${target}">${ko?k:e} →</a>`;
+}
+function cardNote(id,lang){
+ if(id===3)return `<p class="media-status-note" data-water-quality-note>${lang==='ko'?'그림에 표시된 반응성 수질 항목은 현재 비활성 상태로, 계산 결과에 포함되지 않습니다.':'Reactive water-quality outputs shown in the diagram are disabled and are not produced by the current model.'}</p>`;
+ const n=notes[id];
+ return n?`<p class="media-review-note">${esc(n[lang==='ko'?3:4])}</p>`:'';
+}
+function review(lang){
+ const ko=lang==='ko';
+ const groups=require('../../docs/assets/site-content.json').media.data;
+ return `<nav class="gallery-jump" data-language="${lang}" ${ko?'':'hidden'} aria-label="${ko?'그림 주제 바로가기':'Illustration topics'}">${groups.map(g=>`<a href="#gallery-${lang}-${g[0]}">${esc(g[ko?2:1])}</a>`).join('')}</nav>`;
+}
+module.exports={notes,cardNote,review,topicLink};

@@ -450,3 +450,35 @@ main .figure figcaption:has(.zoom-title){display:grid;grid-template-columns:minm
 main .figure figcaption .zoom-title{font-size:1rem;line-height:1.6}
 main .figure figcaption .zoom-title::after,main .media-card h3 .zoom-title::after{content:' ⤢'}
 @media(max-width:600px){.cap-detail .practice-note>summary span{display:block;margin-bottom:4px}}
+
+/* Clickable titles retain their link shape at narrow widths and during keyboard navigation. */
+body .model-next a[hidden],.media-toolbar [hidden],.gallery-jump[hidden]{display:none!important}
+main .figure>a[data-enlarge]{display:block;cursor:zoom-in}
+main .figure>a[data-enlarge]:is(:hover,:focus-visible){outline:2px solid #037481;outline-offset:2px}
+.home-topics article,.program-grid .program{position:relative;transition:background-color .15s}
+.home-topics article h2 a::after,.program-grid .program h3 a::after{position:absolute;inset:0;content:""}
+.home-topics article:has(a):is(:hover,:focus-within),.program-grid .program:has(h3 a):is(:hover,:focus-within){background:#eaf6f7}
+.program-grid .program h3 a,.faq-topic,.gallery-topic,.implementation-legend a,.model-next>a,.resource-links a,.numerical-link,.footer-links a,.method-references a{
+ text-underline-offset:.22em;text-decoration-line:underline;text-decoration-thickness:1px}
+.program-grid .program h3 a,.faq-topic,.gallery-topic,.implementation-legend a,.model-next>a,.numerical-link{color:#005c77;font-weight:700}
+.implementation-legend a,.faq-topic,.gallery-topic,.numerical-link,.footer-links a{display:inline-flex;align-items:center;min-height:42px;padding:6px 0;max-width:100%;overflow-wrap:anywhere;line-height:1.5}
+.implementation-legend a{margin-inline-end:15px}
+.faq-layout :is(#faq-en,#faq-ko),.gallery-group{scroll-margin-top:106px}
+.faq-layout details.faq{padding-bottom:.35rem}
+.faq-layout details.faq>.faq-topic{margin:0 1rem .5rem;max-width:calc(100% - 2rem)}
+.faq-layout .faq summary{color:#005d77;cursor:pointer;line-height:1.55}
+.gallery-jump{margin:24px 0;display:flex;flex-wrap:wrap;gap:8px}
+.gallery-jump a{display:inline-flex;align-items:center;min-height:42px;color:#005c77;border:1px solid #a6c6d1;background:#f0f8fa;border-radius:6px;font-size:.95rem;font-weight:650;padding:8px 13px;text-decoration:underline;text-underline-offset:.22em}
+.gallery-jump a:hover,.gallery-jump a:focus-visible{background:#d9eff0}
+.media-card .media-body{display:flex;flex-direction:column;align-items:flex-start;flex:1;min-width:0}
+.media-card .media-body .gallery-topic{margin-top:auto;padding-top:10px}
+.media-card .media-body .media-review-note{font-size:.94rem;color:#38515e}
+body :is(.workspace-nav,.media-toolbar,.header-links,.site-footer) a:focus-visible,main a:focus-visible,main summary:focus-visible{outline:3px solid #e48b19;outline-offset:2px}
+@media(max-width:640px){
+ .media-toolbar{gap:4px;flex-wrap:wrap;justify-content:flex-end}
+ .media-toolbar a{font-size:13px;min-height:40px;padding:6px 8px}
+ .header-row:has(.media-toolbar){flex-wrap:wrap;gap:6px}
+ .gallery-jump a{font-size:.89rem;padding:7px 9px}
+ .gallery-group,.faq-layout :is(#faq-en,#faq-ko){scroll-margin-top:138px}
+ .resource-links a,.model-next a{min-height:44px}
+}

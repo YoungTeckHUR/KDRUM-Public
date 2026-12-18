@@ -7,10 +7,10 @@
       "titleEn": "07 · Cell hydrology: infiltration, storage, ET and snow",
       "sections": [
         {
-          "headingKo": "한 격자 안에서도 역할이 다른 저장을 구분합니다",
-          "headingEn": "Different stores play different roles within one cell",
-          "textKo": "K-DRUM의 격자 수문은 지표와 A/B/C/D층의 저장·이동을 연결합니다. 강우·융설수는 침투 또는 지표유출에 기여하고, 토양수분은 증발산과 지표하 유출의 공급원이 됩니다. D층은 원래 존재하는 심부 저장이며 지연 복귀·기저유출 표현을 통해 강우가 끝난 뒤의 반응에 기여합니다. 유역 전체로 합산할 때 층간 이동은 내부 항으로 상쇄하고, 증발산·출구유출·영역 밖 심부손실을 외부 항으로 분리합니다.",
-          "textEn": "K-DRUM links surface and A/B/C/D-layer storage and transfer. Rain and melt supply infiltration or surface runoff; soil water supplies ET and subsurface flow. The D layer is an existing deep store whose delayed return contributes to post-storm response. Interlayer transfers cancel in a whole-domain budget, while ET, outlet export and external deep loss are separate boundary terms.",
+          "headingKo": "격자 안의 물은 어디에 저장되는가",
+          "headingEn": "Storage and transfer within a cell",
+          "textKo": "강우와 융설수는 지표를 따라 흐르거나 토양에 스며듭니다. 각 격자에서 지표와 A·B·C·D층의 저장량과 이동량을 구합니다. 설정에 따라 D층의 물은 하류 격자의 D층으로 이동하거나 C층으로 서서히 돌아와 기저유출에 기여합니다. 유역 전체의 물수지를 합산할 때는 층간 이동량이 서로 상쇄되며, 증발산과 유역 출구의 유출, 모의 영역 밖으로 빠져나간 심부 손실을 구분해 집계합니다.",
+          "textEn": "Rain and snowmelt flow over the surface or infiltrate the soil. The model accounts for storage and transfers at the surface and in layers A through D. Depending on the settings, water in layer D moves to a downstream D layer or returns gradually to C and contributes to baseflow. Transfers between layers cancel in the basin balance. Evapotranspiration, outlet flow and deep losses beyond the model domain are counted separately.",
           "equation": "ΔSdomain = P + Iexternal − Qout − ET − Lexternal",
           "unitsKo": "모두 같은 기간·영역의 체적[m³] 또는 같은 면적으로 환산한 수심[mm]입니다.",
           "unitsEn": "All terms refer to a common period/domain in volume [m³], or depth [mm] on a consistent area basis."
@@ -25,9 +25,9 @@
           "unitsEn": "Representative expression: Kₛ/f_c [length/time], F/ψf/Wsurface [length]. Actual ponding and initialization are treated separately."
         },
         {
-          "headingKo": "실제 증발산과 융설은 저장량을 넘지 않도록 연결합니다",
+          "headingKo": "토양수분과 적설량이 증발산과 융설에 미치는 영향",
           "headingEn": "ET and melt are tied to available storage",
-          "textKo": "증발산은 기상 수요를 식생·뿌리 분포에 연결하되 토양 가용수로 제한합니다. 적설·융설은 기온과 지형·시간 보정을 포함한 경험적 경로로 적설수량을 갱신하며, 눈을 물로 환산한 깊이와 적설심은 다릅니다. 이 홈페이지에서 FAO 문헌은 증발산 일반 개념의 참고자료이지 K-DRUM의 모든 수요 계산식이 FAO-56과 동일하다는 뜻이 아닙니다.",
+          "textKo": "기상 조건과 식생, 뿌리 분포로 증발산 수요를 구하고 토양에서 공급할 수 있는 물의 양으로 실제 증발산량을 제한합니다. 기온과 지형, 시간대에 따른 경험적 보정으로 녹는 눈의 양을 구합니다. 쌓인 눈을 물로 환산한 깊이인 적설수량과 눈 자체의 깊이인 적설심은 다릅니다. FAO-56은 증발산 개념을 이해하기 위한 참고 문헌이며, 계산 방법은 모형 설정에 따라 달라집니다.",
           "textEn": "ET links atmospheric demand to vegetation/root distribution but remains limited by available soil water. Empirical snow/melt calculations update water-equivalent storage with temperature and terrain/time modifiers; snow-water equivalent differs from physical snow depth. FAO is cited for ET concepts, not to claim every K-DRUM demand formula is identical to FAO-56.",
           "equation": "SWEⁿ⁺¹ = SWEⁿ + snowfall − melt",
           "unitsKo": "각 항은 같은 구간의 물환산 깊이입니다. 융설수는 사라지는 손실이 아니라 수문계로 전달되는 입력입니다.",
@@ -300,10 +300,10 @@
           "unitsEn": ""
         },
         {
-          "headingKo": "개발 완료·적용 검증·공식 배포를 별도로 표시합니다",
-          "headingEn": "Track completion, validation and distribution separately",
-          "textKo": "완료된 1D 하천·2D 범람 계산은 기능 자체의 구현상태입니다. 특정 유역에서의 적합성은 자료·경계·해상도·관측 비교에 대한 적용 판단입니다. 사용자가 공식적으로 받을 수 있는 파일은 MyWater의 실제 배포 버전과 이용조건을 따릅니다. 따라서 관측자료를 더 검증한다고 이미 완성된 계산 기능을 다시 개발 중이라고 표기하지 않습니다.",
-          "textEn": "Completion of the 1D river and 2D flood solvers describes implementation. Suitability for a particular basin depends on data, boundaries, resolution and observational evaluation. Officially downloadable files follow the actual MyWater release and terms. Ongoing application validation is therefore not a reason to relabel a completed solver as unfinished.",
+          "headingKo": "기능 구현, 유역별 검증과 공식 배포",
+          "headingEn": "Implementation, basin validation and distribution",
+          "textKo": "1차원 하천수리와 2차원 범람 해석은 개발 버전에 구현되어 있습니다. 특정 유역에 적용할 때는 지형과 경계조건, 격자 해상도를 점검하고 계산한 수위·유량과 침수 범위를 관측자료와 비교해야 합니다. 설치할 수 있는 버전과 지원 기능은 MyWater의 배포 문서에서 확인하세요.",
+          "textEn": "The development version implements 1D river hydraulics and 2D inundation. For a specific basin, check terrain, boundary conditions and grid spacing, then compare simulated stage, discharge and flood extent with observations. Refer to MyWater release documentation for the version and features available to install.",
           "equation": "",
           "unitsKo": "",
           "unitsEn": ""
