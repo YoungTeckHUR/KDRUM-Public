@@ -2,7 +2,9 @@
 
 ## 2026-11-13 정본 개발 현황 / Latest canonical-development status
 
-2026년 11월 12일 기준 Core **v3.0.5.18**의 실제 섬진강 335시간 결합 실행에서 유역 운동파·선택 1D 하천수리·토양/하천수온·보존성 Dye가 함께 실행되고 지원 재시작을 비교했습니다. **완료된 실행에도 물수지 경고(2.416%)가 보고**되었습니다. 이는 관측 온도 정확도 인증이 아니며, 기존 Viewer의 실제 온도 표시 및 MyWater 공식 배포 포함을 보장하지 않습니다. / Canonical development Core **v3.0.5.18** exercised coupled watershed routing, selected river hydraulics, soil/river temperature and conservative Dye during a 335-hour Seomjin run with selected restart checks. **The completed run retained a 2.416% water-balance warning.** This is neither observation-based thermal accuracy certification nor confirmation of temperature rendering or inclusion in the current MyWater package.
+Core **v3.0.5.18**에서 유역 강우유출, 1차원 하천수리, 토양·하천수온과 보존성 물질 이동을 함께 계산했습니다. 335시간 연속 계산 결과와 일부 구간에서 재시작한 결과를 비교했습니다. **계산은 완료됐으나 물수지 경고(2.416%)가 남았습니다.** 관측 수온과의 일치도, 기존 뷰어의 수온 표시, MyWater 배포판의 기능 포함 여부는 이 시험으로 확인할 수 없습니다.
+
+Canonical development Core **v3.0.5.18** exercised coupled watershed routing, selected river hydraulics, soil/river temperature and conservative Dye during a 335-hour test run with selected restart checks. **The completed run retained a 2.416% water-balance warning.** This is neither observation-based thermal accuracy certification nor confirmation of temperature rendering or inclusion in the current MyWater package.
 
 [최신 개발·검증 현황 / Latest development and evidence](DEVELOPMENT_UPDATE_20261113.md).
 
@@ -22,11 +24,13 @@ This feature is not presented as part of the current MyWater installer.
 기온·토양수분·적설에 따른 지온과 유출수의 현열을 하천수온에 연결합니다. 직접 단파·장파복사, 증발·승화 잠열, 하상전도와 동결·하천결빙은 현재 범위에 포함하지 않습니다.
 Direct shortwave/longwave radiation, evaporation/sublimation latent heat coupling, conductive riverbed exchange and freezing/river ice are not included.
 
-## 홈페이지 그래프의 시험조건 / Chart conditions
+## 가상 기온 변화에 대한 민감도 시험 / Temperature sensitivity test
 
-Source: the model developer's recorded native Seomjin climate trials, reviewed 2026-11-04, with follow-up 2026-11-05 checks. The displayed warm-versus-baseline results were unchanged by the later snow warm-up aggregation correction. The public charts use recorded endpoint values, not interpolated or generated time series.
+기준 조건과 기온·이슬점을 인위적으로 높인 조건을 비교했습니다. 아래 값은 두 조건에서 12시간 후 계산한 온도의 차이입니다. 실제 기상 사상이나 관측 수온을 재현한 결과로 해석할 수 없습니다.
 
-- Simulation period: 2020-07-29 00:00–12:00; 36 accepted 20-minute intervals; 12 hourly NetCDF frames.
+This development test compares baseline forcing with an imposed increase in air temperature and dewpoint. The table reports sensitivity at the end of 12 hours. No event reconstruction or observation-based calibration was performed.
+
+- Simulation duration: 12 h, 36 accepted 20-minute intervals, 12 hourly NetCDF frames.
 - Baseline and warm cases use active evapotranspiration (I_EVA=1).
 - Warm forcing: shift post-initial hourly air temperature and dewpoint together by +15°C. Preserve the first record. Dewpoint depression is retained; relative humidity is not prescribed constant.
 - Soil comparison: one fixed cell (flattened NetCDF position 60, 1-based); four layers.

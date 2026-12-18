@@ -96,7 +96,7 @@ The current canonical expansion used by this public site is **K-water Distribute
 
 ## Soil and river temperature / 토양온도·하천수온
 
-Optional coupled A/B/C/D soil and 1D river-temperature calculations are implemented in canonical development Core v3.0.5.18. The 335-hour coupled Seomjin run completed with a documented 2.416% water-balance warning; observation-based thermal accuracy and inclusion in the MyWater installer are not established. Official distribution is planned. [Trial evidence and limitations](THERMAL_VALIDATION.md) · [Earlier development status](DEVELOPMENT_UPDATE_20261113.md).
+Optional coupled A/B/C/D soil and 1D river-temperature calculations are implemented in canonical development Core v3.0.5.18. The 335-hour coupled test run completed with a documented 2.416% water-balance warning; observation-based thermal accuracy and inclusion in the MyWater installer are not established. Official distribution is planned. [Trial evidence and limitations](THERMAL_VALIDATION.md) · [Earlier development status](DEVELOPMENT_UPDATE_20261113.md).
 
 ## 2026-11-30 release review
 

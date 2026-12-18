@@ -1,14 +1,11 @@
-# Representative applications / 대표 적용사례
+# 해석 원리와 예시 자료 / Model concepts and examples
 
-Public presentation update, 2026-12-14. Four cases: Seomjin full basin, Namgang 500 m, Namgang 250 m and Nakdong estuary. Development regressions are separate from representative examples.
+[국문 해석 안내](https://youngteckhur.github.io/KDRUM-Public/ko/flow.html) · [English guide](https://youngteckhur.github.io/KDRUM-Public/flow.html)
 
-## Figures / 시각자료
+한 격자에 내린 비가 하천에 모여 하구까지 이동하는 과정을 가상 유역에서 설명합니다. 같은 하천망에서 강우유출과 하천수리 해석을 비교하고, 가상 단면에서 하천과 범람원 사이의 물 이동을 살펴볼 수 있습니다.
 
-- Seomjin map: central-map excerpt from the actual verified Viewer window of the 12-hour thermal/restart trial (verification 2026-12-11). The left and right UI panels and malformed heading outside the geographic field were excluded. Geographic pixels, station labels, scale and color legend remain unchanged. The full capture contains unrelated internal labels and observation panels and is not distributed here.
-- Seomjin station SVG: generated from 12 hourly computed values each of stage, inflow and river temperature verified in the original-file Viewer test. Stage is relative to the first saved value; flow and temperature are simulated values. Continuous and two six-hour series agree exactly. No observation points or operational schedules were copied.
-- Namgang 250 m balance SVG: physical-interval integrated rainfall, outlet volume, storage change and residual from the separate 311 h OMP4 run with retained initial state, checked 2026-12-10. Not the 500 m case.
-- Nakdong peak-events and stratification PNGs: unmodified original research figures from the 72-hour approximate left-channel research calculation of 2026-11-29. They show selected computed fields and hourly stratification, not a field forecast. Geographic calibration and observation validation were not established.
+그림 속 수위, 수온, 염분과 방류 시각은 계산 원리를 설명하기 위한 예시입니다. 특정 유역의 홍수나 댐 운영을 재현한 자료로 사용할 수 없습니다. 계산 속도는 [운동파 실행시간과 측정 조건](PERFORMANCE_RESULTS_20261214.md)에서 확인할 수 있습니다.
 
-The earlier 1D Viewer profile and cross section are retained as tool illustrations, not representative field validation. Existing concept diagrams remain method explanations. New screenshots with wrong site sampling or confusing time axes are not used as verification evidence. Public sources and graphics omit internal paths, raw observations, input data and operating rules.
+The illustrated guide follows water through a fictional catchment from a single cell to the estuary. It compares runoff and hydraulic calculations on the same river network and shows water exchange across a schematic river section.
 
-See [performance conditions](PERFORMANCE_RESULTS_20261214.md).
+The illustrated stages, temperatures, salinity distributions and release times explain the methods. They cannot be used to reconstruct an actual flood or reservoir operation. See [kinematic-wave timing and test conditions](PERFORMANCE_RESULTS_20261214.md) for computational performance.
