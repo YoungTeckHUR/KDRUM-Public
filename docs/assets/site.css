@@ -437,3 +437,9 @@ body main a:focus-visible,body main button:focus-visible,body main summary:focus
 @media(max-width:550px){#home .hero .hero-image img{max-height:210px}.timing{padding:16px}.home-topics article{min-width:0}}
 
 .lifecycle-status dd.interpretation-check,.lifecycle-status dd.interpretation-check p{margin:0;padding:0}
+
+.model-content .feature-reference figcaption{justify-content:flex-start;align-items:baseline}
+.model-content .feature-reference figcaption>strong{flex:1 1 100%;min-width:0}
+main .media-body h3 .zoom-title{display:inline;cursor:zoom-in;line-height:1.6}
+main .media-body h3 .zoom-title::after{content:' ⤢';white-space:nowrap}
+main .figure figcaption .zoom-title,main .media-body h3 .zoom-title{padding-block:3px}
