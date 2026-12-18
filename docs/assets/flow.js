@@ -10,6 +10,7 @@ document.querySelectorAll('.tabs').forEach(t=>{
  const panel=t.querySelector('.p'+input.id);if(panel)panel.id='view-'+input.id;}});
 });
 const alternate=document.querySelector('.lang');
+const bar=alternate.closest('.top');
 const jump=document.querySelector('.jump');
 const topics=[...jump.querySelectorAll('a[href^="#"]')];
 const choices=[...document.querySelectorAll('.tabs input[type="radio"]')];
@@ -26,13 +27,22 @@ function syncLang(){
  const peer=new URL(alternate.getAttribute('href'),document.baseURI);
  peer.search='';
  for(const r of choices.filter(i=>i.checked&&!i.defaultChecked))peer.searchParams.set(r.name.slice(2),r.id.slice(r.name.length));
- peer.hash=currentTopic||(window.scrollY>24?location.hash:'');
+ peer.hash=currentTopic;
  alternate.href=peer.href;
 }
+// Keep the language link in reach, without scrolling back through earlier chapters.
+let offset=0;
+function measureBars(){
+ const root=document.documentElement.style;
+ const height=getComputedStyle(jump).position==='sticky'?jump.offsetHeight:0;
+ root.setProperty('--bar-height',bar.offsetHeight+'px');
+ root.setProperty('--topic-height',height+'px');
+ offset=bar.offsetHeight+height;
+ refreshTopics();
+}
 function refreshTopics(){
- const offset=jump.offsetHeight+14;
- document.documentElement.style.setProperty('--jump-offset',offset+'px');
- const current=topics.filter(a=>document.getElementById(a.hash.slice(1))?.getBoundingClientRect().top<=offset+36).pop();
+ const limit=offset+Math.min(120,Math.max(40,(innerHeight-offset)*0.2));
+ const current=topics.filter(a=>document.getElementById(a.hash.slice(1))?.getBoundingClientRect().top<=limit).pop();
  if((current?.hash||'')!==currentTopic){
   currentTopic=current?.hash||'';
   topics.forEach(a=>{if(a===current)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')});
@@ -40,8 +50,15 @@ function refreshTopics(){
   syncLang();
  }
 }
-choices.forEach(r=>r.addEventListener('change',syncLang));
+choices.forEach(r=>r.addEventListener('change',()=>{
+ refreshTopics();
+ syncLang();
+}));
 window.addEventListener('scroll',refreshTopics,{passive:true});
-window.addEventListener('resize',refreshTopics);
+window.addEventListener('resize',measureBars);
+if('ResizeObserver' in window){
+ const resize=new ResizeObserver(measureBars);
+ resize.observe(bar);resize.observe(jump);
+}
 window.addEventListener('hashchange',()=>{refreshTopics();syncLang()});
-refreshTopics();syncLang();
+measureBars();syncLang();

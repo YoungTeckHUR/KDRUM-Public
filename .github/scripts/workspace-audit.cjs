@@ -174,6 +174,20 @@ async function navigation(page,lang,width){
    await bounds(page,'concept '+id);
   }
  }
+ // The language switch must be usable without scrolling away from the current illustration.
+ await page.locator('.jump a[href="#exchange"]').click();
+ await page.locator('label[for="'+lang+'flood1"]').click();
+ const peer=lang==='ko'?'en':'ko';
+ for(const other of [peer,lang]){
+  const toggle=page.locator('.top .lang');
+  await page.waitForFunction(()=>document.querySelector('.top .lang').hash==='#exchange');
+  assert.ok(await toggle.evaluate(el=>{const b=el.getBoundingClientRect();return b.top>=0&&b.bottom<=innerHeight;}),'Language link is visible above the current topic');
+  await toggle.click();
+  await page.waitForFunction(l=>document.documentElement.lang===l&&location.hash==='#exchange'&&document.querySelector('.jump a[aria-current]')?.hash==='#exchange',other);
+  assert.ok(await page.locator('#'+other+'flood1').isChecked(),'Overflow is preserved across languages');
+  assert.ok(await page.locator('#exchange h2').evaluate(el=>{const y=el.getBoundingClientRect().top;return y>=document.querySelector('.jump').getBoundingClientRect().bottom-1&&y<innerHeight;}),'The matching heading is in view below both bars');
+ }
+ console.log('PASS guide language round trip',lang,width);
  await ready(page,home(lang));
  for(const [hash,selector] of [['architecture','#overview'],['features','#cap-ga'],['platform','#programs'],['references','#research'],['concept-ga','#concept-ga'],['results','#results'],['cap-not-real','#home']]){await ready(page,home(lang)+'#'+hash);assert.ok(await page.locator(selector).isVisible(),hash+' resolves');await bounds(page,hash);if(hash==='platform')await diagramScale(page);}
  await ready(page,home(lang)+'#cap-river-viewer');
