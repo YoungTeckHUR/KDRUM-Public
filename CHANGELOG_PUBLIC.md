@@ -1,5 +1,12 @@
 # K-DRUM Public Information Changelog
 
+## 2026-12-30 — Core v3.0.5.29 development update
+
+- Added a bilingual [development and validation update](DEVELOPMENT_UPDATE_20261230.md) moving the public baseline from Core v3.0.5.20 to v3.0.5.29 and summarizing new optional paths (stored-result flood screening, junction and dam replays, optimization corrections, 2D diagnostics).
+- Recorded timings by condition rather than as one headline number: the published 125.06 s kinematic-wave result, a v3.0.5.29 coupled 1D dynamic-wave run, and a **pre-release** kinematic-wave parallel candidate (49.5% lower median at equal threads), each limited to one basin and one event.
+- Stated validation limits: earlier-than-observed simulated peaks at the checked gauges, no accuracy claim, no new installer announcement.
+- Excluded commit identifiers, internal paths, machine names and solver tuning values per the publication policy.
+
 ## 2026-11-13 — Core v3.0.5.18, Viewer and Studio readiness synchronization
 
 - Added a bilingual, public-level [November development and validation snapshot](DEVELOPMENT_UPDATE_20261113.md) covering the canonical Core, 1D/2D result viewers, separate Studio draft and experimental Estuary2DV.

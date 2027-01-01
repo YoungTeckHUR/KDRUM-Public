@@ -2,7 +2,7 @@
 
 **검토일 / Reviewed: 2026-11-30**
 
-**2026-12-13 개발 현황 / Development update:** [Core 개발 정본 및 검증 범위 / Core baseline and validation scope](DEVELOPMENT_UPDATE_20261213.md).
+**2026-12-30 개발 현황 / Development update:** [Core 개발 정본 및 검증 범위 / Core baseline and validation scope](DEVELOPMENT_UPDATE_20261230.md).
 
 K-DRUM은 1차원 하천망과 2차원 범람원 사이에서 오가는 물의 양을 양쪽 물수지에 반영합니다. 이 양방향 연계에는 2차원 국부관성 해법을 사용합니다. 전체 천수방정식(Full SWE) 해법은 지원하는 격자와 경계조건에서 별도로 선택합니다.
 
