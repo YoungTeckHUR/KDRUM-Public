@@ -46,7 +46,7 @@ const findCase = a => results.find(x=>x.id===a.id);
 function showcase(a,lang){
  const ko=lang==='ko',i=ko?0:1,L=(k,e)=>ko?k:e;
  const m=findCase(a), base=(ko?'../':'')+'assets/virtual/field/', key=base+a.id+'-'+lang;
- const end=a.id==='06'?700:Math.max(...m.cuts.map(c=>c.b));
+ const end=Math.max(...m.pins.map(pin=>pin[0]),...m.cuts.filter(c=>!c.hero).map(c=>c.b));
  const time=j=>Number((m.start+m.dt*j).toFixed(2))+' s';
  const pins=m.pins.map(([j,k,e])=>`<button type="button" data-at="${j}" aria-pressed="false">${esc(L(k,e))}<small>${time(j)}</small></button>`).join('');
  return `<div class="vf" data-case="${a.id}" data-base="${base}">
