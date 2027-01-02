@@ -8,7 +8,7 @@ function makeAPI(metadata){
  function asset(id,lang,pre=""){const a=record(id,lang);if(!a)return null;return {src:pre+a.asset_path,width:a.width,height:a.height,title:a.title,caption:a.caption,alt:a.alt,reviewed:true,shared:a.anchors.length>1,sharedGroup:a.topic};}
  function approvedShare(){return false;}
  function figure(id,lang){
-  const ko=lang==="ko",a=asset(id,lang,ko?"../":""),scope=ko?"개념도 · 실제 계산 결과나 현장 운영자료가 아닙니다.":"Concept illustration · not model output or field-operation data.",caption=esc(a.caption),label=ko?"확대해서 보기 ↗":"Enlarge ↗";
+  const ko=lang==="ko",a=asset(id,lang,ko?"../":""),scope=ko?"개념도":"Concept diagram",caption=esc(a.caption),label=ko?"확대해서 보기 ↗":"Enlarge ↗";
   return `<figure class="figure feature-reference reviewed-figure" data-reference-feature="${id}" data-reviewed-visual="${a.sharedGroup}"><a class="feature-reference-image" href="${a.src}" data-enlarge data-caption="${caption}" aria-label="${esc((ko?"그림 확대: ":"Enlarge: ")+a.title)}"><img src="${a.src}" alt="${esc(a.alt)}" width="${a.width}" height="${a.height}" loading="lazy" decoding="async"></a><figcaption><strong>${esc(a.title)}</strong><p>${caption}</p><small>${scope}</small><a href="${a.src}" data-enlarge data-caption="${caption}">${label}</a></figcaption></figure>`;
  }
  function apply(html,lang){

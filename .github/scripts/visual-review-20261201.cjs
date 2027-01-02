@@ -209,7 +209,7 @@ function makeAPI(D,featureMap,galleryMap,directory,correctCopy){
  function image(key,lang,pre=""){const a=D[key];if(!a)throw Error("Unknown reviewed asset "+key);return {src:pre+directory+a.stem+(key==="snow"?".webp":"-"+lang+".svg"),width:a.width,height:a.height,caption:a[lang].caption,alt:a[lang].alt,title:a[lang].title,shared:false,reviewed:true};}
  function asset(id,lang,pre=""){return featureMap[id]?image(featureMap[id],lang,pre):null;}
  function apply(html,lang){
-  const ko=lang==="ko",pre=ko?"../":"",L=(k,e)=>ko?k:e,scope=L("개념도 · 실제 계산 결과나 프로그램 화면이 아닙니다.","Concept illustration · not model output or a software screenshot.");
+  const ko=lang==="ko",pre=ko?"../":"",L=(k,e)=>ko?k:e,scope=L("개념도","Concept diagram");
   const label=L("확대해서 보기 ↗","Enlarge ↗");
   const attr=(a)=>`data-enlarge data-caption="${esc(a.caption)}"`;
   function img(a,more=""){return `<img src="${a.src}" alt="${esc(a.alt)}" width="${a.width}" height="${a.height}" loading="lazy" decoding="async"${more}>`;}

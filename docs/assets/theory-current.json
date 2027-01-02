@@ -215,7 +215,7 @@
         {
           "headingKo": "해석 조합을 명확히 선택합니다",
           "headingEn": "Choose the actual solver combination explicitly",
-          "textKo": "1D 동역학파–2D 국부관성의 양방향 경로, 1D 국부관성 경로, 2D Full SWE 선택 경로, 침수 후보영역 매핑은 서로 구분합니다. 핵심 기능이 완료되었더라도 모든 계산기 조합과 경계조건을 지원하는 것은 아니므로, 조합별 지원 범위를 확인해야 합니다.",
+          "textKo": "1D 동역학파–2D 국부관성의 양방향 경로, 1D 국부관성 경로, 2D Full SWE 선택 경로, 침수 후보영역 매핑은 서로 구분합니다. 핵심 기능이 완료되었더라도 모든 해석 방식 조합과 경계조건을 지원하는 것은 아니므로, 조합별 지원 범위를 확인해야 합니다.",
           "textEn": "Distinguish bidirectional 1D dynamic-wave/2D local-inertial coupling from 1D local inertia, selectable Full SWE and terrain-based inundation screening. A completed capability does not support every solver and boundary combination; check the supported configurations.",
           "equation": "",
           "unitsKo": "",
@@ -429,8 +429,8 @@
         {
           "headingKo": "반음해 수위계산과 분산 GMRES",
           "headingEn": "Semi-implicit surface calculation and distributed GMRES",
-          "textKo": "선택형 반음해 자유수면 계산과 분산 GMRES(Generalized Minimal Residual) 선형계 풀이를 지원하는 계산 경로가 포함됩니다. Owned 방식은 영역별 상태를 유지하고 인접 영역 자료를 교환합니다. 출력·재시작 및 실제 장기 성능은 별도의 검증이 필요합니다.",
-          "textEn": "Selectable semi-implicit free-surface and distributed GMRES (Generalized Minimal Residual) linear-solve paths are included. Owned execution retains domain-local state and exchanges neighboring-domain data. Output/restart and long-run performance remain separately evaluated.",
+          "textKo": "선택형 반음해 자유수면 계산과 분산 GMRES(Generalized Minimal Residual) 선형계 풀이를 지원하는 계산 경로가 포함됩니다. 영역 분할 방식에서는 각 프로세스가 담당 영역의 상태를 유지하고 인접 영역 자료를 교환합니다. 출력·재시작 및 실제 장기 성능은 별도의 검증이 필요합니다.",
+          "textEn": "Selectable semi-implicit free-surface and distributed GMRES (Generalized Minimal Residual) linear-solve paths are included. Domain-decomposed execution keeps each process's local state and exchanges neighboring-domain data. Output/restart and long-run performance remain separately evaluated.",
           "equation": "Ax = b; r = b − Ax",
           "unitsKo": "대표 관계식이며 선택 설정과 이산화에 따라 적용됩니다.",
           "unitsEn": "Representative relation; applicability depends on configuration and discretization."

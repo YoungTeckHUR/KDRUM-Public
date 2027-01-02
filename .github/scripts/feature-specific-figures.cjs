@@ -52,7 +52,7 @@ function diagram(id,lang){const L=(k,e)=>lang==='ko'?k:e;let body,title,subtitle
   body+=text(600,634,L('활성 셀 ≠ 현재 침수 셀 · 해석 경로별 지원 조건 확인','Active cell ≠ wet cell · check solver-specific support'),24,600,'middle');
  }
  if(id==='rain-methods'){
-  title=L('관측소 강우의 IDW 공간배분','IDW mapping of station rainfall');subtitle=L('현재 공개 제공 방식: IDW(역거리가중) · 거리 가중으로 격자 강우를 구성합니다.','Current public method: inverse-distance weighting (IDW).');
+  title=L('관측소 강우의 IDW 공간배분','IDW mapping of station rainfall');subtitle=L('현재 공개 제공 방식: IDW·고도보정 IDW · 거리 가중으로 격자 강우를 구성합니다.','Current public methods: IDW and elevation-corrected IDW.');
   body=rect(60,195,510,395)+rect(630,195,510,395);
   body+=text(90,245,L('관측소 강우','Station rainfall'),32,700);
   for(const [dx,dy,s] of [[85,110,'A'],[410,140,'B'],[360,245,'C']])body+=`<circle cx="${60+dx}" cy="${195+dy}" r="10" fill="#247eaa"/>`+text(60+dx+17,195+dy-8,s,23,700);
@@ -85,7 +85,7 @@ function diagram(id,lang){const L=(k,e)=>lang==='ko'?k:e;let body,title,subtitle
   body+=route('M315 482V522H600V550')+route('M885 482V522H610',false)+text(600,601,L('위치·시간 정렬 → 변수·단위 확인 → 비교','Align location/time → check variables/units → compare'),28,600,'middle');
  }
  if(id==='viewer'){
-  title=L('위치와 시간 변화를 함께 읽기','Read location and time together');subtitle=L('FloodViewer의 분석 역할을 설명하는 개념도입니다.','Conceptual analysis views for Flood Viewer.');
+  title=L('위치와 시간 변화를 함께 읽기','Read location and time together');subtitle=L('Flood Viewer의 분석 역할을 설명하는 개념도입니다.','Conceptual analysis views for Flood Viewer.');
   body=rect(60,200,510,360)+rect(630,200,510,360)+text(90,246,L('평면 공간분포','Plan-view distribution'),29,700)+text(660,246,L('선택 위치의 시간 변화','Time variation at a location'),28,700);
   for(let y=0;y<5;y++)for(let x=0;x<8;x++)body+=rect(96+x*51,282+y*45,49,43,(x+y)%4===0?'#70b9d5':(x+y)%3===0?'#b6dbe9':'#e0eef4','#fff',0);
   body+=`<circle cx="274" cy="394" r="16" fill="#f6a21a" stroke="#163c58" stroke-width="3"/>`+line(295,394,650,394,undefined,true);

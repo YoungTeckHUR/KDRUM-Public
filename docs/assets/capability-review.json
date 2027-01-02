@@ -308,7 +308,7 @@
       "basis": "current-implementation",
       "ko": {
         "summary": "강수를 비와 눈으로 나누고, 쌓인 눈의 양과 녹은 물의 양을 계산해 유출 모의에 반영합니다.",
-        "inputs": "기온·표고·강우·풍속, 경사·D8 방향, 시간대와 적설수량.",
+        "inputs": "기온·표고·강우, 경사·D8 방향, 시간대와 적설수량.",
         "mechanism": "현재 경로는 기온 지수계수의 계절 및 시간구간 보정과 비(액체 강수)에 의한 경험적 융설 증가를 적용합니다. 풍속을 직접 곱하지 않으며 적설수량으로 융설을 제한합니다.",
         "outputs": "눈에 저장된 물의 양과 녹아서 유출에 기여한 양",
         "check": "적설수량(mm 물깊이)과 적설심(cm 눈깊이)을 혼동하지 않습니다. 융설량은 가용 적설 저장을 넘을 수 없습니다.",
@@ -316,7 +316,7 @@
       },
       "en": {
         "summary": "Connects precipitation phase, snow-water storage and empirical melt to hydrologic forcing.",
-        "inputs": "Temperature/elevation, rainfall/wind, slope/D8 direction, time of day and snow-water equivalent.",
+        "inputs": "Temperature/elevation, rainfall, slope/D8 direction, time of day and snow-water equivalent.",
         "mechanism": "The current path adjusts the temperature-index coefficient by season and calculation interval and applies an empirical rain-on-snow enhancement. Wind speed is not multiplied directly; melt is limited by available SWE.",
         "outputs": "Snow-water equivalent, meltwater supply and seasonal runoff contribution.",
         "check": "Distinguish water-equivalent depth from physical snow depth; melt cannot exceed available snow storage.",

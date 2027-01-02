@@ -455,7 +455,7 @@
       "equationType": "not-applicable",
       "algorithmKo": "단계별 상태·시간 집계",
       "algorithmEn": "Stage/status/timing aggregation",
-      "scopeKo": "실제 총 소요시간과 반복·실패 시도가 포함된 개별 계산기 누적시간을 같은 지표로 비교하지 않습니다.",
+      "scopeKo": "실제 총 소요시간과 반복·실패 시도가 포함된 개별 계산 모듈의 누적시간을 같은 지표로 비교하지 않습니다.",
       "scopeEn": "Do not equate end-to-end elapsed time with cumulative solver timings that may include repeated or rejected trials.",
       "subtopics": [],
       "verification": {
@@ -1042,8 +1042,8 @@
         {
           "ko": "반음해 수위계산과 분산 GMRES",
           "en": "Semi-implicit surface calculation and distributed GMRES",
-          "textKo": "선택형 반음해 자유수면 계산과 분산 GMRES(Generalized Minimal Residual) 선형계 풀이를 지원하는 계산 경로가 포함됩니다. Owned 방식은 영역별 상태를 유지하고 인접 영역 자료를 교환합니다. 출력·재시작 및 실제 장기 성능은 별도의 검증이 필요합니다.",
-          "textEn": "Selectable semi-implicit free-surface and distributed GMRES (Generalized Minimal Residual) linear-solve paths are included. Owned execution retains domain-local state and exchanges neighboring-domain data. Output/restart and long-run performance remain separately evaluated.",
+          "textKo": "선택형 반음해 자유수면 계산과 분산 GMRES(Generalized Minimal Residual) 선형계 풀이를 지원하는 계산 경로가 포함됩니다. 영역 분할 방식에서는 각 프로세스가 담당 영역의 상태를 유지하고 인접 영역 자료를 교환합니다. 출력·재시작 및 실제 장기 성능은 별도의 검증이 필요합니다.",
+          "textEn": "Selectable semi-implicit free-surface and distributed GMRES (Generalized Minimal Residual) linear-solve paths are included. Domain-decomposed execution keeps each process's local state and exchanges neighboring-domain data. Output/restart and long-run performance remain separately evaluated.",
           "equation": "Ax = b; r = b − Ax"
         },
         {
