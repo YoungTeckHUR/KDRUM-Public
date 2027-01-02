@@ -37,7 +37,9 @@ function small(id,i){
  const test=require('../../docs/assets/virtual/checks.json')[id];
  if(!test)return '';
  const [title,method,outcome]=test[i];
- return '<div class="vx-detail"><small>K-DRUM v3.0.6.0 · '+(i===0?'합성 조건 모듈 시험':'Synthetic module test')+'</small><h4>'+esc(title)+'</h4><p>'+esc(method)+'</p><p><strong>'+esc(outcome)+'</strong></p></div>';
+ const tool=['inputstudio','river-viewer','viewer'].includes(id);
+ const label=tool?(i===0?'합성 자료 · 도구 시연':'Synthetic data · Tool demonstration'):(i===0?'K-DRUM v3.0.6.0 · 합성 조건 모듈 시험':'K-DRUM v3.0.6.0 · Synthetic module test');
+ return '<div class="vx-detail"><small>'+label+'</small><h4>'+esc(title)+'</h4><p>'+esc(method)+'</p><p><strong>'+esc(outcome)+'</strong></p></div>';
 }
 function related(id, lang, pre) {
  const ko=lang==='ko',i=ko?0:1;
