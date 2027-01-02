@@ -12,7 +12,8 @@ function scene(item,d,lang,o){
  const en=lang==='en',l=+en,L=(a,b)=>en?b:a;
  const {i,hero}=o,c=o.cut,rate=o.rate||0,k=+item.id;
  const a=d.runs?.[0],b=d.runs?.[1],time=i*item.dt+item.start;
- const mint='#66f1cf',apricot='#ffaf72',sky='#74cbff',white='#f5fbff',muted='#b1cbd8',line='#335062',yellow='#ffe799',night='#091e2e',red='#ff976f';
+ const mint='#0078BC',apricot='#CC490B',sky='#1578BC',white='#193440',muted='#496371',line='#cadfe8',yellow='#C45308',night='#fff',red='#CF4806';
+ const blue='#009FDB',orange='#F58220',ice='#EAF8FE',gold='#FEBB24';
  const colours=[mint,apricot];let s='';
  const n=x=>+x.toFixed(2);
  const F=(x,p=3)=>(Math.abs(x)<0.5*Math.pow(10,-p)?0:x).toFixed(p);
@@ -43,9 +44,9 @@ function scene(item,d,lang,o){
  }
  function tag(x,y,j,t,limit=555){
   if(!j)dot(x+20,y,19,mint);else rect(x+1,y-19,38,38,apricot,4);
-  mid(x+20,y,'AB'[j],25,night,800,35,true);text(x+55,y,t,31,colours[j],690,'start',limit)
+  mid(x+20,y,'AB'[j],25,'#fff',800,35,true);text(x+55,y,t,31,colours[j],690,'start',limit)
  }
- function band(x,y,w,h){rect(x,y,w,h,'#103145',12);rect(x,y,w,1.6,'#365365')}
+ function band(x,y,w,h){rect(x,y,w,h,'#F2F9FC',8);rect(x,y,w,2,'#A3D9EF')}
  function trace(x,y,w,h,series,tmax,hi,lo,at,opts={}){
   const px=t=>x+w*t/tmax,py=v=>y+h-h*(v-lo)/(hi-lo),last=Math.min(tmax,at);
   if(opts.shade)rect(x,y,w*opts.shade/tmax,h,'#245470',2,.38);
@@ -77,96 +78,156 @@ function scene(item,d,lang,o){
   const t=Math.min(1,Math.max(z,0))*(stops.length-1),m=Math.min(stops.length-2,Math.floor(t)),q=t-m;
   return 'rgb('+stops[m].map((v,j)=>Math.round(v*(1-q)+stops[m+1][j]*q)).join(',')+')'
  }
- const salt=[[99,213,238],[69,149,207],[121,123,187],[215,131,105],[255,188,94]];
- const water=[[18,59,81],[33,114,160],[52,189,201],[139,248,213]];
- const heat=[[97,199,253],[194,213,213],[255,144,104]];
+ const salt=[[103,213,244],[43,163,227],[87,133,201],[237,141,81],[255,187,64]];
+ const heat=[[0,117,188],[83,98,123],[205,77,10]];
  const title=hero?item.headline[l]:c?c.title[l]:item.name[l];
  const caption=c?c.caption[l]:item.brief[l];
  s='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" font-family="Noto Sans KR, Malgun Gothic, Apple SD Gothic Neo, Arial, sans-serif"><title>'+enc(title)+'</title>';
- s+='<defs><linearGradient id="bg" x2=".95" y2=".75"><stop stop-color="#0e3042"/><stop offset="1" stop-color="#061a2a"/></linearGradient><linearGradient id="mist" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#59edcb" stop-opacity=".24"/><stop offset="1" stop-color="#59edcb" stop-opacity=".02"/></linearGradient><linearGradient id="river" x2="0" y2="1"><stop stop-color="#3189aa"/><stop offset="1" stop-color="#103e59"/></linearGradient></defs>';
- rect(0,0,1600,900,'url(#bg)');
- rect(61,39,8,32,mint,2);text(82,55,'K-DRUM',32,white,800,'start',165,true);
- text(268,54,item.id,27,mint,760,'start',50,true);
- text(340,54,item.cap[l],26,muted,580,'start',735);
+ s+='<defs><linearGradient id="sun"><stop stop-color="#eb5207"/><stop offset="1" stop-color="#ffc32d"/></linearGradient><linearGradient id="air"><stop stop-color="#3ec6ef"/><stop offset="1" stop-color="#2589dc"/></linearGradient><linearGradient id="mist" x2="0" y2="1"><stop stop-color="#079ee3" stop-opacity=".35"/><stop offset="1" stop-color="#5bcdfb" stop-opacity=".10"/></linearGradient><linearGradient id="stream" x2="0" y2="1"><stop stop-color="#8addfa"/><stop offset="1" stop-color="#d7f6ff"/></linearGradient></defs>';
+ rect(0,0,1600,900,'#fff');
+ text(60,55,'K-DRUM',32,'#164368',800,'start',169,true);
+ text(238,55,item.id,28,apricot,750,'start',45,true);
+ text(308,55,item.cap[l],26,muted,620,'start',692);
  const rateText=rate?Number(rate.toFixed(2))+'×':L('정지','HOLD');
- right(1540,55,hero?L('가상 모의 결과','SIMULATION RESULT'):ts(time)+'    /    '+(c?rateText:L('계산 시각','MODEL TIME')),27,hero?mint:white,640,413);
- stroke([[60,97],[1540,97]],line,1.6);
- text(58,157,title,60,white,750,'start',1475);
- stroke([[60,776],[1540,776]],line,2);
- text(61,830,caption,32,'#e2eff1',560,'start',1325);
- right(1538,829,'v3.0.6.0',23,muted,560,129,true);
+ right(1540,55,hero?(k===7?'t = '+ts(time):L('가상 모의 결과','SIMULATION RESULT')):ts(time)+'    /    '+(c?rateText:L('계산 시각','MODEL TIME')),27,mint,670,416);
+ stroke([[60,98],[1540,98]],line,2);
+ text(58,158,title,57,white,740,'start',1472);
+ stroke([[60,777],[1540,777]],line,2);
+ rect(60,775,130,6,'url(#sun)',2);
+ text(62,831,caption,30,white,550,'start',1305);
+ right(1537,832,'v3.0.6.0',23,muted,570,130,true);
  if(k===1){
-  for(const [j,v] of d.runs.entries()){
-   const x=60+j*752,col=colours[j];band(x,226,727,507);
-   tag(x+30,278,j,j?L('두 번째 홍수','Second flood'):L('첫 번째 홍수','First flood'));
-   right(x+692,277,L('시작 ','Initial ')+F(v.stored[0],2)+' m³',26,muted,600,300);
-   const q=hero?600:i;
-   const g=v.grid[q];for(let p=0;p<100;p++)rect(x+31+(p%10)*27,341+Math.floor(p/10)*27,26.5,26.5,g[p]?ramp(g[p]/3500,water):'#b5aa90');
-   text(x+31,645,L('수심','Depth')+'  /  m',23,muted,590);
-   for(let p=0;p<50;p++)rect(x+71+3.3*p,679,3.6,13,ramp(p/49,water));text(x+31,684,'0',20);right(x+288,684,'3.5',21);
-   metric(x+336,392,L('누적 월류량','Overtopping'),F(v.over[q],2),'m³',col,366,61);
-   rect(x+336,448,352,10,'#345365',5);rect(x+336,448,352*v.over[q]/200,10,col,5);
-   for(const [n,[label,amount,unit]] of [[L('회귀량','Returned'),v.back[q],'m³'],[L('저류량','Stored'),v.stored[q],'m³'],[L('하천 수위','River stage'),v.river[q],'m']].entries()){
-    const y=521+n*71;text(x+336,y,label,25,muted,540,'start',155);right(x+693,y,F(amount,2)+' '+unit,30,white,690,193,true)
+  for(let [j,v] of d.runs.entries()){
+   const x=60+755*j,ix=i,co=colours[j];tag(x+7,245,j,j?L('두 번째 홍수','Second flood'):L('첫 번째 홍수','First flood'),330);
+   right(x+706,246,L('초기 ','Start ')+F(v.stored[0],2)+' m³',26,muted,570,270);
+   const u=x+50,H=538,W=478,y=h=>H-h*61,bank=u+W;
+   rect(u,304,650,H-304,'#f4fbff');
+   for(let val of [0,1,2,3]){
+    stroke([[u,y(val)],[u+650,y(val)]],val===1?'#d9b369':line,1.8,val===1?'6 6':'');
+    right(u-12,y(val),val,21,muted);
    }
+   text(u,286,L('범람지 단면 / m','Floodplain section / m'),23,muted,570);
+   right(u+647,286,L('하천 / m','River / m'),23,muted);
+   const lineY=v.section[ix],pts1=lineY.map((z,p)=>[u+(p+.5)*W/10,y(z)]);
+   if(v.stored[ix]>.00001){
+    area([[u,H],[u,y(lineY[0])],...pts1,[bank,y(lineY.at(-1))],[bank,H]],'url(#stream)');
+    stroke(pts1,mint,4.6);
+    for(let p of pts1)dot(...p,6,mint);
+    stroke([[u,y(v.stored[ix]/100)],[bank,y(v.stored[ix]/100)]],apricot,3.5,'12 7');
+   }
+   const h1=y(v.river[ix]);
+   rect(bank+20,h1,152,H-h1,'url(#stream)');stroke([[bank+20,h1],[bank+172,h1]],mint,4);
+   rect(u,H,650,9,'#a89576');rect(bank,y(1),20,61,'#967a53');
+   right(bank+168,h1-25,F(v.river[ix],2)+' m',24,white,680);
+   mid(bank+9,569,L('1 m 턱','1 m sill'),22,'#885a20',650);
+   text(u,569,'x = 0',21,muted);mid(u+W/2,569,'5 m',21,muted);
+   if(ix>0){
+    const flux=(v.over[ix]-v.over[ix-1]-v.back[ix]+v.back[ix-1])/4;
+    if(Math.abs(flux)>.005){
+     const dir=flux>0?-1:1;
+     arrow(bank+8-dir*43,356,bank+8+dir*43,356,apricot,7,21);
+     mid(bank,324,flux>0?L('월류','Spill'):L('회귀','Return'),23,apricot,740);
+    }
+   }
+   const data=[[L('월류','Overtopping'),v.over],[L('회귀','Return'),v.back],[L('저류','Stored'),v.stored]];
+   for(let [ii,[name,arr]]of data.entries()){
+    const xx=x+10+ii*236;
+    text(xx,625,name+'   /   m³',23,muted);text(xx,676,F(arr[ix],2),48,ii===2?co:white,750,'start',217,true)
+   }
+   text(x+10,732,L('100칸 수위  ','100 cells   ')+F(v.lo[ix],4)+' – '+F(v.hi[ix],4)+' m',25,white,650,'start',418);
+   right(x+700,732,L('평균 ','Mean ')+F(v.stored[ix]/100)+' m',24,apricot,650,248)
   }
+  stroke([[790,229],[790,742]],line,2);
  }
 
- if(k===2){
-  if(!hero&&i===360&&(o.storage||(c&&c.a===c.b))){
-   const sc=493;
+ if(k===2||k===6){
+  const rain=k===2,vol=rain?300:360,flow=rain?'q3':'qout',tsum=hero?1800:i;
+  const labels=rain?[L('상류부터','Upstream first'),L('하류부터','Downstream first')]:[L('동시 방류','Same start'),L('147초 지연','147 s delay')];
+  const rateEnd=rain?600:700,hi=rain?1:2;
+  if((o.storage||c&&c.a===360&&c.b===360)&&i===360&&rain){
    for(let j of [0,1]){
-    const v=d.runs[j],x=470,y=369+j*242,up=v.q2[i]*sc,lat=v.in3[i]*sc,out=v.q3[i]*sc,dv=(v.v3[i]-v.v3[i-1])*1000;
-    tag(68,y,j,j?L('하류부터','Lower first'):L('상류부터','Upper first'),230);
-    for(let u=0;u<2;u++){
-     const yy=y-36+u*73;rect(x,yy-23,730,46,line,3);
-     right(x-20,yy,u?L('유출','Out'):L('유입','In'),26,muted);
+    const v=d.runs[j],x=391,y=328+j*140,sc=538,up=v.q2[i]*sc,lat=v.in3[i]*sc,out=v.q3[i]*sc,dv=(v.v3[i]-v.v3[i-1])*1000;
+    tag(66,y,j,labels[j],215);
+    rect(x,y-39,800,32,ice,4);rect(x,y+8,800,32,ice,4);
+    rect(x,y-39,up,32,mint,3);rect(x+up,y-39,lat,32,'#52c4f0',3);rect(x,y+8,out,32,orange,3);
+    right(x-18,y-24,L('유입','In'),24,muted);right(x-18,y+26,L('유출','Out'),24,muted);
+    right(1535,y-18,'+'+Math.round(dv).toLocaleString('en-US')+' L',53,colours[j],745,280,true);
+    right(1535,y+35,L('1초 저류 증가','1 s storage gain'),24,muted)
+   }
+   for(let [j,val] of [L('상류 유입','Upstream'),L('사면 유입','Slope'),L('출구','Outlet')].entries()){
+    rect(390+j*240,222,25,23,[mint,'#52c4f0',orange][j],4);text(431+j*240,233,val,24)
+   }
+  }else if(!rain&&!hero&&tsum<=335){
+    for(let j of [0,1]){
+     const x=152+j*760,v=d.runs[j];
+     tag(x-50,240,j,labels[j],305);
+     right(x+580,240,'m³/s',24,muted);
+     const curves=trace(x,302,583,184,[v.q1,v.q2],400,1.6,0,tsum,{ticks:[0,100,200,300,400],lw:4.6,colors:[colours[j],colours[j]]});
+     for(let [who,flow] of [v.q1,v.q2].entries()){
+      const pk=peak(flow),at=flow.indexOf(pk);
+      if(at>tsum)continue;
+      text(curves.px(at)-(j&&who?60:18),curves.py(pk)-(who?10:25),(who?L('긴 지류 ','Long '):L('짧은 지류 ','Short '))+ts(at),23,colours[j],700,'end',222);
+      dot(curves.px(at),curves.py(pk),6,colours[j]);
+     }
+     text(x,554,L('실선  짧은 지류      파선  긴 지류','Solid   Short branch      Dashed   Long branch'),20,muted,570,'start',570);
     }
-    rect(x,y-59,up,46,sky,3);rect(x+up,y-59,lat,46,mint,3);rect(x,y+14,out,46,apricot,3);
-    stroke([[x+out+4,y+17],[x+out+4,y+57],[x+up+lat,y+57],[x+up+lat,y-6]],colours[j],4);
-    mid(1380,y-45,L('저류량 증가','Storage gain'),26,muted);mid(1380,y+21,'+'+Math.round(dv).toLocaleString('en-US')+' L',56,colours[j],750,290,true)
-   }
-   for(let [j,val]of [L('상류 유입','Upstream'),L('사면 유입','Local slope'),L('출구','Outlet')].entries()){
-    rect(462+j*257,229,26,23,[sky,mint,apricot][j],5);text(503+j*257,241,val,24)
-   }
   }else{
-   const end=hero?1800:(c&&c.a>=460&&c.b>460||i>600?1800:600);
-   const p=trace(144,312,937,353,[a.q3,b.q3],end,1,0,hero?end:i,{ticks:end===600?[0,120,240,360,480,600]:[0,360,720,1080,1440,1800],shade:360,hide:hero,unit:L('출구 유량  /  m³/s','Outlet discharge  /  m³/s')});
-   stroke([[p.px(360),312],[p.px(360),665]],sky,2,'5 7');
-   right(1077,275,L('강우 0–360 s　·　각 300 m³','Rain 0–360 s    /    300 m³ each'),26,sky,580,519);
    for(let j of [0,1]){
-    const x=1148,y=273+242*j,v=d.runs[j],col=colours[j],idx=hero?(j?239:460):i;
-    tag(x,y,j,j?L('하류부터','Downstream first'):L('상류부터','Upstream first'),327);
-    text(x,y+85,F(v.q3[idx])+' m³/s',52,col,730,'start',395,true);
-    if(hero){
-     text(x,y+154,(j?'239 s':'460 s')+'  ·  '+L('첨두','Peak'),30,white);
-     const xx=p.px(idx),yy=p.py(v.q3[idx]);
-     dot(xx,yy,14,night);dot(xx,yy,10,col);
-     const lx=j?191:xx+89,ly=j?yy-100:yy+7;
-     stroke(j?[[xx,yy-15],[xx,ly+29]]:[[xx+14,yy],[lx-17,ly]],col,3);
-     text(lx,ly,'AB'[j]+'   '+ts(idx),30,col,730)
-    }else{
-     for(let zone=0;zone<3;zone++){
-      const v0=v['in'+(zone+1)][i],r=i>0&&i<=360&&Math.floor((i-1)/120)===(j?2-zone:zone);
-      const xx=x+124*zone;
-      rect(xx,y+136,113,15,line,3);rect(xx,y+136,v0/.85*113,15,col,3);
-      text(xx,y+181,L(['상류','중류','하류'][zone],['Upper','Middle','Lower'][zone]),23,r?sky:muted,r?750:500,'start',105);
-      if(r)for(let t=0;t<5;t++)stroke([[xx+15+t*18,y+107],[xx+8+t*18,y+122]],sky,3);
+    const x=j?944:139,w=j?562:629,y=292,h=199;
+    const end=j?1800:rateEnd,measure=j?'totalOut':flow;
+    const vals=[a[measure],b[measure]],max=j?vol:hi;
+    const sc=trace(x,y,w,h,vals,end,max,0,Math.min(end,tsum),{ticks:j?[0,600,1200,1800]:rain?[0,120,240,360,480,600]:[0,175,350,525,700],hide:hero||tsum>end,lw:4.8});
+    text(x,235,j?L('누적 유출량','Cumulative outflow'):L('출구 유량','Outlet discharge'),31,white,690,'start',356);
+    right(x+w,235,j?L('30분 전체  ·  m³','30 min  ·  m³'):L('첨두 구간  ·  m³/s','Peak window  ·  m³/s'),23,muted,600,257);
+    if(!j){
+     if(rain){
+      stroke([[sc.px(360),y],[sc.px(360),y+h]],'#849ba7',2,'5 6');
+      for(let u=0;u<3;u++){
+       rect(sc.px(120*u),y-16,sc.px(120)-sc.px(0)-2,9,['#bce9fb','#6ec9f2','#12a5e4'][u])
+      }
+     }
+     for(let [idx,arr]of vals.entries()){
+       const pk=peak(arr),at=arr.indexOf(pk),x0=sc.px(at),y0=sc.py(pk),co=colours[idx];
+       if(at>tsum)continue;
+       dot(x0,y0,10,'#fff');dot(x0,y0,7,co);
+       const dx=rain?(idx?-24:-121):(idx?22:-22);
+       const dxY=rain?(idx?-44:35):(idx?-26:-34);
+       text(x0+dx,y0+dxY,'AB'[idx]+'  '+ts(at),24,co,780,dx<0?'end':'start',142)
      }
     }
    }
-   if(!hero)text(144,748,L('빗금은 강우 위치, 막대는 사면 유입량 (0–0.85 m³/s)','Slashes mark rainfall. Bars show local runoff (0–0.85 m³/s).'),22,muted,540,'start',1080)
+  }
+  stroke([[61,568],[1539,568]],line,2);
+  const xs=[58,525,790,1030,1280,1536];
+  for(let [j,lbl] of [L('강우 순서','Rain sequence'),hero?L('첨두 m³/s','Peak m³/s'):L('현재 m³/s','Flow m³/s'),L('총유입 m³','Input m³'),L('누적 유출 m³','Outflow m³'),L('남은 물 m³','Stored m³')].entries()){
+    if(!j)text(xs[0]+13,603,rain?lbl:L('지류 첨두 도달 시각','Branch peaks at junction'),24,muted,590);
+    else right(xs[j+1],603,lbl,24,muted,600,211)
+  }
+  for(const [j,v]of d.runs.entries()){
+   const y=660+j*70;rect(60,y-30,1481,60,j?'#fff6e9':'#edf9fe',4);
+   const name=rain?j?L('하류 → 중류 → 상류','Lower → Middle → Upper'):L('상류 → 중류 → 하류','Upper → Middle → Lower'):j?L('시차  335 · 335 s','Delayed  335 · 335 s'):L('동시  188 · 335 s','Together  188 · 335 s');
+   if(rain&&tsum>0&&tsum<=360&&!o.storage&&!(c&&c.a===360&&c.b===360)){
+     tag(72,y,j,'');
+     let active=Math.floor((tsum-1)/120);
+     for(let h=0;h<3;h++){
+      const id=j?2-h:h,x=126+h*161;
+      if(h===active)rect(x-7,y-23,132,46,colours[j],6);
+      mid(x+58,y,L(['상류','중류','하류'][id],['Upper','Middle','Lower'][id]),26,h===active?'#fff':colours[j],710,125);
+      if(h<2)mid(x+139,y,'→',23,muted)
+     }
+    }else tag(72,y,j,name,465);
+   [F(hero?peak(v[flow]):v[flow][tsum]),F(v.totalIn[tsum],2),F(v.totalOut[tsum],2),F(v.remaining[tsum],2)].forEach((z,u)=>right(xs[u+2]-8,y,z,u===0||u===2?39:32,u===0||u===2?colours[j]:white,720,218,true))
   }
  }
  if(k===3){
   const v=d.series,dt=i/4,delta=(v.storage[i]-v.storage[0])*1000;
   band(61,225,1480,505);
   const boxX=563;
-  rect(116,306,260,361,'#195878',8);
-  for(let p=0;p<5;p++)stroke([[130+p*53,311],[130+p*53,662]],'#3682a0',2.3,'10 14');
-  arrow(246,347,246,625,'#9cdcec',11,28);
+  rect(116,306,260,361,'#c2e8fa',8);
+  for(let p=0;p<5;p++)stroke([[130+p*53,311],[130+p*53,662]],'#8fc8e4',2.3,'10 14');
+  arrow(246,347,246,625,'#218ecf',11,28);
   mid(247,269,L('하천','River'),29,white);
-  rect(boxX,307,395,360,'#116274',7);rect(boxX+10,318,375,339,'#15495c',4);
+  rect(boxX,307,395,360,'#71b9e3',7);rect(boxX+10,318,375,339,'#DDF2FC',4);
   mid(760,270,L('범람지','Floodplain'),29);
   arrow(329,380,628,380,mint,19,41);arrow(630,584,329,584,apricot,19,41);
   mid(471,334,F(v.up[i])+' L/s',29,mint,710,184,true);
@@ -218,64 +279,48 @@ function scene(item,d,lang,o){
   right(1533,248,'t = '+ts(time),30,mint)
  }
 
- if(k===6){
-  for(let j of [0,1]){
-   const x=60+j*750,v=d.runs[j],col=colours[j],tmax=700,at=Math.min(700,i);
-   band(x,222,731,513);tag(x+29,264,j,j?L('짧은 지류 147초 지연','Short branch delayed 147 s'):L('동시 출발','Simultaneous start'),493);
-   right(x+701,264,(hero?L('첨두 ','Peak '):'')+'m³/s',23,muted);
-   const X=t=>x+212+473*t/tmax;
-   for(let u of [0,1,2]){
-    const d0=v[['q1','q2','qout'][u]],yy=405+u*131,hi=peak(d0),idx=d0.indexOf(hi),co=[sky,mint,apricot][u];
-    const y0=v=>yy-86*v/1.8;
-    text(x+28,yy-69,[L('짧은 지류','Short branch'),L('긴 지류','Long branch'),L('하류 출구','Outlet')][u],23,muted,600,'start',172);
-    text(x+28,yy-24,F(hero?hi:d0[i]),38,co,750,'start',171,true);
-    stroke([[X(0),yy],[X(700),yy]],line,2);
-    const path=d0.slice(0,at+1).map((v,k)=>[X(k),y0(v)]);
-    if(path.length>1){area([[X(0),yy],...path,[X(at),yy]],co,.095);stroke(path,co,4.6)}
-    if(at>=idx){dot(X(idx),y0(hi),7,co);text(X(idx)+20,y0(hi)-14,ts(idx),23,white,620,'start',120,true)}
-    if(!hero)dot(X(at),y0(d0[at]),6,white);
-    if(u<2&&idx<=at)stroke([[X(idx),311],[X(idx),552]],yellow,2,'4 7')
-   }
-   for(let t of [0,350,700])mid(X(t),704,t+' s',22,muted);
-   if(!hero)stroke([[X(at),309],[X(at),670]],white,1.8,'4 6',.75)
-  }
- }
  if(k===7){
-  const x=144,w=1341,h=352,y=662,px=j=>x+w*(j+.5)/240,py=v=>y-v*h/2,at=px(95);
-  for(let n of [0,.5,1,1.5,2]){
-   stroke([[x,py(n)],[x+w,py(n)]]);right(x-14,py(n),n.toFixed(1),24,muted)
+  const full=!!o.full,x=126,w=918,y=597,h=316,lo=full?0:14,hi=full?60:26,ix=full?0:56,ex=full?240:104;
+  const px=t=>x+(t-lo)*w/(hi-lo),py=z=>y-z*h/2,centre=px(20),gx=px(19.875);
+  for(let z of [0,.5,1,1.5,2]){stroke([[x,py(z)],[x+w,py(z)]]);right(x-14,py(z),F(z,1),22,muted)}
+  const path=arr=>arr.slice(ix,ex).map((v,p)=>[px((p+ix+.5)*.25),py(v/1000)]);
+  const bed=path(d.bed),surface=path(d.eta[i]);
+  area([...surface,...bed.slice().reverse()],'url(#stream)');stroke(surface,mint,5);
+  area([...bed,[px(hi)-3,y+6],[px(lo)+3,y+6]],'#d7cbb4');stroke(bed,'#9d8152',3);
+  text(x,233,L('수면 표고 / m','Water level / m'),27,white,650);
+  right(x+w,233,full?L('전체 종단 · 연직 확대','Full reach · Vertical exaggeration'):L('마루 확대 · 연직 확대','Crest detail · Vertical exaggeration'),25,muted,600,465);
+  const roof=py(.8),top=py(.8+d.hcrest[i]);
+  if(!full){
+   mid(centre,roof+58,L('마루 표고','Crest level'),23,'#614f32',610);
+   mid(centre,roof+97,'0.80 m',33,'#594b2e',750);
+   stroke([[gx,top],[gx,roof]],apricot,4);dot(gx,top,6,apricot);dot(gx,roof,6,apricot);
+   rect(gx-150,(roof+top)/2-20,137,40,'#fff',6,.96);
+   mid(gx-81,(roof+top)/2,F(d.hcrest[i])+' m',26,apricot,750,127,true);
+   const xx=px(15.875);
+   dot(xx,py(d.up[i]),6,mint);mid(xx,py(d.up[i])-30,F(d.up[i])+' m',25,mint,690,181);
+   arrow(px(14.5),py(.6),px(16.12),py(.6),mint,6,17);
+   mid(px(15.33),py(.375),L('유입','Inflow')+' 2 m³/s',20,white,660,187);
+   dot(px(23.875),py(d.gauge[i]),7,mint);
   }
-  const profile=j=>d.eta[j].map((v,t)=>[px(t),py(v/1000)]);
-  const bed=d.bed.map((v,t)=>[px(t),py(v/1000)]);
-  const indices=hero?[255,525]:[i];
-  for(let j of indices){
-   const col=j===525||(!hero&&i>=450)?apricot:mint;
-   area([...profile(j),...bed.slice().reverse()],col,.13);
-   stroke(profile(j),col,5,j===525&&hero?'14 9':'')
+  for(let t of full?[0,10,20,30,40,50,60]:[14,16,18,20,22,24,26])mid(px(t),636,t+' m',22,muted);
+  stroke([[1087,228],[1087,635]],line,2);
+  for(const [u,[name,z,unit]]of [[L('월류유량','Crest discharge'),d.crest[i],'m³/s'],[L('마루 위 수심','Depth over crest'),d.hcrest[i],'m'],[L('하류 경계수위','Tailwater level'),d.boundary[i],'m']].entries()){
+   const yy=246+u*132;
+   text(1142,yy,name,27,muted,600);
+   text(1142,yy+59,(z==null?'—':F(z,u===2?2:3))+' '+unit,52,[mint,apricot,white][u],760,'start',397,true)
   }
-  const boundary=py(d.boundary[i]);
-  stroke([[px(231),boundary],[px(239)+12,boundary]],white,3,'5 5');
-  area([...bed,[px(239),y+7],[px(0),y+7]],'#826950',.96);stroke(bed,'#ffce8d',4);
-  stroke([[at,py(2)+8],[at,y+9]],yellow,2,'6 5');
-  text(73,266,L('수위','Stage')+' / m',24,muted,580);
-  mid(at,267,'x = 23.875 m',28,yellow,660);
-  right(1489,267,L('하류 경계  ','Tailwater  ')+F(d.boundary[i],2)+' m',30,white,660);
-  for(let j of indices){
-   const Y=py(d.gauge[j]),col=j===525||(!hero&&i>=450)?apricot:mint;
-   dot(at,Y,13,night);dot(at,Y,8,col);
-   const ly=hero?(j===255?565:348):357;
-   stroke([[at+10,Y],[at+38,Y],[at+78,ly]],col,3);
-   rect(at+78,ly-31,478,60,night,6,.94);
-   text(at+93,ly,ts(j*.5)+'   /   '+F(d.gauge[j])+' m',34,col,730,'start',448,true)
+  text(1141,631,'Fr  '+F(d.fr[i])+'    /    x = 19.875 m',24,muted,600,'start',407);
+  for(let [u,q] of [d.crest,d.boundary].entries()){
+    const xx=62+u*760,x0=xx+186,X=j=>x0+540*j/720,Y=v=>738-65*v/[3.3,1.6][u];
+    text(xx,694,u?L('경계수위','Tailwater'):L('마루 유량','Crest flow'),23,colours[u],650);
+    text(xx,727,u?'m':'m³/s',22,muted);
+    stroke([[x0,738],[X(720),738]]);
+    stroke(q.map((v,j)=>[X(j),Y(v)]).slice(u?0:1),colours[u],2.2);
+    stroke([[X(i),669],[X(i),738]],white,2,'3 4');if(q[i]!=null)dot(X(i),Y(q[i]),6,colours[u]);
+    for(let j of [0,360,720])mid(X(j),757,ts(j/2),18,muted)
   }
-  for(let u of [0,20,40,60])mid(x+u*w/60,701,u+' m',24,muted);
-  text(145,751,L('B   /   지형 마루　·　연직 확대','B   /   Resolved crest   ·   Exaggerated vertical scale'),22,muted,550,'start',627);
-  if(hero){right(1479,745,L('실선  상승기　　　 파선  하강기','Solid   Rising          Dashed   Falling'),24,muted)}
-  else right(1478,745,L('마루 통과 유량　','Crest flow   ')+F(d.crest[i])+' m³/s',24,muted)
  }
  return s+'</svg>';
 }
-const api={record,scene};
-if(typeof module==='object'&&module.exports)module.exports=api;
-else root.KDFields=api;
+const api={record,scene};if(typeof module==='object'&&module.exports)module.exports=api;else root.KDFields=api;
 })(globalThis);

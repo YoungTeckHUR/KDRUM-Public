@@ -1,22 +1,25 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:03.000 line:8%
-If the flood repeats, does the same volume cross the
-bank?
+00:00:00.000 --> 00:00:04.000
+50.93% less water crossed the sill in the second flood
+With 100.40 m³ left in storage, overtopping fell from 196.78 to 96.55 m³ in the second flood.
 
-00:00:03.000 --> 00:00:12.619 line:8%
-Two identical 40-minute stage pulses run continuously.
-The tank keeps the water left by the first flood.
+00:00:04.000 --> 00:00:08.000
+The second flood begins with 100.40 m³ in storage
+The floodplain retains its water between events.
 
-00:00:12.619 --> 00:00:21.312 line:8%
-Left is the first flood. Right is the second. Arrows
-indicate exchange over the last four seconds.
+00:00:08.000 --> 00:00:15.000
+River stage crosses the 1 m sill
+River water crosses the sill and accumulates on the floodplain.
 
-00:00:21.312 --> 00:00:28.042 line:8%
-Volumes use the signed net exchange in each 0.5 s step.
-The depth grid shows cell-scale variations. It does not
-resolve local eddies.
+00:00:15.000 --> 00:00:21.000
+River stage and floodplain storage evolve together
+Blue dots mark ten cell levels. The orange line marks the mean across all 100 cells.
 
-00:00:28.042 --> 00:00:34.042 line:8%
-The first pulse left 87.57 m³ in the tank. The second
-sent 45.95% less water over the sill.
+00:00:21.000 --> 00:00:28.000
+Exchange reverses as the river falls
+Return flow is accounted for separately from water left in storage.
+
+00:00:28.000 --> 00:00:34.000
+50.93% less water crossed the sill in the second flood
+Of the 196.78 m³ that crossed the sill in the first flood, 96.38 m³ returned and 100.40 m³ remained.

@@ -24,12 +24,12 @@
       "Two identical 40-minute stage pulses run continuously. The tank keeps the water left by the first flood."
     ],
     "result": [
-      "첫 홍수 뒤 87.57 m³가 남아 두 번째 월류량은 45.95% 줄었습니다.",
-      "The first pulse left 87.57 m³ in the tank. The second sent 45.95% less water over the sill."
+      "첫 홍수 뒤 100.40 m³가 남아 두 번째 월류량은 50.93% 줄었습니다.",
+      "The first flood left 100.40 m³ in storage. Overtopping fell by 50.93% in the second flood."
     ],
     "limit": [
-      "0.5초마다 확정한 순교환량을 방향별로 합했습니다. 수심장의 격자별 편차가 커서 국소 유속이나 소용돌이는 해석하지 않습니다.",
-      "Volumes use the signed net exchange in each 0.5 s step. The depth grid shows cell-scale variations. It does not resolve local eddies."
+      "0.5초마다 확정한 순교환량을 방향별로 합산했습니다. 계산 간격 상한을 0.0125초로 낮춰도 첫 홍수 뒤 저류량은 0.00004 m³ 미만으로 달라졌습니다.",
+      "Volumes sum net transfers in each direction at 0.5 s intervals. Halving the 2D step cap to 0.0125 s changed first-event retained volume by less than 0.00004 m³."
     ],
     "alt": [
       "누적 월류량 (m³) · 첫 홍수 / 둘째 홍수",
@@ -43,23 +43,23 @@
       [
         "1",
         "0.00",
-        "191.96",
-        "104.39",
-        "87.57"
+        "196.78",
+        "96.38",
+        "100.40"
       ],
       [
         "2",
-        "87.57",
-        "103.76",
-        "100.87",
-        "90.46"
+        "100.40",
+        "96.55",
+        "96.55",
+        "100.40"
       ]
     ],
     "recipe": [
-      "100×5 m 수로(20 m 5개 구간, 마찰 없음) 중앙 왼쪽에 10×10 m 물통을 놓습니다. 바닥 0 m, 직사각 수로 초기 수위 0.5 m, 유량 0, 물통 건조. 턱 높이 1 m, 폭 2 m, 월류계수 1.7. 상류 0.5→2→0.5 m, 상승·유지·하강·유지 각 600초. 하류 유량 0.",
-      "A 100 × 5 m frictionless channel has five 20 m cells. Attach a dry 10 × 10 m tank on the left at mid-channel. Bed 0 m, initial stage 0.5 m, zero initial flow. Sill elevation 1 m, width 2 m, coefficient 1.7. Upstream stage 0.5 to 2 to 0.5 m with a rise, hold, fall and hold of 600 s each. Zero downstream discharge."
+      "100×5 m 수로(20 m 5개 구간, 마찰 없음) 중앙 왼쪽에 10×10 m 물통을 놓습니다. 바닥 0 m, 직사각 수로 초기 수위 0.5 m, 유량 0, 물통 건조. 턱 높이 1 m, 폭 2 m, 월류계수 1.7. 상류 0.5→2→0.5 m, 상승·유지·하강·유지 각 600초. 하류 유량 0. 1D–2D 연계 0.5초, 2D 내부 계산 간격 상한 0.025초, CFL 0.50.",
+      "A 100 × 5 m frictionless channel has five 20 m cells. Attach a dry 10 × 10 m tank on the left at mid-channel. Bed 0 m, initial stage 0.5 m, zero initial flow. Sill elevation 1 m, width 2 m, coefficient 1.7. Upstream stage 0.5 to 2 to 0.5 m with a rise, hold, fall and hold of 600 s each. Zero downstream discharge. Coupling interval 0.5 s, 2D step cap 0.025 s, CFL 0.50."
     ],
-    "balance": "4.98 × 10⁻⁹ m³",
+    "balance": "4.91 × 10⁻⁹ m³",
     "method": [
       "1D 동역학파와 2D 국부관성파",
       "1D dynamic wave and 2D local inertia"
@@ -76,11 +76,11 @@
       ],
       "start": 900
     },
-    "hash": "d1029226625197db82fc27a8c50ce36b2cfe806ee2b24425c4ce93ab69794c57",
-    "duration": 34.0,
+    "hash": "976d8b60edff69a122f3dddb6892e24ae211cd1dd0d4052ecdb69b54cc3d2448",
+    "duration": 34,
     "posterAlt": [
-      "두 홍수의 같은 시각에 본 격자 수심과 누적 월류량",
-      "Paired depth grids and cumulative overflow at equal times in each flood"
+      "두 번째 홍수의 월류량은 50.93% 줄었다",
+      "50.93% less water crossed the sill in the second flood"
     ]
   },
   {
@@ -491,42 +491,63 @@
       "Tailwater rises then falls at constant inflow. A uses a weir equation. B resolves the crest in the bed."
     ],
     "result": [
-      "하류 수위가 1 m일 때 B의 23.875 m 지점 수위는 상승기에 0.205 m, 하강기에 1.083 m였습니다.",
-      "At 1 m tailwater, B gave stages of 0.205 m on the rise and 1.083 m on the fall at x = 23.875 m."
+      "하류 경계수위가 똑같이 1 m일 때도 B의 x = 23.875 m 수위는 상승기 0.209 m, 하강기 1.082 m였습니다.",
+      "At 1 m tailwater, the resolved case gave local stages of 0.209 m on the rise and 1.082 m on the fall at x = 23.875 m."
     ],
     "limit": [
-      "B에서 수심 급증과 감속, 프루드수 1 통과가 이어지는 구간만 도수 후보입니다. 수치 진동이 있어 정확한 위치와 쇄파는 판단하지 않습니다.",
-      "Only B marks persistent depth increases with deceleration and a Froude number crossing below one. Oscillations limit location accuracy. Breaking waves are unresolved."
+      "B의 하류 경계수위를 고정한 195~225초에 x > 24 m에서 0.5초당 최대 수위 변화는 0.054 m였습니다. A는 같은 지표가 0.345 m로 큽니다. 두 조건 모두 도수 위치를 확정하지 않습니다.",
+      "From 195 to 225 s, the largest 0.5 s change at x > 24 m under fixed tailwater was 0.054 m in B and 0.345 m in A. Neither run establishes an exact jump location."
     ],
     "alt": [
       "B · 경계와 마루 하류 수위 (m) · 하류 경계 / 23.875 m 지점",
       "B · Boundary and local stage (m) · Tailwater / x = 23.875 m"
     ],
     "head": [
-      "시각 (s)|하류 (m)|B 상류 (m)|B 하류 (m)|B 유량 (m³/s)",
+      "시각 (s)|경계 (m)|B 상류 (m)|B 하류 (m)|B 유량 (m³/s)",
       "Time (s)|Tail (m)|B above (m)|B below (m)|B flow (m³/s)"
     ],
     "rows": [
       [
+        "60",
+        "0.55",
+        "1.486",
+        "0.208",
+        "1.999"
+      ],
+      [
         "127.5",
         "1.00",
         "1.486",
-        "0.205",
-        "2.000"
+        "0.209",
+        "2.001"
+      ],
+      [
+        "165",
+        "1.45",
+        "1.611",
+        "1.607",
+        "1.050"
+      ],
+      [
+        "210",
+        "1.45",
+        "1.487",
+        "1.437",
+        "2.007"
       ],
       [
         "262.5",
         "1.00",
-        "1.489",
-        "1.083",
-        "1.982"
+        "1.486",
+        "1.082",
+        "1.999"
       ]
     ],
     "recipe": [
-      "60×2 m 수로의 20 m 지점에 높이 0.8 m의 마루를 둡니다. 조도 0.018, 상류 2 m³/s 고정, 하류 0.55→1.45→0.55 m. A와 B는 마루 표현법이 달라 상승과 하강은 각 조건 안에서 비교합니다.",
-      "Place a 0.8 m crest at 20 m in a 60 × 2 m channel, n 0.018. Hold inflow at 2 m³/s and vary tailwater from 0.55 to 1.45 and back to 0.55 m. Compare the rising and falling stages within each crest representation."
+      "60×2 m 수로의 20 m 지점에 높이 0.8 m의 마루를 둡니다. 조도 0.018, 상류 2 m³/s 고정, 하류 0.55→1.45→0.55 m. A와 B는 마루 표현법이 달라 상승과 하강은 각 조건 안에서 비교합니다. 0.25 × 0.50 m 격자, 공간 2차, 시간 SSP-RK2, CFL 0.30, 최대 간격 0.015초.",
+      "Place a 0.8 m crest at 20 m in a 60 × 2 m channel, n 0.018. Hold inflow at 2 m³/s and vary tailwater from 0.55 to 1.45 and back to 0.55 m. Compare the rising and falling stages within each crest representation. Cells 0.25 × 0.50 m, second order in space, SSP-RK2, CFL 0.30, step ≤ 0.015 s."
     ],
-    "balance": "3.46 × 10⁻¹¹ m³",
+    "balance": "1.70 × 10⁻¹⁰ m³",
     "method": [
       "2D 완전 천수방정식",
       "2D full shallow water equations"
@@ -543,11 +564,11 @@
       ],
       "start": 255
     },
-    "hash": "f113bfc039f0a73b29436f29c8be589dd6cf3695fb4f00109284d605e13cca6e",
-    "duration": 39.0,
+    "hash": "65c190a2f102131761d5370c4d4c297750592cd3133f33f90fd22dd1b4d12a1b",
+    "duration": 38,
     "posterAlt": [
-      "두 위어 표현의 종단 수면선과 지형식에서의 도수 후보 구간",
-      "Longitudinal water profiles and a candidate jump interval in the resolved bed case"
+      "마루 위 수심이 늘 때 월류유량은 47.5% 줄었다",
+      "Deeper water over the weir, 47.5% less crest flow"
     ]
   }
 ]

@@ -1,12 +1,12 @@
 WEBVTT
 
 00:00:00.000 --> 00:00:04.000
-Equal rainfall, a 3.17× difference in peak flow
+3.17× the peak, just 1.94% more outflow in 30 min
 Upstream first peaked at 0.979 m³/s. Downstream first peaked at 0.309 m³/s.
 
 00:00:04.000 --> 00:00:11.000
 Only the storm direction changes
-Each slope gets 10 mm over two minutes. Both streams flow to the right.
+Each slope receives 10 mm in two minutes. The same 300 m³ falls in reverse order.
 
 00:00:11.000 --> 00:00:15.000
 The downstream-first storm peaks earlier
@@ -30,8 +30,8 @@ At this same instant, B carries 0.210 m³/s.
 
 00:00:32.000 --> 00:00:36.000
 Outlet discharge over the full 30 minutes
-B overtakes A again after both peaks have passed.
+Water still on the slopes and in the river is counted separately from outlet volume.
 
 00:00:36.000 --> 00:00:42.000
-Equal rainfall, a 3.17× difference in peak flow
-The larger peak arrives 221 seconds later under the same rainfall volume.
+3.17× the peak, just 1.94% more outflow in 30 min
+Of 300 m³ in each storm, 275.57 and 270.33 m³ crossed the outlet within 30 minutes.

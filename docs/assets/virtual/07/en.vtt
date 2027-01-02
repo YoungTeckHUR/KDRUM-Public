@@ -1,22 +1,29 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:03.000 line:8%
-At the same tailwater level, does the downstream profile
-repeat?
+00:00:00.000 --> 00:00:05.000
+Deeper water over the weir, 47.5% less crest flow
+From 60 to 165 s, depth over the crest rose from 0.506 to 0.813 m while discharge fell from 1.999 to 1.050 m³/s.
 
-00:00:03.000 --> 00:00:14.869 line:8%
-Tailwater rises then falls at constant inflow. A uses a
-weir equation. B resolves the crest in the bed.
+00:00:05.000 --> 00:00:10.000
+Flow over the crest and down the slope
+Inflow is 2 m³/s. Tailwater is 0.25 m below the crest.
 
-00:00:14.869 --> 00:00:25.112 line:8%
-The vertical marker indicates the middle of a candidate
-jump.
+00:00:10.000 --> 00:00:16.000
+Tailwater rises from 0.55 m to 1.45 m
+The upper line tracks the computed surface over the bed. The upstream inflow stays fixed.
 
-00:00:25.112 --> 00:00:33.042 line:8%
-Only B marks persistent depth increases with deceleration
-and a Froude number crossing below one. Oscillations
-limit location accuracy. Breaking waves are unresolved.
+00:00:16.000 --> 00:00:21.000
+At 165 s, depth is 0.813 m and flow is 1.050 m³/s
+At 165 s the water is deeper, yet less passes over the crest than at 60 s.
 
-00:00:33.042 --> 00:00:39.042 line:8%
-At 1 m tailwater, B gave stages of 0.205 m on the rise
-and 1.083 m on the fall at x = 23.875 m.
+00:00:21.000 --> 00:00:27.000
+Tailwater holds at 1.45 m as crest flow recovers
+Crest discharge rose from 1.050 m³/s at 165 s to 2.007 m³/s at 210 s.
+
+00:00:27.000 --> 00:00:33.000
+Tailwater falls back to its initial stage
+Orange shows prescribed tailwater and blue shows the computed discharge over the crest.
+
+00:00:33.000 --> 00:00:38.000
+Deeper water over the weir, 47.5% less crest flow
+Inflow stays at 2 m³/s. The comparison is between 60 and 165 s. Sharp downstream transitions remain grid sensitive.
