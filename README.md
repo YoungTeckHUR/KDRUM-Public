@@ -92,7 +92,7 @@ The current canonical expansion used by this public site is **K-water Distribute
 ---
 
 **Canonical model name:** K-DRUM  
-**Current development baseline:** Core v3.0.5.20 / 2026-12-13. Implementation, validation and distribution are tracked separately. [Development update](DEVELOPMENT_UPDATE_20261213.md).
+**Current development baseline:** Core v3.0.5.29 / 2026-12-30. Implementation, validation and distribution are tracked separately. [Development update](DEVELOPMENT_UPDATE_20261230.md) · [Previous update (v3.0.5.20)](DEVELOPMENT_UPDATE_20261213.md).
 
 ## Soil and river temperature / 토양온도·하천수온
 

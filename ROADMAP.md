@@ -8,11 +8,11 @@
 
 1D 하천수리·2D 국부관성 범람·양방향 연계는 완료 기능이며 향후 개발 예정 항목으로 다시 표시하지 않습니다. Full SWE는 지원 구성 안에서 선택합니다.
 
-## 2026-12-13 development snapshot / 최신 개발 현황
+## 2026-12-30 development snapshot / 최신 개발 현황
 
-See the [current Core development and validation update](DEVELOPMENT_UPDATE_20261213.md); the [previous snapshot](DEVELOPMENT_UPDATE_20261113.md) retains its historical scope.
+See the [current Core development and validation update](DEVELOPMENT_UPDATE_20261230.md); the [previous snapshots](DEVELOPMENT_UPDATE_20261213.md) and [2026-11-13](DEVELOPMENT_UPDATE_20261113.md) retain their historical scope.
 
-[최신 Core 개발·검증 현황](DEVELOPMENT_UPDATE_20261213.md)과 [이전 개발 기록](DEVELOPMENT_UPDATE_20261113.md)을 구분합니다.
+[최신 Core 개발·검증 현황](DEVELOPMENT_UPDATE_20261230.md)과 이전 개발 기록([12-13](DEVELOPMENT_UPDATE_20261213.md), [11-13](DEVELOPMENT_UPDATE_20261113.md))을 구분합니다.
 
 ## Further work / 후속 개선
 
