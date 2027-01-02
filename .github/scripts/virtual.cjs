@@ -46,16 +46,19 @@ function related(id, lang, pre) {
  return small(id,i)+list.filter(a=>a.features.includes(id)).map(a=>{
    const link='flow.html#virtual-'+a.id, dir=pre+'assets/virtual/'+a.id+'.json';
    if(a.features[0]!==id) return `<p class="vx-related"><a href="${link}">${ko?'계산 결과':'Simulation'} ${a.id} · ${esc(a.title[i])} →</a></p>`;
-   return `<div class="vx-teaser"><a class="vx-still" href="${link}">${plot(a,i,true)}</a><div><p class="vx-label">K-DRUM · ${ko?'가상 모의 결과':'Virtual simulation'} ${a.id}</p><h4>${esc(a.question[i])}</h4><p>${esc(a.rule[i])}</p><div class="vx-links"><a href="${link}">${ko?'K-DRUM 계산 결과 보기':'Explore the results'} →</a><a href="${dir}" download="KDRUM-${a.id}.json">${ko?'재현 자료':'Example files'} (JSON)</a></div></div></div>`;
+   return `<div class="vx-teaser"><a class="vx-still" href="${link}"><img loading="lazy" width="1600" height="900" src="${pre}assets/virtual/${a.id}/poster.jpg" alt="${esc(a.posterAlt[i])}"></a><div><p class="vx-label">K-DRUM · ${ko?'가상 모의 결과':'Virtual simulation'} ${a.id}</p><h4>${esc(a.question[i])}</h4><p>${esc(a.rule[i])}</p><div class="vx-links"><a href="${link}">${ko?'계산 영상과 결과 보기':'Watch the simulation'} →</a><a href="${dir}" download="KDRUM-${a.id}.json">${ko?'재현 자료':'Example files'} (JSON)</a></div></div></div>`;
  }).join('');
 }
 function experiment(a,lang){
  const ko=lang==='ko',i=ko?0:1,L=(k,e)=>ko?k:e,dir=(ko?'../':'')+'assets/virtual/'+a.id+'.json';
  const cells=(xs,tag)=>xs.map(x=>`<${tag}${tag==='th'?' scope="col"':''}>${esc(x)}</${tag}>`).join('');
- return `<article class="vx" id="virtual-${a.id}" aria-labelledby="vx-name-${a.id}" data-lang="${lang}">
+ return `<article class="vx" id="virtual-${a.id}" aria-labelledby="vx-name-${a.id}" data-film="${dir.slice(0,-5)}/film.mp4" data-lang="${lang}">
  <div class="vx-heading"><span class="vx-label">K-DRUM · ${L('가상 모의 결과','Virtual simulation')} ${a.id}</span><span>v3.0.6.0 · ${L('모듈 연계 시험','Module test')}</span></div>
  <h3 id="vx-name-${a.id}">${esc(a.title[i])}</h3>
  <p class="vx-q">${esc(a.question[i])} ${esc(a.rule[i])}</p>
+ <div class="vx-player"><div class="vx-media">
+ <button class="vx-play" type="button" aria-label="${L('재생','Play')} ${esc(a.title[i])}"><img width="1600" height="900" loading="lazy" src="${dir.slice(0,-5)}/poster.jpg" alt="${esc(a.posterAlt[i])}"><span><b aria-hidden="true">▶</b> ${L('계산 영상 보기','Play simulation')} · ${a.duration} s</span></button>
+ </div><div class="vx-meta">${esc(a.method[i])} · ${L('무음 · 한국어 및 영어 자막','Silent · English and Korean captions')}</div></div>
  <div class="vx-body"><div>${plot(a,i)}<div class="vx-meta">${esc(a.method[i])} · ${L('합성 입력 · 경과시간(초)','Synthetic inputs · Elapsed seconds')}</div></div>
  <div class="vx-data"><p class="vx-result">${esc(a.result[i])}</p>
  <table><caption>${L('계산 결과','Simulation results')}</caption><thead><tr>${cells(a.head[i].split('|'),'th')}</tr></thead>
@@ -64,7 +67,7 @@ function experiment(a,lang){
  <p class="vx-scope">${esc(a.limit[i])}</p>
  <details class="vx-input"><summary>${L('입력 조건과 재현 방법','Inputs and reproduction notes')}</summary><p>${esc(a.recipe[i])}</p>
  <p>${L('합성 조건을 다른 모형에 옮겨 비교할 수 있는 자료입니다. 시계열은 시작부터 경과한 초로 표시합니다. 실행 프로그램은 포함하지 않습니다.','Reconstruct this synthetic case using the geometry, forcing and reference results. Time is in elapsed seconds. The package contains data only.')}</p><div class="vx-hash">JSON · SHA-256 <code>${a.hash}</code></div>${a.id==='02'?L('<table><caption>구역별 강우 입력</caption><tr><th>분</th><th>A</th><th>B</th><th>강우량</th></tr><tr><td>0–2</td><td>상류</td><td>하류</td><td>10 mm</td></tr><tr><td>2–4</td><td>중류</td><td>중류</td><td>10 mm</td></tr><tr><td>4–6</td><td>하류</td><td>상류</td><td>10 mm</td></tr></table>','<table><caption>Rainfall inputs</caption><tr><th>min</th><th>A</th><th>B</th><th>Depth</th></tr><tr><td>0–2</td><td>Upper</td><td>Lower</td><td>10 mm</td></tr><tr><td>2–4</td><td>Middle</td><td>Middle</td><td>10 mm</td></tr><tr><td>4–6</td><td>Lower</td><td>Upper</td><td>10 mm</td></tr></table>'):''}</details>
- <div class="vx-links"><a class="vx-download" download="KDRUM-${a.id}.json" href="${dir}">${L('입력과 결과 다운로드','Download inputs and results')} (JSON)</a><a href="./#cap-${a.features[0]}">${L('기능 설명','Method')} →</a></div>
+ <div class="vx-links"><a class="vx-download" download="KDRUM-${a.id}.zip" href="${dir.slice(0,-5)}/example.zip">${L('재현 자료','Example files')} (ZIP)</a><a href="${dir.slice(0,-5)}/inputs.jpg">${L('입력 조건','Input diagram')}</a><a href="${dir.slice(0,-5)}/SHA256SUMS.txt">SHA-256</a><a download="KDRUM-${a.id}.json" href="${dir}">${L('입력과 결과 다운로드','Download inputs and results')} (JSON)</a><a href="./#cap-${a.features[0]}">${L('기능 설명','Method')} →</a></div>
  </article>`;
 }
 function flow(){

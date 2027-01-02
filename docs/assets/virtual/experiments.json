@@ -76,7 +76,12 @@
       ],
       "start": 900
     },
-    "hash": "d1029226625197db82fc27a8c50ce36b2cfe806ee2b24425c4ce93ab69794c57"
+    "hash": "d1029226625197db82fc27a8c50ce36b2cfe806ee2b24425c4ce93ab69794c57",
+    "duration": 34.0,
+    "posterAlt": [
+      "두 홍수의 같은 시각에 본 격자 수심과 누적 월류량",
+      "Paired depth grids and cumulative overflow at equal times in each flood"
+    ]
   },
   {
     "id": "02",
@@ -152,7 +157,12 @@
       ],
       "start": 460
     },
-    "hash": "9aba0bf658d8bf9cf61059afbf5a849d68bc219ecac30f0ad4ed00f5d322bad3"
+    "hash": "9aba0bf658d8bf9cf61059afbf5a849d68bc219ecac30f0ad4ed00f5d322bad3",
+    "duration": 34.0,
+    "posterAlt": [
+      "동일한 세 사면의 유입곡선과 하류 출구의 두 유량곡선",
+      "Three local inflow charts and overlaid outlet hydrographs"
+    ]
   },
   {
     "id": "03",
@@ -225,7 +235,12 @@
       ],
       "start": 159
     },
-    "hash": "e4aac9ed342c034aaa0e1a0aa0744996e47c4365040e15a324a20c4bd277f0b6"
+    "hash": "e4aac9ed342c034aaa0e1a0aa0744996e47c4365040e15a324a20c4bd277f0b6",
+    "duration": 40.3,
+    "posterAlt": [
+      "상류 턱으로 들어오고 하류 턱으로 나가는 두 화살표와 저류량",
+      "Opposite arrows at two sills beside a nearly level storage curve"
+    ]
   },
   {
     "id": "04",
@@ -297,7 +312,12 @@
       ],
       "start": 300
     },
-    "hash": "f42c063577dc658a5d0cd1fa5d819d363d3c57d9a8ec6b049b60478b9ee762a6"
+    "hash": "f42c063577dc658a5d0cd1fa5d819d363d3c57d9a8ec6b049b60478b9ee762a6",
+    "duration": 34.0,
+    "posterAlt": [
+      "같은 유량으로 합류한 두 하천의 출구 수온 변화",
+      "Two outlet temperature curves for the same total discharge"
+    ]
   },
   {
     "id": "05",
@@ -368,7 +388,12 @@
       ],
       "start": 352
     },
-    "hash": "cdce89d45e71de01ade4029c0e931729801e4f3936169c453767095e4d0520f7"
+    "hash": "cdce89d45e71de01ade4029c0e931729801e4f3936169c453767095e4d0520f7",
+    "duration": 34.0,
+    "posterAlt": [
+      "폐쇄 수조 염분 단면과 서로 반대인 상하층 유속",
+      "Salinity section in a closed tank with opposing upper and lower velocities"
+    ]
   },
   {
     "id": "06",
@@ -439,7 +464,12 @@
       ],
       "start": 452
     },
-    "hash": "90aa504494b4f0fed63fedec8f2083e034aab16efe77789daa868c85d16da6ef"
+    "hash": "90aa504494b4f0fed63fedec8f2083e034aab16efe77789daa868c85d16da6ef",
+    "duration": 34.0,
+    "posterAlt": [
+      "두 지류가 만나는 위치의 유량과 하류 첨두 비교",
+      "Tributary discharges at the junction and the two downstream peaks"
+    ]
   },
   {
     "id": "07",
@@ -513,6 +543,11 @@
       ],
       "start": 255
     },
-    "hash": "f113bfc039f0a73b29436f29c8be589dd6cf3695fb4f00109284d605e13cca6e"
+    "hash": "f113bfc039f0a73b29436f29c8be589dd6cf3695fb4f00109284d605e13cca6e",
+    "duration": 39.0,
+    "posterAlt": [
+      "두 위어 표현의 종단 수면선과 지형식에서의 도수 후보 구간",
+      "Longitudinal water profiles and a candidate jump interval in the resolved bed case"
+    ]
   }
 ]

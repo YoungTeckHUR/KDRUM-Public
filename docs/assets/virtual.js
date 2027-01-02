@@ -1,5 +1,6 @@
 (() => {
  let active;
+ document.addEventListener('play', e=>{if(e.target.closest('.vx'))stop()},true);
  function stop(){
    if(!active)return;
    cancelAnimationFrame(active.frame);
@@ -22,6 +23,8 @@
      input.setAttribute('aria-valuetext',output.textContent);
    }
    function select(){
+     document.dispatchEvent(new Event('vx-graph'));
+
      if(location.hash!=='#'+article.id)history.replaceState(null,'','#'+article.id);
      document.querySelector('.lang').hash=article.id;
    }
@@ -51,4 +54,84 @@
  document.addEventListener('visibilitychange',()=>{if(document.hidden)stop()});
  document.addEventListener('keydown',e=>{if(e.key==='Escape')stop()});
  document.querySelector('.lang').addEventListener('click',stop);
+})();
+
+(() => {
+  const langLink=document.querySelector('.lang');
+  let current;
+  function stop(){
+    if(!current)return;
+    const {video,button}=current;
+    current.caption.remove();
+    video.pause();
+    video.removeAttribute('src');
+    video.load();
+    video.remove();
+    button.hidden=false;
+    current=null;
+  }
+  document.querySelectorAll('.vx-play').forEach(button=>{
+    button.addEventListener('click',()=>{
+      stop();
+      const box=button.closest('.vx'), lang=box.dataset.lang;
+      if(location.hash!=='#'+box.id)history.replaceState(null,'','#'+box.id);
+      langLink.hash=box.id;
+      const video=document.createElement('video');
+      const caption=document.createElement('div');
+      caption.className='vx-caption';
+      caption.lang=lang;
+      current={video,button,box,caption};
+      video.controls=true;
+      video.playsInline=true;
+      video.muted=true;
+      video.setAttribute('aria-label',box.querySelector('h3').textContent);
+      video.poster=button.querySelector('img').src;
+      video.src=box.dataset.film;
+      for(const code of ['ko','en']){
+        const track=document.createElement('track');
+        track.kind='captions';track.srclang=code;
+        track.label=code==='ko'?'한국어':'English';
+        track.default=false;
+        track.src=new URL(code+'.vtt',video.src);
+        video.append(track);
+      }
+      button.hidden=true;
+      button.after(video,caption);
+      // Put the default language below the plot. Native CC controls still allow switching tracks.
+      const tracks=Array.from(video.textTracks);
+      const local=tracks.find(t=>t.language===lang);
+      function render(){
+        const native=tracks.some(t=>t.mode==='showing');
+        caption.hidden=native;
+        if(!native){
+          if(local.mode==='disabled')local.mode='hidden';
+          caption.textContent=Array.from(local.activeCues||[],c=>c.text).join(' ');
+        }
+      }
+      local.mode='hidden';
+      local.addEventListener('cuechange',render);
+      video.textTracks.addEventListener('change',render);
+      video.addEventListener('fullscreenchange',()=>{
+        if(document.fullscreenElement===video&&!caption.hidden)local.mode='showing';
+        else if(!document.fullscreenElement&&local.mode==='showing')local.mode='hidden';
+      });
+      render();
+      video.focus({preventScroll:true});
+      video.play().catch(()=>{ /* Native controls remain available. */ });
+    });
+  });
+  function sync(){
+    if(current&&location.hash!=='#'+current.box.id)stop();
+    if(/^#virtual-\d{2}$/.test(location.hash))langLink.hash=location.hash;
+  }
+  document.addEventListener('vx-graph',stop);
+  addEventListener('hashchange',sync);
+  addEventListener('pagehide',stop);
+  langLink.addEventListener('click',stop);
+  document.addEventListener('keydown',e=>{
+    if(e.key==='Escape'&&current&&!document.fullscreenElement){
+      const button=current.button;stop();button.focus({preventScroll:true});
+    }
+  });
+  sync();
 })();

@@ -45,3 +45,15 @@
 .vx-detail h4,.vx-detail p{margin:.3em 0}
 .vx-detail small{color:#355365}
 @media(max-width:500px){.vx-key{font-size:.77rem}.vx-timeline output{font-size:.84rem}}
+.vx-media,.vx-play,.vx video,.vx-still,.vx-play img,.vx-still img{width:100%;height:auto;aspect-ratio:16/9;display:block;border:0;border-radius:10px;background:#0a1c2c;object-fit:contain;margin:0;padding:0;max-height:none}
+.vx-play{position:relative;cursor:pointer;color:white;font:inherit;overflow:hidden}
+.vx-play[hidden]{display:none}
+.vx-play span{position:absolute;bottom:6%;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:.55rem;background:#fff;color:#073954;border:1px solid #d4e9ef;font-size:clamp(.82rem,1.1vw,1rem);font-weight:750;border-radius:30px;white-space:nowrap;padding:6px 16px;box-shadow:0 2px 8px #001b2a66}
+.vx-play b{color:#006b70}
+.vx-play:hover span{background:#a9f7e7}
+.vx-caption{padding:.7em 1em;border-radius:0 0 .45em .45em;color:white;background:#11364b;line-height:1.45;font-size:clamp(.86rem,1.06vw,.96rem);text-align:center;min-height:4.3em;text-wrap:balance}
+.vx-media:has(video){aspect-ratio:auto;background:#11364b}
+.vx video::cue{background-color:rgba(4,21,32,.93);color:white;font: .8em sans-serif}
+.vx-player{max-width:814px;margin:0 auto 1.25rem}
+.vx-teaser .vx-still img{height:auto}
+@media(max-width:670px){.vx-play span{padding:4px 10px}}
