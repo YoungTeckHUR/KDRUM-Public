@@ -9,7 +9,7 @@ function render(lang){
    [L('계산 간격','Time step'),L('1,200초','1,200 s')]
  ];
  return `<div class="timing" id="run-time"><h3>${L('운동파 강우유출 해석의 실행시간','Kinematic-wave rainfall–runoff timing')}</h3>
- <p class="scope">${L('개발 버전에서 운동파 강우유출 계산에 걸린 시간을 측정했습니다. 하천·범람원 수리 해석은 제외했으며, 실제 홍수의 재현성과 예측 정확도는 평가하지 않았습니다.','This development-build timing excludes 1D and 2D hydraulics. The test did not assess flood reconstruction or forecast accuracy.')}</p>
+ <p class="scope">${L('개발 버전에서 운동파 강우유출 계산에 걸린 시간을 측정했습니다. 하천·범람원 수리 해석은 제외했으며, 실제 홍수의 재현성과 예측 정확도는 평가하지 않았습니다.','This development-build timing excludes 1D and 2D hydraulics. The test did not assess accuracy in reproducing or forecasting floods.')}</p>
  <div class="timing-row"><div><strong>${L('125.06초','125.06 s')}</strong><span>${L('전체 실행시간 · 3회 중앙값','Total elapsed time · median of 3 runs')}</span></div>
  <dl>${specs.map(([label,value])=>`<div><dt>${label}</dt><dd>${value}</dd></div>`).join('')}</dl></div>
  <details><summary>${L('측정 환경과 계산 범위','Test environment and workload')}</summary>

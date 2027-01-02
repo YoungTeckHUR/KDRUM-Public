@@ -82,7 +82,7 @@ function referenceFigure(item, lang, prefix) {
  if (!concept) return '';
  const ko = lang === 'ko', asset=getReference(item.id,lang,prefix),caption=asset.caption,file=asset.src;
  const label = ko ? '기능 이해를 돕는 참고 그림' : 'Capability reference illustration';
- const scope = ko ? '개념 설명용 이미지이며 실제 모의 결과가 아닙니다.' : 'Concept illustration; not a simulation result.';
+ const scope = ko ? '개념도' : 'Concept diagram';
  return `<figure class="figure feature-reference" data-reference-feature="${esc(item.id)}"><a class="feature-reference-image" href="${file}" data-enlarge data-caption="${esc(caption+' '+scope)}" aria-label="${ko?'참고 그림 크게 보기':'Enlarge reference illustration'}: ${esc(item[lang])}"><img src="${file}" alt="${esc(caption)}" width="${asset.width}" height="${asset.height}" loading="lazy" decoding="async"></a><figcaption><strong>${label}</strong><span>${esc(caption)}</span><small>${scope}</small><a href="${file}" data-enlarge data-caption="${esc(caption+' '+scope)}">${ko?'그림 크게 보기 ↗':'Enlarge illustration ↗'}</a></figcaption></figure>`;
 }
 function referenceLinks(item,lang,prefix){

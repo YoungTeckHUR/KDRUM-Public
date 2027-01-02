@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="680" height="590" viewBox="0 0 680 590" role="img" lang="ko" xml:lang="ko" aria-labelledby="title desc">
-<title id="title">하류 수위가 오르면</title><desc id="desc">같은 하도의 종단면에서 하류 수위를 올리면 기준 수면선보다 높은 수면이 상류측까지 이어진다. 두 경우 모두 물은 하류로 흐른다.</desc>
+<title id="title">하류 수위가 오르면</title><desc id="desc">같은 하도의 종단면에서 하류 수위를 올리면 기준 수면선보다 높은 수면이 상류측까지 이어집니다. 두 경우 모두 물은 하류로 흐릅니다.</desc>
 <defs><pattern id="sediment" width="19" height="17" patternUnits="userSpaceOnUse"><path d="M3 8l4 -2m7 9l2 -1" stroke="#aa976e" stroke-opacity=".38" stroke-width="1.25" stroke-linecap="round"/></pattern></defs>
 <rect width="680" height="590" fill="#fff"/>
 <g font-family="Noto Sans CJK KR, Noto Sans KR, Malgun Gothic, Apple SD Gothic Neo, Arial, sans-serif" stroke-linecap="round" stroke-linejoin="round">

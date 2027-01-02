@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="660" viewBox="0 0 800 660" role="img" aria-labelledby="title description" xml:lang="ko">
-<title id="title">증발산과 토양수분</title><desc id="description">노출된 토양에서 증발한 물과 뿌리에서 흡수되어 잎에서 증산된 물이 대기로 이동한다. 기상조건이 결정하는 기준 증발산과 달리 실제 증발산은 층별 가용수량의 제약을 받는다.</desc>
+<title id="title">증발산과 토양수분</title><desc id="description">노출된 토양에서 증발한 물과 뿌리에서 흡수되어 잎에서 증산된 물이 대기로 이동합니다. 기상조건이 결정하는 기준 증발산과 달리 실제 증발산은 층별 가용수량의 제약을 받습니다.</desc>
 <defs>
  <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#eef8f7"/><stop offset="1" stop-color="#fafcf6"/></linearGradient>
  <linearGradient id="soil" x2="0.1" y2="1"><stop stop-color="#e3c59a"/><stop offset="1" stop-color="#f3e2c8"/></linearGradient>

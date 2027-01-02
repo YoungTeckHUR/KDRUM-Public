@@ -13,7 +13,7 @@ const definitions={
     "en": {
       "title": "Two ways to prepare rainfall for a grid",
       "alt": "Three gauges contribute by distance to a target cell. In a second panel, gridded radar rainfall is aligned to the model grid.",
-      "caption": "Point rainfall series are mapped to model cells by inverse distance weighting (IDW). Gridded rainfall is spatially aligned. Check time interval, units and missing values for both. Colours are illustrative."
+      "caption": "Point rainfall series are mapped to model cells by inverse distance weighting (IDW). Gridded rainfall is spatially aligned. Check time interval, units and missing values for both. Colors are illustrative."
     }
   },
   "layers": {
@@ -35,7 +35,7 @@ const definitions={
         }
       ],
       "alt": "사면과 하천을 잇는 두 계산격자 단면. 지표 유출과 증발산, 침투·침루의 경로를 D층 함양, 격자 간 전달, C층 복류 및 하천으로의 측방 유출과 함께 표시합니다.",
-      "caption": "강우·융설수의 일부는 지표로 흐르고, 일부는 토양에 침투합니다. 토양에 저장된 물은 증발산으로 대기에 돌아가거나 더 깊은 층으로 전달됩니다. C층에서 침루한 물이 D층을 함양합니다. 하류 방향으로 D층 수위가 낮고 격자 간 전달이 활성화되면 이웃 D층으로 물이 이동합니다. D층의 지연 복류수는 C층으로 돌아온 뒤 C층 측방 유출로 하천에 기여합니다. 그림은 가능한 연결 경로를 나타내며, 각 교환량과 시점은 저장 상태와 설정에 따라 달라집니다. 선택형 심부 손실은 별도 수지 항목입니다."
+      "caption": "강우·융설수의 일부는 지표로 흐르고, 일부는 토양에 침투합니다. 토양에 저장된 물은 증발산으로 대기에 돌아가거나 더 깊은 층으로 전달됩니다. C층에서 침루한 물이 D층을 함양합니다. 하류 방향으로 D층 수위가 낮고 격자 간 전달이 활성화되면 이웃 D층으로 물이 이동합니다. D층의 지연 복귀수는 C층으로 돌아온 뒤 C층 측방 유출로 하천에 기여합니다. 그림은 가능한 연결 경로를 나타내며, 각 교환량과 시점은 저장 상태와 설정에 따라 달라집니다. 선택형 심부 손실은 별도 수지 항목입니다."
     },
     "en": {
       "lang": "en",
@@ -52,7 +52,7 @@ const definitions={
         }
       ],
       "alt": "Schematic hillslope and stream in two model cells. Surface runoff, evapotranspiration and infiltration are shown alongside D-layer recharge, intercell transfer, D-to-C return and lateral outflow from C to the channel.",
-      "caption": "Rain and meltwater can run off at the surface or enter the soil. Water stored in the soil can return to the atmosphere through evapotranspiration or percolate into deeper layers. Percolation from C recharges D. Where intercell transfer is enabled and the downstream head is lower, water can move into D in the neighbouring cell. Delayed return carries water from D to C. Lateral outflow from C then contributes to the stream. These are possible paths; the transfers and their timing depend on storage and settings. Optional deep loss is accounted for separately."
+      "caption": "Rain and meltwater can run off at the surface or enter the soil. Water stored in the soil can return to the atmosphere through evapotranspiration or percolate into deeper layers. Percolation from C recharges D. Where intercell transfer is enabled and the downstream head is lower, water can move into D in the neighboring cell. Delayed return carries water from D to C. Lateral outflow from C then contributes to the stream. These are possible paths; the transfers and their timing depend on storage and settings. Optional deep loss is accounted for separately."
     }
   },
   "dlayer": {
@@ -74,7 +74,7 @@ const definitions={
         }
       ],
       "alt": "두 격자와 하천을 잇는 모식 단면. C층에서 D층으로 함양된 물은 수위차에 따라 이웃 D층으로 이동할 수 있습니다. D층 복류의 끝점은 C층이며, 그곳에서 별도 측방 유출 화살표가 하천까지 이어집니다.",
-      "caption": "C층에서 침루한 물이 D층을 함양합니다. 하류 방향으로 D층 수위가 낮고 격자 간 전달이 활성화되면 이웃 D층으로 물이 이동합니다. D층의 지연 복류수는 C층으로 돌아온 뒤 C층 측방 유출로 하천에 기여합니다. 그림은 가능한 연결 경로를 나타내며, 각 교환량과 시점은 저장 상태와 설정에 따라 달라집니다. 선택형 심부 손실은 별도 수지 항목입니다."
+      "caption": "C층에서 침루한 물이 D층을 함양합니다. 하류 방향으로 D층 수위가 낮고 격자 간 전달이 활성화되면 이웃 D층으로 물이 이동합니다. D층의 지연 복귀수는 C층으로 돌아온 뒤 C층 측방 유출로 하천에 기여합니다. 그림은 가능한 연결 경로를 나타내며, 각 교환량과 시점은 저장 상태와 설정에 따라 달라집니다. 선택형 심부 손실은 별도 수지 항목입니다."
     },
     "en": {
       "lang": "en",
@@ -112,8 +112,8 @@ const definitions={
     "width": 800,
     "height": 660,
     "ko": {
-      "alt": "노출된 토양에서 증발한 물과 뿌리에서 흡수되어 잎에서 증산된 물이 대기로 이동한다. 기상조건이 결정하는 기준 증발산과 달리 실제 증발산은 층별 가용수량의 제약을 받는다.",
-      "caption": "기상자료로 FAO-56 Penman–Monteith 기준 증발산(ET₀)을 계산합니다. 그림은 토양 증발과 식생 증산의 두 경로를 예시합니다. 실제 증발산에는 토지피복·계절별 잎면적지수(LAI), 뿌리 깊이, 층별 수분상태가 반영됩니다. 그림 속 뿌리는 식생이 물을 이용하는 과정을 나타냅니다."
+      "alt": "노출된 토양에서 증발한 물과 뿌리에서 흡수되어 잎에서 증산된 물이 대기로 이동합니다. 기상조건이 결정하는 기준 증발산과 달리 실제 증발산은 층별 가용수량의 제약을 받습니다.",
+      "caption": "기상자료로 FAO-56 Penman–Monteith 기준 증발산(ET₀)을 계산합니다. 그림은 토양 증발과 식생 증산의 두 경로를 예시합니다. 실제 증발산에는 토지피복·계절별 잎면적지수(LAI), 뿌리 깊이, 층별 수분상태가 반영됩니다."
     },
     "en": {
       "alt": "Water evaporates from exposed soil and returns to the air through leaves after root uptake. Weather determines reference evapotranspiration, while available water in each layer constrains actual evapotranspiration.",
@@ -143,8 +143,8 @@ const definitions={
     "height": 640,
     "ko": {
       "title": "유입과 방류가 바꾸는 저수량",
-      "alt": "저수지 단면에서 유입량과 방류량을 화살표로, 저수량 V와 이에 대응하는 저수위 H를 표시했다. 수문 방류 경로는 상류 유효수두와 수문 제원·개도를 사용한다.",
-      "caption": "한 계산시간 동안 들어온 물의 체적에서 방류체적과 손실체적을 빼 저수량 변화를 구한다. 갱신된 저수량 V(m³)를 입력한 수위–저수량 관계에 대입해 저수위 H(m)를 얻는다. 유입량과 방류량 Q의 단위는 m³/s이다. 수문을 적용한 경우에는 상류 유효수두와 수문 수·폭·개도를 반영하고 개폐속도는 시간단계별 개도 변화를 제한한다. 환경유량·하류 허용유량 등의 운영 제약은 설정에 따라 적용된다."
+      "alt": "저수지 단면에서 유입량과 방류량을 화살표로, 저수량 V와 이에 대응하는 저수위 H를 표시했습니다. 수문 방류 경로는 상류 유효수두와 수문 제원·개도를 사용합니다.",
+      "caption": "한 계산시간 동안 들어온 물의 체적에서 방류체적과 손실체적을 빼 저수량 변화를 구합니다. 갱신된 저수량 V(m³)를 입력한 수위–저수량 관계에 대입해 저수위 H(m)를 구합니다. 유입량과 방류량 Q의 단위는 m³/s입니다. 수문을 적용한 경우에는 상류 유효수두와 수문 수·폭·개도를 반영하고 개폐속도는 시간단계별 개도 변화를 제한합니다. 환경유량·하류 허용유량 등의 운영 제약은 설정에 따라 적용합니다."
     },
     "en": {
       "title": "How releases change storage",
@@ -166,7 +166,7 @@ const definitions={
       "replacement": "docs/assets/diagrams/engineering-20261130/estuary-en.svg",
       "anchor": "#cap-estuary",
       "alt": "Width-averaged longitudinal estuary section with fresher water moving seaward near the surface and saltier water moving landward along the bed. The fixed-elevation grid covers only the wetted section.",
-      "caption": "In this example of a stratified estuary, fresher water flows seaward near the surface and saltier water moves landward along the bed. River discharge, tides and mixing change this pattern. Horizontal grid lines mark fixed elevations. Cells intersected by the water surface or the bed contribute only their wetted volume. Colour indicates relative salinity."
+      "caption": "In this example of a stratified estuary, fresher water flows seaward near the surface and saltier water moves landward along the bed. River discharge, tides and mixing change this pattern. Horizontal grid lines mark fixed elevations. Cells intersected by the water surface or the bed contribute only their wetted volume. Color indicates relative salinity."
     }
   },
   "backwater": {
@@ -175,8 +175,8 @@ const definitions={
     "height": 590,
     "ko": {
       "title": "하류 수위가 오르면",
-      "alt": "같은 하도의 종단면에서 하류 수위를 올리면 기준 수면선보다 높은 수면이 상류측까지 이어진다. 두 경우 모두 물은 하류로 흐른다.",
-      "caption": "완경사 하천의 아임계 흐름을 가정한 개념도. 기준 상태는 일정한 수심으로 단순화했다. 하류 수위가 상승하면 상류측에서도 수위가 높아질 수 있으며, 이 예에서는 흐름이 계속 하류를 향한다."
+      "alt": "같은 하도의 종단면에서 하류 수위를 올리면 기준 수면선보다 높은 수면이 상류측까지 이어집니다. 두 경우 모두 물은 하류로 흐릅니다.",
+      "caption": "완경사 하천의 아임계 흐름을 가정한 개념도. 기준 상태는 일정한 수심으로 단순화했습니다. 하류 수위가 상승하면 상류측에서도 수위가 높아질 수 있으며, 이 예에서는 흐름이 계속 하류를 향합니다."
     },
     "en": {
       "title": "When downstream stage rises",
@@ -190,7 +190,7 @@ const definitions={
     "height": 853,
     "ko": {
       "alt": "산지 계곡의 그늘진 사면에 눈이 남고, 낮은 곳에서 녹은 눈이 작은 물길로 이어지는 개념 삽화.",
-      "caption": "산지에 남은 눈이 녹아 계곡 물길로 이어지는 봄철의 모습을 그린 창작 삽화입니다. 적설 저장과 융설의 계산 과정은 기존 기능 도식에서 확인할 수 있습니다."
+      "caption": "산지에 남은 눈이 녹아 계곡 물길로 이어지는 봄철의 모습을 그린 창작 삽화입니다. 적설 저장과 융설의 계산 과정은 기능 도식에서 확인할 수 있습니다."
     },
     "en": {
       "alt": "Illustration of lingering snow in a shaded mountain catchment and meltwater joining a small stream.",
@@ -209,7 +209,7 @@ function makeAPI(D,featureMap,galleryMap,directory,correctCopy){
  function image(key,lang,pre=""){const a=D[key];if(!a)throw Error("Unknown reviewed asset "+key);return {src:pre+directory+a.stem+(key==="snow"?".webp":"-"+lang+".svg"),width:a.width,height:a.height,caption:a[lang].caption,alt:a[lang].alt,title:a[lang].title,shared:false,reviewed:true};}
  function asset(id,lang,pre=""){return featureMap[id]?image(featureMap[id],lang,pre):null;}
  function apply(html,lang){
-  const ko=lang==="ko",pre=ko?"../":"",L=(k,e)=>ko?k:e,scope=L("개념도 · 실제 계산 결과나 프로그램 화면이 아닙니다.","Concept illustration · not model output or a software screenshot.");
+  const ko=lang==="ko",pre=ko?"../":"",L=(k,e)=>ko?k:e,scope=L("개념도","Concept diagram");
   const label=L("확대해서 보기 ↗","Enlarge ↗");
   const attr=(a)=>`data-enlarge data-caption="${esc(a.caption)}"`;
   function img(a,more=""){return `<img src="${a.src}" alt="${esc(a.alt)}" width="${a.width}" height="${a.height}" loading="lazy" decoding="async"${more}>`;}

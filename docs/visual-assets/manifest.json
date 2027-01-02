@@ -116,7 +116,7 @@
     {
       "conditions": "Explanatory schematic; not an observed or numerical result or approved operating schedule",
       "caption": {
-        "ko": "두 대안의 유입량과 초기 조건은 같고 B댐의 방류 시작 시각만 다릅니다. 각 막대의 시작과 끝은 방류수가 하류 지점에 도달하는 시간 범위를 나타냅니다. 실제 운영 대안을 비교할 때는 하도 추적으로 도달 시각과 홍수파의 감쇠를 계산하고, 하류 허용유량 초과 여부와 댐별 저류량 변화를 확인합니다.",
+        "ko": "두 대안의 유입량과 초기 조건은 같고 B댐의 방류 시작 시각만 다릅니다. 각 막대의 시작과 끝은 방류한 물이 하류 지점에 도달하는 시간 범위를 나타냅니다. 실제 운영 대안을 비교할 때는 하도 추적으로 도달 시각과 홍수파의 감쇠를 계산하고, 하류 허용유량 초과 여부와 댐별 저류량 변화를 확인합니다.",
         "en": "Conceptual comparison with common inflows and initial conditions. Only the release timing at B changes. Bars denote time windows. Actual scenarios compare routed arrival and attenuation, downstream exceedance and storage changes at each dam."
       },
       "resolution": {
@@ -141,7 +141,7 @@
     {
       "conditions": "Explanatory schematic; not an observed or numerical result or approved operating schedule",
       "caption": {
-        "ko": "두 대안의 유입량과 초기 조건은 같고 B댐의 방류 시작 시각만 다릅니다. 각 막대의 시작과 끝은 방류수가 하류 지점에 도달하는 시간 범위를 나타냅니다. 실제 운영 대안을 비교할 때는 하도 추적으로 도달 시각과 홍수파의 감쇠를 계산하고, 하류 허용유량 초과 여부와 댐별 저류량 변화를 확인합니다.",
+        "ko": "두 대안의 유입량과 초기 조건은 같고 B댐의 방류 시작 시각만 다릅니다. 각 막대의 시작과 끝은 방류한 물이 하류 지점에 도달하는 시간 범위를 나타냅니다. 실제 운영 대안을 비교할 때는 하도 추적으로 도달 시각과 홍수파의 감쇠를 계산하고, 하류 허용유량 초과 여부와 댐별 저류량 변화를 확인합니다.",
         "en": "Conceptual comparison with common inflows and initial conditions. Only the release timing at B changes. Bars denote time windows. Actual scenarios compare routed arrival and attenuation, downstream exceedance and storage changes at each dam."
       },
       "resolution": {
@@ -156,8 +156,8 @@
       "usedBy": [
         "ko/index.html"
       ],
-      "sha256": "ece96e79302380b68a62b97d5f52de64fd35c0ee1fee13b1aa1c7a6c449b6279",
-      "bytes": 6176,
+      "sha256": "d67bc8a78a982ac32fb45472f63ddf8e342422430a777d04dacd29db59773b52",
+      "bytes": 6186,
       "status": "current-public-illustration",
       "provenance": "2026-12-01 supplied bilingual scientific comparison schematic; detail follow-up integrated 2026-12-02",
       "verification": "Original supplied asset byte identity verified; browser/layout checks separate from model validation",
@@ -280,8 +280,8 @@
       "usedBy": [
         "ko/index.html"
       ],
-      "sha256": "aeb476ee2d00949e52f5e3d888e231b483f943da26a27ecfbc25d57b66bad2a1",
-      "bytes": 3505,
+      "sha256": "69a34a05d3e4a81a08845f73dd4d6bd3b74230928970ed80879292e67b7e7b23",
+      "bytes": 3508,
       "status": "current-public-illustration",
       "provenance": "2026-12-01 supplied bilingual scientific comparison schematic; detail follow-up integrated 2026-12-02",
       "verification": "Original supplied asset byte identity verified; browser/layout checks separate from model validation",
@@ -344,8 +344,8 @@
       "usedBy": [
         "index.html"
       ],
-      "sha256": "d57faeb6c525d4ad4cbe14d2ea3c09e6f78cb453e6dc541834f650383b113e93",
-      "bytes": 3899,
+      "sha256": "7903067d022aca64896cd8e877ddeea2f0c3a671df09af7b582496518bdd7eb2",
+      "bytes": 3824,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -358,8 +358,8 @@
       "usedBy": [
         "ko/index.html"
       ],
-      "sha256": "59c28cb2ade23e15391ab8969358ba6e8a493ed2e978c4c6eb2b26477014c7a3",
-      "bytes": 3911,
+      "sha256": "66c47b774f2083a101a6074f3dc904bc5be9ba81aee5d0b703f5e6a5c872f238",
+      "bytes": 3819,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -370,8 +370,8 @@
       "asset_path": "assets/diagrams/engineering-20261130/estuary-en.svg",
       "kind": "physical-concept",
       "usedBy": [],
-      "sha256": "38673bc09b41cb88c45aa18f8a09e7ee30aea43d179ceb1d5a17176026790998",
-      "bytes": 4706,
+      "sha256": "2c498f1504635a0c55324db7005f5b90cd0a2b12e030408d8bc51536353bd1c6",
+      "bytes": 4631,
       "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -382,8 +382,8 @@
       "asset_path": "assets/diagrams/engineering-20261130/estuary-ko.svg",
       "kind": "physical-concept",
       "usedBy": [],
-      "sha256": "c3b29a3ba3f6f6028176ea20ef41df38fc4274c1e2e42a885b9eb34e5d81e984",
-      "bytes": 4747,
+      "sha256": "34c0aa51f0bca6edf1666bbd46953458020a04e26ac50c883028313d36d8cf2b",
+      "bytes": 4655,
       "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -394,8 +394,8 @@
       "asset_path": "assets/diagrams/engineering-20261130/exchange-en.svg",
       "kind": "physical-concept",
       "usedBy": [],
-      "sha256": "b3b541c57ac0242c0aa5d4765bbd611218c11f900699a143aa5f22b3dc708026",
-      "bytes": 3232,
+      "sha256": "12b382570b68927d5d3b42541da38a52e964b0d9b77148a9b7765908155033cf",
+      "bytes": 3157,
       "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -406,8 +406,8 @@
       "asset_path": "assets/diagrams/engineering-20261130/exchange-ko.svg",
       "kind": "physical-concept",
       "usedBy": [],
-      "sha256": "5a1c4928cd6ccf2bfeded8725ca8bc4666070ea0d5e233ee581e022f90f5b7f2",
-      "bytes": 3267,
+      "sha256": "4e2fc55bcc9366288ea89cd6aa69bb63ee5e9ff3253e3082be5986eedaa222e4",
+      "bytes": 3174,
       "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -418,8 +418,8 @@
       "asset_path": "assets/diagrams/engineering-20261130/hillslope-en.svg",
       "kind": "physical-concept",
       "usedBy": [],
-      "sha256": "5a613fdd3a1883ef9f0b6de6f1e2e0d58e439439cd732353a70e9a3c1c480b4e",
-      "bytes": 4233,
+      "sha256": "c1ed185aee0cbcdce55526eae29a7613c34f91038dc0d962c6d2d52d6b4b7955",
+      "bytes": 4158,
       "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -430,8 +430,8 @@
       "asset_path": "assets/diagrams/engineering-20261130/hillslope-ko.svg",
       "kind": "physical-concept",
       "usedBy": [],
-      "sha256": "a6028dc19a98ba511a677ff04784537464c6410172a47d9c8d5bf84d8ba97354",
-      "bytes": 4303,
+      "sha256": "c405e86bbe603d3418ec935d58d6f452c4e419cbfb2d6d4d4804a99f5d8ac63e",
+      "bytes": 4211,
       "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -442,8 +442,8 @@
       "asset_path": "assets/diagrams/engineering-20261130/inertia2d-en.svg",
       "kind": "physical-concept",
       "usedBy": [],
-      "sha256": "28217d011d57c5d8b7c4bba852e18bb891f22fc7f9adec7f925887973ed4e7f0",
-      "bytes": 4157,
+      "sha256": "965ca1de911bdb81065857300f9bb572ee808266e7b78b9862c4fa3258c68b10",
+      "bytes": 4082,
       "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -454,8 +454,8 @@
       "asset_path": "assets/diagrams/engineering-20261130/inertia2d-ko.svg",
       "kind": "physical-concept",
       "usedBy": [],
-      "sha256": "05d086d89a1c58e4a3bf4b45c58442cd7238256c7fa153fc8c9fa523de269b64",
-      "bytes": 4226,
+      "sha256": "9f702a1764aea614ba9a462fdabad8d0888aebab892e87aeb9559525da24ba69",
+      "bytes": 4134,
       "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -466,8 +466,8 @@
       "asset_path": "assets/diagrams/engineering-20261130/infiltration-en.svg",
       "kind": "physical-concept",
       "usedBy": [],
-      "sha256": "efb82574a552d99a587432a3d5e79711a2f092f34b70fbb723277c9418ff6a7b",
-      "bytes": 3510,
+      "sha256": "1ac54b820e5c35547863a4c9c147a1865e6af3ce2c9db17c80cb52fa265121cb",
+      "bytes": 3435,
       "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -478,8 +478,8 @@
       "asset_path": "assets/diagrams/engineering-20261130/infiltration-ko.svg",
       "kind": "physical-concept",
       "usedBy": [],
-      "sha256": "15c0628ef8de7cac6bec14fa13a0100af72d26155ace54431b3db438d02c70f1",
-      "bytes": 3608,
+      "sha256": "3830d8b5a57fdd024811cf989a22352a93d71d44831bd55d733fe78b37c753f7",
+      "bytes": 3516,
       "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -490,8 +490,8 @@
       "asset_path": "assets/diagrams/engineering-20261130/kinematic-en.svg",
       "kind": "physical-concept",
       "usedBy": [],
-      "sha256": "179c19c038b720b4dd3a123c8d33e83f3728d571cfaca134f698f4d923d657bf",
-      "bytes": 4241,
+      "sha256": "594e4c4134cc39a339653c50b64c5e35d0b135223e1820151513817232f9d885",
+      "bytes": 4166,
       "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -502,8 +502,8 @@
       "asset_path": "assets/diagrams/engineering-20261130/kinematic-ko.svg",
       "kind": "physical-concept",
       "usedBy": [],
-      "sha256": "b676de60b36a1c807a5bab873e12c9bc23aa603ed066ccf2420bbfd79fb4236e",
-      "bytes": 4292,
+      "sha256": "3b20bf0276c0c3cf1af835b1f22ec73cb1a6d8fafb4c765b48f04332496a2b5d",
+      "bytes": 4200,
       "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -514,8 +514,8 @@
       "asset_path": "assets/diagrams/engineering-20261130/layers-en.svg",
       "kind": "physical-concept",
       "usedBy": [],
-      "sha256": "630b98a5a867ebcf192e6ae5193448a7cefd261b0626f60361ce8d08e7f2492b",
-      "bytes": 4916,
+      "sha256": "399d612dc77fc4fb0c23dc55814a7dec5594f2d0688dcb66869a87a91b66b46f",
+      "bytes": 4841,
       "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -526,8 +526,8 @@
       "asset_path": "assets/diagrams/engineering-20261130/layers-ko.svg",
       "kind": "physical-concept",
       "usedBy": [],
-      "sha256": "f1913e17be977e2cf0121986cedf1b3c83a7032bcebd1e98ec2952ba381dc73a",
-      "bytes": 5036,
+      "sha256": "75e2582580f7971703d08085c30daa73f41548990e7fad3ee4fa38bc28556f4b",
+      "bytes": 4944,
       "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -540,8 +540,8 @@
       "usedBy": [
         "index.html"
       ],
-      "sha256": "c9a1823348c0a9c539979cb8b6726aa91aae19d1a93d303fd5b853db5e62aa2c",
-      "bytes": 5781,
+      "sha256": "8ed52d130f9dca7a8747217b92e12637486890cf6b0ab0bf292585013a9c062b",
+      "bytes": 5706,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -554,8 +554,8 @@
       "usedBy": [
         "ko/index.html"
       ],
-      "sha256": "575300bf6acc842ecbc8bf354a2c84c7e9cc5b917d2456ae69f7eace401e313c",
-      "bytes": 5822,
+      "sha256": "b162635847f706c7dc51998ec006a88b57e82cadeacde020bf13b911303224c2",
+      "bytes": 5732,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -566,8 +566,8 @@
       "asset_path": "assets/diagrams/engineering-20261130/reservoir-en.svg",
       "kind": "physical-concept",
       "usedBy": [],
-      "sha256": "a81b1f08988790ed7970068ef106ee3e353f780be27dd832c610d181d0f08518",
-      "bytes": 3482,
+      "sha256": "ca98d897e2b31f6bfab63cf02094bd5bbcb8b48d1ee3f84b8368ce10a7f67442",
+      "bytes": 3407,
       "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -578,8 +578,8 @@
       "asset_path": "assets/diagrams/engineering-20261130/reservoir-ko.svg",
       "kind": "physical-concept",
       "usedBy": [],
-      "sha256": "c0f6410c219e9fd04bfa30467072bbcbde8bc6dcbf972a17d704804ea3b97502",
-      "bytes": 3547,
+      "sha256": "97650099c64a125367eb8b2501adc5c6d3e5b8518849cc02ce5f986f094f19f0",
+      "bytes": 3455,
       "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -592,8 +592,8 @@
       "usedBy": [
         "index.html"
       ],
-      "sha256": "760b901ea02709f0b5c31b4938599215ddfce47452f89e973ae2652b044b4a28",
-      "bytes": 3592,
+      "sha256": "200e6b573ea92e9c6d0b4a7732a5a77a206e4854f85f32a452796a39cd70da6f",
+      "bytes": 3518,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -606,8 +606,8 @@
       "usedBy": [
         "ko/index.html"
       ],
-      "sha256": "50a09ab3dba577f3754c47b51f7032b67e2f1cddee1fc771e04b0447948f1b66",
-      "bytes": 3676,
+      "sha256": "a28abee02e1a8ec72685ea951e8882b5b143d4a26324a8ae3375d15b430f8d10",
+      "bytes": 3580,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -620,8 +620,8 @@
       "usedBy": [
         "index.html"
       ],
-      "sha256": "51a5f4dffc4fcfe8ec85001d6a124c930e88b77eac97bfdede1d5c9cefdbbcd0",
-      "bytes": 4550,
+      "sha256": "52a52cc09fde35cc3bd9df69a627538bd01ca35dc83438afebfafb73b07b20c8",
+      "bytes": 4475,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -634,8 +634,8 @@
       "usedBy": [
         "ko/index.html"
       ],
-      "sha256": "ae772946fbb00f72046db36b9260540e9a21476af1a9074ad2246844e1d1ca8e",
-      "bytes": 4610,
+      "sha256": "5a6a1e3ff520df4b36d9066163904dfadad40cf246d51fed00695d8fe55efcbb",
+      "bytes": 4518,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -648,8 +648,8 @@
       "usedBy": [
         "index.html"
       ],
-      "sha256": "b7b2ebd514de2fc3c760530fb9a3891e2cf31ca1bf0734330df221ea1f6a3c4c",
-      "bytes": 3440,
+      "sha256": "1300c455e889f006285937419be69f8b64dd345f059872961c45f20a705085f7",
+      "bytes": 3365,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -662,8 +662,8 @@
       "usedBy": [
         "ko/index.html"
       ],
-      "sha256": "78710d1c0ef4b0eb48f32ce45ece0bef81b66c5a038a1de551bb2b996a984b47",
-      "bytes": 3508,
+      "sha256": "debece105936d6da4eb73bd783efc3164350266b5794ce03ba0e56dc6bfafeda",
+      "bytes": 3422,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -674,8 +674,8 @@
       "asset_path": "assets/diagrams/engineering-20261130/swe2d-en.svg",
       "kind": "physical-concept",
       "usedBy": [],
-      "sha256": "231f7a19903b473206386cc290e1001b303e7ce0aa016fef9a43353f80f85a04",
-      "bytes": 4131,
+      "sha256": "2b502034fbf36142f86f3bcc4aace97977ca4363ef8ce08b36ca81253a2dd798",
+      "bytes": 4056,
       "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -686,8 +686,8 @@
       "asset_path": "assets/diagrams/engineering-20261130/swe2d-ko.svg",
       "kind": "physical-concept",
       "usedBy": [],
-      "sha256": "14f1c9d05ca6f6a80ff64e5ae63a8fac97d1636328163ae2ca49769632744b33",
-      "bytes": 4210,
+      "sha256": "c37e221b3604c02a1fffbb49663450e8310a3fc4592a703578f705c855a46fae",
+      "bytes": 4118,
       "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -698,8 +698,8 @@
       "asset_path": "assets/diagrams/engineering-20261130/system-en.svg",
       "kind": "physical-concept",
       "usedBy": [],
-      "sha256": "f588472937d3aa7c13c294b2c77b735669bb48b03ab21decf58cc48b3191aeec",
-      "bytes": 6372,
+      "sha256": "0cc335b693eecc717b624cd919a4c84770baf4859ffa017ffb6b8caeabc4bac0",
+      "bytes": 6310,
       "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -710,8 +710,8 @@
       "asset_path": "assets/diagrams/engineering-20261130/system-ko.svg",
       "kind": "physical-concept",
       "usedBy": [],
-      "sha256": "a1ec6404b7f0291bf4956a856c5ddd099324031a2269969fd1d590727875f331",
-      "bytes": 6471,
+      "sha256": "d1403abe91aa52f52fe862fe02788dd8d7f8487c2f0b33474439c4075d4404c3",
+      "bytes": 6400,
       "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -722,8 +722,8 @@
       "asset_path": "assets/diagrams/engineering-20261130/thermal-en.svg",
       "kind": "physical-concept",
       "usedBy": [],
-      "sha256": "9988346272edfc88a627a36e71ee04edabf20f96f4872487f62f229d5b7876fa",
-      "bytes": 4595,
+      "sha256": "62558e2ab832679775fcff8259385016c6c2b706ab0e8163d9a0dbdd63f5706f",
+      "bytes": 4520,
       "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -734,8 +734,8 @@
       "asset_path": "assets/diagrams/engineering-20261130/thermal-ko.svg",
       "kind": "physical-concept",
       "usedBy": [],
-      "sha256": "8f6fca252c468bae57ff89aeddcf04364dd2a0babb6928c8635841d184ae110e",
-      "bytes": 4634,
+      "sha256": "d85e6be2b1578a1a7b40e066990a854aaad57d19342cd6a555247792944455aa",
+      "bytes": 4542,
       "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -746,8 +746,8 @@
       "asset_path": "assets/diagrams/engineering-20261130/tracer-en.svg",
       "kind": "physical-concept",
       "usedBy": [],
-      "sha256": "56e9e39d714ca9c1866a894985e2f0fe628436b4151a8799b130f8876e40604d",
-      "bytes": 3946,
+      "sha256": "446ea68dcd103701fcef434994b5dfa143b633a2fe9deb097d8cd4cde32ef795",
+      "bytes": 3871,
       "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -758,8 +758,8 @@
       "asset_path": "assets/diagrams/engineering-20261130/tracer-ko.svg",
       "kind": "physical-concept",
       "usedBy": [],
-      "sha256": "780bb069a42463ac985b30a58d5592bb18d10e499a107533e81aab180d240fbf",
-      "bytes": 3984,
+      "sha256": "c985bb2c394a2c35b7ae683256b3c8376aaa825ea906b7b029be3fc0305ac10a",
+      "bytes": 3892,
       "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -808,8 +808,8 @@
       "usedBy": [
         "ko/index.html"
       ],
-      "sha256": "218afdda58be817420301ec56075718a3fb283001b7a41f786866b7ca26294c1",
-      "bytes": 4355,
+      "sha256": "5ca6494a8f0505eed35fcbcb3652c69bb32dc35e7967cf99d0cde78c1681695d",
+      "bytes": 4363,
       "status": "current-public-illustration",
       "provenance": "2026-12-01 supplied bilingual scientific comparison schematic; detail follow-up integrated 2026-12-02",
       "verification": "Original supplied asset byte identity verified; browser/layout checks separate from model validation",
@@ -883,8 +883,8 @@
       "usedBy": [
         "index.html"
       ],
-      "sha256": "09566c6e27c1a5472486e50198d2b074e8f0690aed2ef5a488559cda1d35748f",
-      "bytes": 2193,
+      "sha256": "16188b2ece5a4ddc075abf4a87c5957f136f7cc27419376389074009948b8887",
+      "bytes": 2192,
       "status": "current-public-illustration",
       "provenance": "2026-12-01 supplied bilingual scientific comparison schematic; detail follow-up integrated 2026-12-02",
       "verification": "Original supplied asset byte identity verified; browser/layout checks separate from model validation",
@@ -919,7 +919,7 @@
       "conditions": "Explanatory schematic; not an observed or numerical result or approved operating schedule",
       "caption": {
         "ko": "폭 1 m의 사면을 따라 흐르는 물을 나타냈습니다. 사면에 공급되는 물과 상류에서 들어오는 물, 하류로 빠져나가는 물의 양에 따라 저류수심이 변합니다. 사면 운동파는 이 수심과 단위폭 유량 q의 관계를 이용합니다.",
-        "en": "A one-metre strip illustrates discharge per unit width q. Supply and the difference between inflow and outflow change the stored depth."
+        "en": "A one-meter strip illustrates discharge per unit width q. Supply and the difference between inflow and outflow change the stored depth."
       },
       "resolution": {
         "width": 680,
@@ -933,7 +933,7 @@
       "usedBy": [
         "index.html"
       ],
-      "sha256": "12a6a87f912cf4d46c735c1d9966997c47c2237c30f4e90f4b46a6cc8d5348a9",
+      "sha256": "3a4930d198b4a2a8750139974a8381ccf9b92a659714104c58b0c9c5ca039849",
       "bytes": 2149,
       "status": "current-public-illustration",
       "provenance": "2026-12-01 supplied bilingual scientific comparison schematic; detail follow-up integrated 2026-12-02",
@@ -944,7 +944,7 @@
       "conditions": "Explanatory schematic; not an observed or numerical result or approved operating schedule",
       "caption": {
         "ko": "폭 1 m의 사면을 따라 흐르는 물을 나타냈습니다. 사면에 공급되는 물과 상류에서 들어오는 물, 하류로 빠져나가는 물의 양에 따라 저류수심이 변합니다. 사면 운동파는 이 수심과 단위폭 유량 q의 관계를 이용합니다.",
-        "en": "A one-metre strip illustrates discharge per unit width q. Supply and the difference between inflow and outflow change the stored depth."
+        "en": "A one-meter strip illustrates discharge per unit width q. Supply and the difference between inflow and outflow change the stored depth."
       },
       "resolution": {
         "width": 680,
@@ -1133,7 +1133,7 @@
       "usedBy": [
         "index.html"
       ],
-      "sha256": "5cf62a993533ad65ca97bc36b3dde306a89320d90e027ec60dda1dfe581672dc",
+      "sha256": "2a1a85ae590bc53ec88e6acd22a7b20958dd5142c7435ead7c1b07f5384e9d60",
       "bytes": 2086,
       "status": "current-public-illustration",
       "provenance": "2026-12-01 supplied bilingual scientific comparison schematic; detail follow-up integrated 2026-12-02",
@@ -1158,8 +1158,8 @@
       "usedBy": [
         "ko/index.html"
       ],
-      "sha256": "cd8978c446a9bbd71cb7b6898b4d84716fdfcb729705eb269404e4f92d603512",
-      "bytes": 2166,
+      "sha256": "cd96295d30ed5aa14e94cca1e4bdf4851130a0628e079eb29258d85258b65149",
+      "bytes": 2173,
       "status": "current-public-illustration",
       "provenance": "2026-12-01 supplied bilingual scientific comparison schematic; detail follow-up integrated 2026-12-02",
       "verification": "Original supplied asset byte identity verified; browser/layout checks separate from model validation",
@@ -1233,7 +1233,7 @@
       "usedBy": [
         "index.html"
       ],
-      "sha256": "14a8aef8d59a4281f7a1c222d6c82c351ad5dfd089d9922ef8b2751db9485d67",
+      "sha256": "18bc3527fae81ac17658c81b490196f3a92d148a9b1d0ed36fd1ee3c8559af16",
       "bytes": 2335,
       "status": "current-public-illustration",
       "provenance": "2026-12-01 supplied bilingual scientific comparison schematic; detail follow-up integrated 2026-12-02",
@@ -1516,8 +1516,8 @@
       "usedBy": [
         "index.html"
       ],
-      "sha256": "4199494da5a1329dc4f6c33ab15be9d36e1c26a9e2dcacd78e562845a0be86cf",
-      "bytes": 3915,
+      "sha256": "d2ac5921ff6a801b4425453e7055d86b6be1fd461185ae401d203ff1f8344c7f",
+      "bytes": 3809,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -1530,8 +1530,8 @@
       "usedBy": [
         "ko/index.html"
       ],
-      "sha256": "2423d6c6136d8396a800928145219b811bab44fd6f690b1f7ef4db3726c30b04",
-      "bytes": 4017,
+      "sha256": "e0d9333641ec914d7211a22206aa9e9c7f22a9d55044fbc9a1ea5fb4ae56e682",
+      "bytes": 3889,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -1544,8 +1544,8 @@
       "usedBy": [
         "index.html"
       ],
-      "sha256": "993b590598dbbade01b432f59edd4adc594e298d32b69b6e03d02a5fd38d9a34",
-      "bytes": 4152,
+      "sha256": "a87267e54fc050e7f7a4ac82d38695f5634f4aa061e4947f67aca1ff8ef362a0",
+      "bytes": 4046,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -1558,8 +1558,8 @@
       "usedBy": [
         "ko/index.html"
       ],
-      "sha256": "2b896cda50068365b0242128886aba4e0ad0da246e61cb8d1e59b076bdb72864",
-      "bytes": 3815,
+      "sha256": "357e4b4838538f8c011e1da57b335a9ab24cbe039bf362e0f15d592d26f8dee7",
+      "bytes": 3687,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -1582,8 +1582,8 @@
       "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/conservative-tracer-path-en.svg",
       "kind": "physical-concept",
       "usedBy": [],
-      "sha256": "60df4b0d929191e11cd41040cc5ba21357d1142aea3df5a8dcb90264cbaa792e",
-      "bytes": 4866,
+      "sha256": "aa96c1f37b160314dfe172faf10d8cd61044aa6368e4023e75145aa63334f34f",
+      "bytes": 4760,
       "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -1594,8 +1594,8 @@
       "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/conservative-tracer-path-ko.svg",
       "kind": "physical-concept",
       "usedBy": [],
-      "sha256": "3adb013e9ecaac864f7412e87737bd98979ffc011cf66ec3ce9cc1562164f3cd",
-      "bytes": 4741,
+      "sha256": "061b94b71e1c9c34ca581a14fef300c1db50c7bad3d5eddaf9e9a40886cf797d",
+      "bytes": 4613,
       "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -1608,8 +1608,8 @@
       "usedBy": [
         "index.html"
       ],
-      "sha256": "4cb5e40ccbe6ef540e3d3d2f8681f8cb7de5971b7e43769f5812d7612382debd",
-      "bytes": 5042,
+      "sha256": "57037e342546f73cc414cbb2264215bed58ffd73e63d9eafadbaf12924598893",
+      "bytes": 4936,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -1622,8 +1622,8 @@
       "usedBy": [
         "ko/index.html"
       ],
-      "sha256": "c2d9ed8def6000eb92912af85879f30f3fd8ac7bfaba5a585ae56ded5350add5",
-      "bytes": 4988,
+      "sha256": "20727bc507bc02022d00cca2742d01c1d80b7a5945c7ddb0276430366d425125",
+      "bytes": 4860,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -1646,8 +1646,8 @@
       "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/deep-storage-path-en.svg",
       "kind": "physical-concept",
       "usedBy": [],
-      "sha256": "1cd9dd541a0752194aa12fe138b658471a52817ecb39f3128d95f9c9ddea7da7",
-      "bytes": 5683,
+      "sha256": "e657346a1bd41f7fd16cf5b0fa849cd03c69aa8e4e24996e12c4aefc4aaae291",
+      "bytes": 5577,
       "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -1658,8 +1658,8 @@
       "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/deep-storage-path-ko.svg",
       "kind": "physical-concept",
       "usedBy": [],
-      "sha256": "53927ed5b34d394a7c8a9c87281384eee02034f2c132a9fc04490a151de78930",
-      "bytes": 5644,
+      "sha256": "5824a2079941ca65a7b3c8abad418164a81138beb35f997e28cae4106da5d259",
+      "bytes": 5516,
       "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -1670,8 +1670,8 @@
       "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/estuary-xz-section-en.svg",
       "kind": "physical-concept",
       "usedBy": [],
-      "sha256": "03f5fe5db3e38963c14da697df8ed28f2654815f1c8e0ab435c0c9557781ac14",
-      "bytes": 4148,
+      "sha256": "04a1dad32ad6f32a68a1163e90d33e8c526b01eeab58296f1bef72d43521c9c5",
+      "bytes": 4042,
       "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -1682,8 +1682,8 @@
       "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/estuary-xz-section-ko.svg",
       "kind": "physical-concept",
       "usedBy": [],
-      "sha256": "7e979b93c890cac24f8e18c16b7c04239fef33feb3f831da0cff01c72f2066d2",
-      "bytes": 4184,
+      "sha256": "72d40259862f8117a56dd4db0395e0d26cb8b9531a2de158c26080880fb937b9",
+      "bytes": 4056,
       "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -1718,8 +1718,8 @@
       "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/hydraulic-structures-en.svg",
       "kind": "physical-concept",
       "usedBy": [],
-      "sha256": "777c846dfa9c95f732d74ae778a163f5c756dd2d64a8c260f5d2865d639f7229",
-      "bytes": 3992,
+      "sha256": "3f33e09f7949a483230757bba9b3c5cbf1bad8a5a94f303b946ba622b9615935",
+      "bytes": 3886,
       "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -1730,8 +1730,8 @@
       "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/hydraulic-structures-ko.svg",
       "kind": "physical-concept",
       "usedBy": [],
-      "sha256": "bad6051928d0477fa5f80470b15c950d88fc1f05f53b11a8917dce6f6e00ea06",
-      "bytes": 3962,
+      "sha256": "705f533b1a2643a2068f47b7771e72d2a5dca64cdccba382da2621f4122cac61",
+      "bytes": 3834,
       "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -1744,8 +1744,8 @@
       "usedBy": [
         "index.html"
       ],
-      "sha256": "855fc66d291793cc76a1f20328e0bede34821523aaa18db902f9de71a69d6b47",
-      "bytes": 3477,
+      "sha256": "4d077dad4422400173d03639b909d5433bf9724c7a67ad3fe3a29770d7af07eb",
+      "bytes": 3371,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -1758,8 +1758,8 @@
       "usedBy": [
         "ko/index.html"
       ],
-      "sha256": "5e890fd13ceae550ec5d83f2ce742210c907a81943672b06c238eac5c5649c48",
-      "bytes": 3498,
+      "sha256": "5180b436afabb15310cc8e4a629c0f039480e12dd26299d37862bb729c6e7d79",
+      "bytes": 3370,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -1772,8 +1772,8 @@
       "usedBy": [
         "index.html"
       ],
-      "sha256": "0b54ae37f8e9ca05c7848171db1b3fedf5798f4a1bfba3a50af9636ec8751691",
-      "bytes": 3188,
+      "sha256": "8c44216c82804ba6847ee5f2d2e235ffd8671caee46a6c6ac94d8070f00b7541",
+      "bytes": 3088,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -1786,8 +1786,8 @@
       "usedBy": [
         "ko/index.html"
       ],
-      "sha256": "d92c81ec4e878400bedf7ce1d6e55e4970e8c70c3c26125d03f6ac45829c9af6",
-      "bytes": 3245,
+      "sha256": "deb1b0e21173e92154b244e4a26532e92d472e4acb8f32249fb82e8f9ec5004e",
+      "bytes": 3120,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -1798,8 +1798,8 @@
       "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/local-inertia-grid-en.svg",
       "kind": "numerical-architecture",
       "usedBy": [],
-      "sha256": "0b8fb150b880fcf8b0f3dc5600b0478c30c618b02ea4b7009fed8438cc4e7c9a",
-      "bytes": 5950,
+      "sha256": "58e115660c52b1b5af6fc7fd306d39ac840d842c0a6243e0babfd068a6217826",
+      "bytes": 5844,
       "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -1810,8 +1810,8 @@
       "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/local-inertia-grid-ko.svg",
       "kind": "numerical-architecture",
       "usedBy": [],
-      "sha256": "6ac7b3499d48c41728215a8a0c9a11b57cdcb5ac5228625c5ef847ebddcd90af",
-      "bytes": 6024,
+      "sha256": "10a735e4a6be9c6de0220b7ab89e63668575efae89c7705c0ec3d2266ad7339b",
+      "bytes": 5896,
       "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -1824,8 +1824,8 @@
       "usedBy": [
         "index.html"
       ],
-      "sha256": "51c1c090ca2fc4983db3c391c53fc0cad1565b99a6ee53dd138b0332ef29b9d2",
-      "bytes": 5026,
+      "sha256": "b4b3812cea1befee2f2c3c0d3501d1e7d89225e8d8a35ceeb9412cd2f4054293",
+      "bytes": 4920,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -1838,8 +1838,8 @@
       "usedBy": [
         "ko/index.html"
       ],
-      "sha256": "caffcf85c61a7c7385549914aae1ce8d4fa87b62f148cc31860371350d80a4e3",
-      "bytes": 5093,
+      "sha256": "a2c538617c707afe8d4234b3e8a1457dbf24f6bd1f3c2de43dcde75f1605fe78",
+      "bytes": 4965,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -1850,8 +1850,8 @@
       "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/parallel-execution-modes-en.svg",
       "kind": "numerical-architecture",
       "usedBy": [],
-      "sha256": "c91010bd1bee6bc4a12e23f3fd15f98387fd460587beefed3a4d4417db332692",
-      "bytes": 5702,
+      "sha256": "b3b8a3e15e726d029caad1497099a58d0ece645f6c6337d28be494640c12781e",
+      "bytes": 5596,
       "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -1862,8 +1862,8 @@
       "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/parallel-execution-modes-ko.svg",
       "kind": "numerical-architecture",
       "usedBy": [],
-      "sha256": "819c01c3efd0a187d1549fb1f92dc67974bfa370c385ea0b4337c025ef078285",
-      "bytes": 5730,
+      "sha256": "a708d112247727b48ec6775be0ec92bd88416e9ac7773506e86df92b2b537a91",
+      "bytes": 5602,
       "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -1876,8 +1876,8 @@
       "usedBy": [
         "index.html"
       ],
-      "sha256": "431b96f1e32ee08d1fd7c3b2323a2a29339b7ffc6f747d6b84c88750aa1239bf",
-      "bytes": 3326,
+      "sha256": "49a77168d15e4654d388ead4317bac2854c0fc98fc9bc6e49c15fefa0d971c73",
+      "bytes": 3220,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -1890,8 +1890,8 @@
       "usedBy": [
         "ko/index.html"
       ],
-      "sha256": "5228c4947a32ffe9ffbc1e931448f5d39efda8fd6a5de4aa2bac76774713da6d",
-      "bytes": 3393,
+      "sha256": "c380717852c7b4bbfae7768217c8dc5a93893ae3dd6fe46d8e045314803b5871",
+      "bytes": 3259,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -1902,8 +1902,8 @@
       "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/rainfall-spatial-forcing-en.svg",
       "kind": "physical-concept",
       "usedBy": [],
-      "sha256": "4142e82b2165d105c36fc1f926113fb5e0950c3596cb6b55055c7517a8aa8006",
-      "bytes": 6464,
+      "sha256": "289d0ae2825a8cc93f86484b497ddfed67382742297ba84b75321d7a44825976",
+      "bytes": 6358,
       "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -1914,8 +1914,8 @@
       "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/rainfall-spatial-forcing-ko.svg",
       "kind": "physical-concept",
       "usedBy": [],
-      "sha256": "287dddcfffb2fde982dc84d2a0858cbd6bc75e9391c1349c84c11876a2eac2b2",
-      "bytes": 6472,
+      "sha256": "dddbcd6cc056182e12872865c3c945702cbdc3a6ffb69b41f05f8633141840b4",
+      "bytes": 6344,
       "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -1926,8 +1926,8 @@
       "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/reservoir-operation-en.svg",
       "kind": "physical-concept",
       "usedBy": [],
-      "sha256": "94c0faa512e720c5b77fc4d3525d0e0aec44650a3bbb98b16f8ac705a64c7cc7",
-      "bytes": 4858,
+      "sha256": "c8516aea3053bc916c4082372dc256971f936a3e1cd3cedc0bd41550e1162d56",
+      "bytes": 4752,
       "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -1938,8 +1938,8 @@
       "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/reservoir-operation-ko.svg",
       "kind": "physical-concept",
       "usedBy": [],
-      "sha256": "fcd316586360248042e9f6455e43981e3b448c8cb5715e5a67668bd753d106ff",
-      "bytes": 4970,
+      "sha256": "fba66b2825ef433ee2a9d1e6ae27de9edbbc6e00c73e76b80c13ae6a6c09c92d",
+      "bytes": 4842,
       "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -1952,8 +1952,8 @@
       "usedBy": [
         "index.html"
       ],
-      "sha256": "3ab498556965db7e8242b7fa074da807eaca46bdf3698fdfb06500bfd8f5d31a",
-      "bytes": 5517,
+      "sha256": "d964efb3b1940f5bba6a9a2ac1a8eedea45882ce13f293a4cafc4532a3bae29c",
+      "bytes": 5411,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -1978,8 +1978,8 @@
       "usedBy": [
         "ko/index.html"
       ],
-      "sha256": "38e57be5e94bb252ea6e42352db72c013322b04ef8c7fdc5773396f9b85fe7bd",
-      "bytes": 5294,
+      "sha256": "ad23a1e96d076616d60edf5a76cb08b50a39d73765ae92d0a0975dfd23bdcb36",
+      "bytes": 5163,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -1992,8 +1992,8 @@
       "usedBy": [
         "index.html"
       ],
-      "sha256": "7c83cc8741b25ff6faf10ce9e4c6e7cb2a91ede4f527ff6edf9c25447e6d5128",
-      "bytes": 3642,
+      "sha256": "fa6c28e90570d17f99d1cb12a253717dfb1faa983b5ee19b9577c1bfe93f9f7c",
+      "bytes": 3536,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -2006,8 +2006,8 @@
       "usedBy": [
         "ko/index.html"
       ],
-      "sha256": "8a318589e1e72d5df5ab4cf8b1aedcb90b539c7554c930a7fc7d033f51b04fb5",
-      "bytes": 3701,
+      "sha256": "82ed7d4a2a9396707a29eda5d852e88d5081059444d16fa98f32ff700e84b5be",
+      "bytes": 3573,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -2018,8 +2018,8 @@
       "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/river-deep-storage-exchange-en.svg",
       "kind": "physical-concept",
       "usedBy": [],
-      "sha256": "14a3928dafad3f8b793a8f431ae7789bcf2db7363f22edf22b14d44f054fa371",
-      "bytes": 3839,
+      "sha256": "0a6c7790587673d22283a3bdc7193638ee8b49a30bdcded0071eddca574c36f3",
+      "bytes": 3733,
       "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -2030,8 +2030,8 @@
       "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/river-deep-storage-exchange-ko.svg",
       "kind": "physical-concept",
       "usedBy": [],
-      "sha256": "251c9ea50e5ec169e9e09c2b237b5082d590d598656b1a522e1ca850c01b84ab",
-      "bytes": 3802,
+      "sha256": "0a2ff6713890f180c505155c89b800ac8cbbe204b7076085e0e740ba2720a00e",
+      "bytes": 3674,
       "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -2042,8 +2042,8 @@
       "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/river-floodplain-coupling-en.svg",
       "kind": "physical-concept",
       "usedBy": [],
-      "sha256": "a63f977f111d53d9e73620691780aae757fcf9ec6e6b8331adacfd04a53573e3",
-      "bytes": 6257,
+      "sha256": "b3290d93f54dc493de6b0af3b902b0b0a2129f1b1d15ab3c884be214be0a8014",
+      "bytes": 6151,
       "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -2054,8 +2054,8 @@
       "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/river-floodplain-coupling-ko.svg",
       "kind": "physical-concept",
       "usedBy": [],
-      "sha256": "fc39bfc2e8cc87ad68854b70f07080466d0e4639051bb4c6b385eafa4f2d8018",
-      "bytes": 6247,
+      "sha256": "887ad5241296c0efd01b35c7a3e831fa174a5f0fb591da814e33d6f65f57184f",
+      "bytes": 6119,
       "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -2068,8 +2068,8 @@
       "usedBy": [
         "index.html"
       ],
-      "sha256": "f96c402bd526c9182e22c8579e14c6e209db5baa4479d75553316215aee002cc",
-      "bytes": 5479,
+      "sha256": "8d311887851acd8ff5c17603e7d0ea16a44cfc92ace29c4217e27d27b1fe062c",
+      "bytes": 5373,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -2082,8 +2082,8 @@
       "usedBy": [
         "ko/index.html"
       ],
-      "sha256": "71535956e469a35778978f68f8d802829801701031943616f32e5b6aa49ae5e6",
-      "bytes": 5457,
+      "sha256": "16c868f95ed5d164ecc44bca015f4c6b4118e69343e2f9fb2840a0b499f19b80",
+      "bytes": 5331,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -2134,8 +2134,8 @@
       "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/sediment-transport-pathways-en.svg",
       "kind": "physical-concept",
       "usedBy": [],
-      "sha256": "c52407a8b5f92df11e8bd7fcafe2bceacc21577a5623f2b4a8fe37c892917104",
-      "bytes": 4102,
+      "sha256": "8ce3128093ac6a0656ead3b48dff1e237fdb89848643bdb6b17860c5133d7256",
+      "bytes": 3996,
       "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -2146,8 +2146,8 @@
       "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/sediment-transport-pathways-ko.svg",
       "kind": "physical-concept",
       "usedBy": [],
-      "sha256": "25bfa1912b207092407fe5d345975dd51c6c1a6f7ca0748c3050fdf374e04c2e",
-      "bytes": 4148,
+      "sha256": "c373de8219183c67ab31487090fb21ef1f9be4f66280b09f21be81271e65f340",
+      "bytes": 4020,
       "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -2158,8 +2158,8 @@
       "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/separate-slope-domains-en.svg",
       "kind": "physical-concept",
       "usedBy": [],
-      "sha256": "ae441bffefcd2c19fea4cd4e7fe67e2c98e008b156bd71f8ecd67b609804717e",
-      "bytes": 3611,
+      "sha256": "4ab43d8f69197c9eec0f9274e649d40a1c68290ccc95e1395f6da801a46d76b1",
+      "bytes": 3505,
       "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -2170,8 +2170,8 @@
       "asset_path": "assets/diagrams/feature-reference-wave2-2026-09-19/separate-slope-domains-ko.svg",
       "kind": "physical-concept",
       "usedBy": [],
-      "sha256": "f60974675c6c534b4d2a7e3692d5f34d258544a2f4fe3e6e2feab3766958ecce",
-      "bytes": 3724,
+      "sha256": "86a735846ec0027b29a8de5588c0b4dc6f9c5af6d146afa7f72e2dad829a7df9",
+      "bytes": 3596,
       "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -2184,8 +2184,8 @@
       "usedBy": [
         "index.html"
       ],
-      "sha256": "a884e8a331897855f43dd37cd64d291da81c3b2c2f7622ea3374243a00b09b2a",
-      "bytes": 4804,
+      "sha256": "a47f2f423836362ca84c469f3982632b6ffebb1b9d651057b613fa5580911e30",
+      "bytes": 4698,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -2198,8 +2198,8 @@
       "usedBy": [
         "ko/index.html"
       ],
-      "sha256": "fe32353dd1a18a05dfd02131203eb3b3b722c412970b985037886fa03004c5d9",
-      "bytes": 4873,
+      "sha256": "a46b3884d411079b57a0166618f3b85183f565c4747d71fb36a9a5c11955e950",
+      "bytes": 4745,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -2212,8 +2212,8 @@
       "usedBy": [
         "index.html"
       ],
-      "sha256": "17a620100d3055962080c80cafbc92d171b2d1e98c88c4aec7b2387c3b8e4daf",
-      "bytes": 4669,
+      "sha256": "be0288d744eb853ac7bcdc3bf1f14619010e094400dbc5db123c746532fd8a5b",
+      "bytes": 4563,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -2226,8 +2226,8 @@
       "usedBy": [
         "ko/index.html"
       ],
-      "sha256": "2f67a95f09b62eda32206ab6dc351c9ca8e7a0c1f4c9203891e598ce006fb7b5",
-      "bytes": 4805,
+      "sha256": "975988253af22d0f60d12161b93eb7098c20b4419cf2c86ae379a21304ad14ce",
+      "bytes": 4677,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -2240,8 +2240,8 @@
       "usedBy": [
         "index.html"
       ],
-      "sha256": "0ade32084e4eb05a50fc9eb2cc03d657f4e54fb36306be7f3805bae550535018",
-      "bytes": 4263,
+      "sha256": "13be942950e0ac0139eb40889269dd48210879af054409d232bf5911e73a4064",
+      "bytes": 4157,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -2254,8 +2254,8 @@
       "usedBy": [
         "ko/index.html"
       ],
-      "sha256": "6138a492488f4acd68184abec55f77879d1b29753c09fc7be38e990cca857aac",
-      "bytes": 4321,
+      "sha256": "9a659639cf860058ce20167766345ea12092f410cfb7d31fd72152eb0c6ab5de",
+      "bytes": 4193,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -2268,8 +2268,8 @@
       "usedBy": [
         "index.html"
       ],
-      "sha256": "41c37c6f67d3fa485a4a256e0848aad9673f61ba15f102d54f161b1b883197b5",
-      "bytes": 2831,
+      "sha256": "cb1b2e8a43ad0420b61fd06c397eb22c8b4cda1f1f7934996daea46a72d2ba72",
+      "bytes": 2725,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -2282,8 +2282,8 @@
       "usedBy": [
         "ko/index.html"
       ],
-      "sha256": "42079d88e433675b38b0884f1f8992cd025d08567089e391b1fa0d3a8ce83ab6",
-      "bytes": 2913,
+      "sha256": "39eb9fd7fe10432d16d263ff42eaa5ac6887086c81967ea069b17a66fc95a27c",
+      "bytes": 2785,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -2296,8 +2296,8 @@
       "usedBy": [
         "index.html"
       ],
-      "sha256": "4b6261756157a73142b2456cb2950f5a3fe0d33e59aa31028507541ebac9ff8f",
-      "bytes": 4286,
+      "sha256": "1580cb2c2376e04d7da15d54a8df29c693104615cd9cb2099135a8ec8cef5f37",
+      "bytes": 4180,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -2310,8 +2310,8 @@
       "usedBy": [
         "ko/index.html"
       ],
-      "sha256": "2c0d5972716f4eee75be94dbb54c0ffc4a72f6ed1c17fdb418f6cd5e10483db2",
-      "bytes": 4371,
+      "sha256": "d48dd1d7974ec1b4dc609d13ad13756401b46e8e1b7612c4ad4967441653d6f8",
+      "bytes": 4247,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -2324,8 +2324,8 @@
       "usedBy": [
         "index.html"
       ],
-      "sha256": "184c31ad2ad6d9ba783439ba7d731bfd35ce3274069a4aaa2d29c8cde4ccd104",
-      "bytes": 8188,
+      "sha256": "9d1181ea7cc1ea0f367c53668114fb95ebd5000bd8df3e5dbe08915a68065aea",
+      "bytes": 8082,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -2338,8 +2338,8 @@
       "usedBy": [
         "ko/index.html"
       ],
-      "sha256": "f428594e617b63cf2626e652903a31fbc291324d89be78dace2699bacf27bd5f",
-      "bytes": 8226,
+      "sha256": "c7acd17000b4d6f0ee511545c2b5a2543ba20c1b1188af60ce1a0bc12eb0f21d",
+      "bytes": 8098,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -2380,8 +2380,8 @@
       "usedBy": [
         "index.html"
       ],
-      "sha256": "61775bf5f0f94b624d51f53be8c906b944256924f996c176724a1049e4eaa49f",
-      "bytes": 6555,
+      "sha256": "e51ac15d4059f45798266e00a0630426614ec8463aaff7050cc8a89991e6b021",
+      "bytes": 6449,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -2394,8 +2394,8 @@
       "usedBy": [
         "ko/index.html"
       ],
-      "sha256": "cc7d9b26d41045330269217b8397e99ccc6aedca5fd9e3694ed90d425588f709",
-      "bytes": 6658,
+      "sha256": "a59b13eff235f9f665115867178eebab2d7fe62b8b0a694c106f50d809f26bed",
+      "bytes": 6536,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -2408,8 +2408,8 @@
       "usedBy": [
         "index.html"
       ],
-      "sha256": "167712da7491f066cbe2067b99d71e2f2bc971b827db94353a6e52dc1b6a86ec",
-      "bytes": 2976,
+      "sha256": "2afe89ac1391c120d64df5ca154f6cae64e2b04b762e5e33ebe8805656218d2d",
+      "bytes": 2870,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -2422,8 +2422,8 @@
       "usedBy": [
         "ko/index.html"
       ],
-      "sha256": "9491df10f64ef0bdedf851bdee053a7fc41e9ee17a5452e82bc363398305c1a6",
-      "bytes": 3047,
+      "sha256": "f528f7f7d4022d3ac324515128a28eabf1d32efb0ed418d4bd6b2c7e346c452f",
+      "bytes": 2921,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -2436,8 +2436,8 @@
       "usedBy": [
         "index.html"
       ],
-      "sha256": "af29646f038ab0b24108b556769ba14ee650d2cb852ee2e6fcd94c15728475e6",
-      "bytes": 3801,
+      "sha256": "55ce172dbf4e3c7ced990ea1edbc668179e61a1d75fb3da93bd572e3a63eb844",
+      "bytes": 3695,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -2450,8 +2450,8 @@
       "usedBy": [
         "ko/index.html"
       ],
-      "sha256": "5e37beb2c12c800d19262dcd53f37e0869632f74d376927338e5aa900012167e",
-      "bytes": 3933,
+      "sha256": "620a1cafedd8cc8416ea707585a238c5d731e13d828e5a63a5c8c3557f534015",
+      "bytes": 3807,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -2464,8 +2464,8 @@
       "usedBy": [
         "index.html"
       ],
-      "sha256": "eb95bd185fb62ac42d6208857f4f5043e335db7349d8350e40d78caaa7a7c557",
-      "bytes": 6535,
+      "sha256": "3afc21f1630e96d16e8a2775c96232d9147f65fc085d46918dd1f773986e3573",
+      "bytes": 6431,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -2478,8 +2478,8 @@
       "usedBy": [
         "ko/index.html"
       ],
-      "sha256": "80aee7f01601337eb0c974cb52802669531eef433df2d28a303613c6a62de9db",
-      "bytes": 6611,
+      "sha256": "18defc2fcd6931cdb8cbd4ce8cf8859c774e81888209d53604cdb5933d3f12a9",
+      "bytes": 6485,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -2520,8 +2520,8 @@
       "usedBy": [
         "index.html"
       ],
-      "sha256": "96738cada313a6b86833a4682303dfc4fc0bfb9d49452a8e47ba112a2a5f85f9",
-      "bytes": 6509,
+      "sha256": "a6a2fbf82b599dcd71676bf89afd235112f37934a2676abea35ac13df4819200",
+      "bytes": 6403,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -2534,8 +2534,8 @@
       "usedBy": [
         "ko/index.html"
       ],
-      "sha256": "9f918ea24ce840107026509fa082f161dcef62346d9ad63950af74c515e93799",
-      "bytes": 6557,
+      "sha256": "2a6ab6ef9b705666216ebbddda332f815cfc082e97ead9dd83160c7f563df7a3",
+      "bytes": 6429,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -2606,8 +2606,8 @@
       "asset_path": "assets/diagrams/grid-water-cycle-en.svg",
       "kind": "physical-concept",
       "usedBy": [],
-      "sha256": "630b98a5a867ebcf192e6ae5193448a7cefd261b0626f60361ce8d08e7f2492b",
-      "bytes": 4916,
+      "sha256": "399d612dc77fc4fb0c23dc55814a7dec5594f2d0688dcb66869a87a91b66b46f",
+      "bytes": 4841,
       "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -2618,8 +2618,8 @@
       "asset_path": "assets/diagrams/grid-water-cycle-ko.svg",
       "kind": "physical-concept",
       "usedBy": [],
-      "sha256": "f1913e17be977e2cf0121986cedf1b3c83a7032bcebd1e98ec2952ba381dc73a",
-      "bytes": 5036,
+      "sha256": "75e2582580f7971703d08085c30daa73f41548990e7fad3ee4fa38bc28556f4b",
+      "bytes": 4944,
       "status": "retained-inactive-not-current-page",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -2632,8 +2632,8 @@
       "usedBy": [
         "index.html"
       ],
-      "sha256": "f588472937d3aa7c13c294b2c77b735669bb48b03ab21decf58cc48b3191aeec",
-      "bytes": 6372,
+      "sha256": "0cc335b693eecc717b624cd919a4c84770baf4859ffa017ffb6b8caeabc4bac0",
+      "bytes": 6310,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -2646,8 +2646,8 @@
       "usedBy": [
         "ko/index.html"
       ],
-      "sha256": "a1ec6404b7f0291bf4956a856c5ddd099324031a2269969fd1d590727875f331",
-      "bytes": 6471,
+      "sha256": "d1403abe91aa52f52fe862fe02788dd8d7f8487c2f0b33474439c4075d4404c3",
+      "bytes": 6400,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -2660,8 +2660,8 @@
       "usedBy": [
         "index.html"
       ],
-      "sha256": "f6b073821d0d6f65f222f13beda8cca307e67b23e6018a4cf594273e10583354",
-      "bytes": 7536,
+      "sha256": "27939d22804f7294efc2d617a58ff49a3a4a6801bcccc316280b39bfd7d95cde",
+      "bytes": 7533,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -2674,8 +2674,8 @@
       "usedBy": [
         "ko/index.html"
       ],
-      "sha256": "d9a43650b27e8335f504fe5c1ca9c334ca6605d90da827f0c42e6c09a2af952d",
-      "bytes": 7601,
+      "sha256": "80e81b5adfcfa48ac0a0554b8da3b78d164d586756ccdc77584f8915f2bd2a4e",
+      "bytes": 7625,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -2726,8 +2726,8 @@
       "usedBy": [
         "ko/index.html"
       ],
-      "sha256": "212c56a69b83c64cb94edbd5ec9c0e8e2953da7842e9ddde70348173ef534adb",
-      "bytes": 7894,
+      "sha256": "62520e646193a0f70f430679cf6c8c20711b5cf240e2bc5cd14ff7a75b952492",
+      "bytes": 7895,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -2740,8 +2740,8 @@
       "usedBy": [
         "index.html"
       ],
-      "sha256": "21daf9b50808e588c8131acb5c5198cc3b95884b9962e917221ba9cd227c7f09",
-      "bytes": 12570,
+      "sha256": "6cf42ccd450e14bd37aee7c7dbbcaabc83cdff48ed1941cbcc342944406c9607",
+      "bytes": 12568,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -2754,8 +2754,8 @@
       "usedBy": [
         "ko/index.html"
       ],
-      "sha256": "63a358f68a8206732dfd30d8d524e509312a8be938ba228c3af612b40b181c03",
-      "bytes": 12655,
+      "sha256": "cf5ddb541f996f218c3d4830577d84e8d24e3b8881c431ae9e99a17268688dc0",
+      "bytes": 12664,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
@@ -2788,7 +2788,7 @@
     {
       "conditions": "Scientific explanatory schematic; not a numerical or observational result",
       "caption": {
-        "ko": "완경사 하천의 아임계 흐름을 가정한 개념도. 기준 상태는 일정한 수심으로 단순화했다. 하류 수위가 상승하면 상류측에서도 수위가 높아질 수 있으며, 이 예에서는 흐름이 계속 하류를 향한다.",
+        "ko": "완경사 하천의 아임계 흐름을 가정한 개념도. 기준 상태는 일정한 수심으로 단순화했습니다. 하류 수위가 상승하면 상류측에서도 수위가 높아질 수 있으며, 이 예에서는 흐름이 계속 하류를 향합니다.",
         "en": "Schematic of subcritical flow on a mild slope. The reference profile assumes uniform depth. A higher downstream stage can raise upstream water levels while the river continues flowing downstream."
       },
       "resolution": {
@@ -2813,7 +2813,7 @@
     {
       "conditions": "Scientific explanatory schematic; not a numerical or observational result",
       "caption": {
-        "ko": "완경사 하천의 아임계 흐름을 가정한 개념도. 기준 상태는 일정한 수심으로 단순화했다. 하류 수위가 상승하면 상류측에서도 수위가 높아질 수 있으며, 이 예에서는 흐름이 계속 하류를 향한다.",
+        "ko": "완경사 하천의 아임계 흐름을 가정한 개념도. 기준 상태는 일정한 수심으로 단순화했습니다. 하류 수위가 상승하면 상류측에서도 수위가 높아질 수 있으며, 이 예에서는 흐름이 계속 하류를 향합니다.",
         "en": "Schematic of subcritical flow on a mild slope. The reference profile assumes uniform depth. A higher downstream stage can raise upstream water levels while the river continues flowing downstream."
       },
       "resolution": {
@@ -2828,8 +2828,8 @@
       "usedBy": [
         "ko/index.html"
       ],
-      "sha256": "2f5f88aed70a7e799df77b5a3703681cdaa149463bfc649d53bc832ecd3d9b86",
-      "bytes": 3404,
+      "sha256": "0a2ac1babd0b4f1e8712bb54790a06bc5df87dbe0896418112dafc4f40434ea9",
+      "bytes": 3410,
       "status": "current-public-illustration",
       "provenance": "2026-12-01 reviewed bilingual scientific schematic",
       "verification": "Original supplied asset byte identity verified; browser/layout checks separate from model validation",
@@ -2839,7 +2839,7 @@
       "conditions": "Scientific explanatory schematic; not a numerical or observational result",
       "caption": {
         "ko": "성층이 발달한 하구의 한 예로, 저염분 표층수는 바다 쪽으로 흐르고 고염분수는 하상을 따라 하천 쪽으로 들어옵니다. 실제 흐름과 성층은 하천 유량·조석·혼합에 따라 바뀝니다. 가로선은 고정 표고층의 경계이며 수면과 하상이 가르는 셀에서는 물이 찬 부분만 계산합니다. 색은 상대 염분을 뜻합니다.",
-        "en": "In this example of a stratified estuary, fresher water flows seaward near the surface and saltier water moves landward along the bed. River discharge, tides and mixing change this pattern. Horizontal grid lines mark fixed elevations. Cells intersected by the water surface or the bed contribute only their wetted volume. Colour indicates relative salinity."
+        "en": "In this example of a stratified estuary, fresher water flows seaward near the surface and saltier water moves landward along the bed. River discharge, tides and mixing change this pattern. Horizontal grid lines mark fixed elevations. Cells intersected by the water surface or the bed contribute only their wetted volume. Color indicates relative salinity."
       },
       "resolution": {
         "width": 820,
@@ -2864,7 +2864,7 @@
       "conditions": "Scientific explanatory schematic; not a numerical or observational result",
       "caption": {
         "ko": "성층이 발달한 하구의 한 예로, 저염분 표층수는 바다 쪽으로 흐르고 고염분수는 하상을 따라 하천 쪽으로 들어옵니다. 실제 흐름과 성층은 하천 유량·조석·혼합에 따라 바뀝니다. 가로선은 고정 표고층의 경계이며 수면과 하상이 가르는 셀에서는 물이 찬 부분만 계산합니다. 색은 상대 염분을 뜻합니다.",
-        "en": "In this example of a stratified estuary, fresher water flows seaward near the surface and saltier water moves landward along the bed. River discharge, tides and mixing change this pattern. Horizontal grid lines mark fixed elevations. Cells intersected by the water surface or the bed contribute only their wetted volume. Colour indicates relative salinity."
+        "en": "In this example of a stratified estuary, fresher water flows seaward near the surface and saltier water moves landward along the bed. River discharge, tides and mixing change this pattern. Horizontal grid lines mark fixed elevations. Cells intersected by the water surface or the bed contribute only their wetted volume. Color indicates relative salinity."
       },
       "resolution": {
         "width": 820,
@@ -2878,7 +2878,7 @@
       "usedBy": [
         "ko/index.html"
       ],
-      "sha256": "1e27443f0c245ae7b40ec3ded071fea04a5e62b1a50eed3c37285596580c82f9",
+      "sha256": "829fcb15411ea1ab6946113a59b837225042dd78cf75c6495c824f52b6d8dcf5",
       "bytes": 64116,
       "status": "current-public-illustration",
       "provenance": "2026-12-01 reviewed bilingual scientific schematic",
@@ -2888,7 +2888,7 @@
     {
       "conditions": "Scientific explanatory schematic; not a numerical or observational result",
       "caption": {
-        "ko": "기상자료로 FAO-56 Penman–Monteith 기준 증발산(ET₀)을 계산합니다. 그림은 토양 증발과 식생 증산의 두 경로를 예시합니다. 실제 증발산에는 토지피복·계절별 잎면적지수(LAI), 뿌리 깊이, 층별 수분상태가 반영됩니다. 그림 속 뿌리는 식생이 물을 이용하는 과정을 나타냅니다.",
+        "ko": "기상자료로 FAO-56 Penman–Monteith 기준 증발산(ET₀)을 계산합니다. 그림은 토양 증발과 식생 증산의 두 경로를 예시합니다. 실제 증발산에는 토지피복·계절별 잎면적지수(LAI), 뿌리 깊이, 층별 수분상태가 반영됩니다.",
         "en": "Meteorological inputs drive FAO-56 Penman–Monteith reference evapotranspiration (ET₀). The figure illustrates two pathways, soil evaporation and plant transpiration. Land cover, seasonal leaf area index (LAI), root depth and layer water availability inform actual evapotranspiration. The roots illustrate water uptake by vegetation."
       },
       "resolution": {
@@ -2913,7 +2913,7 @@
     {
       "conditions": "Scientific explanatory schematic; not a numerical or observational result",
       "caption": {
-        "ko": "기상자료로 FAO-56 Penman–Monteith 기준 증발산(ET₀)을 계산합니다. 그림은 토양 증발과 식생 증산의 두 경로를 예시합니다. 실제 증발산에는 토지피복·계절별 잎면적지수(LAI), 뿌리 깊이, 층별 수분상태가 반영됩니다. 그림 속 뿌리는 식생이 물을 이용하는 과정을 나타냅니다.",
+        "ko": "기상자료로 FAO-56 Penman–Monteith 기준 증발산(ET₀)을 계산합니다. 그림은 토양 증발과 식생 증산의 두 경로를 예시합니다. 실제 증발산에는 토지피복·계절별 잎면적지수(LAI), 뿌리 깊이, 층별 수분상태가 반영됩니다.",
         "en": "Meteorological inputs drive FAO-56 Penman–Monteith reference evapotranspiration (ET₀). The figure illustrates two pathways, soil evaporation and plant transpiration. Land cover, seasonal leaf area index (LAI), root depth and layer water availability inform actual evapotranspiration. The roots illustrate water uptake by vegetation."
       },
       "resolution": {
@@ -2928,8 +2928,8 @@
       "usedBy": [
         "ko/index.html"
       ],
-      "sha256": "ae2ae6719d9e647759daeebffa47e72a73c93b932bd7ff4f404fb062f34fb451",
-      "bytes": 8881,
+      "sha256": "db458058528e7aaf6645f214e1498e609cd4a02d6a6389879bceb779bf61fd74",
+      "bytes": 8887,
       "status": "current-public-illustration",
       "provenance": "2026-12-01 reviewed bilingual scientific schematic",
       "verification": "Original supplied asset byte identity verified; browser/layout checks separate from model validation",
@@ -2989,7 +2989,7 @@
       "conditions": "Scientific explanatory schematic; not a numerical or observational result",
       "caption": {
         "ko": "관측소 시계열은 역거리가중법(IDW)으로 격자에 배분합니다. 레이더 등 격자 강우는 공간 정합을 거치며, 두 입력 모두 시간간격·단위·결측을 확인합니다. 도식의 색은 예시입니다.",
-        "en": "Point rainfall series are mapped to model cells by inverse distance weighting (IDW). Gridded rainfall is spatially aligned. Check time interval, units and missing values for both. Colours are illustrative."
+        "en": "Point rainfall series are mapped to model cells by inverse distance weighting (IDW). Gridded rainfall is spatially aligned. Check time interval, units and missing values for both. Colors are illustrative."
       },
       "resolution": {
         "width": 760,
@@ -3014,7 +3014,7 @@
       "conditions": "Scientific explanatory schematic; not a numerical or observational result",
       "caption": {
         "ko": "관측소 시계열은 역거리가중법(IDW)으로 격자에 배분합니다. 레이더 등 격자 강우는 공간 정합을 거치며, 두 입력 모두 시간간격·단위·결측을 확인합니다. 도식의 색은 예시입니다.",
-        "en": "Point rainfall series are mapped to model cells by inverse distance weighting (IDW). Gridded rainfall is spatially aligned. Check time interval, units and missing values for both. Colours are illustrative."
+        "en": "Point rainfall series are mapped to model cells by inverse distance weighting (IDW). Gridded rainfall is spatially aligned. Check time interval, units and missing values for both. Colors are illustrative."
       },
       "resolution": {
         "width": 760,
@@ -3038,7 +3038,7 @@
     {
       "conditions": "Scientific explanatory schematic; not a numerical or observational result",
       "caption": {
-        "ko": "한 계산시간 동안 들어온 물의 체적에서 방류체적과 손실체적을 빼 저수량 변화를 구한다. 갱신된 저수량 V(m³)를 입력한 수위–저수량 관계에 대입해 저수위 H(m)를 얻는다. 유입량과 방류량 Q의 단위는 m³/s이다. 수문을 적용한 경우에는 상류 유효수두와 수문 수·폭·개도를 반영하고 개폐속도는 시간단계별 개도 변화를 제한한다. 환경유량·하류 허용유량 등의 운영 제약은 설정에 따라 적용된다.",
+        "ko": "한 계산시간 동안 들어온 물의 체적에서 방류체적과 손실체적을 빼 저수량 변화를 구합니다. 갱신된 저수량 V(m³)를 입력한 수위–저수량 관계에 대입해 저수위 H(m)를 구합니다. 유입량과 방류량 Q의 단위는 m³/s입니다. 수문을 적용한 경우에는 상류 유효수두와 수문 수·폭·개도를 반영하고 개폐속도는 시간단계별 개도 변화를 제한합니다. 환경유량·하류 허용유량 등의 운영 제약은 설정에 따라 적용합니다.",
         "en": "Over a time step, inflow volume minus released and lost volumes gives the storage change. The supplied stage–storage relation converts updated storage V (m³) to stage H (m). Inflow and release rates Q are in m³/s. In the gated path, the model uses upstream effective head, gate count, width and opening. Gate movement rate limits the opening change within a step. Operating constraints, such as environmental flows or downstream flow limits, apply when configured."
       },
       "resolution": {
@@ -3063,7 +3063,7 @@
     {
       "conditions": "Scientific explanatory schematic; not a numerical or observational result",
       "caption": {
-        "ko": "한 계산시간 동안 들어온 물의 체적에서 방류체적과 손실체적을 빼 저수량 변화를 구한다. 갱신된 저수량 V(m³)를 입력한 수위–저수량 관계에 대입해 저수위 H(m)를 얻는다. 유입량과 방류량 Q의 단위는 m³/s이다. 수문을 적용한 경우에는 상류 유효수두와 수문 수·폭·개도를 반영하고 개폐속도는 시간단계별 개도 변화를 제한한다. 환경유량·하류 허용유량 등의 운영 제약은 설정에 따라 적용된다.",
+        "ko": "한 계산시간 동안 들어온 물의 체적에서 방류체적과 손실체적을 빼 저수량 변화를 구합니다. 갱신된 저수량 V(m³)를 입력한 수위–저수량 관계에 대입해 저수위 H(m)를 구합니다. 유입량과 방류량 Q의 단위는 m³/s입니다. 수문을 적용한 경우에는 상류 유효수두와 수문 수·폭·개도를 반영하고 개폐속도는 시간단계별 개도 변화를 제한합니다. 환경유량·하류 허용유량 등의 운영 제약은 설정에 따라 적용합니다.",
         "en": "Over a time step, inflow volume minus released and lost volumes gives the storage change. The supplied stage–storage relation converts updated storage V (m³) to stage H (m). Inflow and release rates Q are in m³/s. In the gated path, the model uses upstream effective head, gate count, width and opening. Gate movement rate limits the opening change within a step. Operating constraints, such as environmental flows or downstream flow limits, apply when configured."
       },
       "resolution": {
@@ -3078,8 +3078,8 @@
       "usedBy": [
         "ko/index.html"
       ],
-      "sha256": "4aaf59b372697994a3aece5af8a2812fe8db823df6bbaff03cc8d94533af9d4d",
-      "bytes": 4364,
+      "sha256": "c189648a76e1d280c5f5a1f2eeeeba33c92844af3b36abece44a13ab6a85af26",
+      "bytes": 4373,
       "status": "current-public-illustration",
       "provenance": "2026-12-01 reviewed bilingual scientific schematic",
       "verification": "Original supplied asset byte identity verified; browser/layout checks separate from model validation",
@@ -3134,7 +3134,7 @@
     {
       "conditions": "AI-generated landscape illustration; not observed or simulated data",
       "caption": {
-        "ko": "산지에 남은 눈이 녹아 계곡 물길로 이어지는 봄철의 모습을 그린 창작 삽화입니다. 적설 저장과 융설의 계산 과정은 기존 기능 도식에서 확인할 수 있습니다.",
+        "ko": "산지에 남은 눈이 녹아 계곡 물길로 이어지는 봄철의 모습을 그린 창작 삽화입니다. 적설 저장과 융설의 계산 과정은 기능 도식에서 확인할 수 있습니다.",
         "en": "An original, AI-generated landscape illustration of spring snowmelt in a mountain catchment. The companion process diagram explains snow storage and melt in the model."
       },
       "resolution": {
@@ -3159,7 +3159,7 @@
     {
       "conditions": "AI-generated landscape illustration; not observed or simulated data",
       "caption": {
-        "ko": "산지에 남은 눈이 녹아 계곡 물길로 이어지는 봄철의 모습을 그린 창작 삽화입니다. 적설 저장과 융설의 계산 과정은 기존 기능 도식에서 확인할 수 있습니다.",
+        "ko": "산지에 남은 눈이 녹아 계곡 물길로 이어지는 봄철의 모습을 그린 창작 삽화입니다. 적설 저장과 융설의 계산 과정은 기능 도식에서 확인할 수 있습니다.",
         "en": "An original, AI-generated landscape illustration of spring snowmelt in a mountain catchment. The companion process diagram explains snow storage and melt in the model."
       },
       "resolution": {
@@ -3184,7 +3184,7 @@
     {
       "conditions": "Scientific explanatory schematic; not a numerical or observational result",
       "caption": {
-        "ko": "C층에서 침루한 물이 D층을 함양합니다. 하류 방향으로 D층 수위가 낮고 격자 간 전달이 활성화되면 이웃 D층으로 물이 이동합니다. D층의 지연 복류수는 C층으로 돌아온 뒤 C층 측방 유출로 하천에 기여합니다. 그림은 가능한 연결 경로를 나타내며, 각 교환량과 시점은 저장 상태와 설정에 따라 달라집니다. 선택형 심부 손실은 별도 수지 항목입니다.",
+        "ko": "C층에서 침루한 물이 D층을 함양합니다. 하류 방향으로 D층 수위가 낮고 격자 간 전달이 활성화되면 이웃 D층으로 물이 이동합니다. D층의 지연 복귀수는 C층으로 돌아온 뒤 C층 측방 유출로 하천에 기여합니다. 그림은 가능한 연결 경로를 나타내며, 각 교환량과 시점은 저장 상태와 설정에 따라 달라집니다. 선택형 심부 손실은 별도 수지 항목입니다.",
         "en": "Percolation from C recharges D. Where intercell transfer is enabled and the downstream head is lower, water can move into D in the neighbouring cell. Delayed return carries water from D to C. Lateral outflow from C then contributes to the stream. These are possible paths; the transfers and their timing depend on storage and settings. Optional deep loss is accounted for separately."
       },
       "resolution": {
@@ -3207,7 +3207,7 @@
     {
       "conditions": "Scientific explanatory schematic; not a numerical or observational result",
       "caption": {
-        "ko": "C층에서 침루한 물이 D층을 함양합니다. 하류 방향으로 D층 수위가 낮고 격자 간 전달이 활성화되면 이웃 D층으로 물이 이동합니다. D층의 지연 복류수는 C층으로 돌아온 뒤 C층 측방 유출로 하천에 기여합니다. 그림은 가능한 연결 경로를 나타내며, 각 교환량과 시점은 저장 상태와 설정에 따라 달라집니다. 선택형 심부 손실은 별도 수지 항목입니다.",
+        "ko": "C층에서 침루한 물이 D층을 함양합니다. 하류 방향으로 D층 수위가 낮고 격자 간 전달이 활성화되면 이웃 D층으로 물이 이동합니다. D층의 지연 복귀수는 C층으로 돌아온 뒤 C층 측방 유출로 하천에 기여합니다. 그림은 가능한 연결 경로를 나타내며, 각 교환량과 시점은 저장 상태와 설정에 따라 달라집니다. 선택형 심부 손실은 별도 수지 항목입니다.",
         "en": "Percolation from C recharges D. Where intercell transfer is enabled and the downstream head is lower, water can move into D in the neighbouring cell. Delayed return carries water from D to C. Lateral outflow from C then contributes to the stream. These are possible paths; the transfers and their timing depend on storage and settings. Optional deep loss is accounted for separately."
       },
       "resolution": {
@@ -3220,7 +3220,7 @@
       "asset_path": "assets/diagrams/visual-review-20261201/soil-layers-ko.svg",
       "kind": "physical-concept",
       "usedBy": [],
-      "sha256": "b6e8667a09b0276928b1fc6898288fbb02814d6713a817f86766f19c41c6e14a",
+      "sha256": "cdd3e7d91611e808672a3084fd907526421a23017dd7e194f089e0d269fb693e",
       "bytes": 8189,
       "status": "retained-inactive-not-current-page",
       "provenance": "2026-12-01 reviewed bilingual scientific schematic",
@@ -3230,8 +3230,8 @@
     {
       "conditions": "Scientific explanatory schematic; not a numerical or observational result",
       "caption": {
-        "ko": "강우·융설수의 일부는 지표로 흐르고, 일부는 토양에 침투합니다. 토양에 저장된 물은 증발산으로 대기에 돌아가거나 더 깊은 층으로 전달됩니다. C층에서 침루한 물이 D층을 함양합니다. 하류 방향으로 D층 수위가 낮고 격자 간 전달이 활성화되면 이웃 D층으로 물이 이동합니다. D층의 지연 복류수는 C층으로 돌아온 뒤 C층 측방 유출로 하천에 기여합니다. 그림은 가능한 연결 경로를 나타내며, 각 교환량과 시점은 저장 상태와 설정에 따라 달라집니다. 선택형 심부 손실은 별도 수지 항목입니다.",
-        "en": "Rain and meltwater can run off at the surface or enter the soil. Water stored in the soil can return to the atmosphere through evapotranspiration or percolate into deeper layers. Percolation from C recharges D. Where intercell transfer is enabled and the downstream head is lower, water can move into D in the neighbouring cell. Delayed return carries water from D to C. Lateral outflow from C then contributes to the stream. These are possible paths; the transfers and their timing depend on storage and settings. Optional deep loss is accounted for separately."
+        "ko": "강우·융설수의 일부는 지표로 흐르고, 일부는 토양에 침투합니다. 토양에 저장된 물은 증발산으로 대기에 돌아가거나 더 깊은 층으로 전달됩니다. C층에서 침루한 물이 D층을 함양합니다. 하류 방향으로 D층 수위가 낮고 격자 간 전달이 활성화되면 이웃 D층으로 물이 이동합니다. D층의 지연 복귀수는 C층으로 돌아온 뒤 C층 측방 유출로 하천에 기여합니다. 그림은 가능한 연결 경로를 나타내며, 각 교환량과 시점은 저장 상태와 설정에 따라 달라집니다. 선택형 심부 손실은 별도 수지 항목입니다.",
+        "en": "Rain and meltwater can run off at the surface or enter the soil. Water stored in the soil can return to the atmosphere through evapotranspiration or percolate into deeper layers. Percolation from C recharges D. Where intercell transfer is enabled and the downstream head is lower, water can move into D in the neighboring cell. Delayed return carries water from D to C. Lateral outflow from C then contributes to the stream. These are possible paths; the transfers and their timing depend on storage and settings. Optional deep loss is accounted for separately."
       },
       "resolution": {
         "width": 842,
@@ -3255,8 +3255,8 @@
     {
       "conditions": "Scientific explanatory schematic; not a numerical or observational result",
       "caption": {
-        "ko": "강우·융설수의 일부는 지표로 흐르고, 일부는 토양에 침투합니다. 토양에 저장된 물은 증발산으로 대기에 돌아가거나 더 깊은 층으로 전달됩니다. C층에서 침루한 물이 D층을 함양합니다. 하류 방향으로 D층 수위가 낮고 격자 간 전달이 활성화되면 이웃 D층으로 물이 이동합니다. D층의 지연 복류수는 C층으로 돌아온 뒤 C층 측방 유출로 하천에 기여합니다. 그림은 가능한 연결 경로를 나타내며, 각 교환량과 시점은 저장 상태와 설정에 따라 달라집니다. 선택형 심부 손실은 별도 수지 항목입니다.",
-        "en": "Rain and meltwater can run off at the surface or enter the soil. Water stored in the soil can return to the atmosphere through evapotranspiration or percolate into deeper layers. Percolation from C recharges D. Where intercell transfer is enabled and the downstream head is lower, water can move into D in the neighbouring cell. Delayed return carries water from D to C. Lateral outflow from C then contributes to the stream. These are possible paths; the transfers and their timing depend on storage and settings. Optional deep loss is accounted for separately."
+        "ko": "강우·융설수의 일부는 지표로 흐르고, 일부는 토양에 침투합니다. 토양에 저장된 물은 증발산으로 대기에 돌아가거나 더 깊은 층으로 전달됩니다. C층에서 침루한 물이 D층을 함양합니다. 하류 방향으로 D층 수위가 낮고 격자 간 전달이 활성화되면 이웃 D층으로 물이 이동합니다. D층의 지연 복귀수는 C층으로 돌아온 뒤 C층 측방 유출로 하천에 기여합니다. 그림은 가능한 연결 경로를 나타내며, 각 교환량과 시점은 저장 상태와 설정에 따라 달라집니다. 선택형 심부 손실은 별도 수지 항목입니다.",
+        "en": "Rain and meltwater can run off at the surface or enter the soil. Water stored in the soil can return to the atmosphere through evapotranspiration or percolate into deeper layers. Percolation from C recharges D. Where intercell transfer is enabled and the downstream head is lower, water can move into D in the neighboring cell. Delayed return carries water from D to C. Lateral outflow from C then contributes to the stream. These are possible paths; the transfers and their timing depend on storage and settings. Optional deep loss is accounted for separately."
       },
       "resolution": {
         "width": 842,
@@ -3270,12 +3270,922 @@
       "usedBy": [
         "ko/index.html"
       ],
-      "sha256": "d51837b095e5af9dbc07374532578254e97b385a5a22a9361409dc44e4371b04",
+      "sha256": "45a765568602e1b3d2a1cc8780215d6985b9b0e808920e7e91c7fc192cf8d242",
       "bytes": 9165,
       "status": "current-public-illustration",
       "provenance": "2026-12-01 reviewed bilingual scientific schematic",
       "verification": "Original supplied asset byte identity verified; browser/layout checks separate from model validation",
       "replacement": "Replace the independent source asset; update reviewed bilingual metadata, intrinsic dimensions and safety checksum where required."
+    },
+    {
+      "id": "assets-flow-banks-en-svg",
+      "asset_path": "assets/flow/banks-en.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "flow.html"
+      ],
+      "sha256": "6276508ec556bb11fc2adbe9ad92bf085617a9d675b18934f91e85deacae4a84",
+      "bytes": 2004,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-flow-banks-ko-svg",
+      "asset_path": "assets/flow/banks-ko.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "ko/flow.html"
+      ],
+      "sha256": "a63a83eebe8aa925c21c3ad108d4266e2199e9343b8cbd693ac29469fa48b06e",
+      "bytes": 2018,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-flow-cell-en-svg",
+      "asset_path": "assets/flow/cell-en.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "flow.html"
+      ],
+      "sha256": "a9b94b4e3d0163abc0fb68dd6d45fccb1b9ffbc00cd52192d1b899a4f3a5c5c8",
+      "bytes": 51398,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-flow-cell-ko-svg",
+      "asset_path": "assets/flow/cell-ko.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "ko/flow.html"
+      ],
+      "sha256": "57793f4329a39e558562bbe0fae09e68a8c241cd9fea01f6e4363bf10291a858",
+      "bytes": 51423,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-flow-channel-en-svg",
+      "asset_path": "assets/flow/channel-en.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "flow.html"
+      ],
+      "sha256": "9b0403f825dc8ad7dab1c4e60df736d5f77aa6298ff221a116758d9ab422b88b",
+      "bytes": 76341,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-flow-channel-ko-svg",
+      "asset_path": "assets/flow/channel-ko.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "ko/flow.html"
+      ],
+      "sha256": "30a9fe5bfac8ad2b8bb18b85e7a4402ce792a2e4a74a8941f0e5011ee469c5a1",
+      "bytes": 76372,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-flow-connections-en-svg",
+      "asset_path": "assets/flow/connections-en.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "flow.html"
+      ],
+      "sha256": "d0b56e5a5173c3bae6fa63a9fbb71ffd50450bcb095c56ac129744f98b26c54e",
+      "bytes": 5862,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-flow-connections-ko-svg",
+      "asset_path": "assets/flow/connections-ko.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "ko/flow.html"
+      ],
+      "sha256": "54fd69e559319522dc8626405a86b776b82069dff8712a3b3f8af18cdeb917ff",
+      "bytes": 5955,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-flow-hillslope-en-svg",
+      "asset_path": "assets/flow/hillslope-en.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "flow.html"
+      ],
+      "sha256": "26247ade7bcba3ce1228a1e7e3d8bda2641d733e6762bd178f6e99e6376e017a",
+      "bytes": 19485,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-flow-hillslope-ko-svg",
+      "asset_path": "assets/flow/hillslope-ko.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "ko/flow.html"
+      ],
+      "sha256": "8f4aad23fdf151a7cd836effffda29bff52d8aca45dcc2cdf2a93189ef09b4eb",
+      "bytes": 19494,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-flow-icon-182f060dd3-svg",
+      "asset_path": "assets/flow/icon-182f060dd3.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "flow.html",
+        "ko/flow.html"
+      ],
+      "sha256": "182f060dd3efc93e3e505733b61f93e6c91fe1179eefc2b05d2adff6a15ad1d4",
+      "bytes": 443,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-flow-icon-4222fa5346-svg",
+      "asset_path": "assets/flow/icon-4222fa5346.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "flow.html",
+        "ko/flow.html"
+      ],
+      "sha256": "4222fa53468fc1077b365c3d8f4a04c4929b6c0ae85b8028d9df0d1399b301bd",
+      "bytes": 486,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-flow-icon-4c07cdefa5-svg",
+      "asset_path": "assets/flow/icon-4c07cdefa5.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "flow.html",
+        "ko/flow.html"
+      ],
+      "sha256": "4c07cdefa5830915f184b02e5cfe02a84bce36777a77f92b5eedccbc56d00389",
+      "bytes": 1254,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-flow-icon-64174051aa-svg",
+      "asset_path": "assets/flow/icon-64174051aa.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "flow.html",
+        "ko/flow.html"
+      ],
+      "sha256": "64174051aa86fd3da9407ab6be6a535f268b49985be537a365c5355a17166fb5",
+      "bytes": 487,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-flow-icon-6634eb0773-svg",
+      "asset_path": "assets/flow/icon-6634eb0773.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "flow.html",
+        "ko/flow.html"
+      ],
+      "sha256": "6634eb0773e4ee9b032e9edfd9f0232c17a062488d5cb35fc0c6229377420eb1",
+      "bytes": 375,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-flow-icon-6842db44c5-svg",
+      "asset_path": "assets/flow/icon-6842db44c5.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "flow.html",
+        "ko/flow.html"
+      ],
+      "sha256": "6842db44c572b5ff0932fd02ea8a1f2f2ace83b8f6b9de5e9f2b9b2750f1ba66",
+      "bytes": 479,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-flow-icon-7c2165d4fb-svg",
+      "asset_path": "assets/flow/icon-7c2165d4fb.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "flow.html",
+        "ko/flow.html"
+      ],
+      "sha256": "7c2165d4fb70e65e3505cf13232ed1be02230e6095f3a6bd845caa6360f39a9e",
+      "bytes": 416,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-flow-icon-7d8a2d4f13-svg",
+      "asset_path": "assets/flow/icon-7d8a2d4f13.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "flow.html",
+        "ko/flow.html"
+      ],
+      "sha256": "7d8a2d4f1300595c6e1a5657d5b8f0d78aef35a65bb3b10b8b15519aa42edc5d",
+      "bytes": 561,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-flow-icon-d1a36ba436-svg",
+      "asset_path": "assets/flow/icon-d1a36ba436.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "flow.html",
+        "ko/flow.html"
+      ],
+      "sha256": "d1a36ba436d482736596307d0f92a8d8c7948f408d57bbed4388017a7e315598",
+      "bytes": 338,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-flow-icon-da90dad9b3-svg",
+      "asset_path": "assets/flow/icon-da90dad9b3.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "flow.html",
+        "ko/flow.html"
+      ],
+      "sha256": "da90dad9b3e86925355b9d3007e434c33940114c6829d4e44381fb9ca436702a",
+      "bytes": 423,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-flow-icon-e656bc9629-svg",
+      "asset_path": "assets/flow/icon-e656bc9629.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "flow.html",
+        "ko/flow.html"
+      ],
+      "sha256": "e656bc9629605ec639d84d3569cfed97d385d40bab9b120f69e1473d8f58e2d2",
+      "bytes": 342,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-flow-network-en-svg",
+      "asset_path": "assets/flow/network-en.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "flow.html"
+      ],
+      "sha256": "098210b869ad3e9bd85518cb8d3bf37edc820a0e293aaa39b12562e05cb23059",
+      "bytes": 5081,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-flow-network-ko-svg",
+      "asset_path": "assets/flow/network-ko.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "ko/flow.html"
+      ],
+      "sha256": "08f6a17de972d4c7ea74b6a03b845ab15345c0882e199634ceb01de0e4fe13db",
+      "bytes": 5133,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-flow-overflow-en-svg",
+      "asset_path": "assets/flow/overflow-en.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "flow.html"
+      ],
+      "sha256": "34c15a487485eb2375fc52be999bb1d0d43240acfc224d7f6985b2c65461cc29",
+      "bytes": 2309,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-flow-overflow-ko-svg",
+      "asset_path": "assets/flow/overflow-ko.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "ko/flow.html"
+      ],
+      "sha256": "8b37422df9bd50b7bb9ae803c0789f71cfcc81e9df19a45ea06c85c0fe34f760",
+      "bytes": 2336,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-flow-partition-en-svg",
+      "asset_path": "assets/flow/partition-en.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "flow.html"
+      ],
+      "sha256": "0a1c382b16ed08699dc681954488e919be4efe4eb29fecb5a2a86ad378fa15f3",
+      "bytes": 76029,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-flow-partition-ko-svg",
+      "asset_path": "assets/flow/partition-ko.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "ko/flow.html"
+      ],
+      "sha256": "781f0b2bc5c6fea484962e05831545d7305e79b9831414cd0362849c2ce9b40f",
+      "bytes": 76051,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-flow-release-0-en-svg",
+      "asset_path": "assets/flow/release-0-en.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "flow.html"
+      ],
+      "sha256": "f33bdaad67099cf94f15f3d12ec01603f64cc48ae564d9ded92004fd66f8d532",
+      "bytes": 5151,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-flow-release-0-ko-svg",
+      "asset_path": "assets/flow/release-0-ko.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "ko/flow.html"
+      ],
+      "sha256": "9641583749deb3ddbc91747546cb30edcc3e1f935f9b24700b6477c2c1219d08",
+      "bytes": 5190,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-flow-release-1-en-svg",
+      "asset_path": "assets/flow/release-1-en.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "flow.html"
+      ],
+      "sha256": "38f8121ec3715d72b8a853140c29fce59785c28435cc72df7a59eeaa10be1bf0",
+      "bytes": 5152,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-flow-release-1-ko-svg",
+      "asset_path": "assets/flow/release-1-ko.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "ko/flow.html"
+      ],
+      "sha256": "2ba9a177204acc3309896da3b9fb2093b776fcf651531f62cd107fd77535a4b6",
+      "bytes": 5191,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-flow-release-2-en-svg",
+      "asset_path": "assets/flow/release-2-en.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "flow.html"
+      ],
+      "sha256": "3be335f43e38260d62e13b4c2f7e9169b7d0c0f2975b60b384ca0686d0e06403",
+      "bytes": 5152,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-flow-release-2-ko-svg",
+      "asset_path": "assets/flow/release-2-ko.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "ko/flow.html"
+      ],
+      "sha256": "6b7fc838a953e54ce07ebfb8b2da330f90456c7067a127262c4c616cb9f7f115",
+      "bytes": 5191,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-flow-release-3-en-svg",
+      "asset_path": "assets/flow/release-3-en.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "flow.html"
+      ],
+      "sha256": "fb993ea8e71cdb3b6530a22a697c5f82f3fbe74adfdc371803605d09f2c28036",
+      "bytes": 5152,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-flow-release-3-ko-svg",
+      "asset_path": "assets/flow/release-3-ko.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "ko/flow.html"
+      ],
+      "sha256": "f734a717da3916a5d536dc641604657df5aef96576f802e6021ce24bb1429364",
+      "bytes": 5191,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-flow-release-4-en-svg",
+      "asset_path": "assets/flow/release-4-en.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "flow.html"
+      ],
+      "sha256": "e9118cbfc01ad7c79104e36f8f5dddfcc290078837534d9f44e17c9a8288766c",
+      "bytes": 5153,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-flow-release-4-ko-svg",
+      "asset_path": "assets/flow/release-4-ko.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "ko/flow.html"
+      ],
+      "sha256": "0b027348f9ad50590a6c7a412916850d2f2cad0bca2c185ddad5a9f288bf0cfd",
+      "bytes": 5192,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-flow-release-point-en-svg",
+      "asset_path": "assets/flow/release-point-en.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "flow.html"
+      ],
+      "sha256": "e71c05ff646c583aeb395960e2fd5476b8391b65416a0cb2f3f822f5608bcb8f",
+      "bytes": 73915,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-flow-release-point-ko-svg",
+      "asset_path": "assets/flow/release-point-ko.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "ko/flow.html"
+      ],
+      "sha256": "afbed6f4a38a6559d27d0e44b01714f4107bc683e034e392d08084e54afb9fa7",
+      "bytes": 73905,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-flow-resolution-en-svg",
+      "asset_path": "assets/flow/resolution-en.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "flow.html"
+      ],
+      "sha256": "ec07911c45f4ee0287c95fa0ba523f55e5a20e5fc47f1fb4ac429a09347c9d3e",
+      "bytes": 11073,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-flow-resolution-ko-svg",
+      "asset_path": "assets/flow/resolution-ko.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "ko/flow.html"
+      ],
+      "sha256": "82edf9f9a68734ca0e8d1a29fc0ccfa58e32e26f2124eb13f6473e7c945f1437",
+      "bytes": 11100,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-flow-return-en-svg",
+      "asset_path": "assets/flow/return-en.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "flow.html"
+      ],
+      "sha256": "4218bff9198a040a6f459ce2e1439ea8e2dc2536caff0b556a05e3dcbfbe00ad",
+      "bytes": 2307,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-flow-return-ko-svg",
+      "asset_path": "assets/flow/return-ko.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "ko/flow.html"
+      ],
+      "sha256": "0b369a25626f392f2b44117acb65992d3a8c3092aafa043b9ed05f375e5195b1",
+      "bytes": 2346,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-flow-routing-en-svg",
+      "asset_path": "assets/flow/routing-en.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "flow.html"
+      ],
+      "sha256": "e88e4fb657ec0c7b9b155ed21a7cba34b1327923ce7e6d6a916b6dfc87af9d07",
+      "bytes": 9218,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-flow-routing-ko-svg",
+      "asset_path": "assets/flow/routing-ko.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "ko/flow.html"
+      ],
+      "sha256": "428d78fd0a392a371126e98e6655b21e2b415d34eefacd491b0abd980d1e11af",
+      "bytes": 9194,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-flow-runoff-en-svg",
+      "asset_path": "assets/flow/runoff-en.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "flow.html"
+      ],
+      "sha256": "eca962578e46aaf19cf252604d0d092b809b41ac6b2051cea1e1cc3c9eeaac0d",
+      "bytes": 76695,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-flow-runoff-ko-svg",
+      "asset_path": "assets/flow/runoff-ko.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "ko/flow.html"
+      ],
+      "sha256": "0793654cc54f0197514d02655cbf1bfefeaeb0680f5a84fd8f0414dd5897d75b",
+      "bytes": 76729,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-flow-salinity-en-svg",
+      "asset_path": "assets/flow/salinity-en.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "flow.html"
+      ],
+      "sha256": "ad821c9bb31f90310a06973cbd45c422ed2572f72a3fc67753a1603d051ce3ff",
+      "bytes": 5850,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-flow-salinity-ko-svg",
+      "asset_path": "assets/flow/salinity-ko.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "ko/flow.html"
+      ],
+      "sha256": "1b35ab6d1416b88e622d666ea297c6ad74ba7b88973b4a9c5ab8fd97a3f15792",
+      "bytes": 5892,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-flow-temperature-en-svg",
+      "asset_path": "assets/flow/temperature-en.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "flow.html"
+      ],
+      "sha256": "58ff4c398c43bf2292c54b70e6e417e0c4e28430cd48851ae4d198808d460c1f",
+      "bytes": 6598,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-flow-temperature-ko-svg",
+      "asset_path": "assets/flow/temperature-ko.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "ko/flow.html"
+      ],
+      "sha256": "875041f2a3efec11cd4068bd283c5deb1cb33e1e698abeeadb43436b45271fdb",
+      "bytes": 6679,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-flow-tracer-0-en-svg",
+      "asset_path": "assets/flow/tracer-0-en.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "flow.html"
+      ],
+      "sha256": "b7b34af1d0e35333f54a9b6131a2f16f2116531da63158bbbdf4a118130da73b",
+      "bytes": 4803,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-flow-tracer-0-ko-svg",
+      "asset_path": "assets/flow/tracer-0-ko.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "ko/flow.html"
+      ],
+      "sha256": "fe1453c94ce69a5457b1758e99f4c04fa93273a017feb96124613befae083ade",
+      "bytes": 4883,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-flow-tracer-1-en-svg",
+      "asset_path": "assets/flow/tracer-1-en.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "flow.html"
+      ],
+      "sha256": "5c67c682c4207dbd21f3af00946e082b6eb8db9fa09dd1b4dc2ec39ec0429bd9",
+      "bytes": 5238,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-flow-tracer-1-ko-svg",
+      "asset_path": "assets/flow/tracer-1-ko.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "ko/flow.html"
+      ],
+      "sha256": "1e098cd5e3be2d4a97dc559a67b3708ca81cbd107a94e5e5fd9fd7a5a7a97dca",
+      "bytes": 5318,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-flow-tracer-2-en-svg",
+      "asset_path": "assets/flow/tracer-2-en.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "flow.html"
+      ],
+      "sha256": "02a9dc35c14b4c25cf2cf1e4d33e6c708b414353587153faeff15139b41003de",
+      "bytes": 5389,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-flow-tracer-2-ko-svg",
+      "asset_path": "assets/flow/tracer-2-ko.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "ko/flow.html"
+      ],
+      "sha256": "d6a8336dc8c9eac1d4cc95384e79ff111e45cfad68b4bc9f04196d4852cc5bdf",
+      "bytes": 5469,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-flow-tracer-3-en-svg",
+      "asset_path": "assets/flow/tracer-3-en.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "flow.html"
+      ],
+      "sha256": "f091824c166a7ce893801846b7c835ceead94d205037070f5fb243114c41eec1",
+      "bytes": 5445,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-flow-tracer-3-ko-svg",
+      "asset_path": "assets/flow/tracer-3-ko.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "ko/flow.html"
+      ],
+      "sha256": "5cea3d645def176d90dc9e3030d35a3d357f708ff0e07a3e5bd2919eccdc7c87",
+      "bytes": 5525,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-flow-tracer-4-en-svg",
+      "asset_path": "assets/flow/tracer-4-en.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "flow.html"
+      ],
+      "sha256": "3ff09b746702c9b381a0ee7e3f26238766ede33c8ad75885aed856aeee89f94c",
+      "bytes": 5501,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-flow-tracer-4-ko-svg",
+      "asset_path": "assets/flow/tracer-4-ko.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "ko/flow.html"
+      ],
+      "sha256": "86c362024351e9934393f9fae29810e7831293f586b73c49b170570e5be59a91",
+      "bytes": 5581,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-flow-transfer-en-svg",
+      "asset_path": "assets/flow/transfer-en.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "flow.html"
+      ],
+      "sha256": "ff7448181e774a4d6544eeed1f60ee40c7fae2fa0a669ae7e8c204e90813f4f5",
+      "bytes": 10771,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-flow-transfer-ko-svg",
+      "asset_path": "assets/flow/transfer-ko.svg",
+      "kind": "physical-concept",
+      "usedBy": [
+        "ko/flow.html"
+      ],
+      "sha256": "8d222f1781d6768b0e457f66b8f48c5ebf81308ce91f3784d2eac55dafe44325",
+      "bytes": 10782,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-flow-watershed-webp",
+      "asset_path": "assets/flow/watershed.webp",
+      "kind": "physical-concept",
+      "usedBy": [
+        "flow.html",
+        "index.html",
+        "ko/flow.html",
+        "ko/index.html"
+      ],
+      "sha256": "fd88d90934b03cf7943d9de850323738915a20837d38786a545d8a48eb5d4306",
+      "bytes": 467042,
+      "status": "current-public-illustration",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
     },
     {
       "id": "assets-kdrum-hero-overview-jpg",
@@ -3294,7 +4204,9 @@
       "asset_path": "assets/kdrum-symbol.png",
       "kind": "identity-or-navigation",
       "usedBy": [
+        "flow.html",
         "index.html",
+        "ko/flow.html",
         "ko/index.html",
         "media.html",
         "seo-kdrum.html"
@@ -3782,8 +4694,8 @@
       "asset_path": "assets/visuals/explainers/11-inputstudio.svg",
       "kind": "numerical-architecture",
       "usedBy": [],
-      "sha256": "ecef811e4d5da434d06071cc8739b9ca5b6c8f0bb6bbe6bc15c99b4915f5bb2a",
-      "bytes": 2493,
+      "sha256": "f02b56fbb6a39bc332c9511d52bc67a9f54907e58ef1cd651e7e0578d57e29d5",
+      "bytes": 2499,
       "status": "inactive-damaged-excluded-from-current-pages",
       "provenance": "Existing public illustration; historical labels do not establish current implementation",
       "verification": "Decode failed in full inventory; repair or replace before any reuse",
@@ -3862,21 +4774,6 @@
       "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
     },
     {
-      "id": "assets-visuals-kdrum-watershed-hero-HQ-jpg",
-      "asset_path": "assets/visuals/kdrum-watershed-hero-HQ.jpg",
-      "kind": "physical-concept",
-      "usedBy": [
-        "index.html",
-        "ko/index.html"
-      ],
-      "sha256": "6958cfcfba75d211c87ef692008ef4eb9b720b629c808ab0a2bb334040508c96",
-      "bytes": 382247,
-      "status": "current-public-illustration",
-      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
-      "verification": "Browser decode and layout audit; visual inspection recorded separately",
-      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
-    },
-    {
       "id": "assets-visuals-kdrum-watershed-hero-approved-jpg",
       "asset_path": "assets/visuals/kdrum-watershed-hero-approved.jpg",
       "kind": "physical-concept",
@@ -3886,6 +4783,18 @@
       "status": "inactive-damaged-excluded-from-current-pages",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Decode failed in full inventory; repair or replace before any reuse",
+      "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
+    },
+    {
+      "id": "assets-visuals-kdrum-watershed-hero-HQ-jpg",
+      "asset_path": "assets/visuals/kdrum-watershed-hero-HQ.jpg",
+      "kind": "physical-concept",
+      "usedBy": [],
+      "sha256": "6958cfcfba75d211c87ef692008ef4eb9b720b629c808ab0a2bb334040508c96",
+      "bytes": 382247,
+      "status": "retained-inactive-not-current-page",
+      "provenance": "Existing repository asset or deterministic reviewed diagram generator",
+      "verification": "Browser decode and layout audit; visual inspection recorded separately",
       "replacement": "Replace this independent file, preserve filename/viewBox, update bilingual caption and this register; generated SVGs also require editing their generator."
     },
     {
@@ -4675,7 +5584,7 @@
       "topic": "backwater",
       "kind": "physical-concept",
       "caption": {
-        "ko": "완경사 하천의 아임계 흐름을 가정한 개념도. 기준 상태는 일정한 수심으로 단순화했다. 하류 수위가 상승하면 상류측에서도 수위가 높아질 수 있으며, 이 예에서는 흐름이 계속 하류를 향한다.",
+        "ko": "완경사 하천의 아임계 흐름을 가정한 개념도. 기준 상태는 일정한 수심으로 단순화했습니다. 하류 수위가 상승하면 상류측에서도 수위가 높아질 수 있으며, 이 예에서는 흐름이 계속 하류를 향합니다.",
         "en": "Schematic of subcritical flow on a mild slope. The reference profile assumes uniform depth. A higher downstream stage can raise upstream water levels while the river continues flowing downstream."
       },
       "resolution": {
@@ -4691,7 +5600,7 @@
       "topic": "backwater",
       "kind": "physical-concept",
       "caption": {
-        "ko": "완경사 하천의 아임계 흐름을 가정한 개념도. 기준 상태는 일정한 수심으로 단순화했다. 하류 수위가 상승하면 상류측에서도 수위가 높아질 수 있으며, 이 예에서는 흐름이 계속 하류를 향한다.",
+        "ko": "완경사 하천의 아임계 흐름을 가정한 개념도. 기준 상태는 일정한 수심으로 단순화했습니다. 하류 수위가 상승하면 상류측에서도 수위가 높아질 수 있으며, 이 예에서는 흐름이 계속 하류를 향합니다.",
         "en": "Schematic of subcritical flow on a mild slope. The reference profile assumes uniform depth. A higher downstream stage can raise upstream water levels while the river continues flowing downstream."
       },
       "resolution": {
@@ -4708,7 +5617,7 @@
       "kind": "physical-concept",
       "caption": {
         "ko": "성층이 발달한 하구의 한 예로, 저염분 표층수는 바다 쪽으로 흐르고 고염분수는 하상을 따라 하천 쪽으로 들어옵니다. 실제 흐름과 성층은 하천 유량·조석·혼합에 따라 바뀝니다. 가로선은 고정 표고층의 경계이며 수면과 하상이 가르는 셀에서는 물이 찬 부분만 계산합니다. 색은 상대 염분을 뜻합니다.",
-        "en": "In this example of a stratified estuary, fresher water flows seaward near the surface and saltier water moves landward along the bed. River discharge, tides and mixing change this pattern. Horizontal grid lines mark fixed elevations. Cells intersected by the water surface or the bed contribute only their wetted volume. Colour indicates relative salinity."
+        "en": "In this example of a stratified estuary, fresher water flows seaward near the surface and saltier water moves landward along the bed. River discharge, tides and mixing change this pattern. Horizontal grid lines mark fixed elevations. Cells intersected by the water surface or the bed contribute only their wetted volume. Color indicates relative salinity."
       },
       "resolution": {
         "width": 820,
@@ -4724,7 +5633,7 @@
       "kind": "physical-concept",
       "caption": {
         "ko": "성층이 발달한 하구의 한 예로, 저염분 표층수는 바다 쪽으로 흐르고 고염분수는 하상을 따라 하천 쪽으로 들어옵니다. 실제 흐름과 성층은 하천 유량·조석·혼합에 따라 바뀝니다. 가로선은 고정 표고층의 경계이며 수면과 하상이 가르는 셀에서는 물이 찬 부분만 계산합니다. 색은 상대 염분을 뜻합니다.",
-        "en": "In this example of a stratified estuary, fresher water flows seaward near the surface and saltier water moves landward along the bed. River discharge, tides and mixing change this pattern. Horizontal grid lines mark fixed elevations. Cells intersected by the water surface or the bed contribute only their wetted volume. Colour indicates relative salinity."
+        "en": "In this example of a stratified estuary, fresher water flows seaward near the surface and saltier water moves landward along the bed. River discharge, tides and mixing change this pattern. Horizontal grid lines mark fixed elevations. Cells intersected by the water surface or the bed contribute only their wetted volume. Color indicates relative salinity."
       },
       "resolution": {
         "width": 820,
@@ -4739,7 +5648,7 @@
       "topic": "et",
       "kind": "physical-concept",
       "caption": {
-        "ko": "기상자료로 FAO-56 Penman–Monteith 기준 증발산(ET₀)을 계산합니다. 그림은 토양 증발과 식생 증산의 두 경로를 예시합니다. 실제 증발산에는 토지피복·계절별 잎면적지수(LAI), 뿌리 깊이, 층별 수분상태가 반영됩니다. 그림 속 뿌리는 식생이 물을 이용하는 과정을 나타냅니다.",
+        "ko": "기상자료로 FAO-56 Penman–Monteith 기준 증발산(ET₀)을 계산합니다. 그림은 토양 증발과 식생 증산의 두 경로를 예시합니다. 실제 증발산에는 토지피복·계절별 잎면적지수(LAI), 뿌리 깊이, 층별 수분상태가 반영됩니다.",
         "en": "Meteorological inputs drive FAO-56 Penman–Monteith reference evapotranspiration (ET₀). The figure illustrates two pathways, soil evaporation and plant transpiration. Land cover, seasonal leaf area index (LAI), root depth and layer water availability inform actual evapotranspiration. The roots illustrate water uptake by vegetation."
       },
       "resolution": {
@@ -4755,7 +5664,7 @@
       "topic": "et",
       "kind": "physical-concept",
       "caption": {
-        "ko": "기상자료로 FAO-56 Penman–Monteith 기준 증발산(ET₀)을 계산합니다. 그림은 토양 증발과 식생 증산의 두 경로를 예시합니다. 실제 증발산에는 토지피복·계절별 잎면적지수(LAI), 뿌리 깊이, 층별 수분상태가 반영됩니다. 그림 속 뿌리는 식생이 물을 이용하는 과정을 나타냅니다.",
+        "ko": "기상자료로 FAO-56 Penman–Monteith 기준 증발산(ET₀)을 계산합니다. 그림은 토양 증발과 식생 증산의 두 경로를 예시합니다. 실제 증발산에는 토지피복·계절별 잎면적지수(LAI), 뿌리 깊이, 층별 수분상태가 반영됩니다.",
         "en": "Meteorological inputs drive FAO-56 Penman–Monteith reference evapotranspiration (ET₀). The figure illustrates two pathways, soil evaporation and plant transpiration. Land cover, seasonal leaf area index (LAI), root depth and layer water availability inform actual evapotranspiration. The roots illustrate water uptake by vegetation."
       },
       "resolution": {
@@ -4804,7 +5713,7 @@
       "kind": "physical-concept",
       "caption": {
         "ko": "관측소 시계열은 역거리가중법(IDW)으로 격자에 배분합니다. 레이더 등 격자 강우는 공간 정합을 거치며, 두 입력 모두 시간간격·단위·결측을 확인합니다. 도식의 색은 예시입니다.",
-        "en": "Point rainfall series are mapped to model cells by inverse distance weighting (IDW). Gridded rainfall is spatially aligned. Check time interval, units and missing values for both. Colours are illustrative."
+        "en": "Point rainfall series are mapped to model cells by inverse distance weighting (IDW). Gridded rainfall is spatially aligned. Check time interval, units and missing values for both. Colors are illustrative."
       },
       "resolution": {
         "width": 760,
@@ -4820,7 +5729,7 @@
       "kind": "physical-concept",
       "caption": {
         "ko": "관측소 시계열은 역거리가중법(IDW)으로 격자에 배분합니다. 레이더 등 격자 강우는 공간 정합을 거치며, 두 입력 모두 시간간격·단위·결측을 확인합니다. 도식의 색은 예시입니다.",
-        "en": "Point rainfall series are mapped to model cells by inverse distance weighting (IDW). Gridded rainfall is spatially aligned. Check time interval, units and missing values for both. Colours are illustrative."
+        "en": "Point rainfall series are mapped to model cells by inverse distance weighting (IDW). Gridded rainfall is spatially aligned. Check time interval, units and missing values for both. Colors are illustrative."
       },
       "resolution": {
         "width": 760,
@@ -4835,7 +5744,7 @@
       "topic": "reservoir",
       "kind": "physical-concept",
       "caption": {
-        "ko": "한 계산시간 동안 들어온 물의 체적에서 방류체적과 손실체적을 빼 저수량 변화를 구한다. 갱신된 저수량 V(m³)를 입력한 수위–저수량 관계에 대입해 저수위 H(m)를 얻는다. 유입량과 방류량 Q의 단위는 m³/s이다. 수문을 적용한 경우에는 상류 유효수두와 수문 수·폭·개도를 반영하고 개폐속도는 시간단계별 개도 변화를 제한한다. 환경유량·하류 허용유량 등의 운영 제약은 설정에 따라 적용된다.",
+        "ko": "한 계산시간 동안 들어온 물의 체적에서 방류체적과 손실체적을 빼 저수량 변화를 구합니다. 갱신된 저수량 V(m³)를 입력한 수위–저수량 관계에 대입해 저수위 H(m)를 구합니다. 유입량과 방류량 Q의 단위는 m³/s입니다. 수문을 적용한 경우에는 상류 유효수두와 수문 수·폭·개도를 반영하고 개폐속도는 시간단계별 개도 변화를 제한합니다. 환경유량·하류 허용유량 등의 운영 제약은 설정에 따라 적용합니다.",
         "en": "Over a time step, inflow volume minus released and lost volumes gives the storage change. The supplied stage–storage relation converts updated storage V (m³) to stage H (m). Inflow and release rates Q are in m³/s. In the gated path, the model uses upstream effective head, gate count, width and opening. Gate movement rate limits the opening change within a step. Operating constraints, such as environmental flows or downstream flow limits, apply when configured."
       },
       "resolution": {
@@ -4851,7 +5760,7 @@
       "topic": "reservoir",
       "kind": "physical-concept",
       "caption": {
-        "ko": "한 계산시간 동안 들어온 물의 체적에서 방류체적과 손실체적을 빼 저수량 변화를 구한다. 갱신된 저수량 V(m³)를 입력한 수위–저수량 관계에 대입해 저수위 H(m)를 얻는다. 유입량과 방류량 Q의 단위는 m³/s이다. 수문을 적용한 경우에는 상류 유효수두와 수문 수·폭·개도를 반영하고 개폐속도는 시간단계별 개도 변화를 제한한다. 환경유량·하류 허용유량 등의 운영 제약은 설정에 따라 적용된다.",
+        "ko": "한 계산시간 동안 들어온 물의 체적에서 방류체적과 손실체적을 빼 저수량 변화를 구합니다. 갱신된 저수량 V(m³)를 입력한 수위–저수량 관계에 대입해 저수위 H(m)를 구합니다. 유입량과 방류량 Q의 단위는 m³/s입니다. 수문을 적용한 경우에는 상류 유효수두와 수문 수·폭·개도를 반영하고 개폐속도는 시간단계별 개도 변화를 제한합니다. 환경유량·하류 허용유량 등의 운영 제약은 설정에 따라 적용합니다.",
         "en": "Over a time step, inflow volume minus released and lost volumes gives the storage change. The supplied stage–storage relation converts updated storage V (m³) to stage H (m). Inflow and release rates Q are in m³/s. In the gated path, the model uses upstream effective head, gate count, width and opening. Gate movement rate limits the opening change within a step. Operating constraints, such as environmental flows or downstream flow limits, apply when configured."
       },
       "resolution": {
@@ -4867,7 +5776,7 @@
       "topic": "snow",
       "kind": "physical-concept",
       "caption": {
-        "ko": "산지에 남은 눈이 녹아 계곡 물길로 이어지는 봄철의 모습을 그린 창작 삽화입니다. 적설 저장과 융설의 계산 과정은 기존 기능 도식에서 확인할 수 있습니다.",
+        "ko": "산지에 남은 눈이 녹아 계곡 물길로 이어지는 봄철의 모습을 그린 창작 삽화입니다. 적설 저장과 융설의 계산 과정은 기능 도식에서 확인할 수 있습니다.",
         "en": "An original, AI-generated landscape illustration of spring snowmelt in a mountain catchment. The companion process diagram explains snow storage and melt in the model."
       },
       "resolution": {
@@ -4882,7 +5791,7 @@
       "topic": "snow",
       "kind": "physical-concept",
       "caption": {
-        "ko": "산지에 남은 눈이 녹아 계곡 물길로 이어지는 봄철의 모습을 그린 창작 삽화입니다. 적설 저장과 융설의 계산 과정은 기존 기능 도식에서 확인할 수 있습니다.",
+        "ko": "산지에 남은 눈이 녹아 계곡 물길로 이어지는 봄철의 모습을 그린 창작 삽화입니다. 적설 저장과 융설의 계산 과정은 기능 도식에서 확인할 수 있습니다.",
         "en": "An original, AI-generated landscape illustration of spring snowmelt in a mountain catchment. The companion process diagram explains snow storage and melt in the model."
       },
       "resolution": {
@@ -4897,8 +5806,8 @@
       "topic": "layers",
       "kind": "physical-concept",
       "caption": {
-        "ko": "강우·융설수의 일부는 지표로 흐르고, 일부는 토양에 침투합니다. 토양에 저장된 물은 증발산으로 대기에 돌아가거나 더 깊은 층으로 전달됩니다. C층에서 침루한 물이 D층을 함양합니다. 하류 방향으로 D층 수위가 낮고 격자 간 전달이 활성화되면 이웃 D층으로 물이 이동합니다. D층의 지연 복류수는 C층으로 돌아온 뒤 C층 측방 유출로 하천에 기여합니다. 그림은 가능한 연결 경로를 나타내며, 각 교환량과 시점은 저장 상태와 설정에 따라 달라집니다. 선택형 심부 손실은 별도 수지 항목입니다.",
-        "en": "Rain and meltwater can run off at the surface or enter the soil. Water stored in the soil can return to the atmosphere through evapotranspiration or percolate into deeper layers. Percolation from C recharges D. Where intercell transfer is enabled and the downstream head is lower, water can move into D in the neighbouring cell. Delayed return carries water from D to C. Lateral outflow from C then contributes to the stream. These are possible paths; the transfers and their timing depend on storage and settings. Optional deep loss is accounted for separately."
+        "ko": "강우·융설수의 일부는 지표로 흐르고, 일부는 토양에 침투합니다. 토양에 저장된 물은 증발산으로 대기에 돌아가거나 더 깊은 층으로 전달됩니다. C층에서 침루한 물이 D층을 함양합니다. 하류 방향으로 D층 수위가 낮고 격자 간 전달이 활성화되면 이웃 D층으로 물이 이동합니다. D층의 지연 복귀수는 C층으로 돌아온 뒤 C층 측방 유출로 하천에 기여합니다. 그림은 가능한 연결 경로를 나타내며, 각 교환량과 시점은 저장 상태와 설정에 따라 달라집니다. 선택형 심부 손실은 별도 수지 항목입니다.",
+        "en": "Rain and meltwater can run off at the surface or enter the soil. Water stored in the soil can return to the atmosphere through evapotranspiration or percolate into deeper layers. Percolation from C recharges D. Where intercell transfer is enabled and the downstream head is lower, water can move into D in the neighboring cell. Delayed return carries water from D to C. Lateral outflow from C then contributes to the stream. These are possible paths; the transfers and their timing depend on storage and settings. Optional deep loss is accounted for separately."
       },
       "resolution": {
         "width": 842,
@@ -4913,8 +5822,8 @@
       "topic": "layers",
       "kind": "physical-concept",
       "caption": {
-        "ko": "강우·융설수의 일부는 지표로 흐르고, 일부는 토양에 침투합니다. 토양에 저장된 물은 증발산으로 대기에 돌아가거나 더 깊은 층으로 전달됩니다. C층에서 침루한 물이 D층을 함양합니다. 하류 방향으로 D층 수위가 낮고 격자 간 전달이 활성화되면 이웃 D층으로 물이 이동합니다. D층의 지연 복류수는 C층으로 돌아온 뒤 C층 측방 유출로 하천에 기여합니다. 그림은 가능한 연결 경로를 나타내며, 각 교환량과 시점은 저장 상태와 설정에 따라 달라집니다. 선택형 심부 손실은 별도 수지 항목입니다.",
-        "en": "Rain and meltwater can run off at the surface or enter the soil. Water stored in the soil can return to the atmosphere through evapotranspiration or percolate into deeper layers. Percolation from C recharges D. Where intercell transfer is enabled and the downstream head is lower, water can move into D in the neighbouring cell. Delayed return carries water from D to C. Lateral outflow from C then contributes to the stream. These are possible paths; the transfers and their timing depend on storage and settings. Optional deep loss is accounted for separately."
+        "ko": "강우·융설수의 일부는 지표로 흐르고, 일부는 토양에 침투합니다. 토양에 저장된 물은 증발산으로 대기에 돌아가거나 더 깊은 층으로 전달됩니다. C층에서 침루한 물이 D층을 함양합니다. 하류 방향으로 D층 수위가 낮고 격자 간 전달이 활성화되면 이웃 D층으로 물이 이동합니다. D층의 지연 복귀수는 C층으로 돌아온 뒤 C층 측방 유출로 하천에 기여합니다. 그림은 가능한 연결 경로를 나타내며, 각 교환량과 시점은 저장 상태와 설정에 따라 달라집니다. 선택형 심부 손실은 별도 수지 항목입니다.",
+        "en": "Rain and meltwater can run off at the surface or enter the soil. Water stored in the soil can return to the atmosphere through evapotranspiration or percolate into deeper layers. Percolation from C recharges D. Where intercell transfer is enabled and the downstream head is lower, water can move into D in the neighboring cell. Delayed return carries water from D to C. Lateral outflow from C then contributes to the stream. These are possible paths; the transfers and their timing depend on storage and settings. Optional deep loss is accounted for separately."
       },
       "resolution": {
         "width": 842,
@@ -4929,7 +5838,7 @@
       "topic": "dam-arrivals",
       "kind": "physical-concept",
       "caption": {
-        "ko": "두 대안의 유입량과 초기 조건은 같고 B댐의 방류 시작 시각만 다릅니다. 각 막대의 시작과 끝은 방류수가 하류 지점에 도달하는 시간 범위를 나타냅니다. 실제 운영 대안을 비교할 때는 하도 추적으로 도달 시각과 홍수파의 감쇠를 계산하고, 하류 허용유량 초과 여부와 댐별 저류량 변화를 확인합니다.",
+        "ko": "두 대안의 유입량과 초기 조건은 같고 B댐의 방류 시작 시각만 다릅니다. 각 막대의 시작과 끝은 방류한 물이 하류 지점에 도달하는 시간 범위를 나타냅니다. 실제 운영 대안을 비교할 때는 하도 추적으로 도달 시각과 홍수파의 감쇠를 계산하고, 하류 허용유량 초과 여부와 댐별 저류량 변화를 확인합니다.",
         "en": "Conceptual comparison with common inflows and initial conditions. Only the release timing at B changes. Bars denote time windows. Actual scenarios compare routed arrival and attenuation, downstream exceedance and storage changes at each dam."
       },
       "resolution": {
@@ -4977,7 +5886,7 @@
       "topic": "dam-arrivals",
       "kind": "physical-concept",
       "caption": {
-        "ko": "두 대안의 유입량과 초기 조건은 같고 B댐의 방류 시작 시각만 다릅니다. 각 막대의 시작과 끝은 방류수가 하류 지점에 도달하는 시간 범위를 나타냅니다. 실제 운영 대안을 비교할 때는 하도 추적으로 도달 시각과 홍수파의 감쇠를 계산하고, 하류 허용유량 초과 여부와 댐별 저류량 변화를 확인합니다.",
+        "ko": "두 대안의 유입량과 초기 조건은 같고 B댐의 방류 시작 시각만 다릅니다. 각 막대의 시작과 끝은 방류한 물이 하류 지점에 도달하는 시간 범위를 나타냅니다. 실제 운영 대안을 비교할 때는 하도 추적으로 도달 시각과 홍수파의 감쇠를 계산하고, 하류 허용유량 초과 여부와 댐별 저류량 변화를 확인합니다.",
         "en": "Conceptual comparison with common inflows and initial conditions. Only the release timing at B changes. Bars denote time windows. Actual scenarios compare routed arrival and attenuation, downstream exceedance and storage changes at each dam."
       },
       "resolution": {
@@ -5170,7 +6079,7 @@
       "kind": "physical-concept",
       "caption": {
         "ko": "폭 1 m의 사면을 따라 흐르는 물을 나타냈습니다. 사면에 공급되는 물과 상류에서 들어오는 물, 하류로 빠져나가는 물의 양에 따라 저류수심이 변합니다. 사면 운동파는 이 수심과 단위폭 유량 q의 관계를 이용합니다.",
-        "en": "A one-metre strip illustrates discharge per unit width q. Supply and the difference between inflow and outflow change the stored depth."
+        "en": "A one-meter strip illustrates discharge per unit width q. Supply and the difference between inflow and outflow change the stored depth."
       },
       "resolution": {
         "width": 680,
@@ -5346,7 +6255,7 @@
       "kind": "physical-concept",
       "caption": {
         "ko": "폭 1 m의 사면을 따라 흐르는 물을 나타냈습니다. 사면에 공급되는 물과 상류에서 들어오는 물, 하류로 빠져나가는 물의 양에 따라 저류수심이 변합니다. 사면 운동파는 이 수심과 단위폭 유량 q의 관계를 이용합니다.",
-        "en": "A one-metre strip illustrates discharge per unit width q. Supply and the difference between inflow and outflow change the stored depth."
+        "en": "A one-meter strip illustrates discharge per unit width q. Supply and the difference between inflow and outflow change the stored depth."
       },
       "resolution": {
         "width": 680,
@@ -5758,5 +6667,10 @@
       "bytes": 467042,
       "sha256": "fd88d90934b03cf7943d9de850323738915a20837d38786a545d8a48eb5d4306"
     }
-  ]
+  ],
+  "resultDetail": {
+    "asset_path": "result-detail/estuary-salinity.html",
+    "source": "assets/results-20261130/estuary-research-salinity.png",
+    "purpose": "Select 24/48/72 h and full domain/estuary detail while preserving original image, scale, axes and original view; no new model run."
+  }
 }

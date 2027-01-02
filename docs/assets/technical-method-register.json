@@ -73,7 +73,7 @@
       "equationType": "existing-relationship",
       "algorithmKo": "시간축 대조·집계",
       "algorithmEn": "Timeline reconciliation and aggregation",
-      "scopeKo": "모의 종료시각 포함 여부와 중복시각 처리 기준을 동일하게 놓고 집계합니다.",
+      "scopeKo": "모의 종료시각 포함 여부와 중복시각 처리 기준을 통일해 집계합니다.",
       "scopeEn": "Use consistent end-time inclusion and duplicate-record conventions.",
       "subtopics": [],
       "verification": {
@@ -91,7 +91,7 @@
       "equationType": "not-applicable",
       "algorithmKo": "규칙 기반 입력 검증",
       "algorithmEn": "Rule-based input validation",
-      "scopeKo": "경고를 무조건 무시하거나 누락 지형을 임의로 채우지 않고, 원자료를 확인한 뒤 다시 점검합니다.",
+      "scopeKo": "경고를 무시하거나 누락된 지형을 임의로 채우지 말고, 원자료를 확인한 뒤 다시 점검하세요.",
       "scopeEn": "Resolve warnings using source evidence rather than inventing missing geometry, then repeat the checks.",
       "subtopics": [],
       "verification": {
@@ -103,13 +103,13 @@
     {
       "id": "ga",
       "titleKo": "Green-Ampt 침투",
-      "titleEn": "Green-Ampt infiltration",
+      "titleEn": "Green–Ampt infiltration",
       "status": "ESTABLISHED",
       "equation": "f_c = Kₛ [1 + ψf (θₛ − θᵢ) / F]",
       "equationType": "existing-relationship",
       "algorithmKo": "Green-Ampt 침투 및 수량 제한",
-      "algorithmEn": "Green-Ampt infiltration and water availability",
-      "scopeKo": "서로 다른 단위의 투수계수와 시간간격을 섞지 않습니다. 포화·불포화 조건 및 불투수면 설정을 함께 확인합니다.",
+      "algorithmEn": "Green–Ampt infiltration and water availability",
+      "scopeKo": "투수계수와 시간간격의 단위를 통일합니다. 포화·불포화 조건 및 불투수면 설정을 함께 확인합니다.",
       "scopeEn": "Keep conductivity and timestep units consistent and review saturation and impervious-area settings.",
       "subtopics": [],
       "verification": {
@@ -147,7 +147,7 @@
         {
           "ko": "지표 요지저류·배수",
           "en": "Surface depression storage and drainage",
-          "textKo": "선택형 지표저류는 유입을 저장한 뒤 용량 초과량을 넘기고 가용량 안에서 증발과 시간 지연 배수를 처리합니다. 고정 저류깊이와 동일한 물이 중복 배수되지 않도록 수지를 확인합니다.",
+          "textKo": "선택형 지표저류는 유입을 저장한 뒤 용량 초과량을 넘기고 가용량 안에서 증발과 시간 지연 배수를 처리합니다. 고정 저류깊이를 함께 쓸 때는 같은 물이 중복 배수되지 않는지 물수지를 확인합니다.",
           "textEn": "Optional surface storage accepts inflow, spills capacity excess and applies availability-limited evaporation and delayed drainage. Check the storage ledger to avoid counting the same water twice.",
           "equation": null
         },
@@ -192,7 +192,7 @@
       "equationType": "representative-relationship",
       "algorithmKo": "FAO-56 Penman–Monteith",
       "algorithmEn": "FAO-56 Penman–Monteith",
-      "scopeKo": "기상 수요식과 실제 수분 제한을 구분합니다. 물이 없는 층에서 증발산을 무제한 차감하지 않는지 물수지로 확인합니다.",
+      "scopeKo": "기상조건으로 구한 증발산 요구량과 토양수분에 의한 실제 제한을 구분합니다. 물이 없는 층에서 증발산을 무제한 차감하지 않는지 물수지로 확인합니다.",
       "scopeEn": "Distinguish the demand calculation from moisture limitation and check that extraction is consistent with layer water availability.",
       "subtopics": [],
       "verification": {
@@ -229,7 +229,7 @@
       "algorithmKo": "층별 열저항·열용량 / 보존형 현열수송 / 대기 열교환",
       "algorithmEn": "Layer heat resistance/capacity / conservative sensible-heat transport / atmospheric exchange",
       "scopeKo": "수온을 해석하기 전에 물수지 경고와 초기 온도 조건을 확인합니다. 연계 시험에서 물수지 경고가 발생했으며, 관측 수온에 대한 정확도는 별도 평가가 필요합니다.",
-      "scopeEn": "Check water balance warnings and initial temperatures before interpreting results. A coupled test raised a water balance warning. Temperature accuracy requires comparison with observations.",
+      "scopeEn": "One coupled test raised a water-balance warning, so check these warnings and the initial temperatures before interpreting results. Temperature accuracy requires comparison with observations.",
       "subtopics": [
         {
           "ko": "토양 열전도와 하천 현열수송",
@@ -248,14 +248,14 @@
         {
           "ko": "하천의 보존형 현열수송",
           "en": "Conservative river sensible-heat transport",
-          "textKo": "운동파·국부관성파·동역학파의 수락된 물 이동량을 이용해 현열 재고와 유입·유출을 연결합니다. 대기와의 선형 열교환을 포함하며 완전한 복사·잠열 수지와 구분합니다.",
+          "textKo": "운동파·국부관성파·동역학파의 확정된 물 이동량을 이용해 현열 저장량과 유입·유출을 연결합니다. 대기와의 선형 열교환을 포함하며 완전한 복사·잠열 수지와 구분합니다.",
           "textEn": "Accepted water transfers from kinematic, local-inertial and dynamic-wave routes link sensible-heat inventories to inflows/outflows. Linear atmospheric exchange is distinct from a complete radiative/latent heat budget.",
           "equation": "E = ρcVT; ΔE = E_in − E_out + E_air"
         },
         {
           "ko": "비동결 열전도와 수량 연계",
           "en": "Non-freezing conduction and water coupling",
-          "textKo": "토양층의 열용량과 층 사이 열저항으로 음해 삼대각 계를 풀고 수락된 물 이동의 현열을 반영합니다. 얼음·물 상변화의 잠열을 해석하는 동토 모형으로 소개하지 않습니다. 수량 보정에 따른 열 변화와 물리 열수지 잔차를 구분합니다.",
+          "textKo": "토양층의 열용량과 층 사이 열저항으로 음해 삼대각 계를 풀고 확정된 물 이동의 현열을 반영합니다. 얼음·물 상변화의 잠열을 해석하는 동토 모형은 아닙니다. 수량 보정에 따른 열 변화와 물리 열수지 잔차를 구분합니다.",
           "textEn": "Use layer heat capacity and interlayer resistance in an implicit tridiagonal solve, including sensible heat carried by accepted water transfers. This is not a freezing-soil latent-heat model. Distinguish heat associated with numerical water corrections from the physical heat residual.",
           "equation": null
         }
@@ -312,7 +312,7 @@
       "algorithmKo": "활성 저장량·저장비 기반 비선형 복귀",
       "algorithmEn": "Nonlinear active-storage and storage-ratio return",
       "scopeKo": "기존 D층을 새로 추가한 기능으로 설명하지 않습니다. 감수곡선과 장기 물수지를 함께 사용해 유역별 계수를 검토합니다.",
-      "scopeEn": "Do not treat the D layer itself as newly introduced. Assess basin-specific response using recession curves and long-term balance.",
+      "scopeEn": "The D layer itself is not new. Assess basin-specific response using recession curves and long-term balance.",
       "subtopics": [],
       "verification": {
         "sourceReview": "reviewed-at-method-family-level",
@@ -329,8 +329,8 @@
       "equationType": "existing-relationship",
       "algorithmKo": "경사 분리 및 연결 검사",
       "algorithmEn": "Separate slope assignment and connectivity checks",
-      "scopeKo": "표고 차이/거리로 계산한 경사가 무차원인지, 각도·백분율인지 구분합니다.",
-      "scopeEn": "Distinguish dimensionless elevation-drop/distance slope from degrees or percent slope.",
+      "scopeKo": "경사를 표고차÷거리의 무차원 값으로 입력했는지, 각도나 백분율로 입력했는지 확인합니다.",
+      "scopeEn": "Check whether slope was entered as a dimensionless drop/distance ratio or as degrees or percent.",
       "subtopics": [],
       "verification": {
         "sourceReview": "reviewed-at-method-family-level",
@@ -347,7 +347,7 @@
       "equationType": "source-checked-representative",
       "algorithmKo": "비선형 보존 잔차·Newton 보정 및 구간 제한 반복",
       "algorithmEn": "Nonlinear conservation residual with safeguarded Newton iteration",
-      "scopeKo": "침투에 의해 정해진 유출 생성과 운동파 전달을 구분하고, 완만한 배수 영향 구간의 수리해석 필요성을 검토합니다.",
+      "scopeKo": "침투 계산으로 결정되는 유출 발생과 운동파에 의한 전달을 구분합니다. 완경사로 배수위 영향을 받는 구간은 수리해석이 필요한지 검토합니다.",
       "scopeEn": "Separate runoff generation from routing and assess whether backwater-affected areas require a hydraulic solver.",
       "subtopics": [],
       "verification": {
@@ -431,7 +431,7 @@
     {
       "id": "wb-1d2d",
       "titleKo": "1D-2D 교환 물수지",
-      "titleEn": "1D-2D exchange water balance",
+      "titleEn": "1D–2D exchange water balance",
       "status": "COMPLETED",
       "equation": "ΔV₁D = −Vex,   ΔV₂D = +Vex;   ΔV₁D + ΔV₂D = 0",
       "equationType": "existing-relationship",
@@ -455,7 +455,7 @@
       "equationType": "not-applicable",
       "algorithmKo": "단계별 상태·시간 집계",
       "algorithmEn": "Stage/status/timing aggregation",
-      "scopeKo": "실제 총 소요시간과 반복·실패 시도가 포함된 개별 계산기 누적시간을 같은 지표로 비교하지 않습니다.",
+      "scopeKo": "실제 총 소요시간과 반복·실패 시도가 포함된 개별 계산 모듈의 누적시간을 같은 지표로 비교하지 않습니다.",
       "scopeEn": "Do not equate end-to-end elapsed time with cumulative solver timings that may include repeated or rejected trials.",
       "subtopics": [],
       "verification": {
@@ -545,7 +545,7 @@
       "equationType": "existing-relationship",
       "algorithmKo": "유한체적법 / HLLE / Backward Euler·TR-BDF2 / Newton 반복",
       "algorithmEn": "Finite volume / HLLE / Backward Euler and TR-BDF2 / Newton iteration",
-      "scopeKo": "행렬의 수렴 여부와 물수지 오차를 먼저 점검합니다. 수위와 유량의 정확도는 관측 시계열과 비교해 평가합니다.",
+      "scopeKo": "선형계·비선형 반복해의 수렴 여부와 물수지 오차를 먼저 점검합니다. 수위와 유량의 정확도는 관측 시계열과 비교해 평가합니다.",
       "scopeEn": "Check solver convergence and water balance first. Assess stage and discharge accuracy against observed time series.",
       "subtopics": [
         {
@@ -558,7 +558,7 @@
         {
           "ko": "음해 시간적분과 비선형 수렴",
           "en": "Implicit integration and nonlinear convergence",
-          "textKo": "후방 오일러법과 TR-BDF2의 각 단계에서 보존 잔차를 구성하고 Newton 반복으로 상태를 보정합니다. 잔차와 선형계 풀이의 수렴을 검사하며 시간간격 민감도와 관측 정확도는 별도입니다.",
+          "textKo": "후방 오일러법과 TR-BDF2의 각 단계에서 보존 잔차를 구성하고 Newton 반복으로 상태를 보정합니다. 잔차와 선형계 풀이의 수렴을 검사하며 시간간격 민감도와 관측 정확도는 따로 확인합니다.",
           "textEn": "Backward Euler and TR-BDF2 form conservation residuals at each stage and correct the state with Newton iterations. Residual and linear-solve convergence are checked separately from timestep sensitivity and observational accuracy.",
           "equation": "J δX = −R(X)"
         },
@@ -638,13 +638,13 @@
       "equationType": "existing-relationship",
       "algorithmKo": "저수지 연속식·수위 역산",
       "algorithmEn": "Reservoir continuity and stage inversion",
-      "scopeKo": "방류 변화율의 단위 (m³/s)/h와 계산시간을 맞추고, 운영 모의 결과를 실제 시설의 자동 제어 명령으로 사용하지 않습니다.",
+      "scopeKo": "방류 변화율의 단위 (m³/s)/h를 계산시간 간격과 맞춰야 합니다. 운영 모의 결과는 실제 시설의 자동 제어 명령으로 사용할 수 없습니다.",
       "scopeEn": "Align release-ramp units [(m³/s)/h] with timestep; simulated operations are not direct control commands to real infrastructure.",
       "subtopics": [
         {
           "ko": "수문 개도·수위–저수량",
           "en": "Gate opening and stage–storage inversion",
-          "textKo": "저수지 수문 방류는 수문 수·폭·개도와 유효 수두를 이용하며 개폐속도로 한 시간단계의 개도 변화를 제한합니다. 저장량에서 수위를 역산하는 관계는 입력 형식에 따릅니다. 저수지 수문의 상류 수두식과 양측 수위를 사용하는 하천 구조물식을 혼용하지 않습니다.",
+          "textKo": "저수지 수문 방류는 수문 수·폭·개도와 유효 수두를 이용하며 개폐속도로 한 시간단계의 개도 변화를 제한합니다. 저장량에서 수위를 역산하는 관계는 입력 형식에 따릅니다. 저수지 수문에는 상류 수두식을 적용하며, 양측 수위를 사용하는 하천 구조물식과 구분합니다.",
           "textEn": "Reservoir gate release depends on gate count, width, opening and effective head; movement rate limits opening changes per step. Storage-to-stage inversion follows the supplied relation. Do not interchange the reservoir upstream-head law with river-structure laws based on stages on both sides.",
           "equation": null
         }
@@ -670,15 +670,15 @@
         {
           "ko": "규칙 기반 방류·간략화 운영 계산",
           "en": "Rule-based release and reduced-order operations",
-          "textKo": "저수지 상태와 방류 후보에 대한 간략화 계산 경로를 포함합니다. 실제 운영 정책·최적화 가중치는 공개하지 않고 지원 범위와 검증은 별도로 판단합니다.",
-          "textEn": "Reduced-order calculation paths evaluate reservoir states and release candidates. Operational policies and optimization weights are excluded from publication; support and validation are separate.",
+          "textKo": "저수지 상태와 방류 후보를 이용하는 간략화 계산 경로가 있습니다. 실제 운영 정책과 최적화 가중치는 공개하지 않으며, 지원 범위와 검증은 별도로 확인해야 합니다.",
+          "textEn": "Reduced-order calculation paths evaluate reservoir states and release candidates. Operating policies and optimization weights are not published. Availability of a calculation path does not mean it has been validated.",
           "equation": null
         },
         {
           "ko": "하류 제약 및 예측 구분",
           "en": "Downstream constraints and forecast scope",
-          "textKo": "하류 관리지점에 도달하는 유량과 허용량을 비교하여 방류 후보를 제한합니다. 준비시간과 비상 수위 등 조건에 따른 예외·우선순위를 확인합니다. 시나리오 추천은 실제 시설의 자동운영 인증이나 운영 지시가 아닙니다.",
-          "textEn": "Compare arriving flow with limits at downstream control points when restricting release candidates. Check exceptions and priorities associated with lead time and emergency stage. A scenario recommendation is neither certified automatic operation nor an instruction to operate a facility.",
+          "textKo": "하류 관리지점에 도달하는 유량과 허용량을 비교하여 방류 후보를 제한합니다. 준비시간과 비상 수위 등 조건에 따른 예외·우선순위를 확인합니다. 추천 시나리오는 실제 시설의 운영 지시로 사용할 수 없으며, 자동운영 인증을 받은 것도 아닙니다.",
+          "textEn": "Compare arriving flow with limits at downstream control points when restricting release candidates. Check exceptions and priorities associated with lead time and emergency stage. A recommended scenario is not a certified automatic operation or an operating instruction.",
           "equation": null
         }
       ],
@@ -703,7 +703,7 @@
         {
           "ko": "다수 댐 연계·목적 평가",
           "en": "Multi-dam routing and objective evaluation",
-          "textKo": "같은 초기상태·유입·평가기간으로 대안을 구성하고 관리지점 유량, 방류 변화, 저류 및 제약 초과를 비교합니다. 목적함수는 평가 기준을 조합하는 역할이며 실제 가중치·시설별 규칙은 공개하지 않습니다. 후보 선택식은 개념 관계입니다.",
+          "textKo": "같은 초기상태·유입·평가기간으로 대안을 구성하고 관리지점 유량, 방류 변화, 저류 및 제약 초과를 비교합니다. 목적함수는 여러 평가 기준을 조합합니다. 후보 선택식은 개념을 나타낸 것입니다.",
           "textEn": "Use the same initial state, inflows and evaluation horizon to compare control-point flow, release changes, storage and constraint exceedance. The objective combines evaluation criteria; actual weights and facility rules are not public. The candidate-selection formula is conceptual.",
           "equation": null
         }
@@ -717,14 +717,14 @@
     {
       "id": "coupling",
       "titleKo": "양방향 1D-2D 연계",
-      "titleEn": "Bidirectional 1D-2D coupling",
+      "titleEn": "Bidirectional 1D–2D coupling",
       "status": "COMPLETED",
       "equation": "Vex = ∫ Qex dt;   ΔVriver = −Vex;   ΔVflood = +Vex",
       "equationType": "existing-relationship",
       "algorithmKo": "수위차 기반 교환 및 보존형 연계",
       "algorithmEn": "Head-based exchange and conservative coupling",
-      "scopeKo": "연결 위치·제방고·단면·DEM 수직기준이 맞아야 합니다. 같은 물의 양이 교환되는 것과 두 영역의 운동량을 완전 보존하는 것은 다릅니다. 최신 1D 동역학파–Full SWE 양방향 연계는 향후 확장 범위입니다.",
-      "scopeEn": "Match interface location, crest and section/DEM datums. Equal exchanged water volume does not imply complete coupled momentum conservation. Latest 1D dynamic-wave–Full SWE bilateral coupling remains a future extension.",
+      "scopeKo": "연결 위치·제방고·단면·DEM 수직기준이 맞아야 합니다. 교환 체적이 보존되더라도 두 영역의 운동량까지 완전히 보존되는 것은 아닙니다. 1D 동역학파–Full SWE 양방향 연계는 향후 확장 범위입니다.",
+      "scopeEn": "Match interface location, crest and section/DEM datums. Equal exchanged water volume does not imply complete coupled momentum conservation. Latest 1D dynamic-wave–Full SWE two-way coupling remains a future extension.",
       "subtopics": [],
       "verification": {
         "sourceReview": "reviewed-at-method-family-level",
@@ -735,13 +735,13 @@
     {
       "id": "local-inertia",
       "titleKo": "2D 국부관성(Local Inertia) 범람",
-      "titleEn": "2D Local-Inertia floodplain analysis",
+      "titleEn": "2D local-inertial floodplain analysis",
       "status": "COMPLETED",
       "equation": "∂q/∂t + gh ∂η/∂x + g n² q|q|/h⁷ᐟ³ = 0",
       "equationType": "existing-relationship",
       "algorithmKo": "국부관성·반음해 마찰",
       "algorithmEn": "Local inertia and semi-implicit friction",
-      "scopeKo": "유속과 급변류 영향이 큰 구간은 국부관성 가정의 적합성을 검토합니다. 최소수심·조도·시간간격에 대한 민감도와 물수지를 함께 봅니다.",
+      "scopeKo": "유속과 급변류 영향이 큰 구간은 국부관성 가정이 적합한지 검토해야 합니다. 최소수심·조도·시간간격에 대한 민감도와 물수지를 함께 확인합니다.",
       "scopeEn": "Assess local-inertial assumptions where advection or rapid transitions matter, together with wet/dry, roughness, timestep sensitivity and balance.",
       "subtopics": [],
       "verification": {
@@ -773,13 +773,13 @@
           "ko": "선택형 Riemann 경계 해법",
           "en": "Selectable Riemann interface solvers",
           "textKo": "HLL, HLLC 및 HLLC-Hybrid 계산 경로가 구현되어 있습니다. Hybrid는 면 상태에 따라 HLL 또는 HLLC를 선택합니다. 실제 지원 격자·경계·연계 조합은 별도 확인합니다.",
-          "textEn": "HLL, HLLC and HLLC-Hybrid flux paths are implemented. The hybrid selects HLL or HLLC according to interface conditions; supported grid, boundary and coupling combinations remain scoped.",
+          "textEn": "HLL, HLLC and HLLC-Hybrid flux paths are implemented. The hybrid selects HLL or HLLC according to interface conditions; only certain grid, boundary and coupling combinations are supported.",
           "equation": null
         },
         {
           "ko": "공간·시간 차수의 적용 조건",
           "en": "Conditions for spatial and temporal order",
-          "textKo": "지원되는 경로에서 1차 또는 제한된 선형 재구성과 Euler 또는 2단계 RK2를 선택합니다. 2차 공간 재구성은 2차 시간적분과 함께 사용하며, 세부격자 수리·일부 블록 및 추적자 경로에는 1차 공간·시간 제한이 있습니다. 모든 옵션 조합을 2차 해법으로 설명하지 않습니다.",
+          "textKo": "지원되는 경로에서 1차 또는 제한된 선형 재구성과 Euler 또는 2단계 RK2를 선택합니다. 2차 공간 재구성은 2차 시간적분과 함께 사용하며, 세부격자 수리·일부 블록 및 추적자 경로에는 1차 공간·시간 제한이 있습니다. 따라서 옵션 조합에 따라서는 2차 정확도가 아닙니다.",
           "textEn": "Supported paths select first-order or limited linear reconstruction and Euler or two-stage RK2. Second-order reconstruction requires second-order time integration; subgrid hydraulics and some block/tracer paths remain restricted to first order in space and time. Not every option combination supports second order.",
           "equation": null
         }
@@ -817,21 +817,21 @@
       "equationType": "existing-relationship",
       "algorithmKo": "소스·싱크 및 선택형 수송",
       "algorithmEn": "Sources/sinks and selectable transport",
-      "scopeKo": "하천을 통한 유입과 같은 강우를 2D에 중복 투입하지 않습니다. 입자 개수·위치를 수질 반응농도로 해석하지 않습니다.",
+      "scopeKo": "하천을 통한 유입에 포함된 강우를 2D에 중복 투입하지 않아야 합니다. 입자 개수·위치는 수질 반응 농도로 해석할 수 없습니다.",
       "scopeEn": "Avoid double counting water already entering via the river; particle positions/counts are not reactive water-quality concentrations.",
       "subtopics": [
         {
           "ko": "입자 추적",
           "en": "Particle tracking",
-          "textKo": "Full SWE 계열의 선택형 입자 상태·이동 구현이 존재합니다. 활성 호출 경로 및 실유역 검증은 아직 별도 확인 대상이며 일반적인 지원 완료로 표시하지 않습니다.",
-          "textEn": "Selectable particle-state and movement implementation exists in the Full SWE family; active dispatch and field validation require further confirmation.",
+          "textKo": "Full SWE 계열에는 선택형 입자 상태·이동 기능이 구현돼 있습니다. 실행 중 호출 경로와 실유역 검증은 아직 확인 중이므로 일반 지원 완료 기능은 아닙니다.",
+          "textEn": "Selectable particle states and movement are implemented in the Full SWE family; activation in integrated runs and field validation still need confirmation.",
           "equation": null
         },
         {
           "ko": "입자추적과 농도 수송",
           "en": "Particle tracking versus concentration transport",
-          "textKo": "입자 모듈은 유속 보간과 중간점 이동, 마름·젖음에 따른 정지·재이동 등 선택 조건을 처리합니다. 입자 계산 루프의 존재와 통합 launcher 활성화를 구분하며 실유역 정확도는 미검증입니다.",
-          "textEn": "The particle module includes interpolated-velocity midpoint movement and selectable wet/dry stranding/reactivation. Distinguish the particle computation loop from integrated launcher activation; field accuracy is unverified.",
+          "textKo": "입자 모듈은 유속 보간과 중간점 이동, 마름·젖음에 따른 정지·재이동 등 선택 조건을 처리합니다. 입자 계산 기능은 구현돼 있으나 통합 실행기에서의 활성화는 별도이며, 실유역 정확도는 검증하지 않았습니다.",
+          "textEn": "The particle module includes interpolated-velocity midpoint movement and selectable wet/dry stranding/reactivation. Having the particle calculation does not mean the integrated launcher activates it; field accuracy is unverified.",
           "equation": null
         }
       ],
@@ -850,8 +850,8 @@
       "equationType": "source-checked-representative",
       "algorithmKo": "Govers·Everaert 계열 운반능 및 침강",
       "algorithmEn": "Govers/Everaert-family capacity and settling",
-      "scopeKo": "기존 운동파 유사 계산의 지원 범위입니다. 최신 LI/DW native 유사 및 완전한 하상변동은 지원 완료로 안내하지 않으며, 관측 검보정과 독립 유사 질량수지 검증은 별도입니다.",
-      "scopeEn": "Supported legacy kinematic-wave sediment scope. Native LI/DW sediment and complete morphodynamics are not advertised as completed; observation calibration and independent sediment mass balance remain separate.",
+      "scopeKo": "기존 운동파 유사 계산의 지원 범위입니다. 최신 LI/DW 자체 유사 계산과 완전한 하상변동 해석은 아직 지원 완료 단계가 아닙니다. 관측자료 검보정과 독립적인 유사 질량수지 검증도 별도로 필요합니다.",
+      "scopeEn": "Supported scope: legacy kinematic-wave sediment. Sediment transport for the local-inertial and dynamic-wave solvers and complete morphodynamics are not completed features. Calibration against observations and an independent sediment mass balance are separate tasks.",
       "subtopics": [],
       "verification": {
         "sourceReview": "reviewed-at-method-family-level",
@@ -868,8 +868,8 @@
       "equationType": "source-checked-representative",
       "algorithmKo": "기존 운동파 하도 유사·Govers 계열 운반능",
       "algorithmEn": "Legacy kinematic-wave channel sediment and Govers-family capacity",
-      "scopeKo": "기존 운동파 유사 계산의 지원 범위입니다. 최신 LI/DW native 유사 및 완전한 하상변동은 지원 완료로 안내하지 않으며, 관측 검보정과 독립 유사 질량수지 검증은 별도입니다.",
-      "scopeEn": "Supported legacy kinematic-wave sediment scope. Native LI/DW sediment and complete morphodynamics are not advertised as completed; observation calibration and independent sediment mass balance remain separate.",
+      "scopeKo": "기존 운동파 유사 계산의 지원 범위입니다. 최신 LI/DW 자체 유사 계산과 완전한 하상변동 해석은 아직 지원 완료 단계가 아닙니다. 관측자료 검보정과 독립적인 유사 질량수지 검증도 별도로 필요합니다.",
+      "scopeEn": "Supported scope: legacy kinematic-wave sediment. Sediment transport for the local-inertial and dynamic-wave solvers and complete morphodynamics are not completed features. Calibration against observations and an independent sediment mass balance are separate tasks.",
       "subtopics": [],
       "verification": {
         "sourceReview": "reviewed-at-method-family-level",
@@ -1001,27 +1001,27 @@
           "ko": "밀도류·성층 및 연직 혼합",
           "en": "Density currents, stratification and vertical mixing",
           "textKo": "수온·염분에 따른 밀도차와 경압력, 선택형 연직 혼합을 반영합니다. 밀도 관계와 정수압은 대표 물리식으로 설명합니다.",
-          "textEn": "Account for temperature/salinity density differences, baroclinic pressure and selectable vertical mixing; equations represent the physical framework.",
+          "textEn": "Account for temperature/salinity density differences, baroclinic pressure and selectable vertical mixing; the equations shown give the physical framework.",
           "equation": "∂p/∂z = −ρg; ρ = ρ(T,S)"
         },
         {
           "ko": "층별 수문·측방 교환",
           "en": "Layer-wise gate and lateral exchange",
-          "textKo": "개구부와 습윤 층의 겹침에 따라 층별 유량 및 열·염분을 전달합니다. 실유역 운영 정확도는 별도 검증합니다.",
+          "textKo": "개구부와 습윤 층의 겹침에 따라 층별 유량 및 열·염분을 전달합니다. 실유역 운영 정확도는 별도 검증이 필요합니다.",
           "textEn": "Transfer layer-wise flow, heat and salinity through wet openings; operational field accuracy requires separate validation.",
           "equation": "Q = ΣQₖ; F_C = ΣQₖCₖ"
         },
         {
           "ko": "공간·시간 수치기법",
           "en": "Spatial and temporal methods",
-          "textKo": "고정 표고 부분 셀, 보존형 수송, 선택형 플럭스 보정과 반복 선형계 풀이를 적용할 수 있습니다. 실제 해법 선택 및 장기 성능을 구분합니다.",
-          "textEn": "Fixed-elevation partial cells, conservative transport, selectable flux correction and iterative linear solves; distinguish actual solver choice and long-run performance.",
+          "textKo": "고정 표고 부분 셀, 보존형 수송, 선택형 플럭스 보정과 반복 선형계 풀이를 적용할 수 있습니다. 실제 적용 해법과 장기 모의 성능은 별도로 확인해야 합니다.",
+          "textEn": "Fixed-elevation partial cells, conservative transport, selectable flux correction and iterative linear solves. Check which solver is actually used; long-run performance is a separate question.",
           "equation": null
         },
         {
           "ko": "EOS-80 밀도와 경압력",
           "en": "EOS-80 density and baroclinic pressure",
-          "textKo": "수온·염분을 이용하는 EOS-80 선택 경로와 다른 밀도 근사 경로가 존재합니다. 밀도 피드백을 활성화한 경우 정수압 적분과 밀도 차에 의한 압력경사를 수리계산에 연결합니다.",
+          "textKo": "수온·염분으로 밀도를 구하는 EOS-80 선택 경로와 다른 밀도 근사 경로가 있습니다. 밀도 피드백을 활성화하면 정수압 적분과 밀도 차에 의한 압력경사를 수리계산에 반영합니다.",
           "textEn": "An EOS-80 temperature/salinity density path and alternative density approximations exist. When density feedback is enabled, hydrostatic pressure integration and density-driven pressure gradients enter hydraulics.",
           "equation": "ρ = ρ_EOS80(T,S); ∂p/∂z = −ρg"
         },
@@ -1035,22 +1035,22 @@
         {
           "ko": "염분 FCT와 선택형 연직 혼합",
           "en": "Salt FCT and selectable vertical mixing",
-          "textKo": "염분 수송의 선택형 FCT(Flux-Corrected Transport)는 저차 보존형 결과에 제한된 보정 플럭스를 적용하고 농도 범위·질량보존을 검사합니다. Richardson 수 기반 혼합 경로는 지원 조건에서 선택합니다.",
+          "textKo": "염분 수송의 선택형 FCT(Flux-Corrected Transport)는 저차 보존형 결과에 제한된 보정 플럭스를 적용하고 농도 범위·질량보존을 검사합니다. Richardson 수 기반 혼합 경로는 지원 조건을 충족할 때 선택할 수 있습니다.",
           "textEn": "Optional salt FCT applies limited correction fluxes to a low-order conservative solution and checks concentration bounds and conservation. Richardson-number mixing is selectable within supported configurations.",
           "equation": "Ri = −(g/ρ₀)(∂ρ/∂z)/(∂u/∂z)²"
         },
         {
           "ko": "반음해 수위계산과 분산 GMRES",
           "en": "Semi-implicit surface calculation and distributed GMRES",
-          "textKo": "선택형 반음해 자유수면 계산과 분산 GMRES(Generalized Minimal Residual) 선형계 풀이를 지원하는 계산 경로가 포함됩니다. Owned 방식은 영역별 상태를 유지하고 인접 영역 자료를 교환합니다. 출력·재시작 및 실제 장기 성능은 별도 검증합니다.",
-          "textEn": "Selectable semi-implicit free-surface and distributed GMRES (Generalized Minimal Residual) linear-solve paths are included. Owned execution retains domain-local state and exchanges neighboring-domain data. Output/restart and long-run performance remain separately evaluated.",
+          "textKo": "선택형 반음해 자유수면 계산과 분산 GMRES(Generalized Minimal Residual) 선형계 풀이를 지원하는 계산 경로가 포함됩니다. 영역 분할 방식에서는 각 프로세스가 담당 영역의 상태를 유지하고 인접 영역 자료를 교환합니다. 출력·재시작 및 실제 장기 성능은 별도의 검증이 필요합니다.",
+          "textEn": "Selectable semi-implicit free-surface and distributed GMRES (Generalized Minimal Residual) linear-solve paths are included. Domain-decomposed execution keeps each process's local state and exchanges neighboring-domain data. Output/restart and long-run performance remain separately evaluated.",
           "equation": "Ax = b; r = b − Ax"
         },
         {
           "ko": "완전 잠수 개구의 층별 교환",
           "en": "Layer exchange through fully submerged openings",
-          "textKo": "개구부와 고정 표고층이 겹치는 면적에서 층별 유량을 계산하고 수량·열·염분 이동을 기록합니다. 밀도 압력수두 또는 지정 수두·유량 경로를 구분합니다. 현재 native 수문은 완전 잠수 개구를 요구하며 비잠수 개구는 거부하므로 자유 월류까지 지원한다고 설명하지 않습니다.",
-          "textEn": "Compute layer discharge over the overlap of the opening and fixed-elevation layers, recording water, heat and salt transfers. Distinguish density-pressure head from prescribed head/flow paths. Current native gates require fully submerged openings and reject unsubmerged openings; free overflow is not implied.",
+          "textKo": "개구부와 고정 표고층이 겹치는 면적에서 층별 유량을 계산하고 수량·열·염분 이동을 기록합니다. 밀도 압력수두 또는 지정 수두·유량 경로를 구분합니다. 현재 내장 수문 기능은 완전 잠수 개구만 계산합니다. 비잠수 개구는 입력을 거부하며 자유 월류는 지원하지 않습니다.",
+          "textEn": "Compute layer discharge over the overlap of the opening and fixed-elevation layers, recording water, heat and salt transfers. Distinguish density-pressure head from prescribed head/flow paths. Current native gates require fully submerged openings; unsubmerged openings are rejected, and free overflow is not covered.",
           "equation": "Q = ΣQₖ; F_C = ΣQₖCₖ",
           "unitsKo": "Qₖ [m³/s], Cₖ: 공여측 층의 수송량 농도. F_C의 단위는 상태량의 정의에 따릅니다.",
           "unitsEn": "Qₖ [m³/s]; Cₖ is the donor-layer concentration. F_C units follow the transported quantity."
@@ -1058,7 +1058,7 @@
         {
           "ko": "1D→2DV 순차 연결 범위",
           "en": "Sequential 1D-to-2DV connection scope",
-          "textKo": "1D 전 구간을 먼저 완료한 뒤 지정한 구간의 결과로 독립 2DV 영역을 구동합니다. 여러 독립 영역과 영역별 측방 유입·취수는 구분해 설정합니다. 한 영역 안의 분기·합류망 동시 해석 또는 Core로의 수위·수온·염분 피드백을 뜻하지 않습니다.",
+          "textKo": "1D 전 구간을 먼저 완료한 뒤 지정한 구간의 결과로 독립 2DV 영역을 구동합니다. 여러 독립 영역과 영역별 측방 유입·취수는 구분해 설정합니다. 한 영역 안의 분기·합류망 동시 해석과, Core로 수위·수온·염분을 되돌려 반영하는 기능은 지원하지 않습니다.",
           "textEn": "Complete the full 1D run before driving independent 2DV domains from selected segments. Configure multiple independent domains and their lateral inflows/withdrawals separately. This does not imply a branched/confluent network solve within one domain or stage/temperature/salinity feedback to Core.",
           "equation": null
         }
