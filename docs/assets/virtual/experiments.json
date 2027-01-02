@@ -1,0 +1,515 @@
+[
+  {
+    "id": "01",
+    "features": [
+      "coupling",
+      "wb-1d2d",
+      "local-inertia",
+      "netcdf"
+    ],
+    "topic": "exchange",
+    "title": [
+      "물통은 첫 번째 홍수를 기억한다",
+      "What the first flood leaves behind"
+    ],
+    "question": [
+      "같은 홍수가 두 번 오면 두 번째에도 같은 양이 넘칠까요?",
+      "If the flood repeats, does the same volume cross the bank?"
+    ],
+    "rule": [
+      "40분짜리 수위 변화를 두 번 주고 그 사이에 물통을 비우지 않았습니다.",
+      "Two identical 40-minute stage pulses run continuously. The tank keeps the water left by the first flood."
+    ],
+    "result": [
+      "첫 홍수 뒤 87.57 m³가 남아 두 번째 월류량은 45.95% 줄었습니다.",
+      "The first pulse left 87.57 m³ in the tank. The second sent 45.95% less water over the sill."
+    ],
+    "limit": [
+      "0.5초마다 확정한 순교환량을 방향별로 합했습니다. 수심장의 격자별 편차가 커서 국소 유속이나 소용돌이는 해석하지 않습니다.",
+      "Volumes use the signed net exchange in each 0.5 s step. The depth grid shows cell-scale variations. It does not resolve local eddies."
+    ],
+    "alt": [
+      "누적 월류량 (m³) · 첫 홍수 / 둘째 홍수",
+      "Cumulative overflow (m³) · First flood / Second flood"
+    ],
+    "head": [
+      "홍수|시작|월류|회귀|끝 (m³)",
+      "Pulse|Start|In|Back|End (m³)"
+    ],
+    "rows": [
+      [
+        "1",
+        "0.00",
+        "191.96",
+        "104.39",
+        "87.57"
+      ],
+      [
+        "2",
+        "87.57",
+        "103.76",
+        "100.87",
+        "90.46"
+      ]
+    ],
+    "recipe": [
+      "100×5 m 수로(20 m 5개 구간, 마찰 없음) 중앙 왼쪽에 10×10 m 물통을 놓습니다. 바닥 0 m, 직사각 수로 초기 수위 0.5 m, 유량 0, 물통 건조. 턱 높이 1 m, 폭 2 m, 월류계수 1.7. 상류 0.5→2→0.5 m, 상승·유지·하강·유지 각 600초. 하류 유량 0.",
+      "A 100 × 5 m frictionless channel has five 20 m cells. Attach a dry 10 × 10 m tank on the left at mid-channel. Bed 0 m, initial stage 0.5 m, zero initial flow. Sill elevation 1 m, width 2 m, coefficient 1.7. Upstream stage 0.5 to 2 to 0.5 m with a rise, hold, fall and hold of 600 s each. Zero downstream discharge."
+    ],
+    "balance": "4.98 × 10⁻⁹ m³",
+    "method": [
+      "1D 동역학파와 2D 국부관성파",
+      "1D dynamic wave and 2D local inertia"
+    ],
+    "chart": {
+      "labels": [
+        "누적 월류량",
+        "Cumulative overflow",
+        "m³",
+        "첫 홍수",
+        "First flood",
+        "둘째 홍수",
+        "Second flood"
+      ],
+      "start": 900
+    },
+    "hash": "d1029226625197db82fc27a8c50ce36b2cfe806ee2b24425c4ce93ab69794c57"
+  },
+  {
+    "id": "02",
+    "features": [
+      "kw-river",
+      "rain-spatial",
+      "kw-hill",
+      "wb"
+    ],
+    "topic": "river",
+    "title": [
+      "같은 비, 다른 홍수",
+      "Same rain, different floods"
+    ],
+    "question": [
+      "비가 지나가는 방향만 바꾸면 하류의 첨두유량도 달라질까요?",
+      "Does reversing the storm change peak discharge?"
+    ],
+    "rule": [
+      "상·중·하류에 2분씩 10 mm를 내리고 순서를 뒤집었습니다. 매초 유역에 떨어지는 물의 양도 같습니다.",
+      "Each slope receives 10 mm in two minutes. Only the order changes. Basin rainfall matches every second."
+    ],
+    "result": [
+      "상류부터 비가 오면 먼저 출발한 물과 하류 유출이 겹쳐 첨두가 3.17배로 커졌습니다.",
+      "With upstream rain first, runoff overlaps on the way downstream. The peak was 3.17 times as high."
+    ],
+    "limit": [
+      "강우를 세 구역에 직접 배정했습니다. 관측소 보간 효과는 포함하지 않았습니다. 30분에 남은 물은 수지에 포함합니다.",
+      "Rain was assigned by zone. Gauge interpolation is outside this test. Water remaining at 30 minutes counts as storage."
+    ],
+    "alt": [
+      "출구 유량 (m³/s) · A · 상류부터 / B · 하류부터",
+      "Outlet flow (m³/s) · A · Upper first / B · Lower first"
+    ],
+    "head": [
+      "순서|첨두 (m³/s)|시각 (s)|유출 (m³)|잔류 (m³)",
+      "Order|Peak (m³/s)|Time (s)|Out (m³)|Stored (m³)"
+    ],
+    "rows": [
+      [
+        "A",
+        "0.979",
+        "460",
+        "275.575",
+        "24.425"
+      ],
+      [
+        "B",
+        "0.309",
+        "239",
+        "270.330",
+        "29.670"
+      ]
+    ],
+    "recipe": [
+      "100×100 m 불투수 사면 세 곳. 경사 0.04, 조도 0.010. 구역당 100 m³씩 총 300 m³. 0~120, 120~240, 240~360초 동안 A는 상→중→하, B는 하→중→상 순서로 한 구역에만 300 mm/h. 이후 비 없음.",
+      "Three impervious 100 × 100 m slopes, slope 0.04, Manning n 0.010. Each receives 100 m³, total 300 m³. Rain at 300 mm/h on one slope at a time in 0–120, 120–240 and 240–360 s. A goes upper, middle, lower. B reverses that order. No rain after 360 s."
+    ],
+    "balance": "5.90 × 10⁻⁶ m³",
+    "method": [
+      "사면·하도 운동파",
+      "Slope and river kinematic waves"
+    ],
+    "chart": {
+      "labels": [
+        "출구 유량",
+        "Outlet flow",
+        "m³/s",
+        "A · 상류부터",
+        "A · Upper first",
+        "B · 하류부터",
+        "B · Lower first"
+      ],
+      "start": 460
+    },
+    "hash": "9aba0bf658d8bf9cf61059afbf5a849d68bc219ecac30f0ad4ed00f5d322bad3"
+  },
+  {
+    "id": "03",
+    "features": [
+      "wb-1d2d",
+      "coupling",
+      "local-inertia"
+    ],
+    "topic": "exchange",
+    "title": [
+      "두 곳에서 동시에 흐르는 물",
+      "Two sills, opposite flows"
+    ],
+    "question": [
+      "물통의 수량이 거의 그대로여도 물이 흐를까요?",
+      "Can water flow through a tank with nearly constant storage?"
+    ],
+    "rule": [
+      "첫 번째 턱을 열어 둔 채 하류 쪽 두 번째 턱만 닫거나 열었습니다.",
+      "The upstream sill stays open. The downstream sill is closed in A and open in B."
+    ],
+    "result": [
+      "두 턱을 열면 마지막 60초에 0.907 m³가 오가도 저류량은 0.00037 m³만 늘었습니다.",
+      "With both sills open, 0.907 m³ crossed the sills in the last minute. Storage grew by just 0.00037 m³."
+    ],
+    "limit": [
+      "마지막 시각의 유량은 물통으로 들어오면 양수입니다. 두 지점에서 동시에 흐른 양과 저류 변화는 다릅니다.",
+      "Final rates are positive into the tank. Total movement counts both directions, while storage records the difference."
+    ],
+    "alt": [
+      "B · 마지막 60초의 교환유량 (L/s) · 상류 턱 / 하류 턱",
+      "B · Exchange in the last 60 s (L/s) · Upper sill / Lower sill"
+    ],
+    "head": [
+      "조건|상류 (L/s)|하류 (L/s)|끝 저류 (m³)",
+      "Case|Upper (L/s)|Lower (L/s)|End (m³)"
+    ],
+    "rows": [
+      [
+        "A",
+        "+1.203",
+        "0",
+        "132.012"
+      ],
+      [
+        "B",
+        "+7.563",
+        "−7.557",
+        "130.087"
+      ]
+    ],
+    "recipe": [
+      "40×5 m 평저 수로를 8 m씩 나눕니다. 물통은 20×5 m, 좌안 거리 10~30 m, 턱 위치 12·28 m, 폭과 높이 각 1 m. 하천 조도 0.055, 초기·하류 수위 1.22 m, 초기·상류 유량 8 m³/s. 물통은 건조 상태로 시작합니다.",
+      "Divide a flat 40 × 5 m channel into five 8 m cells. Place a dry 20 × 5 m tank on the left bank from 10–30 m, with 1 m high and wide sills at 12 and 28 m. Channel n 0.055, initial and downstream stage 1.22 m, initial and upstream flow 8 m³/s."
+    ],
+    "balance": "6.47 × 10⁻⁹ m³",
+    "method": [
+      "1D 동역학파와 2D 국부관성파",
+      "1D dynamic wave and 2D local inertia"
+    ],
+    "chart": {
+      "labels": [
+        "B · 마지막 60초의 교환유량",
+        "B · Exchange in the last 60 s",
+        "L/s",
+        "상류 턱",
+        "Upper sill",
+        "하류 턱",
+        "Lower sill"
+      ],
+      "start": 159
+    },
+    "hash": "e4aac9ed342c034aaa0e1a0aa0744996e47c4365040e15a324a20c4bd277f0b6"
+  },
+  {
+    "id": "04",
+    "features": [
+      "temperature",
+      "junction"
+    ],
+    "topic": "estuary",
+    "title": [
+      "하구로 들어오기 전, 두 지류의 수온",
+      "Two tributaries before the estuary"
+    ],
+    "question": [
+      "하류 유량이 같아도 수온은 달라질까요?",
+      "Can the same discharge carry different temperatures?"
+    ],
+    "rule": [
+      "10°C와 30°C 지류의 유량을 3 대 1에서 1 대 3으로 맞바꿨습니다.",
+      "The 10°C and 30°C tributaries exchange their 3 and 1 m³/s inflows."
+    ],
+    "result": [
+      "합류 후 유량은 모두 4 m³/s였습니다. 10분 뒤 따뜻한 물을 더 많이 받은 쪽이 10.02°C 높았습니다.",
+      "Both outlets carried 4 m³/s. After ten minutes, the warm-dominant case was 10.02°C warmer."
+    ],
+    "limit": [
+      "하도 구간별 평균 수온입니다. 초기 물이 교체되는 동안 이론적 완전혼합값 15°C와 25°C에서 조금 벗어납니다.",
+      "Temperatures are reach averages. Flushing the initial water produces a small departure from the steady mixing values of 15°C and 25°C."
+    ],
+    "alt": [
+      "합류 후 수온 (°C) · A · 3 + 1 / B · 1 + 3",
+      "Outlet temperature (°C) · A · 3 + 1 / B · 1 + 3"
+    ],
+    "head": [
+      "조건|찬 물 + 따뜻한 물 (m³/s)|600 s (°C)|유출열 (GJ)",
+      "Case|Cold + warm (m³/s)|600 s (°C)|Heat out (GJ)"
+    ],
+    "rows": [
+      [
+        "A",
+        "3 + 1",
+        "14.988",
+        "165.259"
+      ],
+      [
+        "B",
+        "1 + 3",
+        "25.012",
+        "236.597"
+      ]
+    ],
+    "recipe": [
+      "대칭 Y자 수로의 지류와 합류 뒤 구간 길이는 모두 100 m입니다. 초기 수온 20°C, 초기 단면적은 각 유량의 등류 상태입니다. 대기와 열교환 없이 구간마다 열을 완전 혼합합니다.",
+      "Each arm and the downstream reach of the Y channel is 100 m long. Start at 20°C and normal flow. Use one mixed thermal volume per reach and no atmospheric heat exchange."
+    ],
+    "balance": "1.14 × 10⁻¹³ m³  ·  0.00095 J",
+    "method": [
+      "운동파와 하천 열수송",
+      "Kinematic wave and heat transport"
+    ],
+    "chart": {
+      "labels": [
+        "합류 후 수온",
+        "Outlet temperature",
+        "°C",
+        "A · 3 + 1",
+        "A · 3 + 1",
+        "B · 1 + 3",
+        "B · 1 + 3"
+      ],
+      "start": 300
+    },
+    "hash": "f42c063577dc658a5d0cd1fa5d819d363d3c57d9a8ec6b049b60478b9ee762a6"
+  },
+  {
+    "id": "05",
+    "features": [
+      "estuary"
+    ],
+    "topic": "estuary",
+    "title": [
+      "수평인 수면 아래의 염분 밀도류",
+      "Density currents under a flat surface"
+    ],
+    "question": [
+      "수면이 평평해도 소금물이 흐를까요?",
+      "Can a salt contrast move still water?"
+    ],
+    "rule": [
+      "총 염분량이 같은 두 수조에서 한쪽만 담수와 염수를 절반씩 나눠 놓았습니다.",
+      "The two tanks start with the same salt inventory. Only B has fresh and saline halves."
+    ],
+    "result": [
+      "염분 차이가 있으면 무거운 물은 아래로 파고들고 윗물은 반대로 흘렀습니다. 양 끝을 통한 누출은 없었습니다.",
+      "Dense water moved along the bottom, with a return flow above. Neither closed end leaked."
+    ],
+    "limit": [
+      "48.72 m 위치에서 0.2초마다 기록한 상층 최대·하층 최소 유속입니다. 각 극값의 시각은 다를 수 있습니다. 양수는 오른쪽입니다.",
+      "Upper maxima and lower minima at 48.72 m use 0.2 s samples and need not coincide. Positive velocity points right."
+    ],
+    "alt": [
+      "B · 중앙 부근 유속 (m/s) · 상층 / 하층",
+      "B · Near-centre velocity (m/s) · Top / Bottom"
+    ],
+    "head": [
+      "조건|초기 염분 (PSU)|상층 (m/s)|하층 (m/s)",
+      "Case|Initial (PSU)|Upper (m/s)|Lower (m/s)"
+    ],
+    "rows": [
+      [
+        "A",
+        "15 / 15",
+        "0.000",
+        "0.000"
+      ],
+      [
+        "B",
+        "0 / 30",
+        "+0.305",
+        "−0.352"
+      ]
+    ],
+    "recipe": [
+      "길이 100 m, 폭 2 m, 수심 2 m, 수온 20°C, 유속 0, 수면 0 m로 시작합니다. 양 끝 폐쇄. 바람과 열 공급 없이 동일한 물 400 m³와 염분 체적적분 6000 PSU·m³를 둡니다.",
+      "Closed rectangular tank, length 100 m, width 2 m, depth 2 m, initial stage 0 m, temperature 20°C and velocity zero. No wind or external heat. Both start with 400 m³ and a salinity integral of 6000 PSU·m³."
+    ],
+    "balance": "2.85 × 10⁻¹³ m³  ·  3.13 × 10⁻⁹ PSU·m³",
+    "method": [
+      "종·연직 2차원 밀도류",
+      "Longitudinal–vertical density flow"
+    ],
+    "chart": {
+      "labels": [
+        "B · 중앙 부근 유속",
+        "B · Near-centre velocity",
+        "m/s",
+        "상층",
+        "Top",
+        "하층",
+        "Bottom"
+      ],
+      "start": 352
+    },
+    "hash": "cdce89d45e71de01ade4029c0e931729801e4f3936169c453767095e4d0520f7"
+  },
+  {
+    "id": "06",
+    "features": [
+      "junction"
+    ],
+    "topic": "release",
+    "title": [
+      "다른 시각에 보낸 물이 함께 도착할 때",
+      "When staggered releases arrive together"
+    ],
+    "question": [
+      "두 지류에서 동시에 방류하면 첨두도 함께 도착할까요?",
+      "Do simultaneous releases peak together downstream?"
+    ],
+    "rule": [
+      "같은 두 유량파 중 짧은 지류의 출발만 147초 늦췄습니다.",
+      "Only the short tributary starts 147 s later in B. Both input pulses keep their shape and volume."
+    ],
+    "result": [
+      "합류 직전 두 첨두가 335초에 겹치면서 하류 첨두가 0.979에서 1.692 m³/s로 커졌습니다.",
+      "Both tributaries peaked at 335 s in B. The downstream peak rose from 0.979 to 1.692 m³/s."
+    ],
+    "limit": [
+      "상류 지정 유량 실험입니다. 실제 수문 조작은 포함하지 않습니다. 가상 기준 2 m³/s 초과시간은 두 조건 모두 0초입니다.",
+      "These are prescribed inflows. No gate operation was simulated. Neither outlet exceeded the illustrative 2 m³/s threshold."
+    ],
+    "alt": [
+      "합류 후 유량 (m³/s) · A · 동시 / B · 시차",
+      "Outlet flow (m³/s) · A · Together / B · Staggered"
+    ],
+    "head": [
+      "조건|합류 직전 (s)|하류 첨두 (m³/s)|시각 (s)",
+      "Case|Arrivals (s)|Outlet peak (m³/s)|Time (s)"
+    ],
+    "rows": [
+      [
+        "A",
+        "188 / 335",
+        "0.979",
+        "447"
+      ],
+      [
+        "B",
+        "335 / 335",
+        "1.692",
+        "452"
+      ]
+    ],
+    "recipe": [
+      "지류 길이 100·200 m, 합류 후 100 m. 건조 상태에서 각 지류에 폭 180초, 첨두 2 m³/s인 삼각파 180 m³씩을 줍니다. 동시 출발 시 측정한 도달시각 차이를 짧은 지류에 적용합니다.",
+      "Tributaries are 100 and 200 m long, with a 100 m reach below their junction. Start dry. Each triangular hydrograph delivers 180 m³ in 180 s with a peak of 2 m³/s. Delay the shorter branch by the measured arrival gap."
+    ],
+    "balance": "2.11 × 10⁻⁸ m³",
+    "method": [
+      "하도 운동파",
+      "Channel kinematic wave"
+    ],
+    "chart": {
+      "labels": [
+        "합류 후 유량",
+        "Outlet flow",
+        "m³/s",
+        "A · 동시",
+        "A · Together",
+        "B · 시차",
+        "B · Staggered"
+      ],
+      "start": 452
+    },
+    "hash": "90aa504494b4f0fed63fedec8f2083e034aab16efe77789daa868c85d16da6ef"
+  },
+  {
+    "id": "07",
+    "features": [
+      "structures",
+      "fullswe"
+    ],
+    "topic": "river",
+    "title": [
+      "위어 아래에서 하류 수위가 오르내리면",
+      "A changing water level below a weir"
+    ],
+    "question": [
+      "하류 수위가 같으면 위어 아래 수면도 같을까요?",
+      "At the same tailwater level, does the downstream profile repeat?"
+    ],
+    "rule": [
+      "상류 유량을 고정하고 하류 수위를 올렸다 내립니다. A는 위어 유량식, B는 지형에 넣은 마루입니다.",
+      "Tailwater rises then falls at constant inflow. A uses a weir equation. B resolves the crest in the bed."
+    ],
+    "result": [
+      "하류 수위가 1 m일 때 B의 23.875 m 지점 수위는 상승기에 0.205 m, 하강기에 1.083 m였습니다.",
+      "At 1 m tailwater, B gave stages of 0.205 m on the rise and 1.083 m on the fall at x = 23.875 m."
+    ],
+    "limit": [
+      "B에서 수심 급증과 감속, 프루드수 1 통과가 이어지는 구간만 도수 후보입니다. 수치 진동이 있어 정확한 위치와 쇄파는 판단하지 않습니다.",
+      "Only B marks persistent depth increases with deceleration and a Froude number crossing below one. Oscillations limit location accuracy. Breaking waves are unresolved."
+    ],
+    "alt": [
+      "B · 경계와 마루 하류 수위 (m) · 하류 경계 / 23.875 m 지점",
+      "B · Boundary and local stage (m) · Tailwater / x = 23.875 m"
+    ],
+    "head": [
+      "시각 (s)|하류 (m)|B 상류 (m)|B 하류 (m)|B 유량 (m³/s)",
+      "Time (s)|Tail (m)|B above (m)|B below (m)|B flow (m³/s)"
+    ],
+    "rows": [
+      [
+        "127.5",
+        "1.00",
+        "1.486",
+        "0.205",
+        "2.000"
+      ],
+      [
+        "262.5",
+        "1.00",
+        "1.489",
+        "1.083",
+        "1.982"
+      ]
+    ],
+    "recipe": [
+      "60×2 m 수로의 20 m 지점에 높이 0.8 m의 마루를 둡니다. 조도 0.018, 상류 2 m³/s 고정, 하류 0.55→1.45→0.55 m. A와 B는 마루 표현법이 달라 상승과 하강은 각 조건 안에서 비교합니다.",
+      "Place a 0.8 m crest at 20 m in a 60 × 2 m channel, n 0.018. Hold inflow at 2 m³/s and vary tailwater from 0.55 to 1.45 and back to 0.55 m. Compare the rising and falling stages within each crest representation."
+    ],
+    "balance": "3.46 × 10⁻¹¹ m³",
+    "method": [
+      "2D 완전 천수방정식",
+      "2D full shallow water equations"
+    ],
+    "chart": {
+      "labels": [
+        "B · 경계와 마루 하류 수위",
+        "B · Boundary and local stage",
+        "m",
+        "하류 경계",
+        "Tailwater",
+        "23.875 m 지점",
+        "x = 23.875 m"
+      ],
+      "start": 255
+    },
+    "hash": "f113bfc039f0a73b29436f29c8be589dd6cf3695fb4f00109284d605e13cca6e"
+  }
+]

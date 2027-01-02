@@ -1,0 +1,47 @@
+.vx,.vx-teaser,.vx *,.vx-teaser *{box-sizing:border-box}
+.vx{margin:2.1rem 0;scroll-margin-top:8px;padding:clamp(15px,2.8vw,30px);border:1px solid #c6dce5;border-top:4px solid #007878;border-radius:14px;background:#f6fbfd;min-width:0;line-height:1.58;overflow-wrap:anywhere;word-break:normal}
+.vx a,.vx-teaser a,.vx-related a{color:#005c79;text-decoration:underline;text-underline-offset:4px;font-weight:700}
+.vx-heading,.vx-links{display:flex;align-items:baseline;flex-wrap:wrap;gap:.5em 1.4em}
+.vx-heading{justify-content:space-between;font-size:.85rem;color:#47616e}
+.vx .vx-label,.vx-teaser .vx-label{color:#006766;letter-spacing:.04em;font-size:.86rem;font-weight:800;margin:0}
+.vx h3{margin:.45em 0 .2em;color:#0b3249;font-size:clamp(1.3rem,2.2vw,1.65rem);line-height:1.3}
+.vx .vx-q{font-size:1.04rem;margin:.6rem 0 1.1rem}
+.vx-body,.vx-teaser{display:grid;align-items:start;grid-template-columns:minmax(0,1.25fr) minmax(340px,1fr);gap:clamp(16px,2vw,30px)}
+.vx :focus-visible,.vx-teaser :focus-visible{outline:3px solid #00738a;outline-offset:4px}
+.vx .vx-result{font-size:1.05rem;font-weight:700;line-height:1.5;color:#10384e;margin:0 0 .7rem}
+.vx .vx-meta{font-size:.84rem;color:#46616e;line-height:1.5;margin:.6rem 0}
+.vx table{width:100%;border-collapse:collapse;font-size:clamp(.78rem,1vw,.92rem);line-height:1.35;font-variant-numeric:tabular-nums;margin:0;table-layout:auto}
+.vx table caption{text-align:left;font-weight:700;color:#116064;padding:.3rem 0}
+.vx table td,.vx table th{padding:.52rem .24rem;text-align:right;border:0;border-bottom:1px solid #c9e0e7;color:#173e52;white-space:normal}
+.vx table th{background:#e3f2f5;vertical-align:bottom}
+.vx table :is(th,td):first-child{text-align:left}
+.vx .vx-scope,.vx .vx-input p{font-size:.94rem;margin:.7rem 0}
+.vx .vx-input{margin:.8rem 0;background:transparent;border:0;border-radius:0;border-top:1px solid #c6dce5;padding:0}
+.vx .vx-input summary{cursor:pointer;padding:.8rem 0 .1rem;font-weight:700;font-size:1rem;color:#005875}
+.vx-links{font-size:.93rem;line-height:1.55}
+.vx-teaser{grid-template-columns:minmax(190px,31%) minmax(0,1fr);margin:1rem 0;background:#f1f9fb;border-radius:12px;align-items:center;padding:1rem}
+.vx-teaser h4,.vx-teaser p{margin:.45rem 0}
+.vx-teaser .vx-still{display:block;width:100%;padding:0}
+.vx-related{margin:.8rem 0}
+@media(max-width:920px){.vx-body{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:670px){.vx-teaser{grid-template-columns:minmax(0,1fr)}.vx{padding:12px}.vx .vx-meta{font-size:.81rem}.vx table{font-size:clamp(.71rem,3.1vw,.82rem)}.vx table td,.vx table th{padding:.5rem .12rem}.vx-heading{font-size:.77rem}.vx-links{font-size:.9rem;gap:.65rem 1rem}}
+.vx-plot{width:100%;box-sizing:border-box;overflow:hidden;border-radius:10px;background:#102f43;color:white;text-align:left;line-height:1.35;padding:.65rem .4rem;font-variant-numeric:tabular-nums}
+.vx-plot svg{display:block;width:100%;height:auto;max-height:none;margin:0}
+.vx-key,.vx-controls:not([hidden]){display:flex;align-items:center;justify-content:space-evenly;gap:.6em;flex-wrap:wrap}
+.vx-key{font-size:.9rem;font-weight:700}
+.vx-key span:first-child{color:#71eece}
+.vx-key span+span{color:#ffc078}
+.vx-timeline{margin:.75em .6em 0;border-top:1px solid #5d7483;padding-top:.6em}
+.vx-timeline output{display:block;color:white;text-align:center;font-weight:700;font-size:.94rem;line-height:1.45}
+.vx-controls{margin:.5em 0 0}
+.vx-controls button{width:auto;background:#ecfaff;color:#123449;padding:.46em .85em;border:0;border-radius:1.2em;font-size:.88rem;font-weight:700;cursor:pointer}
+.vx-controls input{display:block;position:static;opacity:1;min-width:72px;flex:1;accent-color:#65ebce;height:26px;margin:0}
+.vx-controls :focus-visible{outline:3px solid #ffc078}
+.vx-teaser a.vx-still{text-decoration:none;aspect-ratio:auto}
+.vx-teaser .vx-key{font-size:.76rem}
+.vx-links a{overflow-wrap:anywhere}
+.vx-hash{font-size:.8rem;overflow-wrap:anywhere}
+.vx-detail{background:#f0f7fa;border-left:4px solid #007878;padding:.75rem 1rem;margin:1rem 0;border-radius:.4rem}
+.vx-detail h4,.vx-detail p{margin:.3em 0}
+.vx-detail small{color:#355365}
+@media(max-width:500px){.vx-key{font-size:.77rem}.vx-timeline output{font-size:.84rem}}
