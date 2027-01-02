@@ -135,8 +135,8 @@
       ],
       "width": 680,
       "height": 490,
-      "bytes": 4355,
-      "sha256": "218afdda58be817420301ec56075718a3fb283001b7a41f786866b7ca26294c1"
+      "bytes": 4363,
+      "sha256": "5ca6494a8f0505eed35fcbcb3652c69bb32dc35e7967cf99d0cde78c1681695d"
     },
     {
       "topic": "local-inertia",
@@ -270,8 +270,8 @@
       ],
       "width": 680,
       "height": 470,
-      "bytes": 2166,
-      "sha256": "cd8978c446a9bbd71cb7b6898b4d84716fdfcb729705eb269404e4f92d603512"
+      "bytes": 2173,
+      "sha256": "cd96295d30ed5aa14e94cca1e4bdf4851130a0628e079eb29258d85258b65149"
     },
     {
       "topic": "subbasin-report",
