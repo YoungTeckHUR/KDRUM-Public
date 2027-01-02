@@ -27,7 +27,9 @@ function syncLang(){
  const peer=new URL(alternate.getAttribute('href'),document.baseURI);
  peer.search='';
  for(const r of choices.filter(i=>i.checked&&!i.defaultChecked))peer.searchParams.set(r.name.slice(2),r.id.slice(r.name.length));
- peer.hash=currentTopic;
+ const active=document.querySelector('.vx:target');
+ const visible=active&&active.getBoundingClientRect().bottom>offset&&active.getBoundingClientRect().top<innerHeight;
+ peer.hash=visible?location.hash:currentTopic;
  alternate.href=peer.href;
 }
 // Keep the language link in reach, without scrolling back through earlier chapters.
@@ -54,7 +56,7 @@ choices.forEach(r=>r.addEventListener('change',()=>{
  refreshTopics();
  syncLang();
 }));
-window.addEventListener('scroll',refreshTopics,{passive:true});
+window.addEventListener('scroll',()=>{refreshTopics();if(location.hash.startsWith('#virtual-'))syncLang()},{passive:true});
 window.addEventListener('resize',measureBars);
 if('ResizeObserver' in window){
  const resize=new ResizeObserver(measureBars);
