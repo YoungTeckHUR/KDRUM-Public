@@ -1,0 +1,1097 @@
+[
+ {
+  "id": "01",
+  "cap": [
+   "1D 하천 · 2D 범람 양방향 연계",
+   "Two-way 1D river and 2D floodplain coupling"
+  ],
+  "name": [
+   "연속 홍수의 월류·회귀·잔류량",
+   "Overtopping across successive floods"
+  ],
+  "headline": [
+   "두 번째 홍수의 월류량 45.95% 감소",
+   "45.95% less overtopping in the second flood"
+  ],
+  "brief": [
+   "첫 홍수가 남긴 87.57 m³를 다음 홍수의 초기 상태로 이어 계산했습니다. 하천과 범람지 사이를 오간 물을 방향별로 추적합니다.",
+   "The next flood starts with 87.57 m³ left in storage. The coupled model tracks water crossing the bank in both directions."
+  ],
+  "note": [
+   "한 번의 80분 모의를 40분씩 정렬했습니다. 각 주기의 월류량과 회귀량은 0.5초마다 확정된 순교환량을 방향별로 누적한 값입니다. 색은 1 m² 격자의 수심이며 국소 유속을 뜻하지 않습니다.",
+   "Two 40-minute windows of one continuous run. Volumes accumulate signed exchanges accepted every 0.5 s. Colour shows depth in 1 m² cells, not local velocity."
+  ],
+  "pins": [
+   [
+    0,
+    "시작 저류",
+    "Initial storage"
+   ],
+   [
+    104,
+    "수위 상승",
+    "Rising limb"
+   ],
+   [
+    176,
+    "고수위",
+    "High stage"
+   ],
+   [
+    352,
+    "수위 하강",
+    "Recession"
+   ],
+   [
+    600,
+    "잔류",
+    "Residual"
+   ]
+  ],
+  "cuts": [
+   {
+    "f": 0,
+    "n": 96,
+    "a": 600,
+    "b": 600,
+    "hero": true,
+    "title": [
+     "두 번째 홍수의 월류량 45.95% 감소",
+     "45.95% less overtopping in the second flood"
+    ],
+    "caption": [
+     "같은 경계수위 파형 두 번. 월류량은 191.96 m³에서 103.76 m³로 줄었습니다.",
+     "The same boundary hydrograph twice. Overtopping fell from 191.96 to 103.76 m³."
+    ]
+   },
+   {
+    "f": 96,
+    "n": 96,
+    "a": 0,
+    "b": 0,
+    "hero": false,
+    "title": [
+     "두 번째 주기의 시작 저류량 87.57 m³",
+     "The second cycle starts with 87.57 m³"
+    ],
+    "caption": [
+     "홍수 사이에 범람지의 물을 빼지 않았습니다.",
+     "The floodplain retains its water between events."
+    ]
+   },
+   {
+    "f": 192,
+    "n": 168,
+    "a": 0,
+    "b": 176,
+    "hero": false,
+    "title": [
+     "같은 경과시간의 두 수심장",
+     "Two depth fields at the same elapsed time"
+    ],
+    "caption": [
+     "하천 수위가 오르면서 턱을 넘은 물이 범람지에 쌓입니다.",
+     "River water crosses the sill and accumulates on the floodplain."
+    ]
+   },
+   {
+    "f": 360,
+    "n": 144,
+    "a": 176,
+    "b": 352,
+    "hero": false,
+    "title": [
+     "하천 수위와 범람지 저류량의 동시 계산",
+     "River stage and floodplain storage evolve together"
+    ],
+    "caption": [
+     "월류량은 범람지로 넘어간 물의 누적 부피입니다.",
+     "Overtopping is the cumulative volume transferred from river to floodplain."
+    ]
+   },
+   {
+    "f": 504,
+    "n": 168,
+    "a": 352,
+    "b": 600,
+    "hero": false,
+    "title": [
+     "수위가 내려가며 흐름이 역전",
+     "Exchange reverses as the river falls"
+    ],
+    "caption": [
+     "하천으로 돌아가는 물과 범람지에 남는 물을 구분합니다.",
+     "Return flow is accounted for separately from water left in storage."
+    ]
+   },
+   {
+    "f": 672,
+    "n": 144,
+    "a": 600,
+    "b": 600,
+    "hero": true,
+    "title": [
+     "두 번째 홍수의 월류량 45.95% 감소",
+     "45.95% less overtopping in the second flood"
+    ],
+    "caption": [
+     "두 번째 주기가 끝났을 때 범람지에는 90.46 m³가 남았습니다.",
+     "At the end of the second event, 90.46 m³ remains on the floodplain."
+    ]
+   }
+  ],
+  "frames": 816,
+  "dt": 4,
+  "start": 0
+ },
+ {
+  "id": "02",
+  "cap": [
+   "공간 강우 · 사면과 하도의 유출 추적",
+   "Spatial rainfall and runoff routing"
+  ],
+  "name": [
+   "같은 비, 다른 홍수",
+   "Same rain, different floods"
+  ],
+  "headline": [
+   "같은 강우량, 출구 첨두유량 3.17배",
+   "Equal rainfall, a 3.17× difference in peak flow"
+  ],
+  "brief": [
+   "총강우량도 매초 내린 양도 같습니다. 비구름이 지나가는 순서만 바꿔 사면 유출이 하천에서 겹치는 시각과 출구 첨두를 계산했습니다.",
+   "Both storms supply the same volume each second. Reversing the rainfall sequence changes how runoff converges and when the outlet peaks."
+  ],
+  "note": [
+   "100 m × 100 m 사면 세 곳에 각 10 mm의 순강우를 2분씩 적용했습니다. 3.17배는 서로 다른 시각에 발생한 두 첨두유량의 비입니다. 총유출량의 비가 아닙니다.",
+   "Each 100 m × 100 m slope receives 10 mm of net rain in two minutes. The ratio compares separate peaks, not cumulative runoff."
+  ],
+  "pins": [
+   [
+    120,
+    "첫 구역",
+    "First slope"
+   ],
+   [
+    239,
+    "B 첨두",
+    "B peak"
+   ],
+   [
+    360,
+    "강우 종료",
+    "Rain stops"
+   ],
+   [
+    383,
+    "첫 역전",
+    "Crossover"
+   ],
+   [
+    460,
+    "A 첨두",
+    "A peak"
+   ],
+   [
+    762,
+    "재역전",
+    "Second crossing"
+   ]
+  ],
+  "cuts": [
+   {
+    "f": 0,
+    "n": 96,
+    "a": 1800,
+    "b": 1800,
+    "hero": true,
+    "title": [
+     "같은 강우량, 출구 첨두유량 3.17배",
+     "Equal rainfall, a 3.17× difference in peak flow"
+    ],
+    "caption": [
+     "상류부터 내린 비의 첨두는 0.979 m³/s, 하류부터 내린 비는 0.309 m³/s입니다.",
+     "Upstream first peaked at 0.979 m³/s. Downstream first peaked at 0.309 m³/s."
+    ]
+   },
+   {
+    "f": 96,
+    "n": 168,
+    "a": 0,
+    "b": 239,
+    "hero": false,
+    "title": [
+     "강우 이동 방향만 반전",
+     "Only the storm direction changes"
+    ],
+    "caption": [
+     "세 구역에 각각 2분씩 10 mm. 하천은 두 경우 모두 오른쪽으로 흐릅니다.",
+     "Each slope gets 10 mm over two minutes. Both streams flow to the right."
+    ]
+   },
+   {
+    "f": 264,
+    "n": 96,
+    "a": 239,
+    "b": 360,
+    "hero": false,
+    "title": [
+     "먼저 도달한 하류발 유출",
+     "The downstream-first storm peaks earlier"
+    ],
+    "caption": [
+     "하류부터 비가 내린 B는 3분 59초에 최고 유량을 기록했습니다.",
+     "The downstream-first storm, B, peaked at 3 min 59 s."
+    ]
+   },
+   {
+    "f": 360,
+    "n": 120,
+    "a": 360,
+    "b": 360,
+    "hero": false,
+    "title": [
+     "강우 종료 직전 1초, 출구 앞 100 m",
+     "The last 100 m in the final second of rain"
+    ],
+    "caption": [
+     "이 1초 동안 A의 저류량은 1,322 L, B는 164 L 늘었습니다.",
+     "Storage rose by 1,322 L in A and by 164 L in B during this second."
+    ]
+   },
+   {
+    "f": 480,
+    "n": 72,
+    "a": 360,
+    "b": 383,
+    "hero": false,
+    "title": [
+     "강우 종료 23초 뒤 유량 역전",
+     "Flows cross 23 seconds after the rain stops"
+    ],
+    "caption": [
+     "6분 23초에 A의 유량이 처음으로 B를 앞섭니다.",
+     "At 6 min 23 s, A first exceeds B."
+    ]
+   },
+   {
+    "f": 552,
+    "n": 144,
+    "a": 383,
+    "b": 460,
+    "hero": false,
+    "title": [
+     "출구에서 뒤늦게 커지는 첨두",
+     "The larger peak arrives later"
+    ],
+    "caption": [
+     "상류에서 온 흐름과 하류 사면 유출이 겹쳐 A의 첨두가 커집니다.",
+     "Upstream flow and local runoff converge in A."
+    ]
+   },
+   {
+    "f": 696,
+    "n": 72,
+    "a": 460,
+    "b": 460,
+    "hero": false,
+    "title": [
+     "비가 멎고 100초 뒤 A의 첨두 도달",
+     "A peaks 100 seconds after rainfall ends"
+    ],
+    "caption": [
+     "같은 시각에 B의 유량은 0.210 m³/s입니다.",
+     "At this same instant, B carries 0.210 m³/s."
+    ]
+   },
+   {
+    "f": 768,
+    "n": 96,
+    "a": 460,
+    "b": 1800,
+    "hero": false,
+    "title": [
+     "30분 동안의 출구 유량",
+     "Outlet discharge over the full 30 minutes"
+    ],
+    "caption": [
+     "B의 유량이 다시 커지는 구간도 있지만 두 조건의 최고점은 이미 지났습니다.",
+     "B overtakes A again after both peaks have passed."
+    ]
+   },
+   {
+    "f": 864,
+    "n": 144,
+    "a": 1800,
+    "b": 1800,
+    "hero": true,
+    "title": [
+     "같은 강우량, 출구 첨두유량 3.17배",
+     "Equal rainfall, a 3.17× difference in peak flow"
+    ],
+    "caption": [
+     "최고 유량과 도달 시각을 함께 보면 강우 순서의 영향이 드러납니다.",
+     "The larger peak arrives 221 seconds later under the same rainfall volume."
+    ]
+   }
+  ],
+  "frames": 1008,
+  "dt": 1,
+  "start": 0
+ },
+ {
+  "id": "03",
+  "cap": [
+   "복수 연결부 · 동시 양방향 교환",
+   "Simultaneous exchange at separate connections"
+  ],
+  "name": [
+   "같은 범람지의 유입과 회귀",
+   "Concurrent floodplain inflow and return"
+  ],
+  "headline": [
+   "907 L가 오간 1분, 순증가는 0.369 L",
+   "907 L exchanged in one minute, a net gain of 0.369 L"
+  ],
+  "brief": [
+   "범람지 수량이 거의 일정한 동안에도 상류 쪽 턱으로 물이 들어오고 하류 쪽 턱으로 나갑니다. K-DRUM은 두 연결부의 교환유량을 따로 계산합니다.",
+   "Nearly constant storage conceals simultaneous inflow at the upstream sill and return at the downstream sill. K-DRUM resolves both fluxes separately."
+  ],
+  "note": [
+   "두 턱이 열린 B의 1,440~1,500초 구간입니다. 양방향 이동량은 두 턱을 통과한 체적의 합입니다. 같은 물 입자의 이동 경로를 추적한 결과는 아닙니다.",
+   "Both sills are open in B. The 1,440–1,500 s interval sums the volumes crossing the two sills. Arrows indicate flux direction, not parcel trajectories."
+  ],
+  "pins": [
+   [
+    0,
+    "24분",
+    "24 min"
+   ],
+   [
+    60,
+    "15초 경과",
+    "+15 s"
+   ],
+   [
+    120,
+    "30초 경과",
+    "+30 s"
+   ],
+   [
+    180,
+    "45초 경과",
+    "+45 s"
+   ],
+   [
+    240,
+    "25분",
+    "25 min"
+   ]
+  ],
+  "cuts": [
+   {
+    "f": 0,
+    "n": 96,
+    "a": 240,
+    "b": 240,
+    "hero": true,
+    "title": [
+     "907 L가 오간 1분, 순증가는 0.369 L",
+     "907 L exchanged in one minute, a net gain of 0.369 L"
+    ],
+    "caption": [
+     "453.77 L 유입, 453.40 L 회귀. 두 흐름은 같은 시간에 일어납니다.",
+     "453.77 L entered and 453.40 L returned. Both flows occur at once."
+    ]
+   },
+   {
+    "f": 96,
+    "n": 144,
+    "a": 0,
+    "b": 60,
+    "hero": false,
+    "title": [
+     "상류 연결부로 들어오는 물",
+     "Inflow through the upstream sill"
+    ],
+    "caption": [
+     "강과 범람지는 16 m 떨어진 두 지점에서 연결됩니다.",
+     "The river and floodplain connect at two points 16 m apart."
+    ]
+   },
+   {
+    "f": 240,
+    "n": 144,
+    "a": 60,
+    "b": 120,
+    "hero": false,
+    "title": [
+     "하류 연결부에서 강으로 돌아가는 물",
+     "Return to the river through the downstream sill"
+    ],
+    "caption": [
+     "유입과 회귀가 동시에 이어집니다.",
+     "Water returns downstream while the upstream sill continues to admit flow."
+    ]
+   },
+   {
+    "f": 384,
+    "n": 144,
+    "a": 120,
+    "b": 180,
+    "hero": false,
+    "title": [
+     "두 방향의 체적을 독립적으로 적산",
+     "Two volumes accumulated separately"
+    ],
+    "caption": [
+     "표시 유량은 L/s, 누적 이동량은 L입니다.",
+     "Instantaneous rates are in L/s. Transferred volumes are in litres."
+    ]
+   },
+   {
+    "f": 528,
+    "n": 144,
+    "a": 180,
+    "b": 240,
+    "hero": false,
+    "title": [
+     "순저류 변화에 가려지는 교환량",
+     "Exchange hidden by near-constant storage"
+    ],
+    "caption": [
+     "서로 반대인 두 흐름이 대부분 상쇄됩니다.",
+     "The two fluxes almost cancel in the storage balance."
+    ]
+   },
+   {
+    "f": 672,
+    "n": 144,
+    "a": 240,
+    "b": 240,
+    "hero": true,
+    "title": [
+     "907 L가 오간 1분, 순증가는 0.369 L",
+     "907 L exchanged in one minute, a net gain of 0.369 L"
+    ],
+    "caption": [
+     "한쪽 턱을 닫으면 사라지는 동시 교환을 두 연결부에서 직접 확인합니다.",
+     "Opening the second sill allows simultaneous inflow and return."
+    ]
+   }
+  ],
+  "frames": 816,
+  "dt": 0.25,
+  "start": 1440
+ },
+ {
+  "id": "04",
+  "cap": [
+   "하천망 합류 · 열수송",
+   "Heat transport at a river junction"
+  ],
+  "name": [
+   "유량과 수온의 동시 추적",
+   "Discharge and temperature at a confluence"
+  ],
+  "headline": [
+   "같은 4 m³/s, 합류 후 수온 차이 10.024°C",
+   "Same 4 m³/s, a 10.024°C temperature difference"
+  ],
+  "brief": [
+   "10°C 지류와 30°C 지류의 유량 비율을 반전했습니다. 같은 하류 유량에서도 열의 이동과 잔류에 따라 달라지는 구간 평균 수온을 계산합니다.",
+   "Swapping the contributions of two tributaries changes downstream temperature even at constant discharge. The simulation tracks heat transport and storage."
+  ],
+  "note": [
+   "600초의 구간 평균값입니다. 선 굵기는 유량, 색은 수온입니다. 지류의 수온을 고정했고 대기와의 열교환은 없습니다. 횡방향 혼합 분포는 나타내지 않았습니다.",
+   "Reach averages at 600 s. Line width indicates discharge and colour indicates temperature. Fixed tributary temperatures, no atmospheric heat exchange or lateral mixing field."
+  ],
+  "pins": [
+   [
+    0,
+    "초기",
+    "Initial"
+   ],
+   [
+    60,
+    "1분",
+    "1 min"
+   ],
+   [
+    180,
+    "3분",
+    "3 min"
+   ],
+   [
+    300,
+    "5분",
+    "5 min"
+   ],
+   [
+    600,
+    "10분",
+    "10 min"
+   ]
+  ],
+  "cuts": [
+   {
+    "f": 0,
+    "n": 96,
+    "a": 600,
+    "b": 600,
+    "hero": true,
+    "title": [
+     "같은 4 m³/s, 합류 후 수온 차이 10.024°C",
+     "Same 4 m³/s, a 10.024°C temperature difference"
+    ],
+    "caption": [
+     "유입 비율을 뒤집으면 10분 뒤 수온이 14.988°C와 25.012°C로 갈립니다.",
+     "After ten minutes, outlet temperatures are 14.988°C and 25.012°C."
+    ]
+   },
+   {
+    "f": 96,
+    "n": 96,
+    "a": 0,
+    "b": 0,
+    "hero": false,
+    "title": [
+     "하류의 초기 수온은 모두 20°C",
+     "Both downstream reaches start at 20°C"
+    ],
+    "caption": [
+     "두 지류의 유량 비율을 3 대 1에서 1 대 3으로 바꿨습니다.",
+     "The cold-to-warm flow split changes from 3 to 1 to the reverse."
+    ]
+   },
+   {
+    "f": 192,
+    "n": 192,
+    "a": 0,
+    "b": 180,
+    "hero": false,
+    "title": [
+     "같은 유량, 서로 다른 열 유입",
+     "Equal discharge, different heat inputs"
+    ],
+    "caption": [
+     "A는 찬물, B는 따뜻한 물의 비중이 75%입니다.",
+     "Cold water supplies 75% in A. Warm water supplies 75% in B."
+    ]
+   },
+   {
+    "f": 384,
+    "n": 168,
+    "a": 180,
+    "b": 360,
+    "hero": false,
+    "title": [
+     "하류의 물이 교체되면서 온도 차이 확대",
+     "Temperatures diverge as the initial water is replaced"
+    ],
+    "caption": [
+     "두 하류 단면은 같은 유량을 유지합니다.",
+     "Both downstream sections maintain the same flow rate."
+    ]
+   },
+   {
+    "f": 552,
+    "n": 120,
+    "a": 360,
+    "b": 600,
+    "hero": false,
+    "title": [
+     "유량과 열수지를 함께 계산",
+     "Water and heat balances close together"
+    ],
+    "caption": [
+     "완전혼합 참고값 15°C와 25°C에 가까워집니다.",
+     "Temperatures approach the mixing references of 15°C and 25°C."
+    ]
+   },
+   {
+    "f": 672,
+    "n": 144,
+    "a": 600,
+    "b": 600,
+    "hero": true,
+    "title": [
+     "같은 4 m³/s, 합류 후 수온 차이 10.024°C",
+     "Same 4 m³/s, a 10.024°C temperature difference"
+    ],
+    "caption": [
+     "같은 유량에서도 어느 지류가 물을 더 보냈는지가 하류 수온을 바꿉니다.",
+     "The dominant tributary changes the downstream temperature at fixed discharge."
+    ]
+   }
+  ],
+  "frames": 816,
+  "dt": 1,
+  "start": 0
+ },
+ {
+  "id": "05",
+  "cap": [
+   "종·연직 2차원 밀도류",
+   "Longitudinal–vertical density currents"
+  ],
+  "name": [
+   "염분 단면과 층별 역방향 유속",
+   "Counterflow across a salinity interface"
+  ],
+  "headline": [
+   "같은 수직선에서 상층과 하층이 반대로 흐른다",
+   "Opposing currents at the same cross-section"
+  ],
+  "brief": [
+   "57.2초, x = 48.72 m에서 상층은 오른쪽으로 0.246 m/s, 하층은 왼쪽으로 0.322 m/s입니다. 염분 분포와 층별 유속을 같은 시각에 해석합니다.",
+   "At 57.2 s and x = 48.72 m, the upper layer moves right at 0.246 m/s and the lower layer moves left at 0.322 m/s. The section resolves salinity and velocity together."
+  ],
+  "note": [
+   "닫힌 수조의 40열 × 8층을 세로로 확대했습니다. 색은 염분이고 화살표는 한 수직선의 수평 유속입니다. 수면의 작은 변위는 생략했습니다. 균일 염분 대조군의 유속은 거의 0입니다.",
+   "The 40 × 8 closed-tank section is vertically exaggerated. Colour indicates salinity. Arrows are local horizontal velocities. Small free-surface changes are omitted. The uniform control remains nearly still."
+  ],
+  "pins": [
+   [
+    0,
+    "초기 분리",
+    "Initial"
+   ],
+   [
+    97,
+    "하층 극값",
+    "Lower minimum"
+   ],
+   [
+    200,
+    "40 s",
+    "40 s"
+   ],
+   [
+    286,
+    "상·하층 비교",
+    "Compare layers"
+   ],
+   [
+    600,
+    "120 s",
+    "120 s"
+   ]
+  ],
+  "cuts": [
+   {
+    "f": 0,
+    "n": 96,
+    "a": 286,
+    "b": 286,
+    "hero": true,
+    "title": [
+     "같은 수직선에서 상층과 하층이 반대로 흐른다",
+     "Opposing currents at the same cross-section"
+    ],
+    "caption": [
+     "같은 위치와 시각에서 두 층의 흐름이 반대입니다.",
+     "Two depths, one position, opposite flow directions."
+    ]
+   },
+   {
+    "f": 96,
+    "n": 96,
+    "a": 0,
+    "b": 0,
+    "hero": false,
+    "title": [
+     "수평 수면, 좌우 염분 차이 30 PSU",
+     "A level surface over a 30 PSU salinity contrast"
+    ],
+    "caption": [
+     "초기 유속은 0입니다. 왼쪽은 담수, 오른쪽은 염수입니다.",
+     "The tank starts at rest, fresh on the left and saline on the right."
+    ]
+   },
+   {
+    "f": 192,
+    "n": 168,
+    "a": 0,
+    "b": 97,
+    "hero": false,
+    "title": [
+     "고밀도 염수가 하층으로 침투",
+     "Dense saline water advances along the bed"
+    ],
+    "caption": [
+     "바닥 가까운 물은 왼쪽으로 이동합니다.",
+     "The lower layer moves left toward the fresh water."
+    ]
+   },
+   {
+    "f": 360,
+    "n": 192,
+    "a": 97,
+    "b": 286,
+    "hero": false,
+    "title": [
+     "상층에서 반대 방향의 흐름 발생",
+     "A return current develops in the upper layer"
+    ],
+    "caption": [
+     "관측 수직선을 고정해 위아래 유속의 부호를 비교합니다.",
+     "The section stays fixed while the two velocities change."
+    ]
+   },
+   {
+    "f": 552,
+    "n": 168,
+    "a": 286,
+    "b": 600,
+    "hero": false,
+    "title": [
+     "폐쇄 수조 내부의 염분 재분배",
+     "Salinity redistributes within the closed tank"
+    ],
+    "caption": [
+     "물과 염분은 수조 양 끝을 통과하지 않습니다.",
+     "Neither water nor salt crosses the ends of the tank."
+    ]
+   },
+   {
+    "f": 720,
+    "n": 144,
+    "a": 286,
+    "b": 286,
+    "hero": true,
+    "title": [
+     "같은 수직선에서 상층과 하층이 반대로 흐른다",
+     "Opposing currents at the same cross-section"
+    ],
+    "caption": [
+     "57.2초의 동시 유속입니다. 서로 다른 시각의 극값을 합치지 않았습니다.",
+     "The two velocities are simultaneous readings at 57.2 seconds."
+    ]
+   }
+  ],
+  "frames": 864,
+  "dt": 0.2,
+  "start": 0
+ },
+ {
+  "id": "06",
+  "cap": [
+   "지류별 도달시간 · 합류 홍수파",
+   "Tributary travel time and wave superposition"
+  ],
+  "name": [
+   "합류 시차와 하류 첨두",
+   "Arrival timing and downstream peak flow"
+  ],
+  "headline": [
+   "147초 늦춘 방류, 하류 첨두 0.979 → 1.692 m³/s",
+   "147 s delay raises the peak from 0.979 to 1.692 m³/s"
+  ],
+  "brief": [
+   "짧은 지류의 출발 시각만 바꿔 합류 직전 두 첨두를 335초에 일치시켰습니다. 합류점에서 100 m 더 내려간 출구의 첨두까지 추적합니다.",
+   "Delaying the shorter branch aligns the two incoming peaks at 335 s. The model routes the combined wave to the outlet another 100 m downstream."
+  ],
+  "note": [
+   "두 지류에 각각 같은 180 m³ 유량파를 주었습니다. 147초는 이 합성 수로에서 산정한 시차입니다. 실제 댐의 수문 조작이나 운영 권고를 뜻하지 않습니다.",
+   "Each branch contributes a 180 m³ pulse. The 147 s offset belongs to this synthetic network. No real dam operation is represented or recommended."
+  ],
+  "pins": [
+   [
+    188,
+    "짧은 지류",
+    "Short branch"
+   ],
+   [
+    335,
+    "합류 첨두",
+    "Aligned peaks"
+   ],
+   [
+    447,
+    "A 출구",
+    "A outlet"
+   ],
+   [
+    452,
+    "B 출구",
+    "B outlet"
+   ],
+   [
+    700,
+    "감수기",
+    "Recession"
+   ]
+  ],
+  "cuts": [
+   {
+    "f": 0,
+    "n": 96,
+    "a": 1800,
+    "b": 1800,
+    "hero": true,
+    "title": [
+     "147초 늦춘 방류, 하류 첨두 0.979 → 1.692 m³/s",
+     "147 s delay raises the peak from 0.979 to 1.692 m³/s"
+    ],
+    "caption": [
+     "두 지류의 총유입량을 유지해도 출발 시차에 따라 출구의 첨두가 달라집니다.",
+     "The same two pulses produce different downstream peaks."
+    ]
+   },
+   {
+    "f": 96,
+    "n": 144,
+    "a": 0,
+    "b": 188,
+    "hero": false,
+    "title": [
+     "동시 출발 조건에서 먼저 도착한 짧은 지류",
+     "The shorter branch arrives first after a simultaneous start"
+    ],
+    "caption": [
+     "100 m 지류와 200 m 지류에 각각 같은 유량파를 적용했습니다.",
+     "Identical pulses enter the 100 m and 200 m branches."
+    ]
+   },
+   {
+    "f": 240,
+    "n": 144,
+    "a": 188,
+    "b": 335,
+    "hero": false,
+    "title": [
+     "짧은 지류의 출발만 147초 지연",
+     "Only the short branch starts 147 seconds later"
+    ],
+    "caption": [
+     "B에서 두 첨두의 합류점 도달 시각이 일치합니다.",
+     "In B both peaks reach the junction together."
+    ]
+   },
+   {
+    "f": 384,
+    "n": 96,
+    "a": 335,
+    "b": 335,
+    "hero": false,
+    "title": [
+     "335초, 두 유량파의 첨두가 합류",
+     "The two incoming peaks coincide at 335 s"
+    ],
+    "caption": [
+     "하류 출구의 첨두는 아직 도달하지 않았습니다.",
+     "The combined wave has yet to peak at the outlet."
+    ]
+   },
+   {
+    "f": 480,
+    "n": 144,
+    "a": 335,
+    "b": 452,
+    "hero": false,
+    "title": [
+     "합류 뒤 100 m를 더 진행한 홍수파",
+     "The combined wave travels another 100 m"
+    ],
+    "caption": [
+     "A의 출구 첨두는 447초, B는 452초입니다.",
+     "The outlet peaks at 447 s in A and at 452 s in B."
+    ]
+   },
+   {
+    "f": 624,
+    "n": 96,
+    "a": 452,
+    "b": 700,
+    "hero": false,
+    "title": [
+     "하류 수문곡선의 감수부",
+     "Recession of the downstream wave"
+    ],
+    "caption": [
+     "두 곡선은 같은 시간축과 같은 유량축을 씁니다.",
+     "Both cases use the same time and discharge scales."
+    ]
+   },
+   {
+    "f": 720,
+    "n": 144,
+    "a": 1800,
+    "b": 1800,
+    "hero": true,
+    "title": [
+     "147초 늦춘 방류, 하류 첨두 0.979 → 1.692 m³/s",
+     "147 s delay raises the peak from 0.979 to 1.692 m³/s"
+    ],
+    "caption": [
+     "합류 시각과 출구 첨두 시각을 구분해 홍수파의 중첩을 추적했습니다.",
+     "The model distinguishes alignment at the junction from arrival at the outlet."
+    ]
+   }
+  ],
+  "frames": 864,
+  "dt": 1,
+  "start": 0
+ },
+ {
+  "id": "07",
+  "cap": [
+   "완전 천수방정식 · 지형으로 해석한 위어",
+   "Full shallow water routing over a resolved crest"
+  ],
+  "name": [
+   "같은 하류 수위에서 달라지는 수면형",
+   "Distinct profiles at the same tailwater level"
+  ],
+  "headline": [
+   "하류 경계 1.00 m에서 국소 수위 차이 0.878 m",
+   "A 0.878 m stage gap at the same 1.00 m tailwater"
+  ],
+  "brief": [
+   "위어 마루를 지형으로 해석한 수로에서 하류 수위가 오를 때와 내릴 때의 수면을 겹쳤습니다. x = 23.875 m의 계산 수위가 0.205 m와 1.083 m로 갈립니다.",
+   "Rising and falling tailwater produce different profiles over the same crest. At x = 23.875 m, stage is 0.205 m on the rise and 1.083 m on the fall."
+  ],
+  "note": [
+   "표시한 단면은 마루를 지형으로 해석한 B입니다. 1.00 m는 지정 경계수위입니다. 국소 수치 진동이 있어 정확한 도수 위치나 쇄파를 판정하지 않습니다. 아래 표는 구조물식 A와 지형식 B를 구분합니다.",
+   "Profiles use the resolved crest in B. The 1.00 m level is prescribed at the boundary. Numerical oscillations limit interpretation of exact jump location and breaking. The table distinguishes the equation-based case A."
+  ],
+  "pins": [
+   [
+    180,
+    "저수위",
+    "Low"
+   ],
+   [
+    255,
+    "상승 1 m",
+    "Rising 1 m"
+   ],
+   [
+    420,
+    "고수위",
+    "High"
+   ],
+   [
+    525,
+    "하강 1 m",
+    "Falling 1 m"
+   ],
+   [
+    720,
+    "종료",
+    "End"
+   ]
+  ],
+  "cuts": [
+   {
+    "f": 0,
+    "n": 96,
+    "a": 525,
+    "b": 525,
+    "hero": true,
+    "title": [
+     "하류 경계 1.00 m에서 국소 수위 차이 0.878 m",
+     "A 0.878 m stage gap at the same 1.00 m tailwater"
+    ],
+    "caption": [
+     "동일한 하류 경계수위에서 두 시점의 수면을 비교합니다.",
+     "Two computed profiles at the same prescribed downstream stage."
+    ]
+   },
+   {
+    "f": 96,
+    "n": 144,
+    "a": 0,
+    "b": 255,
+    "hero": false,
+    "title": [
+     "하류 경계수위 상승",
+     "Rising downstream boundary"
+    ],
+    "caption": [
+     "상류 유량은 2 m³/s로 고정하고 하류 수위를 올립니다.",
+     "Inflow stays at 2 m³/s as the downstream stage rises."
+    ]
+   },
+   {
+    "f": 240,
+    "n": 96,
+    "a": 255,
+    "b": 255,
+    "hero": false,
+    "title": [
+     "상승 중 1.00 m 통과",
+     "Tailwater reaches 1.00 m on the rise"
+    ],
+    "caption": [
+     "마루 하류의 고정 지점에서 수위는 0.205 m입니다.",
+     "Stage at the marked section is 0.205 m."
+    ]
+   },
+   {
+    "f": 336,
+    "n": 144,
+    "a": 255,
+    "b": 420,
+    "hero": false,
+    "title": [
+     "하류 고수위가 마루 아래까지 전파",
+     "High tailwater propagates toward the crest"
+    ],
+    "caption": [
+     "고정 지점과 하류 경계가 서로 다른 이력을 보입니다.",
+     "Local stage and the boundary follow different histories."
+    ]
+   },
+   {
+    "f": 480,
+    "n": 120,
+    "a": 420,
+    "b": 525,
+    "hero": false,
+    "title": [
+     "하강 중 같은 경계수위에 재도달",
+     "The boundary falls back to the same level"
+    ],
+    "caption": [
+     "하류 경계가 다시 1.00 m에 도달합니다.",
+     "Tailwater returns to 1.00 m."
+    ]
+   },
+   {
+    "f": 600,
+    "n": 96,
+    "a": 525,
+    "b": 525,
+    "hero": false,
+    "title": [
+     "하강기 국소 수위 1.083 m",
+     "Local stage on the fall reaches 1.083 m"
+    ],
+    "caption": [
+     "상승기에 기록한 수면과 하강기 수면을 같은 좌표에 비교합니다.",
+     "The two profiles share the same bed and elevation reference."
+    ]
+   },
+   {
+    "f": 696,
+    "n": 144,
+    "a": 525,
+    "b": 525,
+    "hero": true,
+    "title": [
+     "하류 경계 1.00 m에서 국소 수위 차이 0.878 m",
+     "A 0.878 m stage gap at the same 1.00 m tailwater"
+    ],
+    "caption": [
+     "0.878 m는 두 시점의 수위 차이입니다. 도수 위치는 확정하지 않았습니다.",
+     "The 0.878 m difference measures stage at the fixed section, not a jump height."
+    ]
+   }
+  ],
+  "frames": 840,
+  "dt": 0.5,
+  "start": 0
+ }
+]

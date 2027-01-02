@@ -1,5 +1,6 @@
 (() => {
  let active;
+ document.addEventListener('vf-select',stop);
  document.addEventListener('play', e=>{if(e.target.closest('.vx'))stop()},true);
  function stop(){
    if(!active)return;
@@ -72,6 +73,7 @@
   }
   document.querySelectorAll('.vx-play').forEach(button=>{
     button.addEventListener('click',()=>{
+      document.dispatchEvent(new Event('vx-graph'));
       stop();
       const box=button.closest('.vx'), lang=box.dataset.lang;
       if(location.hash!=='#'+box.id)history.replaceState(null,'','#'+box.id);
@@ -120,6 +122,11 @@
       video.play().catch(()=>{ /* Native controls remain available. */ });
     });
   });
+  for(const archive of document.querySelectorAll('.vx-archive')){
+    archive.addEventListener('toggle',()=>{
+      if(!archive.open&&current&&archive.contains(current.video))stop();
+    });
+  }
   function sync(){
     if(current&&location.hash!=='#'+current.box.id)stop();
     if(/^#virtual-\d{2}$/.test(location.hash))langLink.hash=location.hash;

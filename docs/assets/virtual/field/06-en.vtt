@@ -1,0 +1,29 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.000
+147 s delay raises the peak from 0.979 to 1.692 m³/s
+The same two pulses produce different downstream peaks.
+
+00:00:04.000 --> 00:00:10.000
+The shorter branch arrives first after a simultaneous start
+Identical pulses enter the 100 m and 200 m branches.
+
+00:00:10.000 --> 00:00:16.000
+Only the short branch starts 147 seconds later
+In B both peaks reach the junction together.
+
+00:00:16.000 --> 00:00:20.000
+The two incoming peaks coincide at 335 s
+The combined wave has yet to peak at the outlet.
+
+00:00:20.000 --> 00:00:26.000
+The combined wave travels another 100 m
+The outlet peaks at 447 s in A and at 452 s in B.
+
+00:00:26.000 --> 00:00:30.000
+Recession of the downstream wave
+Both cases use the same time and discharge scales.
+
+00:00:30.000 --> 00:00:36.000
+147 s delay raises the peak from 0.979 to 1.692 m³/s
+The model distinguishes alignment at the junction from arrival at the outlet.

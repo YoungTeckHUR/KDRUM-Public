@@ -35,6 +35,76 @@ jobs:
           }
 
           approved_binary_assets = {
+              'docs/assets/virtual/field/01-en.mp4': {
+                  'max_bytes': 5589598,
+                  'magic': b'\x00\x00\x00 ftyp',
+                  'sha256': 'd03b5e0559bc0313a383bc6fec47b01b94a8c1f61e18a7cf406a43c2430659da',
+              },
+              'docs/assets/virtual/field/01-ko.mp4': {
+                  'max_bytes': 5236115,
+                  'magic': b'\x00\x00\x00 ftyp',
+                  'sha256': '120c6d308be0fd4517734b95c45456da4d46fc55fe1449bd684b26dc774f25a5',
+              },
+              'docs/assets/virtual/field/02-en.mp4': {
+                  'max_bytes': 4372555,
+                  'magic': b'\x00\x00\x00 ftyp',
+                  'sha256': 'd5c17f9de91649eae258334b4de451b5eea9a13ad53701efaac95d214ecbc638',
+              },
+              'docs/assets/virtual/field/02-ko.mp4': {
+                  'max_bytes': 4201637,
+                  'magic': b'\x00\x00\x00 ftyp',
+                  'sha256': '25c0400ae81dbf541620d9a16644418bad5ac5d1cbb2e94bccf6aca4be4b9c6e',
+              },
+              'docs/assets/virtual/field/03-en.mp4': {
+                  'max_bytes': 2975932,
+                  'magic': b'\x00\x00\x00 ftyp',
+                  'sha256': '62c16e69db6c126f35eae0743806fe35227259aeb00783466c0fd907b2c8cb6a',
+              },
+              'docs/assets/virtual/field/03-ko.mp4': {
+                  'max_bytes': 2629722,
+                  'magic': b'\x00\x00\x00 ftyp',
+                  'sha256': 'b4f227648887e7cd3cb0fec50c18f27b17a35fc6c5f69791c2bb19937b66d71d',
+              },
+              'docs/assets/virtual/field/04-en.mp4': {
+                  'max_bytes': 3203574,
+                  'magic': b'\x00\x00\x00 ftyp',
+                  'sha256': '2aa3d3046b67d1d983cf7529f482da58540b839c9c16cfd92c951eea2dd7953c',
+              },
+              'docs/assets/virtual/field/04-ko.mp4': {
+                  'max_bytes': 2946022,
+                  'magic': b'\x00\x00\x00 ftyp',
+                  'sha256': '786d4d32b7a4332aa9e13a9d848aac6c5491ac115ae9dff4c3165079f8ce89a5',
+              },
+              'docs/assets/virtual/field/05-en.mp4': {
+                  'max_bytes': 3602934,
+                  'magic': b'\x00\x00\x00 ftyp',
+                  'sha256': '4696cb65f86859f0574d4d4a9667e0e8a11b64fe787d84bc461ed6f0e0f8480d',
+              },
+              'docs/assets/virtual/field/05-ko.mp4': {
+                  'max_bytes': 3225493,
+                  'magic': b'\x00\x00\x00 ftyp',
+                  'sha256': '2dfaaf7df6dd3cca8549e42f4a6e1245f4176843cd8abaf4b40249d6c927a54a',
+              },
+              'docs/assets/virtual/field/06-en.mp4': {
+                  'max_bytes': 3450818,
+                  'magic': b'\x00\x00\x00 ftyp',
+                  'sha256': '88c28c51fbe4f6cac0fae1086ccad9e0cac528a2936d6118317b35a7626c3903',
+              },
+              'docs/assets/virtual/field/06-ko.mp4': {
+                  'max_bytes': 3092408,
+                  'magic': b'\x00\x00\x00 ftyp',
+                  'sha256': '37f5412b328fe2a447a1811be838cd181ee80a43055a12d4539a67309da9fdc9',
+              },
+              'docs/assets/virtual/field/07-en.mp4': {
+                  'max_bytes': 5216400,
+                  'magic': b'\x00\x00\x00 ftyp',
+                  'sha256': 'c81b4df5215df5aa10aa969071fb8ff3d0ee5a5643d9e05233e941c4b723c29e',
+              },
+              'docs/assets/virtual/field/07-ko.mp4': {
+                  'max_bytes': 4936634,
+                  'magic': b'\x00\x00\x00 ftyp',
+                  'sha256': 'dfa0036d444f047c27a258a6d603cdb1b12d20d471217e4a58dd7586b2c035a4',
+              },
               'docs/assets/virtual/01/example.zip': {
                   'max_bytes': 1214090,
                   'magic': b'PK\x03\x04',
