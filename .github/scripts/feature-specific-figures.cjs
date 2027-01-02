@@ -97,7 +97,7 @@ function diagram(id,lang){const L=(k,e)=>lang==='ko'?k:e;let body,title,subtitle
   body=rect(60,190,300,405,'#f5f9fb','#aac7d7',14)+text(84,226,L('공간 자료','Spatial data'),28,700)+text(84,252,L('원자료·공간입력 구축','Source + spatial build'),18,600,'start','#486171');
   const leftRows=[[L('DEM → 유역·흐름방향','DEM → basin · flow'),260],[L('하천망 → 계산격자','Streams → model grid'),327],[L('토지피복·토양·토심','Land cover · soil · depth'),394],[L('강우·기상·검증·단면','Rain · met · validation · XS'),461]];
   leftRows.forEach(([label,y],i)=>{body+=rect(84,y,252,52,'#fff','#d4e1e8',7)+text(210,y+34,label,i===3?18:20,600,'middle');});
-  body+=text(210,552,L('검증된 공간자료의 생성 이력 확인','Check spatial lineage'),20,600,'middle','#486171');
+  body+=text(210,552,L('공간자료 생성 이력 확인','Check spatial lineage'),20,600,'middle','#486171');
   body+=line(370,392,410,392,'#247eaa',true);
   body+=rect(425,190,365,405,'#edf7f4','#83b9ae',14)+text(452,226,L('프로젝트','Project'),28,700)+text(452,252,L('단계별 구축·검증','Guided build + validation'),18,600,'start','#486171');
   const stages=[[L('01–03','01–03'),L('공간격자·유출경로 · 강우','Grid/flow paths · rainfall'),300]];

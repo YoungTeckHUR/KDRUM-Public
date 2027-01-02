@@ -2394,8 +2394,8 @@
       "usedBy": [
         "ko/index.html"
       ],
-      "sha256": "2a1dc03fbebfa18daf07e1d15732dd6b9d8cb3b02f7524ac8dfd259ac84f4f31",
-      "bytes": 6549,
+      "sha256": "a59b13eff235f9f665115867178eebab2d7fe62b8b0a694c106f50d809f26bed",
+      "bytes": 6536,
       "status": "current-public-illustration",
       "provenance": "Existing repository asset or deterministic reviewed diagram generator",
       "verification": "Browser decode and layout audit; visual inspection recorded separately",
