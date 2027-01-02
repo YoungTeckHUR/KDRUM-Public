@@ -1,0 +1,22 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.000 line:8%
+If the flood repeats, does the same volume cross the
+bank?
+
+00:00:03.000 --> 00:00:12.619 line:8%
+Two identical 40-minute stage pulses run continuously.
+The tank keeps the water left by the first flood.
+
+00:00:12.619 --> 00:00:21.312 line:8%
+Left is the first flood. Right is the second. Arrows
+indicate exchange over the last four seconds.
+
+00:00:21.312 --> 00:00:28.042 line:8%
+Volumes use the signed net exchange in each 0.5 s step.
+The depth grid shows cell-scale variations. It does not
+resolve local eddies.
+
+00:00:28.042 --> 00:00:34.042 line:8%
+The first pulse left 87.57 m³ in the tank. The second
+sent 45.95% less water over the sill.
