@@ -17,12 +17,12 @@ function plot(a,i,compact=false) {
  const initial=s[a.chart.start];
  const labels=[esc(L[i+3]),esc(L[i+5])];
  return `<div class="vx-plot"><svg viewBox="0 0 430 192" role="img" aria-label="${esc(a.alt[i])}">
- <g font-size="14" font-family="system-ui,sans-serif" fill="#d5f4ff">
+ <g font-size="14" font-family="system-ui,sans-serif" fill="#294f65">
  <text x="13" y="17" font-weight="650">${esc(L[i])} · ${unit}</text>
- ${[hi,lo,...(lo<0?[0]:[])].map(v=>`<path d="M48 ${y(v)}h360" stroke="#628194" stroke-width="1"/><text x="41" y="${y(v)+5}" text-anchor="end">${v}</text>`).join('')}
+ ${[hi,lo,...(lo<0?[0]:[])].map(v=>`<path d="M48 ${y(v)}h360" stroke="#b9d4df" stroke-width="1"/><text x="41" y="${y(v)+5}" text-anchor="end">${v}</text>`).join('')}
  <text x="48" y="179">${t0} s</text><text x="408" y="179" text-anchor="end">${t1} s</text>
- ${line(1,'#71eece','none')}${line(2,'#ffc078','7 4')}
-${compact?'':`<path class="vx-cursor" d="M0 26V156" transform="translate(${x(initial[0])} 0)" stroke="#fff" stroke-width="1.3"/>`}
+ ${line(1,'#006eac','none')}${line(2,'#bc4807','7 4')}
+${compact?'':`<path class="vx-cursor" d="M0 26V156" transform="translate(${x(initial[0])} 0)" stroke="#203f53" stroke-width="1.3"/>`}
  </g></svg>
  <div class="vx-key"><span>━ ${labels[0]}</span><span>┄ ${labels[1]}</span></div>
 ${compact?'':`<div class="vx-timeline" data-source="${i===0?'../':''}assets/virtual/${a.id}.json">
@@ -55,6 +55,7 @@ function showcase(a,lang){
  <span>${esc(m.cap[i])}</span></div>
  <div class="vf-stage"><button type="button" class="vf-zoom" aria-haspopup="dialog" aria-label="${L('화면 확대','Enlarge result')}"><img class="vf-picture" loading="lazy" width="1600" height="900" src="${key}.svg" alt="${esc(m.headline[i]+' · '+m.cuts[0].caption[i])}"></button></div>
  <div class="vf-meter" hidden>
+${a.id==='07'?` <button class="vf-profile" type="button" aria-pressed="false">${L('전체 수로 보기 · 60 m','Show full reach · 60 m')}</button>`:''}
  <div class="vf-line"><b></b><output></output></div>
  <div class="vf-time"><span>${time(0)}</span><input type="range" min="0" max="${end}" value="${Math.min(end,m.cuts[0].a)}" aria-label="${esc(m.name[i])} · ${L('계산 시각','Model time')}"><span>${time(end)}</span></div>
  <div class="vf-pins"><button type="button" data-at="result" aria-pressed="true">${L('핵심 결과','Key result')}</button>${pins}${a.id==='02'?`<button type="button" data-at="storage" aria-pressed="false">${L('저류 변화','Storage gain')}<small>359–360 s</small></button>`:''}</div>
@@ -82,11 +83,11 @@ function experiment(a,lang){
  <h3 id="vx-name-${a.id}">${esc(a.title[i])}</h3>
  <p class="vx-q">${esc(findCase(a).brief[i])}</p>
  ${showcase(a,lang)}
- <details class="vx-input vx-archive"><summary>${L('기존 계산 영상과 한·영 자막','Original simulation with bilingual captions')}</summary>
+${['01','07'].includes(a.id)?'':` <details class="vx-input vx-archive"><summary>${L('기존 계산 영상과 한·영 자막','Original simulation with bilingual captions')}</summary>
  <div class="vx-player"><div class="vx-media">
  <button class="vx-play" type="button" aria-label="${L('재생','Play')} ${esc(a.title[i])}"><img width="1600" height="900" loading="lazy" src="${dir.slice(0,-5)}/poster.jpg" alt="${esc(a.posterAlt[i])}"><span><b aria-hidden="true">▶</b> ${L('계산 영상 보기','Play simulation')} · ${a.duration} s</span></button>
  </div><div class="vx-meta">${esc(a.method[i])} · ${L('무음 · 한국어 및 영어 자막','Silent · English and Korean captions')}</div></div>
- </details>
+ </details>`}
  <div class="vx-body"><div>${plot(a,i)}<div class="vx-meta">${esc(a.method[i])} · ${L('합성 입력 · 경과시간(초)','Synthetic inputs · Elapsed seconds')}</div></div>
  <div class="vx-data"><p class="vx-result">${esc(a.result[i])}</p>
  <table><caption>${L('계산 결과','Simulation results')}</caption><thead><tr>${cells(a.head[i].split('|'),'th')}</tr></thead>

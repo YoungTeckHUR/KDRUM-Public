@@ -1,29 +1,29 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:04.000
-A 0.878 m stage gap at the same 1.00 m tailwater
-Two computed profiles at the same prescribed downstream stage.
+00:00:00.000 --> 00:00:05.000
+Deeper water over the weir, 47.5% less crest flow
+From 60 to 165 s, depth over the crest rose from 0.506 to 0.813 m while discharge fell from 1.999 to 1.050 m³/s.
 
-00:00:04.000 --> 00:00:10.000
-Rising downstream boundary
-Inflow stays at 2 m³/s as the downstream stage rises.
+00:00:05.000 --> 00:00:10.000
+Flow over the crest and down the slope
+Inflow is 2 m³/s. Tailwater is 0.25 m below the crest.
 
-00:00:10.000 --> 00:00:14.000
-Tailwater reaches 1.00 m on the rise
-Stage at the marked section is 0.205 m.
+00:00:10.000 --> 00:00:16.000
+Tailwater rises from 0.55 m to 1.45 m
+The upper line tracks the computed surface over the bed. The upstream inflow stays fixed.
 
-00:00:14.000 --> 00:00:20.000
-High tailwater propagates toward the crest
-Local stage and the boundary follow different histories.
+00:00:16.000 --> 00:00:21.000
+At 165 s, depth is 0.813 m and flow is 1.050 m³/s
+At 165 s the water is deeper, yet less passes over the crest than at 60 s.
 
-00:00:20.000 --> 00:00:25.000
-The boundary falls back to the same level
-Tailwater returns to 1.00 m.
+00:00:21.000 --> 00:00:27.000
+Tailwater holds at 1.45 m as crest flow recovers
+Crest discharge rose from 1.050 m³/s at 165 s to 2.007 m³/s at 210 s.
 
-00:00:25.000 --> 00:00:29.000
-Local stage on the fall reaches 1.083 m
-The two profiles share the same bed and elevation reference.
+00:00:27.000 --> 00:00:33.000
+Tailwater falls back to its initial stage
+Orange shows prescribed tailwater and blue shows the computed discharge over the crest.
 
-00:00:29.000 --> 00:00:35.000
-A 0.878 m stage gap at the same 1.00 m tailwater
-The 0.878 m difference measures stage at the fixed section, not a jump height.
+00:00:33.000 --> 00:00:38.000
+Deeper water over the weir, 47.5% less crest flow
+Inflow stays at 2 m³/s. The comparison is between 60 and 165 s. Sharp downstream transitions remain grid sensitive.

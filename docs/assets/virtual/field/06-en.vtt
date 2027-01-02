@@ -1,7 +1,7 @@
 WEBVTT
 
 00:00:00.000 --> 00:00:04.000
-147 s delay raises the peak from 0.979 to 1.692 m³/s
+Peak up 72.8%, 30 min outflow down 0.55 m³
 The same two pulses produce different downstream peaks.
 
 00:00:04.000 --> 00:00:10.000
@@ -20,10 +20,10 @@ The combined wave has yet to peak at the outlet.
 The combined wave travels another 100 m
 The outlet peaks at 447 s in A and at 452 s in B.
 
-00:00:26.000 --> 00:00:30.000
+00:00:26.000 --> 00:00:32.000
 Recession of the downstream wave
-Both cases use the same time and discharge scales.
+Both networks receive 360 m³ in total. Outflow accumulates for 30 minutes.
 
-00:00:30.000 --> 00:00:36.000
-147 s delay raises the peak from 0.979 to 1.692 m³/s
-The model distinguishes alignment at the junction from arrival at the outlet.
+00:00:32.000 --> 00:00:38.000
+Peak up 72.8%, 30 min outflow down 0.55 m³
+20.42 m³ remains after simultaneous release and 20.98 m³ after staggered release.

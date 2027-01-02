@@ -1,25 +1,25 @@
 WEBVTT
 
 00:00:00.000 --> 00:00:04.000
-45.95% less overtopping in the second flood
-The same boundary hydrograph twice. Overtopping fell from 191.96 to 103.76 m³.
+50.93% less water crossed the sill in the second flood
+With 100.40 m³ left in storage, overtopping fell from 196.78 to 96.55 m³ in the second flood.
 
 00:00:04.000 --> 00:00:08.000
-The second cycle starts with 87.57 m³
+The second flood begins with 100.40 m³ in storage
 The floodplain retains its water between events.
 
 00:00:08.000 --> 00:00:15.000
-Two depth fields at the same elapsed time
+River stage crosses the 1 m sill
 River water crosses the sill and accumulates on the floodplain.
 
 00:00:15.000 --> 00:00:21.000
 River stage and floodplain storage evolve together
-Overtopping is the cumulative volume transferred from river to floodplain.
+Blue dots mark ten cell levels. The orange line marks the mean across all 100 cells.
 
 00:00:21.000 --> 00:00:28.000
 Exchange reverses as the river falls
 Return flow is accounted for separately from water left in storage.
 
 00:00:28.000 --> 00:00:34.000
-45.95% less overtopping in the second flood
-At the end of the second event, 90.46 m³ remains on the floodplain.
+50.93% less water crossed the sill in the second flood
+Of the 196.78 m³ that crossed the sill in the first flood, 96.38 m³ returned and 100.40 m³ remained.

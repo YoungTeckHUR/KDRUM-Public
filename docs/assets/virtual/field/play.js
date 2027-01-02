@@ -36,7 +36,15 @@
    const poster=still.src, alt=still.alt, caption=get('.vf-caption');
    const slider=get('input'), stamp=get('b'), line=get('output');
    const pins=[...box.querySelectorAll('[data-at]')];
-   let data,generation=0;
+   const profile=get('.vf-profile');
+   let data,generation=0,full=false;
+   function setProfile(enabled){
+     if(!profile)return;
+     full=enabled;
+     profile.setAttribute('aria-pressed',String(full));
+     profile.textContent=full?L('마루 확대 · 14–26 m','Show crest · 14–26 m'):L('전체 수로 보기 · 60 m','Show full reach · 60 m');
+   }
+   if(profile)profile.onclick=()=>{setProfile(!full);display(slider.value)};
    function select(){
      document.dispatchEvent(new Event('vx-graph'));
      document.dispatchEvent(new Event('vf-select'));
@@ -110,18 +118,19 @@
      const a=d.runs?.[0],b=d.runs?.[1],s=d.series;
      const f=(v,places=3)=>v.toFixed(places);
      const compare=(v,w,u,p=3)=>'A '+f(v,p)+'  /  B '+f(w,p)+' '+u;
+     const volumes=()=> ' · '+L('누적 유출 ','Cumulative outflow ')+compare(a.totalOut[j],b.totalOut[j],'m³',2)+' · '+L('남은 물 ','Stored ')+compare(a.remaining[j],b.remaining[j],'m³',2);
      switch(id){
        case '01':return L('월류 ','Overtopping ')+compare(a.over[j],b.over[j],'m³',2)+' · '+L('저류 ','Stored ')+compare(a.stored[j],b.stored[j],'m³',2);
        case '02':{
          const gain=v=>1000*(v.v3[j]-v.v3[j-1]);
          return storage?L('마지막 구간의 1초 저류 증가 ','1 s storage gain in final reach ')+compare(gain(a),gain(b),'L',0):
-          L('출구 유량 ','Outlet ')+compare(a.q3[j],b.q3[j],'m³/s')+' · '+L('유량 차이 ','Difference ')+f(a.q3[j]-b.q3[j],4)+' m³/s';
+          L('출구 유량 ','Outlet ')+compare(a.q3[j],b.q3[j],'m³/s')+' · '+L('유량 차이 ','Difference ')+f(a.q3[j]-b.q3[j],4)+' m³/s'+volumes();
        }
        case '03':return L('유입 ','In ')+f(s.into[j],2)+' L · '+L('회귀 ','Return ')+f(s.back[j],2)+' L · '+L('순변화 ','Net ')+f(1000*(s.storage[j]-s.storage[0]))+' L';
        case '04':return compare(a.Tout[j],b.Tout[j],'°C')+' · ΔT '+f(b.Tout[j]-a.Tout[j])+'°C';
        case '05':return L('상층 ','Upper ')+f(b.top[j])+' m/s · '+L('하층 ','Lower ')+f(b.bottom[j])+' m/s';
-       case '06':return L('출구 ','Outlet ')+compare(a.qout[j],b.qout[j],'m³/s')+' · '+L('B 지류 ','B branches ')+f(b.q1[j])+' / '+f(b.q2[j])+' m³/s';
-       case '07':return L('하류 경계 ','Tailwater ')+f(d.boundary[j])+' m · x = 23.875 m   '+f(d.gauge[j])+' m · '+L('마루 ','Crest ')+f(d.crest[j])+' m³/s';
+       case '06':return L('출구 ','Outlet ')+compare(a.qout[j],b.qout[j],'m³/s')+' · '+L('B 지류 ','B branches ')+f(b.q1[j])+' / '+f(b.q2[j])+' m³/s'+volumes();
+       case '07':return L('하류 경계 ','Tailwater ')+f(d.boundary[j])+' m · x = 23.875 m   '+f(d.gauge[j])+' m · '+L('마루 수심 ','Crest depth ')+f(d.hcrest[j])+' m · '+L('통과유량 ','Crest flow ')+(d.crest[j]===null?'—':f(d.crest[j]))+' m³/s';
      }
    }
    function highlight(key){
@@ -129,6 +138,7 @@
    }
    function summary(){
      generation++;
+     setProfile(false);
      still.src=poster;
      still.alt=alt;
      stamp.textContent=L('핵심 결과','Key result');
@@ -151,7 +161,7 @@
        const item=list.find(a=>a.id===id);
        const clock=Number((item.start+item.dt*j).toFixed(2))+' s';
        const value=values(d,j,storage);
-       const svg=KDFields.scene(item,d,lang,{i:j,hero:false,storage});
+       const svg=KDFields.scene(item,d,lang,{i:j,hero:false,storage,full});
        still.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg);
        still.alt=clock+' · '+value;
        stamp.textContent=storage?'359–360 s':clock;
