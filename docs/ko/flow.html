@@ -2,16 +2,32 @@
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>도랑에서 하구까지 | K-DRUM</title><link rel="canonical" href="https://youngteckhur.github.io/KDRUM-Public/ko/flow.html">
 <link rel="alternate" hreflang="ko" href="https://youngteckhur.github.io/KDRUM-Public/ko/flow.html"><link rel="alternate" hreflang="en" href="https://youngteckhur.github.io/KDRUM-Public/flow.html">
-<link rel="icon" href="../assets/kdrum-symbol.png"><link rel="stylesheet" href="../assets/flow.css"><link rel="stylesheet" href="../assets/virtual.css"><script defer src="../assets/flow.js?v=7"></script><script defer src="../assets/virtual.js"></script></head>
+<link rel="icon" href="../assets/kdrum-symbol.png"><link rel="stylesheet" href="../assets/flow.css"><link rel="stylesheet" href="../assets/virtual.css"><script defer src="../assets/flow.js?v=7"></script><script defer src="../assets/virtual.js"></script><script defer src="../assets/virtual/field/scene.js"></script><script defer src="../assets/virtual/field/play.js"></script></head>
 <body id="top"><nav class="top"><a href="./">K-DRUM</a><a href="./#overview">모형·기능</a><a class="lang" lang="en" href="../flow.html">English</a></nav><main><article lang="ko"><header><div class="pair"><div><div class="eyebrow">물리 기반 분포형 수문·수리 모형</div><h1>도랑에서 하구까지</h1><p>한 격자에 내린 비가 하천에 모여 하류로 흐르는 과정을 따라갑니다. 댐 유입량과 하천 수위를 계산하고, 필요에 따라 범람원이나 하구까지 해석 범위를 넓힐 수 있습니다.</p><div><a class="aslink" href="#release">방류 시각을 바꿔 보기</a><a class="aslink" href="#tracer">물질 이동 따라가기</a></div></div><div><figure><button type="button" class="zoom" aria-label="산지부터 저수지와 하구까지 이어지는 가상 유역  ⤢"><img alt="산지부터 저수지와 하구까지 이어지는 가상 유역" src="../assets/flow/watershed.webp" width="1672" height="941"></button><figcaption>가상 유역 개념도 · AI로 제작</figcaption></figure></div></div></header><p class="scope">그림은 가상 유역에서 물이 이동하는 원리를 설명합니다. 추적자와 방류 시각 예시에는 교육용 가정을 사용했으며, 실제 홍수의 재현이나 예측 결과가 아닙니다.</p><div class="jump" role="navigation" aria-label="해석 주제"><a href="#cell">격자 물순환</a><a href="#river">유역과 하천</a><a href="#exchange">월류와 복귀</a><a href="#estuary">하구</a><a href="#parallel">병렬계산</a><a href="#tracer">추적자</a><a href="#release">방류 대안</a></div><details open=""><summary>입력자료와 해석 단계별 연계 방식</summary><div class="pair"><div><figure><button type="button" class="zoom" aria-label="입력과 해석의 연결 ⤢"><img src="../assets/flow/connections-ko.svg" alt="입력과 해석의 연결" width="1000" height="566"></button><figcaption>파일을 주고받는 연계 방식과 K-DRUM에서 해석 범위를 선택하는 방식</figcaption></figure></div><div><h3>해석에 필요한 입력자료</h3><p>관측·예측 기상, 지형, 토양과 토지이용을 기본으로 하며, 선택한 영역에 따라 단면과 구조물, 경계조건을 추가합니다. 지점 위치, 시간 간격, 단위와 기준 표고는 일치해야 합니다.</p><h3>해석 단계 사이에 전달되는 정보</h3><p>유역 유출을 하천의 유입자료로 연결하고 하천과 범람원이 교환한 체적을 양쪽에 반영합니다. 하구 해석은 완료된 1차원 하천 계산 결과를 경계조건으로 사용합니다. 하구의 계산 결과는 앞 단계로 되돌려 보내지 않습니다. 선택한 경로에서 경계자료를 반복해서 추출하고 변환하는 일이 줄어듭니다.</p></div></div></details>
-<section id="cell"><div class="eyebrow">01　/　유출의 시작</div><h2>한 격자에서 시작하는 두 가지 흐름</h2><p>지형과 토양, 토지이용, 강우와 기상자료로 각 격자에 들어오고 나가는 물의 양과 저장량을 구합니다.</p><div class="pair"><div><figure><button type="button" class="zoom" aria-label="사면과 하도의 입체 단면 ⤢"><img src="../assets/flow/cell-ko.svg" alt="사면과 하도의 입체 단면" width="1000" height="550" loading="lazy"></button><figcaption>사면·토양층과 하도의 입체 단면  ·  개념 비율</figcaption></figure></div><div><figure><button type="button" class="zoom" aria-label="하도와 D층의 전달 경로 ⤢"><img src="../assets/flow/routing-ko.svg" alt="하도와 D층의 전달 경로" width="1000" height="387" loading="lazy"></button><figcaption>하도와 D층에서 각각 하류 격자로 전달되는 물</figcaption></figure></div></div><div class="three"><div class="feat"><img class="sym" src="../assets/flow/icon-182f060dd3.svg" alt="" width="64" height="64" loading="lazy"><div><h3>강우와 융설</h3><p>눈은 쌓였다가 녹으면서 지표에 물을 공급합니다. 지표와 얕은 토양층의 유출은 같은 격자의 하도로 모입니다.</p></div></div><div class="feat"><img class="sym" src="../assets/flow/icon-7c2165d4fb.svg" alt="" width="64" height="64" loading="lazy"><div><h3>침투와 증발산</h3><p>지표로 공급된 물 중 일부는 토양에 스며듭니다. 지표의 증발과 식물의 증산으로 물이 대기로 돌아갑니다.</p></div></div><div class="feat"><img class="sym" src="../assets/flow/icon-da90dad9b3.svg" alt="" width="64" height="64" loading="lazy"><div><h3>D층의 두 경로</h3><p>설정에 따라 D층의 물은 수위차로 하류 격자의 D층으로 이동하거나, 천천히 C층으로 돌아와 기저유출에 기여합니다. D층에서 같은 격자의 하도로 직접 흘러가지는 않습니다.</p></div></div></div><!--vx:start--><p class="vx-related"><a href="#virtual-02">같은 양의 비가 반대 방향으로 이동하면? 계산 결과 02 →</a></p><!--vx:end--><details><summary>A–D층의 횡단면과 지연 복귀 경로 보기</summary><div class="pair"><div><figure><button type="button" class="zoom" aria-label="단위격자의 사면과 하도  ⤢"><img alt="단위격자의 사면과 하도" src="../assets/flow/hillslope-ko.svg" width="1000" height="418" loading="lazy"></button><figcaption>하상 최심부가 D층 깊이에 닿는 단면 예시</figcaption></figure></div><div><figure><button type="button" class="zoom" aria-label="하도 전달과 D층의 격자 간 이동  ⤢"><img alt="하도 전달과 D층의 격자 간 이동" src="../assets/flow/transfer-ko.svg" width="1000" height="389" loading="lazy"></button><figcaption>상류·현재·하류 격자에서의 전달 경로</figcaption></figure></div></div></details><a class="tech" href="./#cap-dlayer">D층 저장과 장기유출 상세 보기 →</a></section>
+<section id="cell"><div class="eyebrow">01　/　유출의 시작</div><h2>한 격자에서 시작하는 두 가지 흐름</h2><p>지형과 토양, 토지이용, 강우와 기상자료로 각 격자에 들어오고 나가는 물의 양과 저장량을 구합니다.</p><div class="pair"><div><figure><button type="button" class="zoom" aria-label="사면과 하도의 입체 단면 ⤢"><img src="../assets/flow/cell-ko.svg" alt="사면과 하도의 입체 단면" width="1000" height="550" loading="lazy"></button><figcaption>사면·토양층과 하도의 입체 단면  ·  개념 비율</figcaption></figure></div><div><figure><button type="button" class="zoom" aria-label="하도와 D층의 전달 경로 ⤢"><img src="../assets/flow/routing-ko.svg" alt="하도와 D층의 전달 경로" width="1000" height="387" loading="lazy"></button><figcaption>하도와 D층에서 각각 하류 격자로 전달되는 물</figcaption></figure></div></div><div class="three"><div class="feat"><img class="sym" src="../assets/flow/icon-182f060dd3.svg" alt="" width="64" height="64" loading="lazy"><div><h3>강우와 융설</h3><p>눈은 쌓였다가 녹으면서 지표에 물을 공급합니다. 지표와 얕은 토양층의 유출은 같은 격자의 하도로 모입니다.</p></div></div><div class="feat"><img class="sym" src="../assets/flow/icon-7c2165d4fb.svg" alt="" width="64" height="64" loading="lazy"><div><h3>침투와 증발산</h3><p>지표로 공급된 물 중 일부는 토양에 스며듭니다. 지표의 증발과 식물의 증산으로 물이 대기로 돌아갑니다.</p></div></div><div class="feat"><img class="sym" src="../assets/flow/icon-da90dad9b3.svg" alt="" width="64" height="64" loading="lazy"><div><h3>D층의 두 경로</h3><p>설정에 따라 D층의 물은 수위차로 하류 격자의 D층으로 이동하거나, 천천히 C층으로 돌아와 기저유출에 기여합니다. D층에서 같은 격자의 하도로 직접 흘러가지는 않습니다.</p></div></div></div><!--vx:start--><p class="vx-related"><a href="#virtual-02">같은 강우량, 출구 첨두유량 3.17배 · 사례 02 →</a></p><!--vx:end--><details><summary>A–D층의 횡단면과 지연 복귀 경로 보기</summary><div class="pair"><div><figure><button type="button" class="zoom" aria-label="단위격자의 사면과 하도  ⤢"><img alt="단위격자의 사면과 하도" src="../assets/flow/hillslope-ko.svg" width="1000" height="418" loading="lazy"></button><figcaption>하상 최심부가 D층 깊이에 닿는 단면 예시</figcaption></figure></div><div><figure><button type="button" class="zoom" aria-label="하도 전달과 D층의 격자 간 이동  ⤢"><img alt="하도 전달과 D층의 격자 간 이동" src="../assets/flow/transfer-ko.svg" width="1000" height="389" loading="lazy"></button><figcaption>상류·현재·하류 격자에서의 전달 경로</figcaption></figure></div></div></details><a class="tech" href="./#cap-dlayer">D층 저장과 장기유출 상세 보기 →</a></section>
 <section id="river"><div class="eyebrow">02　/　동일 유역 비교</div><h2>같은 하천망에서 계산하는 유량과 수위</h2><p>운동파로 계산한 유량을 1차원 동역학파 해석에 연결합니다. 두 그림에서 댐과 보, 지류가 합류하는 위치는 같습니다.</p><div class="tabs"><input type="radio" class="radio" name="koreach" id="koreach0" checked><input type="radio" class="radio" name="koreach" id="koreach1"><div class="nav"><label for="koreach0">운동파 유출</label><label for="koreach1">1D 하천</label></div><div class="panel pkoreach0"><div class="pair"><div><figure><button type="button" class="zoom" aria-label="격자 기반 유출추적  ⤢"><img alt="격자 기반 유출추적" src="../assets/flow/runoff-ko.svg" width="1000" height="480" loading="lazy"></button><figcaption></figcaption></figure></div><div><div class="feat"><img class="sym" src="../assets/flow/icon-e656bc9629.svg" alt="" width="64" height="64" loading="lazy"><div><h3>댐에 도달하는 유량</h3><p>강우와 토양 상태에 따라 격자별 유출이 달라집니다. 운동파는 사면과 하도에서 물을 하류로 전달합니다. 댐 유입량이 목적이면 이 단계에서 모의를 마칠 수 있습니다.</p></div></div><dl><dt>입력자료</dt><dd>흐름방향, 사면·하도 경사, 하도 특성</dd><dt>산출정보</dt><dd>유량, 댐 유입 수문곡선, 소유역 물수지</dd></dl></div></div></div><div class="panel pkoreach1"><div class="pair"><div><figure><button type="button" class="zoom" aria-label="본류와 지류의 합류 및 횡단면  ⤢"><img alt="본류와 지류의 합류 및 횡단면" src="../assets/flow/channel-ko.svg" width="1000" height="480" loading="lazy"></button><figcaption></figcaption></figure></div><div><div class="feat"><img class="sym" src="../assets/flow/icon-6842db44c5.svg" alt="" width="64" height="64" loading="lazy"><div><h3>하천 단면별 수위</h3><p>상류·지류 유입과 측방유입을 받아 동역학파로 수위와 유량을 함께 계산합니다. 같은 유량에서도 단면과 하류 수위에 따라 수위가 달라집니다.</p></div></div><dl><dt>입력자료</dt><dd>횡단면, 조도, 경계조건, 댐·수문·보 제원</dd><dt>산출정보</dt><dd>수위, 유속, 종단 수면형, 저수지 방류량</dd></dl></div></div></div></div><!--vx:start--><article class="vx" id="virtual-02" aria-labelledby="vx-name-02" data-film="../assets/virtual/02/film.mp4" data-lang="ko">
  <div class="vx-heading"><span class="vx-label">K-DRUM · 가상 모의 결과 02</span><span>v3.0.6.0 · 모듈 연계 시험</span></div>
  <h3 id="vx-name-02">같은 비, 다른 홍수</h3>
- <p class="vx-q">비가 지나가는 방향만 바꾸면 하류의 첨두유량도 달라질까요? 상·중·하류에 2분씩 10 mm를 내리고 순서를 뒤집었습니다. 매초 유역에 떨어지는 물의 양도 같습니다.</p>
+ <p class="vx-q">총강우량도 매초 내린 양도 같습니다. 비구름이 지나가는 순서만 바꿔 사면 유출이 하천에서 겹치는 시각과 출구 첨두를 계산했습니다.</p>
+ <div class="vf" data-case="02" data-base="../assets/virtual/field/">
+ <div class="vf-tools">
+ <button type="button" class="vf-watch" hidden aria-pressed="false" data-src="../assets/virtual/field/02-ko.mp4"><span aria-hidden="true">▶</span> 영상 재생 · 42 s</button>
+ <span>공간 강우 · 사면과 하도의 유출 추적</span></div>
+ <div class="vf-stage"><button type="button" class="vf-zoom" aria-haspopup="dialog" aria-label="화면 확대"><img class="vf-picture" loading="lazy" width="1600" height="900" src="../assets/virtual/field/02-ko.svg" alt="같은 강우량, 출구 첨두유량 3.17배 · 상류부터 내린 비의 첨두는 0.979 m³/s, 하류부터 내린 비는 0.309 m³/s입니다."></button></div>
+ <div class="vf-meter" hidden>
+ <div class="vf-line"><b></b><output></output></div>
+ <div class="vf-time"><span>0 s</span><input type="range" min="0" max="1800" value="1800" aria-label="같은 비, 다른 홍수 · 계산 시각"><span>1800 s</span></div>
+ <div class="vf-pins"><button type="button" data-at="result" aria-pressed="true">핵심 결과</button><button type="button" data-at="120" aria-pressed="false">첫 구역<small>120 s</small></button><button type="button" data-at="239" aria-pressed="false">B 첨두<small>239 s</small></button><button type="button" data-at="360" aria-pressed="false">강우 종료<small>360 s</small></button><button type="button" data-at="383" aria-pressed="false">첫 역전<small>383 s</small></button><button type="button" data-at="460" aria-pressed="false">A 첨두<small>460 s</small></button><button type="button" data-at="762" aria-pressed="false">재역전<small>762 s</small></button><button type="button" data-at="storage" aria-pressed="false">저류 변화<small>359–360 s</small></button></div>
+ </div>
+ <div class="vf-caption" hidden aria-live="off"></div>
+ <p class="vx-meta">100 m × 100 m 사면 세 곳에 각 10 mm의 순강우를 2분씩 적용했습니다. 3.17배는 서로 다른 시각에 발생한 두 첨두유량의 비입니다. 총유출량의 비가 아닙니다.</p>
+ <div class="vx-links"><a href="../assets/virtual/field/02-ko.mp4" download>한국어 영상 (MP4)</a><a href="../assets/virtual/field/02-ko.vtt" download>자막 (VTT)</a><a href="../assets/virtual/field/02.json" download>화면에 사용한 계산값 (JSON)</a></div>
+ </div>
+ <details class="vx-input vx-archive"><summary>기존 계산 영상과 한·영 자막</summary>
  <div class="vx-player"><div class="vx-media">
  <button class="vx-play" type="button" aria-label="재생 같은 비, 다른 홍수"><img width="1600" height="900" loading="lazy" src="../assets/virtual/02/poster.jpg" alt="동일한 세 사면의 유입곡선과 하류 출구의 두 유량곡선"><span><b aria-hidden="true">▶</b> 계산 영상 보기 · 34 s</span></button>
  </div><div class="vx-meta">사면·하도 운동파 · 무음 · 한국어 및 영어 자막</div></div>
+ </details>
  <div class="vx-body"><div><div class="vx-plot"><svg viewBox="0 0 430 192" role="img" aria-label="출구 유량 (m³/s) · A · 상류부터 / B · 하류부터">
  <g font-size="14" font-family="system-ui,sans-serif" fill="#d5f4ff">
  <text x="13" y="17" font-weight="650">출구 유량 · m³/s</text>
@@ -37,10 +53,26 @@
  </article><!--vx:end--><details><summary>단면과 구조물이 결과에 미치는 영향</summary><div class="feat"><img class="sym" src="../assets/flow/icon-d1a36ba436.svg" alt="" width="64" height="64" loading="lazy"><div><h3>저수지와 수문</h3><p>댐 유입량과 방류 계획에 따라 저수위와 하류 유량이 달라집니다. 저장량에 따른 수위 관계와 수문 제원을 함께 적용합니다.</p></div></div><div class="feat"><img class="sym" src="../assets/flow/icon-64174051aa.svg" alt="" width="64" height="64" loading="lazy"><div><h3>보와 횡단면</h3><p>보는 상류 수위에 영향을 줍니다. 실측 단면이 부족한 구간에 가상 단면을 적용하는 경우에는 형상 가정이 수위에 미치는 영향을 확인합니다.</p></div></div></details><!--vx:start--><article class="vx" id="virtual-07" aria-labelledby="vx-name-07" data-film="../assets/virtual/07/film.mp4" data-lang="ko">
  <div class="vx-heading"><span class="vx-label">K-DRUM · 가상 모의 결과 07</span><span>v3.0.6.0 · 모듈 연계 시험</span></div>
  <h3 id="vx-name-07">위어 아래에서 하류 수위가 오르내리면</h3>
- <p class="vx-q">하류 수위가 같으면 위어 아래 수면도 같을까요? 상류 유량을 고정하고 하류 수위를 올렸다 내립니다. A는 위어 유량식, B는 지형에 넣은 마루입니다.</p>
+ <p class="vx-q">위어 마루를 지형으로 해석한 수로에서 하류 수위가 오를 때와 내릴 때의 수면을 겹쳤습니다. x = 23.875 m의 계산 수위가 0.205 m와 1.083 m로 갈립니다.</p>
+ <div class="vf" data-case="07" data-base="../assets/virtual/field/">
+ <div class="vf-tools">
+ <button type="button" class="vf-watch" hidden aria-pressed="false" data-src="../assets/virtual/field/07-ko.mp4"><span aria-hidden="true">▶</span> 영상 재생 · 35 s</button>
+ <span>완전 천수방정식 · 지형으로 해석한 위어</span></div>
+ <div class="vf-stage"><button type="button" class="vf-zoom" aria-haspopup="dialog" aria-label="화면 확대"><img class="vf-picture" loading="lazy" width="1600" height="900" src="../assets/virtual/field/07-ko.svg" alt="하류 경계 1.00 m에서 국소 수위 차이 0.878 m · 동일한 하류 경계수위에서 두 시점의 수면을 비교합니다."></button></div>
+ <div class="vf-meter" hidden>
+ <div class="vf-line"><b></b><output></output></div>
+ <div class="vf-time"><span>0 s</span><input type="range" min="0" max="525" value="525" aria-label="같은 하류 수위에서 달라지는 수면형 · 계산 시각"><span>262.5 s</span></div>
+ <div class="vf-pins"><button type="button" data-at="result" aria-pressed="true">핵심 결과</button><button type="button" data-at="180" aria-pressed="false">저수위<small>90 s</small></button><button type="button" data-at="255" aria-pressed="false">상승 1 m<small>127.5 s</small></button><button type="button" data-at="420" aria-pressed="false">고수위<small>210 s</small></button><button type="button" data-at="525" aria-pressed="false">하강 1 m<small>262.5 s</small></button><button type="button" data-at="720" aria-pressed="false">종료<small>360 s</small></button></div>
+ </div>
+ <div class="vf-caption" hidden aria-live="off"></div>
+ <p class="vx-meta">표시한 단면은 마루를 지형으로 해석한 B입니다. 1.00 m는 지정 경계수위입니다. 국소 수치 진동이 있어 정확한 도수 위치나 쇄파를 판정하지 않습니다. 아래 표는 구조물식 A와 지형식 B를 구분합니다.</p>
+ <div class="vx-links"><a href="../assets/virtual/field/07-ko.mp4" download>한국어 영상 (MP4)</a><a href="../assets/virtual/field/07-ko.vtt" download>자막 (VTT)</a><a href="../assets/virtual/field/07.json" download>화면에 사용한 계산값 (JSON)</a></div>
+ </div>
+ <details class="vx-input vx-archive"><summary>기존 계산 영상과 한·영 자막</summary>
  <div class="vx-player"><div class="vx-media">
  <button class="vx-play" type="button" aria-label="재생 위어 아래에서 하류 수위가 오르내리면"><img width="1600" height="900" loading="lazy" src="../assets/virtual/07/poster.jpg" alt="두 위어 표현의 종단 수면선과 지형식에서의 도수 후보 구간"><span><b aria-hidden="true">▶</b> 계산 영상 보기 · 39 s</span></button>
  </div><div class="vx-meta">2D 완전 천수방정식 · 무음 · 한국어 및 영어 자막</div></div>
+ </details>
  <div class="vx-body"><div><div class="vx-plot"><svg viewBox="0 0 430 192" role="img" aria-label="B · 경계와 마루 하류 수위 (m) · 하류 경계 / 23.875 m 지점">
  <g font-size="14" font-family="system-ui,sans-serif" fill="#d5f4ff">
  <text x="13" y="17" font-weight="650">B · 경계와 마루 하류 수위 · m</text>
@@ -67,10 +99,26 @@
 <section id="exchange"><div class="eyebrow">03　/　D 단면 확대</div><h2>월류와 복귀로 달라지는 하천과 범람원의 물수지</h2><p>수치표고모형(DEM)과 하천 단면을 연결해 제방을 넘는 물의 양을 계산합니다. 한쪽에서 빠져나간 체적 ΔV만큼 다른 쪽에 더합니다.</p><div class="tabs"><input type="radio" class="radio" name="koflood" id="koflood0" checked><input type="radio" class="radio" name="koflood" id="koflood1"><input type="radio" class="radio" name="koflood" id="koflood2"><div class="nav"><label for="koflood0">평상시</label><label for="koflood1">월류</label><label for="koflood2">복귀</label></div><div class="panel pkoflood0"><div class="pair"><div><figure><button type="button" class="zoom" aria-label="제방 내 흐름  ⤢"><img alt="제방 내 흐름" src="../assets/flow/banks-ko.svg" width="1000" height="330" loading="lazy"></button><figcaption></figcaption></figure></div><div><div class="feat"><img class="sym" src="../assets/flow/icon-6634eb0773.svg" alt="" width="64" height="64" loading="lazy"><div><h3>하천 안에서 흐릅니다</h3><p>제방 마루보다 수위가 낮아 이 단면에서는 제방을 넘는 흐름이 없습니다.</p></div></div></div></div></div><div class="panel pkoflood1"><div class="pair"><div><figure><button type="button" class="zoom" aria-label="하천에서 범람원으로 월류  ⤢"><img alt="하천에서 범람원으로 월류" src="../assets/flow/overflow-ko.svg" width="1000" height="330" loading="lazy"></button><figcaption></figcaption></figure></div><div><div class="feat"><img class="sym" src="../assets/flow/icon-6634eb0773.svg" alt="" width="64" height="64" loading="lazy"><div><h3>하천 −ΔV  /  범람원 +ΔV</h3><p>하천 수위가 제방고와 범람원 수위보다 높아 물이 범람원으로 넘어갑니다.</p></div></div></div></div></div><div class="panel pkoflood2"><div class="pair"><div><figure><button type="button" class="zoom" aria-label="범람원에서 하천으로 복귀  ⤢"><img alt="범람원에서 하천으로 복귀" src="../assets/flow/return-ko.svg" width="1000" height="330" loading="lazy"></button><figcaption></figcaption></figure></div><div><div class="feat"><img class="sym" src="../assets/flow/icon-6634eb0773.svg" alt="" width="64" height="64" loading="lazy"><div><h3>하천 +ΔV  /  범람원 −ΔV</h3><p>하천 수위가 낮아지고 범람원 쪽의 물이 제방을 넘을 수 있으면 흐름이 바뀝니다.</p></div></div></div></div></div></div><!--vx:start--><article class="vx" id="virtual-01" aria-labelledby="vx-name-01" data-film="../assets/virtual/01/film.mp4" data-lang="ko">
  <div class="vx-heading"><span class="vx-label">K-DRUM · 가상 모의 결과 01</span><span>v3.0.6.0 · 모듈 연계 시험</span></div>
  <h3 id="vx-name-01">물통은 첫 번째 홍수를 기억한다</h3>
- <p class="vx-q">같은 홍수가 두 번 오면 두 번째에도 같은 양이 넘칠까요? 40분짜리 수위 변화를 두 번 주고 그 사이에 물통을 비우지 않았습니다.</p>
+ <p class="vx-q">첫 홍수가 남긴 87.57 m³를 다음 홍수의 초기 상태로 이어 계산했습니다. 하천과 범람지 사이를 오간 물을 방향별로 추적합니다.</p>
+ <div class="vf" data-case="01" data-base="../assets/virtual/field/">
+ <div class="vf-tools">
+ <button type="button" class="vf-watch" hidden aria-pressed="false" data-src="../assets/virtual/field/01-ko.mp4"><span aria-hidden="true">▶</span> 영상 재생 · 34 s</button>
+ <span>1D 하천 · 2D 범람 양방향 연계</span></div>
+ <div class="vf-stage"><button type="button" class="vf-zoom" aria-haspopup="dialog" aria-label="화면 확대"><img class="vf-picture" loading="lazy" width="1600" height="900" src="../assets/virtual/field/01-ko.svg" alt="두 번째 홍수의 월류량 45.95% 감소 · 같은 경계수위 파형 두 번. 월류량은 191.96 m³에서 103.76 m³로 줄었습니다."></button></div>
+ <div class="vf-meter" hidden>
+ <div class="vf-line"><b></b><output></output></div>
+ <div class="vf-time"><span>0 s</span><input type="range" min="0" max="600" value="600" aria-label="연속 홍수의 월류·회귀·잔류량 · 계산 시각"><span>2400 s</span></div>
+ <div class="vf-pins"><button type="button" data-at="result" aria-pressed="true">핵심 결과</button><button type="button" data-at="0" aria-pressed="false">시작 저류<small>0 s</small></button><button type="button" data-at="104" aria-pressed="false">수위 상승<small>416 s</small></button><button type="button" data-at="176" aria-pressed="false">고수위<small>704 s</small></button><button type="button" data-at="352" aria-pressed="false">수위 하강<small>1408 s</small></button><button type="button" data-at="600" aria-pressed="false">잔류<small>2400 s</small></button></div>
+ </div>
+ <div class="vf-caption" hidden aria-live="off"></div>
+ <p class="vx-meta">한 번의 80분 모의를 40분씩 정렬했습니다. 각 주기의 월류량과 회귀량은 0.5초마다 확정된 순교환량을 방향별로 누적한 값입니다. 색은 1 m² 격자의 수심이며 국소 유속을 뜻하지 않습니다.</p>
+ <div class="vx-links"><a href="../assets/virtual/field/01-ko.mp4" download>한국어 영상 (MP4)</a><a href="../assets/virtual/field/01-ko.vtt" download>자막 (VTT)</a><a href="../assets/virtual/field/01.json" download>화면에 사용한 계산값 (JSON)</a></div>
+ </div>
+ <details class="vx-input vx-archive"><summary>기존 계산 영상과 한·영 자막</summary>
  <div class="vx-player"><div class="vx-media">
  <button class="vx-play" type="button" aria-label="재생 물통은 첫 번째 홍수를 기억한다"><img width="1600" height="900" loading="lazy" src="../assets/virtual/01/poster.jpg" alt="두 홍수의 같은 시각에 본 격자 수심과 누적 월류량"><span><b aria-hidden="true">▶</b> 계산 영상 보기 · 34 s</span></button>
  </div><div class="vx-meta">1D 동역학파와 2D 국부관성파 · 무음 · 한국어 및 영어 자막</div></div>
+ </details>
  <div class="vx-body"><div><div class="vx-plot"><svg viewBox="0 0 430 192" role="img" aria-label="누적 월류량 (m³) · 첫 홍수 / 둘째 홍수">
  <g font-size="14" font-family="system-ui,sans-serif" fill="#d5f4ff">
  <text x="13" y="17" font-weight="650">누적 월류량 · m³</text>
@@ -96,10 +144,26 @@
  </article><article class="vx" id="virtual-03" aria-labelledby="vx-name-03" data-film="../assets/virtual/03/film.mp4" data-lang="ko">
  <div class="vx-heading"><span class="vx-label">K-DRUM · 가상 모의 결과 03</span><span>v3.0.6.0 · 모듈 연계 시험</span></div>
  <h3 id="vx-name-03">두 곳에서 동시에 흐르는 물</h3>
- <p class="vx-q">물통의 수량이 거의 그대로여도 물이 흐를까요? 첫 번째 턱을 열어 둔 채 하류 쪽 두 번째 턱만 닫거나 열었습니다.</p>
+ <p class="vx-q">범람지 수량이 거의 일정한 동안에도 상류 쪽 턱으로 물이 들어오고 하류 쪽 턱으로 나갑니다. K-DRUM은 두 연결부의 교환유량을 따로 계산합니다.</p>
+ <div class="vf" data-case="03" data-base="../assets/virtual/field/">
+ <div class="vf-tools">
+ <button type="button" class="vf-watch" hidden aria-pressed="false" data-src="../assets/virtual/field/03-ko.mp4"><span aria-hidden="true">▶</span> 영상 재생 · 34 s</button>
+ <span>복수 연결부 · 동시 양방향 교환</span></div>
+ <div class="vf-stage"><button type="button" class="vf-zoom" aria-haspopup="dialog" aria-label="화면 확대"><img class="vf-picture" loading="lazy" width="1600" height="900" src="../assets/virtual/field/03-ko.svg" alt="907 L가 오간 1분, 순증가는 0.369 L · 453.77 L 유입, 453.40 L 회귀. 두 흐름은 같은 시간에 일어납니다."></button></div>
+ <div class="vf-meter" hidden>
+ <div class="vf-line"><b></b><output></output></div>
+ <div class="vf-time"><span>1440 s</span><input type="range" min="0" max="240" value="240" aria-label="같은 범람지의 유입과 회귀 · 계산 시각"><span>1500 s</span></div>
+ <div class="vf-pins"><button type="button" data-at="result" aria-pressed="true">핵심 결과</button><button type="button" data-at="0" aria-pressed="false">24분<small>1440 s</small></button><button type="button" data-at="60" aria-pressed="false">15초 경과<small>1455 s</small></button><button type="button" data-at="120" aria-pressed="false">30초 경과<small>1470 s</small></button><button type="button" data-at="180" aria-pressed="false">45초 경과<small>1485 s</small></button><button type="button" data-at="240" aria-pressed="false">25분<small>1500 s</small></button></div>
+ </div>
+ <div class="vf-caption" hidden aria-live="off"></div>
+ <p class="vx-meta">두 턱이 열린 B의 1,440~1,500초 구간입니다. 양방향 이동량은 두 턱을 통과한 체적의 합입니다. 같은 물 입자의 이동 경로를 추적한 결과는 아닙니다.</p>
+ <div class="vx-links"><a href="../assets/virtual/field/03-ko.mp4" download>한국어 영상 (MP4)</a><a href="../assets/virtual/field/03-ko.vtt" download>자막 (VTT)</a><a href="../assets/virtual/field/03.json" download>화면에 사용한 계산값 (JSON)</a></div>
+ </div>
+ <details class="vx-input vx-archive"><summary>기존 계산 영상과 한·영 자막</summary>
  <div class="vx-player"><div class="vx-media">
  <button class="vx-play" type="button" aria-label="재생 두 곳에서 동시에 흐르는 물"><img width="1600" height="900" loading="lazy" src="../assets/virtual/03/poster.jpg" alt="상류 턱으로 들어오고 하류 턱으로 나가는 두 화살표와 저류량"><span><b aria-hidden="true">▶</b> 계산 영상 보기 · 40.3 s</span></button>
  </div><div class="vx-meta">1D 동역학파와 2D 국부관성파 · 무음 · 한국어 및 영어 자막</div></div>
+ </details>
  <div class="vx-body"><div><div class="vx-plot"><svg viewBox="0 0 430 192" role="img" aria-label="B · 마지막 60초의 교환유량 (L/s) · 상류 턱 / 하류 턱">
  <g font-size="14" font-family="system-ui,sans-serif" fill="#d5f4ff">
  <text x="13" y="17" font-weight="650">B · 마지막 60초의 교환유량 · L/s</text>
@@ -126,10 +190,26 @@
 <section id="estuary"><div class="eyebrow">04　/　선택 해석  ·  종·연직 2DV</div><h2>하구의 수심별 수온과 염분</h2><p>1차원 하천 해석 결과와 외해 조위 등을 이용해 하구의 흐름을 종·연직 방향으로 계산합니다. 수온과 염분은 밀도에 함께 영향을 줍니다. 범람 해석은 생략할 수 있으며 하구 결과는 하천 계산에 되돌려 보내지 않습니다.</p><div class="pair"><div><figure><button type="button" class="zoom" aria-label="하구 염수 침입 예시  ⤢"><img alt="하구 염수 침입 예시" src="../assets/flow/salinity-ko.svg" width="1000" height="435" loading="lazy"></button><figcaption></figcaption></figure><div class="feat"><img class="sym" src="../assets/flow/icon-4222fa5346.svg" alt="" width="64" height="64" loading="lazy"><div><h3>염수 침입</h3><p>표층 담수는 바다로 흐르고 저층의 염수는 상류로 들어오는 예입니다. 조석과 하천 유량에 따라 흐름이 달라집니다.</p></div></div></div><div><figure><button type="button" class="zoom" aria-label="표층이 더 따뜻한 경우의 열 수송  ⤢"><img alt="표층이 더 따뜻한 경우의 열 수송" src="../assets/flow/temperature-ko.svg" width="1000" height="435" loading="lazy"></button><figcaption></figcaption></figure><div class="feat"><img class="sym" src="../assets/flow/icon-4c07cdefa5.svg" alt="" width="64" height="64" loading="lazy"><div><h3>열 수송</h3><p>표층이 더 따뜻한 시기의 예입니다. 열은 물을 따라 이동하며 연직 혼합으로 층 사이에 전달됩니다.</p></div></div></div></div><!--vx:start--><article class="vx" id="virtual-04" aria-labelledby="vx-name-04" data-film="../assets/virtual/04/film.mp4" data-lang="ko">
  <div class="vx-heading"><span class="vx-label">K-DRUM · 가상 모의 결과 04</span><span>v3.0.6.0 · 모듈 연계 시험</span></div>
  <h3 id="vx-name-04">하구로 들어오기 전, 두 지류의 수온</h3>
- <p class="vx-q">하류 유량이 같아도 수온은 달라질까요? 10°C와 30°C 지류의 유량을 3 대 1에서 1 대 3으로 맞바꿨습니다.</p>
+ <p class="vx-q">10°C 지류와 30°C 지류의 유량 비율을 반전했습니다. 같은 하류 유량에서도 열의 이동과 잔류에 따라 달라지는 구간 평균 수온을 계산합니다.</p>
+ <div class="vf" data-case="04" data-base="../assets/virtual/field/">
+ <div class="vf-tools">
+ <button type="button" class="vf-watch" hidden aria-pressed="false" data-src="../assets/virtual/field/04-ko.mp4"><span aria-hidden="true">▶</span> 영상 재생 · 34 s</button>
+ <span>하천망 합류 · 열수송</span></div>
+ <div class="vf-stage"><button type="button" class="vf-zoom" aria-haspopup="dialog" aria-label="화면 확대"><img class="vf-picture" loading="lazy" width="1600" height="900" src="../assets/virtual/field/04-ko.svg" alt="같은 4 m³/s, 합류 후 수온 차이 10.024°C · 유입 비율을 뒤집으면 10분 뒤 수온이 14.988°C와 25.012°C로 갈립니다."></button></div>
+ <div class="vf-meter" hidden>
+ <div class="vf-line"><b></b><output></output></div>
+ <div class="vf-time"><span>0 s</span><input type="range" min="0" max="600" value="600" aria-label="유량과 수온의 동시 추적 · 계산 시각"><span>600 s</span></div>
+ <div class="vf-pins"><button type="button" data-at="result" aria-pressed="true">핵심 결과</button><button type="button" data-at="0" aria-pressed="false">초기<small>0 s</small></button><button type="button" data-at="60" aria-pressed="false">1분<small>60 s</small></button><button type="button" data-at="180" aria-pressed="false">3분<small>180 s</small></button><button type="button" data-at="300" aria-pressed="false">5분<small>300 s</small></button><button type="button" data-at="600" aria-pressed="false">10분<small>600 s</small></button></div>
+ </div>
+ <div class="vf-caption" hidden aria-live="off"></div>
+ <p class="vx-meta">600초의 구간 평균값입니다. 선 굵기는 유량, 색은 수온입니다. 지류의 수온을 고정했고 대기와의 열교환은 없습니다. 횡방향 혼합 분포는 나타내지 않았습니다.</p>
+ <div class="vx-links"><a href="../assets/virtual/field/04-ko.mp4" download>한국어 영상 (MP4)</a><a href="../assets/virtual/field/04-ko.vtt" download>자막 (VTT)</a><a href="../assets/virtual/field/04.json" download>화면에 사용한 계산값 (JSON)</a></div>
+ </div>
+ <details class="vx-input vx-archive"><summary>기존 계산 영상과 한·영 자막</summary>
  <div class="vx-player"><div class="vx-media">
  <button class="vx-play" type="button" aria-label="재생 하구로 들어오기 전, 두 지류의 수온"><img width="1600" height="900" loading="lazy" src="../assets/virtual/04/poster.jpg" alt="같은 유량으로 합류한 두 하천의 출구 수온 변화"><span><b aria-hidden="true">▶</b> 계산 영상 보기 · 34 s</span></button>
  </div><div class="vx-meta">운동파와 하천 열수송 · 무음 · 한국어 및 영어 자막</div></div>
+ </details>
  <div class="vx-body"><div><div class="vx-plot"><svg viewBox="0 0 430 192" role="img" aria-label="합류 후 수온 (°C) · A · 3 + 1 / B · 1 + 3">
  <g font-size="14" font-family="system-ui,sans-serif" fill="#d5f4ff">
  <text x="13" y="17" font-weight="650">합류 후 수온 · °C</text>
@@ -155,10 +235,26 @@
  </article><article class="vx" id="virtual-05" aria-labelledby="vx-name-05" data-film="../assets/virtual/05/film.mp4" data-lang="ko">
  <div class="vx-heading"><span class="vx-label">K-DRUM · 가상 모의 결과 05</span><span>v3.0.6.0 · 모듈 연계 시험</span></div>
  <h3 id="vx-name-05">수평인 수면 아래의 염분 밀도류</h3>
- <p class="vx-q">수면이 평평해도 소금물이 흐를까요? 총 염분량이 같은 두 수조에서 한쪽만 담수와 염수를 절반씩 나눠 놓았습니다.</p>
+ <p class="vx-q">57.2초, x = 48.72 m에서 상층은 오른쪽으로 0.246 m/s, 하층은 왼쪽으로 0.322 m/s입니다. 염분 분포와 층별 유속을 같은 시각에 해석합니다.</p>
+ <div class="vf" data-case="05" data-base="../assets/virtual/field/">
+ <div class="vf-tools">
+ <button type="button" class="vf-watch" hidden aria-pressed="false" data-src="../assets/virtual/field/05-ko.mp4"><span aria-hidden="true">▶</span> 영상 재생 · 36 s</button>
+ <span>종·연직 2차원 밀도류</span></div>
+ <div class="vf-stage"><button type="button" class="vf-zoom" aria-haspopup="dialog" aria-label="화면 확대"><img class="vf-picture" loading="lazy" width="1600" height="900" src="../assets/virtual/field/05-ko.svg" alt="같은 수직선에서 상층과 하층이 반대로 흐른다 · 같은 위치와 시각에서 두 층의 흐름이 반대입니다."></button></div>
+ <div class="vf-meter" hidden>
+ <div class="vf-line"><b></b><output></output></div>
+ <div class="vf-time"><span>0 s</span><input type="range" min="0" max="600" value="286" aria-label="염분 단면과 층별 역방향 유속 · 계산 시각"><span>120 s</span></div>
+ <div class="vf-pins"><button type="button" data-at="result" aria-pressed="true">핵심 결과</button><button type="button" data-at="0" aria-pressed="false">초기 분리<small>0 s</small></button><button type="button" data-at="97" aria-pressed="false">하층 극값<small>19.4 s</small></button><button type="button" data-at="200" aria-pressed="false">40 s<small>40 s</small></button><button type="button" data-at="286" aria-pressed="false">상·하층 비교<small>57.2 s</small></button><button type="button" data-at="600" aria-pressed="false">120 s<small>120 s</small></button></div>
+ </div>
+ <div class="vf-caption" hidden aria-live="off"></div>
+ <p class="vx-meta">닫힌 수조의 40열 × 8층을 세로로 확대했습니다. 색은 염분이고 화살표는 한 수직선의 수평 유속입니다. 수면의 작은 변위는 생략했습니다. 균일 염분 대조군의 유속은 거의 0입니다.</p>
+ <div class="vx-links"><a href="../assets/virtual/field/05-ko.mp4" download>한국어 영상 (MP4)</a><a href="../assets/virtual/field/05-ko.vtt" download>자막 (VTT)</a><a href="../assets/virtual/field/05.json" download>화면에 사용한 계산값 (JSON)</a></div>
+ </div>
+ <details class="vx-input vx-archive"><summary>기존 계산 영상과 한·영 자막</summary>
  <div class="vx-player"><div class="vx-media">
  <button class="vx-play" type="button" aria-label="재생 수평인 수면 아래의 염분 밀도류"><img width="1600" height="900" loading="lazy" src="../assets/virtual/05/poster.jpg" alt="폐쇄 수조 염분 단면과 서로 반대인 상하층 유속"><span><b aria-hidden="true">▶</b> 계산 영상 보기 · 34 s</span></button>
  </div><div class="vx-meta">종·연직 2차원 밀도류 · 무음 · 한국어 및 영어 자막</div></div>
+ </details>
  <div class="vx-body"><div><div class="vx-plot"><svg viewBox="0 0 430 192" role="img" aria-label="B · 중앙 부근 유속 (m/s) · 상층 / 하층">
  <g font-size="14" font-family="system-ui,sans-serif" fill="#d5f4ff">
  <text x="13" y="17" font-weight="650">B · 중앙 부근 유속 · m/s</text>
@@ -187,10 +283,26 @@
 <section id="release" class="newsec"><div class="eyebrow">07　/　하류 영향</div><h2>댐 방류와 지류 유입이 겹치는 시간</h2><p>이 예시에서는 4시간 동안 일정한 유량을 방류하고, 그 영향이 3시간 뒤 하류 D 단면에 도달한다고 가정합니다. 기준 시각을 0으로 두고 방류 시작 시각을 바꾸면 지류 유입과 겹치는 시간이 달라집니다.</p><div class="smallcap">가상 시간표  ·  방류 시작 시각 선택</div><div class="tabs"><input class="radio" type="radio" name="kostart" id="kostart0" checked><input class="radio" type="radio" name="kostart" id="kostart1"><input class="radio" type="radio" name="kostart" id="kostart2"><input class="radio" type="radio" name="kostart" id="kostart3"><input class="radio" type="radio" name="kostart" id="kostart4"><div class="nav"><label for="kostart0">2시간 후</label><label for="kostart1">3시간 후</label><label for="kostart2">4시간 후</label><label for="kostart3">5시간 후</label><label for="kostart4">6시간 후</label></div><div class="panel pkostart0"><div class="pair"><div><figure><button type="button" class="zoom" aria-label="시간 중첩 교육 예시 ⤢"><img src="../assets/flow/release-0-ko.svg" alt="시간 중첩 교육 예시" width="1000" height="499" loading="lazy"></button><figcaption>상대시간 예시  ·  실제 운영자료 아님</figcaption></figure></div><div><div class="smallcap">두 영향이 겹치는 시간</div><div class="big">3시간</div><p>기준 시각에서 5~9시간 뒤에 댐 방류의 영향이 나타납니다. 지류 유입의 영향은 6~9시간 뒤로 고정했습니다.</p><p class="mini">두 구간이 겹치는 시간만 계산하며, 수위와 유량은 계산하지 않습니다.</p></div></div></div><div class="panel pkostart1"><div class="pair"><div><figure><button type="button" class="zoom" aria-label="시간 중첩 교육 예시 ⤢"><img src="../assets/flow/release-1-ko.svg" alt="시간 중첩 교육 예시" width="1000" height="499" loading="lazy"></button><figcaption>상대시간 예시  ·  실제 운영자료 아님</figcaption></figure></div><div><div class="smallcap">두 영향이 겹치는 시간</div><div class="big">3시간</div><p>기준 시각에서 6~10시간 뒤에 댐 방류의 영향이 나타납니다. 지류 유입의 영향은 6~9시간 뒤로 고정했습니다.</p><p class="mini">두 구간이 겹치는 시간만 계산하며, 수위와 유량은 계산하지 않습니다.</p></div></div></div><div class="panel pkostart2"><div class="pair"><div><figure><button type="button" class="zoom" aria-label="시간 중첩 교육 예시 ⤢"><img src="../assets/flow/release-2-ko.svg" alt="시간 중첩 교육 예시" width="1000" height="499" loading="lazy"></button><figcaption>상대시간 예시  ·  실제 운영자료 아님</figcaption></figure></div><div><div class="smallcap">두 영향이 겹치는 시간</div><div class="big">2시간</div><p>기준 시각에서 7~11시간 뒤에 댐 방류의 영향이 나타납니다. 지류 유입의 영향은 6~9시간 뒤로 고정했습니다.</p><p class="mini">두 구간이 겹치는 시간만 계산하며, 수위와 유량은 계산하지 않습니다.</p></div></div></div><div class="panel pkostart3"><div class="pair"><div><figure><button type="button" class="zoom" aria-label="시간 중첩 교육 예시 ⤢"><img src="../assets/flow/release-3-ko.svg" alt="시간 중첩 교육 예시" width="1000" height="499" loading="lazy"></button><figcaption>상대시간 예시  ·  실제 운영자료 아님</figcaption></figure></div><div><div class="smallcap">두 영향이 겹치는 시간</div><div class="big">1시간</div><p>기준 시각에서 8~12시간 뒤에 댐 방류의 영향이 나타납니다. 지류 유입의 영향은 6~9시간 뒤로 고정했습니다.</p><p class="mini">두 구간이 겹치는 시간만 계산하며, 수위와 유량은 계산하지 않습니다.</p></div></div></div><div class="panel pkostart4"><div class="pair"><div><figure><button type="button" class="zoom" aria-label="시간 중첩 교육 예시 ⤢"><img src="../assets/flow/release-4-ko.svg" alt="시간 중첩 교육 예시" width="1000" height="499" loading="lazy"></button><figcaption>상대시간 예시  ·  실제 운영자료 아님</figcaption></figure></div><div><div class="smallcap">두 영향이 겹치는 시간</div><div class="big">0시간</div><p>기준 시각에서 9~13시간 뒤에 댐 방류의 영향이 나타납니다. 지류 유입의 영향은 6~9시간 뒤로 고정했습니다.</p><p class="mini">두 구간이 겹치는 시간만 계산하며, 수위와 유량은 계산하지 않습니다.</p></div></div></div></div><div class="caveat">겹치는 시간이 짧아져도 하류 최고수위가 낮아지거나 침수 면적이 줄어든다고 판단할 수 없습니다. 이 예시는 실제 방류 결정에 사용할 수 없습니다.</div><div class="pair"><div><figure><button type="button" class="zoom" aria-label="방류구와 하류 지점 ⤢"><img src="../assets/flow/release-point-ko.svg" alt="방류구와 하류 지점" width="1000" height="420" loading="lazy"></button><figcaption>가상 유역의 댐과 공통 평가점</figcaption></figure></div><div><h3>실제 방류안을 비교하는 방법</h3><p>강우·초기상태·하류 경계·총방류량을 동일하게 두고 방류 시각을 바꿉니다. 댐 저수위와 방류 제약을 점검하고, D 단면의 최고수위·발생 시각과 주변의 침수심·침수범위를 같은 기준으로 비교합니다.</p></div></div><!--vx:start--><article class="vx" id="virtual-06" aria-labelledby="vx-name-06" data-film="../assets/virtual/06/film.mp4" data-lang="ko">
  <div class="vx-heading"><span class="vx-label">K-DRUM · 가상 모의 결과 06</span><span>v3.0.6.0 · 모듈 연계 시험</span></div>
  <h3 id="vx-name-06">다른 시각에 보낸 물이 함께 도착할 때</h3>
- <p class="vx-q">두 지류에서 동시에 방류하면 첨두도 함께 도착할까요? 같은 두 유량파 중 짧은 지류의 출발만 147초 늦췄습니다.</p>
+ <p class="vx-q">짧은 지류의 출발 시각만 바꿔 합류 직전 두 첨두를 335초에 일치시켰습니다. 합류점에서 100 m 더 내려간 출구의 첨두까지 추적합니다.</p>
+ <div class="vf" data-case="06" data-base="../assets/virtual/field/">
+ <div class="vf-tools">
+ <button type="button" class="vf-watch" hidden aria-pressed="false" data-src="../assets/virtual/field/06-ko.mp4"><span aria-hidden="true">▶</span> 영상 재생 · 36 s</button>
+ <span>지류별 도달시간 · 합류 홍수파</span></div>
+ <div class="vf-stage"><button type="button" class="vf-zoom" aria-haspopup="dialog" aria-label="화면 확대"><img class="vf-picture" loading="lazy" width="1600" height="900" src="../assets/virtual/field/06-ko.svg" alt="147초 늦춘 방류, 하류 첨두 0.979 → 1.692 m³/s · 두 지류의 총유입량을 유지해도 출발 시차에 따라 출구의 첨두가 달라집니다."></button></div>
+ <div class="vf-meter" hidden>
+ <div class="vf-line"><b></b><output></output></div>
+ <div class="vf-time"><span>0 s</span><input type="range" min="0" max="700" value="700" aria-label="합류 시차와 하류 첨두 · 계산 시각"><span>700 s</span></div>
+ <div class="vf-pins"><button type="button" data-at="result" aria-pressed="true">핵심 결과</button><button type="button" data-at="188" aria-pressed="false">짧은 지류<small>188 s</small></button><button type="button" data-at="335" aria-pressed="false">합류 첨두<small>335 s</small></button><button type="button" data-at="447" aria-pressed="false">A 출구<small>447 s</small></button><button type="button" data-at="452" aria-pressed="false">B 출구<small>452 s</small></button><button type="button" data-at="700" aria-pressed="false">감수기<small>700 s</small></button></div>
+ </div>
+ <div class="vf-caption" hidden aria-live="off"></div>
+ <p class="vx-meta">두 지류에 각각 같은 180 m³ 유량파를 주었습니다. 147초는 이 합성 수로에서 산정한 시차입니다. 실제 댐의 수문 조작이나 운영 권고를 뜻하지 않습니다.</p>
+ <div class="vx-links"><a href="../assets/virtual/field/06-ko.mp4" download>한국어 영상 (MP4)</a><a href="../assets/virtual/field/06-ko.vtt" download>자막 (VTT)</a><a href="../assets/virtual/field/06.json" download>화면에 사용한 계산값 (JSON)</a></div>
+ </div>
+ <details class="vx-input vx-archive"><summary>기존 계산 영상과 한·영 자막</summary>
  <div class="vx-player"><div class="vx-media">
  <button class="vx-play" type="button" aria-label="재생 다른 시각에 보낸 물이 함께 도착할 때"><img width="1600" height="900" loading="lazy" src="../assets/virtual/06/poster.jpg" alt="두 지류가 만나는 위치의 유량과 하류 첨두 비교"><span><b aria-hidden="true">▶</b> 계산 영상 보기 · 34 s</span></button>
  </div><div class="vx-meta">하도 운동파 · 무음 · 한국어 및 영어 자막</div></div>
+ </details>
  <div class="vx-body"><div><div class="vx-plot"><svg viewBox="0 0 430 192" role="img" aria-label="합류 후 유량 (m³/s) · A · 동시 / B · 시차">
  <g font-size="14" font-family="system-ui,sans-serif" fill="#d5f4ff">
  <text x="13" y="17" font-weight="650">합류 후 유량 · m³/s</text>
