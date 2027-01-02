@@ -80,8 +80,8 @@
       ],
       "nowKo": "공간 강우 입력: 확립된 기능.",
       "nowEn": "Spatial rainfall forcing: Established.",
-      "detailKo": "관측·예측 강우를 모의 시간구간과 정렬하고 누적 깊이를 계산격자에 배분합니다. 입력 시각과 누적구간을 일치시켜 중복 또는 누락을 피합니다. 관측·예측 구간을 모의 시간축에 연결하고 누락·중복을 검사합니다.",
-      "detailEn": "Align observed/forecast rainfall with simulation intervals and map accumulated depths to cells. Match timestamp and accumulation conventions to avoid omissions or duplication. Link observed and forecast intervals to the simulation timeline and check gaps/overlaps.",
+      "detailKo": "관측·예측 강우를 모의 시간구간과 정렬하고 누적 깊이를 계산격자에 배분합니다. 입력 시각과 누적구간을 일치시켜 중복 또는 누락을 피합니다.",
+      "detailEn": "Align observed/forecast rainfall with simulation intervals and map accumulated depths to cells. Match timestamp and accumulation conventions to avoid omissions or duplication.",
       "diagram": "rainfall-grid",
       "diagramCaptionKo": "개념도: 관측자료에서 계산격자별 강우 입력까지의 연결을 설명합니다. 현재 공개 제공되는 관측소-격자 강우 공간배분 방식은 IDW입니다.",
       "diagramCaptionEn": "Process-family schematic: observations connect to grid rainfall forcing. The current public station-to-grid rainfall mapping method is IDW."
@@ -183,7 +183,7 @@
       "stepsKo": [
         "입력자료",
         "정합성 검사",
-        "실행 가능성"
+        "실행 가능 여부"
       ],
       "stepsEn": [
         "inputs",
@@ -192,7 +192,7 @@
       ],
       "nowKo": "입력자료 사전점검·정합성: 구현 완료.",
       "nowEn": "Input precheck & consistency: Implemented.",
-      "detailKo": "격자 크기·좌표·식별자·시간 범위·필수 입력을 단계적으로 검사합니다. 물리적 타당성 평가와 파일 형식 검사를 구분합니다.",
+      "detailKo": "격자 크기·좌표·식별자·시간 범위·필수 입력을 단계적으로 검사합니다. 파일 형식 검사를 통과해도 물리적 타당성은 따로 평가해야 합니다.",
       "detailEn": "Check grid dimensions, coordinates, identifiers, time coverage and required inputs in stages; distinguish file validity from physical plausibility.",
       "diagram": null,
       "diagramCaptionKo": null,
@@ -205,7 +205,7 @@
       "kind": "process",
       "v": "infiltration",
       "ko": "Green-Ampt 침투",
-      "en": "Green-Ampt infiltration",
+      "en": "Green–Ampt infiltration",
       "sumKo": "Green-Ampt 침투식으로 토양에 스며드는 물의 양을 구하고, 침투하지 못한 물은 지표유출 계산에 반영합니다.",
       "sumEn": "Uses Green–Ampt infiltration to partition soil entry and surface rainfall excess.",
       "stepsKo": [
@@ -219,9 +219,9 @@
         "rainfall excess"
       ],
       "nowKo": "Green-Ampt 침투: 확립된 기능.",
-      "nowEn": "Green-Ampt infiltration: Established.",
-      "detailKo": "습윤전선의 흡인과 포화투수계수를 이용해 침투능을 구하고, 공급 가능한 물과 토양 저장여유를 고려해 실제 침투를 제한합니다. 사건 기반 선택 경로와 기존 경로를 구분합니다.",
-      "detailEn": "Compute infiltration capacity from wetting-front suction and saturated conductivity; limit actual infiltration by available water and soil storage. Distinguish optional event-based and legacy paths.",
+      "nowEn": "Green–Ampt infiltration: Established.",
+      "detailKo": "습윤전선의 흡인과 포화투수계수를 이용해 침투능을 구하고, 공급 가능한 물과 토양 저장여유를 고려해 실제 침투를 제한합니다. 호우사상 단위의 선택 계산 경로는 기존 경로와 구분됩니다.",
+      "detailEn": "Compute infiltration capacity from wetting-front suction and saturated conductivity; limit actual infiltration by available water and soil storage. Event-based and legacy options follow separate calculation paths.",
       "diagram": null,
       "diagramCaptionKo": null,
       "diagramCaptionEn": null,
@@ -250,8 +250,8 @@
       ],
       "nowKo": "지표·지표하 유출: 확립된 기능.",
       "nowEn": "Surface & subsurface runoff: Established.",
-      "detailKo": "A/B/C/D층의 저장량과 층간 전달을 연결합니다. B/C층은 저장 상태에 따른 전달과 용량 초과량을 처리하고, 사면의 포화·지표 흐름은 비선형 유량 관계로 계산합니다. 식생의 저장용량과 강우 공급량으로 차단량을 제한하고 차단수 증발을 계산합니다. 선택형 지연 배수는 보유량을 초과한 물을 시간에 따라 지표로 전달합니다. 선택형 지표 요지저류와 투수·불투수 분리를 통해 침투 공급 및 지표유출을 구분합니다. 세부 활성 조건은 적용 설정에 따릅니다.",
-      "detailEn": "Connect A/B/C/D-layer storage and transfers. B/C layers account for storage-dependent transfer and capacity overflow; hillslope saturated and surface flows use nonlinear discharge relations. Limit interception by canopy capacity and rainfall supply, evaporate intercepted water and optionally drain excess canopy storage over time. Selectable surface depression storage and pervious/impervious partition distinguish infiltration supply from surface runoff; applicability depends on settings.",
+      "detailKo": "A/B/C/D층의 저장량과 층간 전달을 연결합니다. B/C층은 저장 상태에 따른 전달과 용량 초과량을 처리하고, 사면의 포화·지표 흐름은 비선형 유량 관계로 계산합니다. 수관 차단과 지연 배수, 지표 요지저류와 투수·불투수 분리도 설정에 따라 반영합니다. 세부 활성 조건은 적용 설정에 따릅니다.",
+      "detailEn": "Connect A/B/C/D-layer storage and transfers. B/C layers account for storage-dependent transfer and capacity overflow; hillslope saturated and surface flows use nonlinear discharge relations.",
       "diagram": null,
       "diagramCaptionKo": null,
       "diagramCaptionEn": null,
@@ -338,8 +338,8 @@
       ],
       "nowKo": "적설·융설: 확립된 기능.",
       "nowEn": "Snow accumulation & melt: Established.",
-      "detailKo": "현재 경로는 기온 지수계수의 계절 및 시간구간 보정과 액체 강우에 의한 경험적 융설 증가를 적용합니다. 풍속을 직접 곱하지 않으며 적설수량으로 융설을 제한합니다.",
-      "detailEn": "The current path applies seasonal and interval adjustment of the temperature-index coefficient and empirical rain-on-snow enhancement. Wind speed is not multiplied directly; melt is limited by available SWE.",
+      "detailKo": "현재 경로는 기온 지수계수의 계절 및 시간구간 보정과 비(액체 강수)에 의한 경험적 융설 증가를 적용합니다. 풍속을 직접 곱하지 않으며 적설수량으로 융설을 제한합니다.",
+      "detailEn": "The current path adjusts the temperature-index coefficient by season and calculation interval and applies an empirical rain-on-snow enhancement. Wind speed is not multiplied directly; melt is limited by available SWE.",
       "diagram": null,
       "diagramCaptionKo": null,
       "diagramCaptionEn": null
@@ -354,8 +354,8 @@
       "en": "Coupled soil & river temperature",
       "sumKo": "기온·토양수분·적설과 물의 이동을 연결해 A/B/C/D층 온도와 1D 하천수온을 모의합니다.",
       "sumEn": "Links meteorology, soil moisture, snow and water movement to A/B/C/D soil temperatures and 1D river temperature.",
-      "detailKo": "토양의 열전도와 하천의 수량 기반 현열수송을 구분합니다. 기상·수분·적설 조건과 대기 열교환을 반영하며 선택한 1D 결과는 2DV 경계로 전달할 수 있습니다. 토양층 열전도와 수리계산의 물 이동에 따른 현열이동을 구분하고 대기 열교환을 적용합니다. 토양층의 수분 상태에 따른 열물성을 사용하고 적설층 및 토양층의 열저항을 연결하여 대기–토양 경계의 열전달을 계산합니다. 운동파·국부관성파·동역학파의 수락된 물 이동량을 이용해 현열 재고와 유입·유출을 연결합니다. 대기와의 선형 열교환을 포함하며 완전한 복사·잠열 수지와 구분합니다.",
-      "detailEn": "Distinguish soil heat conduction from accepted-water-volume river heat transport. Account for meteorology, moisture, snow and atmospheric exchange; selected 1D results can drive 2DV boundaries. Separate soil-layer conduction from water-borne heat transport and atmospheric exchange. Moisture-dependent thermal properties and combined snow/soil thermal resistances determine atmospheric–soil heat transfer. Accepted water transfers from kinematic, local-inertial and dynamic-wave routes link sensible-heat inventories to inflows/outflows. Linear atmospheric exchange is distinct from a complete radiative/latent heat budget.",
+      "detailKo": "토양의 열전도와 수리계산의 물 이동량에 따른 현열수송을 구분해 계산합니다. 토양층의 수분 상태에 따른 열물성을 사용하고, 적설층과 토양층의 열저항을 연결해 대기–토양 경계의 열전달을 계산합니다. 하천에서는 운동파·국부관성파·동역학파 계산에서 확정된 물 이동량으로 현열 저장량과 유입·유출을 연결합니다. 대기와의 선형 열교환을 포함하며, 완전한 복사·잠열 수지와는 구분됩니다. 선택한 1D 결과는 2DV 경계로 전달할 수 있습니다.",
+      "detailEn": "Soil heat conduction is solved separately from heat transport with accepted river water volumes. The calculation accounts for meteorology, moisture, snow and atmospheric exchange; selected 1D results can drive 2DV boundaries. Moisture-dependent thermal properties and combined snow/soil thermal resistances determine atmospheric–soil heat transfer. Accepted water transfers from kinematic, local-inertial and dynamic-wave routes link sensible-heat inventories to inflows/outflows. Linear atmospheric exchange is distinct from a complete radiative/latent heat budget.",
       "nowKo": "토양온도·하천수온 연계 모의: 구현 완료 · 정식 배포 예정.",
       "nowEn": "Coupled soil & river temperature: Implemented · official distribution planned.",
       "stepsKo": [
@@ -592,7 +592,7 @@
       ],
       "nowKo": "수리해석 지형·하상 보완(ChannelBed): 구현 · 조건부 적용.",
       "nowEn": "Hydraulic terrain & channel-bed representation (ChannelBed): Implemented · conditional use.",
-      "detailKo": "실측 단면과 종단 하상고, 주변 DEM을 정합시키는 지형 보완입니다. 관측되지 않은 하상 형상을 자동으로 사실화하지 않습니다.",
+      "detailKo": "실측 단면과 종단 하상고, 주변 DEM을 정합시키는 지형 보완입니다. 관측되지 않은 하상 형상까지 실제대로 재현하지는 않습니다.",
       "detailEn": "Reconcile measured sections, longitudinal bed elevations and surrounding DEM; do not treat inferred bathymetry as observation.",
       "diagram": null,
       "diagramCaptionKo": null,
@@ -633,7 +633,7 @@
       "kind": "audit",
       "v": "exchangebalance",
       "ko": "1D-2D 교환 물수지",
-      "en": "1D-2D exchange water balance",
+      "en": "1D–2D exchange water balance",
       "sumKo": "하천과 범람원이 주고받은 같은 물의 체적을 반대 부호로 대조합니다.",
       "sumEn": "Matches the same exchanged water volume with opposite signs in river and floodplain balances.",
       "stepsKo": [
@@ -647,7 +647,7 @@
         "exchange consistency assessment"
       ],
       "nowKo": "1D-2D 교환 물수지: 개발 완료.",
-      "nowEn": "1D-2D exchange water balance: Development complete.",
+      "nowEn": "1D–2D exchange water balance: Development complete.",
       "detailKo": "동일 경계에서 수락한 교환 체적을 반대 부호로 기록하고 시험 교환과 최종 반영을 분리합니다.",
       "detailEn": "Record accepted interface volumes with opposite signs and distinguish trial exchange from committed exchange.",
       "diagram": null,
@@ -816,8 +816,8 @@
       ],
       "nowKo": "1D 하천망 수리 해석: 개발 완료.",
       "nowEn": "1D river-network hydraulics: Development complete.",
-      "detailKo": "실측 단면에서 수리량을 구하고, 동역학파는 이류 운동량까지 포함한 유한체적 공간해법과 HLLE 계열 플럭스를 사용합니다. 선택형 음해 시간적분과 비선형 반복을 구분합니다. 유역 운동파와 선택 하천의 국부관성파·동역학파를 하천망에서 연결하고 수락 경계 교환을 전달합니다. 각 해법의 적용 구간을 구분합니다. 후방 오일러법과 TR-BDF2의 각 단계에서 보존 잔차를 구성하고 Newton 반복으로 상태를 보정합니다. 잔차와 선형계 풀이의 수렴을 검사하며 시간간격 민감도와 관측 정확도는 별도입니다.",
-      "detailEn": "Derive hydraulic metrics from measured sections; dynamic waves retain advective momentum, using finite-volume spatial discretization and HLLE-family fluxes. Distinguish selectable implicit time integration and nonlinear iteration. Connect basin kinematic routing with selected local-inertial/dynamic-wave river reaches and transfer accepted boundary exchange; distinguish solver domains. Backward Euler and TR-BDF2 form conservation residuals at each stage and correct the state with Newton iterations. Residual and linear-solve convergence are checked separately from timestep sensitivity and observational accuracy.",
+      "detailKo": "실측 단면에서 수리량을 구하고, 동역학파는 이류 운동량까지 포함한 유한체적 공간해법과 HLLE 계열 플럭스를 사용합니다. 선택형 음해 시간적분과 비선형 반복을 구분합니다. 유역 운동파와 선택 하천의 국부관성파·동역학파를 하천망에서 연결하고 수락 경계 교환을 전달합니다. 각 해법의 적용 구간을 구분합니다. 후방 오일러법과 TR-BDF2의 각 단계에서 보존 잔차를 구성하고 Newton 반복으로 상태를 보정합니다. 잔차와 선형계 풀이의 수렴을 검사하며 시간간격 민감도와 관측 정확도는 따로 확인합니다.",
+      "detailEn": "Derive hydraulic metrics from measured sections; dynamic waves retain advective momentum, using finite-volume spatial discretization and HLLE-family fluxes. Distinguish selectable implicit time integration and nonlinear iteration. Backward Euler and TR-BDF2 form conservation residuals at each stage and correct the state with Newton iterations. Residual and linear-solve convergence are checked separately from timestep sensitivity and observational accuracy.",
       "diagram": null,
       "diagramCaptionKo": null,
       "diagramCaptionEn": null
@@ -900,7 +900,7 @@
       ],
       "nowKo": "댐·저수지 운영: 구현 완료.",
       "nowEn": "Dam & reservoir operation: Implemented.",
-      "detailKo": "유입·방류로 저수량을 갱신하고 설정된 수위–저수량 관계를 역산합니다. 수문 수·개도·개폐속도와 방류능력을 반영하고 환경유량, 하류 허용유량 및 방류 변화율을 선택적으로 적용합니다. 비상 수위 조건은 일반 방류 제한과 적용 우선순위가 다르므로 모든 제약이 항상 동시에 충족된다고 해석하지 않습니다.",
+      "detailKo": "유입·방류로 저수량을 갱신하고 설정된 수위–저수량 관계를 역산합니다. 수문 수·개도·개폐속도와 방류능력을 반영하고 환경유량, 하류 허용유량 및 방류 변화율을 선택적으로 적용합니다. 비상 수위에서는 일반 방류 제한과 적용 우선순위가 달라지므로 모든 제약이 동시에 충족되지 않을 수 있습니다.",
       "detailEn": "Update storage from inflow/release and invert the configured storage–stage relation. Account for gate count, opening, movement rate and release capacity, with selectable environmental-flow, downstream-flow and ramp constraints. Emergency-stage handling has a different priority from ordinary release limits; simultaneous satisfaction of every constraint is not guaranteed.",
       "diagram": null,
       "diagramCaptionKo": null,
@@ -929,7 +929,7 @@
       "nowKo": "예측 기반 사전방류·하류 제약 검토: 구현 · 조건부 적용.",
       "nowEn": "Forecast-based pre-release & downstream constraints: Implemented · conditional use.",
       "detailKo": "최근 일정 기간의 유입량을 이용하는 방식(rolling)과 미리 계산한 예측 유입량을 이용하는 방식(prepass)이 있습니다. 목표 저수량과 계획 기간을 바탕으로 방류 대안을 만들고, 수위 기준과 방류 준비 시간, 방류량 변화율을 반영합니다. 최근 유입량만 사용한 대안에는 이후의 예측 유입량이 반영되지 않습니다.",
-      "detailEn": "Distinguish rolling estimates from accumulated inflow and prepass estimates using previously calculated future inflows. Form release candidates from target storage and planning horizon, then apply level rules, lead time and ramp constraints. Rolling calculations without future inflows are not a full forecast optimization.",
+      "detailEn": "Rolling estimates based on accumulated inflow differ from estimates that use future inflows computed in a preliminary pass. Form release candidates from target storage and planning horizon, then apply level rules, lead time and ramp constraints. Rolling calculations without future inflows are not a full forecast optimization.",
       "diagram": null,
       "diagramCaptionKo": null,
       "diagramCaptionEn": null
@@ -956,8 +956,8 @@
       ],
       "nowKo": "다수 댐 운영 시나리오 비교: 구현 · 조건부 적용.",
       "nowEn": "Multi-reservoir operating scenarios: Implemented · conditional use.",
-      "detailKo": "여러 댐에서 방류한 물이 합류부와 하류 관리 지점에 도달하는 시각, 유량의 감쇠와 저수량 변화를 추적합니다. 대안별로 기준 유량 초과량과 방류량 변화, 저수량을 비교합니다. 선택한 추적 방식에 따라 결과가 달라지며, 비교 대상 밖의 대안까지 포함한 최적해를 보장하지 않습니다. 실제 운영 규칙과 목적함수 가중치는 공개 범위에서 제외합니다.",
-      "detailEn": "Represent dams, junctions and downstream control points as a network and route alternative releases. Evaluate travel time, attenuation, storage change and downstream flow, and compare exceedance, release-change and storage-related metrics. This is scenario evaluation under the selected routing path, not necessarily full dynamic-wave reruns of every alternative or a global optimum. Actual operating rules and objective weights are outside public scope.",
+      "detailKo": "여러 댐에서 방류한 물이 합류부와 하류 관리 지점에 도달하는 시각, 유량의 감쇠와 저수량 변화를 추적합니다. 대안별로 기준 유량 초과량과 방류량 변화, 저수량을 비교합니다. 결과는 선택한 추적 방식에 따라 달라지며, 비교한 대안 중 가장 나은 안이 전역 최적해는 아닙니다. 실제 운영 규칙과 목적함수 가중치는 공개하지 않습니다.",
+      "detailEn": "Represent dams, junctions and downstream control points as a network and route alternative releases. Evaluate travel time, attenuation, storage change and downstream flow, and compare exceedance, release-change and storage-related metrics. This is scenario evaluation under the selected routing path, not necessarily full dynamic-wave reruns of every alternative or a global optimum. Actual operating rules and objective weights are not published.",
       "diagram": null,
       "diagramCaptionKo": null,
       "diagramCaptionEn": null
@@ -969,7 +969,7 @@
       "kind": "hydraulic",
       "v": "coupling",
       "ko": "양방향 1D-2D 연계",
-      "en": "Bidirectional 1D-2D coupling",
+      "en": "Bidirectional 1D–2D coupling",
       "sumKo": "하천수가 범람원으로 넘치거나 범람원의 물이 하천으로 되돌아갈 때, 한쪽에서 빠져나간 체적만큼 다른 쪽의 저장량을 늘립니다.",
       "sumEn": "Connects river and floodplain domains through bidirectional overflow and return flow.",
       "stepsKo": [
@@ -983,9 +983,9 @@
         "bidirectional exchange applied to both domains"
       ],
       "nowKo": "양방향 1D-2D 연계: 개발 완료.",
-      "nowEn": "Bidirectional 1D-2D coupling: Development complete.",
-      "detailKo": "지원되는 1D 하천–수평 2D 국부관성파 조합에서 수위차에 따른 월류·복귀를 계산하고 수락 교환체적을 양쪽에 반대 부호로 반영합니다. 최신 1D 동역학파–Full SWE 양방향 연계는 현행 승인 기준의 지원 조합에 포함하지 않습니다.",
-      "detailEn": "For supported 1D river–horizontal 2D local-inertial combinations, evaluate overflow/return from head differences and apply the accepted volume with opposite signs. Latest 1D dynamic-wave–Full SWE bilateral coupling is outside the currently approved supported combinations.",
+      "nowEn": "Bidirectional 1D–2D coupling: Development complete.",
+      "detailKo": "지원되는 1D 하천–수평 2D 국부관성파 조합에서 수위차에 따른 월류·복귀를 계산하고 확정된 교환체적을 양쪽에 반대 부호로 반영합니다. 1D 동역학파–Full SWE 양방향 연계는 현재 지원 조합에 포함되지 않습니다.",
+      "detailEn": "For supported 1D river–horizontal 2D local-inertial combinations, evaluate overflow/return from head differences and apply the accepted volume with opposite signs. Latest 1D dynamic-wave–Full SWE two-way coupling is not among the currently supported combinations.",
       "diagram": "river-floodplain",
       "diagramCaptionKo": "개념도: 하천–범람원 경계에서 월류와 복귀유량을 양방향으로 전달하고 같은 교환체적을 반대 부호로 반영하는 원리입니다. 실제 계산 결과가 아닙니다.",
       "diagramCaptionEn": "Process-family schematic: overflow and return flow use the same exchanged volume with opposite signs in the river and floodplain. This is not a simulation result."
@@ -997,7 +997,7 @@
       "kind": "hydraulic",
       "v": "li2d",
       "ko": "2D 국부관성(Local Inertia) 범람",
-      "en": "2D Local-Inertia floodplain analysis",
+      "en": "2D local-inertial floodplain analysis",
       "sumKo": "수면경사·국부가속도·마찰을 이용해 2차원 범람의 수심과 흐름을 계산합니다.",
       "sumEn": "Computes 2D inundation depths and flow using surface gradients, local acceleration and friction.",
       "stepsKo": [
@@ -1011,8 +1011,8 @@
         "depth + velocity"
       ],
       "nowKo": "2D 국부관성(Local Inertia) 범람: 개발 완료.",
-      "nowEn": "2D Local-Inertia floodplain analysis: Development complete.",
-      "detailKo": "국부가속도와 수면경사·마찰을 유지하고 이류 운동량을 생략합니다. 면 유량을 반음해 마찰 처리와 함께 갱신하고 저장량을 보존합니다.",
+      "nowEn": "2D local-inertial floodplain analysis: Development complete.",
+      "detailKo": "국부가속도, 수면경사, 마찰을 고려하고 이류 운동량은 생략합니다. 마찰항을 반음해적으로 처리해 면 유량을 갱신하며 저장량을 보존합니다.",
       "detailEn": "Retain local acceleration, surface slope and friction but omit advective momentum. Update face flow with semi-implicit friction and conserve storage.",
       "diagram": null,
       "diagramCaptionKo": null,
@@ -1041,7 +1041,7 @@
       "nowKo": "2D 완전 천수방정식(Full SWE): 개발 완료 · 선택 적용.",
       "nowEn": "2D full shallow-water equations (Full SWE): Complete · selected configurations.",
       "detailKo": "수심과 두 수평 방향의 운동량을 보존하는 형태로 계산합니다. 격자 경계의 플럭스에는 정수압과 흐름에 의한 운동량 수송을 포함하고, 지형과 마찰의 영향은 별도로 반영합니다. HLL, HLLC 또는 격자 경계의 상태에 따라 두 방법을 선택하는 HLLC-Hybrid를 사용합니다. 마름과 젖음의 전환, 공간 차분과 시간 적분은 지원하는 설정을 따릅니다.",
-      "detailEn": "Conservatively advance depth and both momentum components using HLL-family fluxes, terrain/friction sources, wet/dry treatment and selectable space/time methods. Use depth and both horizontal momenta as conserved variables. Directional fluxes include hydrostatic pressure and advective momentum, with separate terrain, friction and external sources. HLL, HLLC and HLLC-Hybrid flux paths are implemented. The hybrid selects HLL or HLLC according to interface conditions; supported grid, boundary and coupling combinations remain scoped.",
+      "detailEn": "Conservatively advance depth and both momentum components using HLL-family fluxes, terrain/friction sources, wet/dry treatment and selectable space/time methods. Directional fluxes include hydrostatic pressure and advective momentum, with separate terrain, friction and external sources. HLL, HLLC and HLLC-Hybrid flux paths are implemented. The hybrid selects HLL or HLLC according to interface conditions; only certain grid, boundary and coupling combinations are supported.",
       "diagram": null,
       "diagramCaptionKo": null,
       "diagramCaptionEn": null
@@ -1068,7 +1068,7 @@
       ],
       "nowKo": "다중해상도·관심영역(Patch) 2D: 구현 · 조건부 적용.",
       "nowEn": "Multi-resolution & local-area (Patch) 2D: Implemented · conditional use.",
-      "detailKo": "배경 격자와 세밀한 관심영역의 수위–저장 관계 및 공유 경계 교환을 연결합니다. 해법별 지원 구성을 확인합니다.",
+      "detailKo": "배경 격자와 세밀한 관심영역의 수위–저장 관계 및 공유 경계 교환을 연결합니다. 지원하는 구성은 해법별로 확인해야 합니다.",
       "detailEn": "Connect stage–storage relationships and shared interface volumes across background and fine patches; verify supported solver configurations.",
       "diagram": null,
       "diagramCaptionKo": null,
@@ -1096,8 +1096,8 @@
       ],
       "nowKo": "2D 직접강우·배수·구조물·물질추적: 구현 · 조건부 적용.",
       "nowEn": "2D rainfall, drainage, structures & material tracking: Implemented · conditional use.",
-      "detailKo": "선택한 2D 경로에 직접강우·배수·구조물·추적자를 연결합니다. Full SWE 계산 루프에는 입자 시간간격 제한, 이동 및 출력 호출이 존재합니다. 다만 현재 온라인 연계 호출 전체에서 입자 상태가 전달되는 것으로 확인되지 않아 일반적인 통합 실행 지원과 구분합니다. 입자 위치·개수는 반응성 수질농도가 아닙니다.",
-      "detailEn": "Connect direct rainfall, drainage, structures and tracers to the selected 2D path. The Full SWE loop contains particle timestep limiting, advancement and output calls. Particle state is not confirmed as passed through all current online coupling callers, so this is distinct from general integrated-run support. Particle locations/counts are not reactive water-quality concentrations.",
+      "detailKo": "선택한 2D 경로에 직접강우·배수·구조물·추적자를 연결합니다. Full SWE 계산에는 입자의 시간간격 제한, 이동, 출력 기능이 구현돼 있습니다. 다만 온라인 연계 실행 전 과정에서 입자 상태가 전달되는지는 확인되지 않아, 일반적인 통합 실행 지원에는 포함하지 않습니다. 입자 위치·개수는 반응성 수질 농도가 아닙니다.",
+      "detailEn": "Connect direct rainfall, drainage, structures and tracers to the selected 2D path. The Full SWE solver includes particle time-step limiting, advection and output. Particle tracking has not been confirmed to work in all current coupled runs, so it is not yet a general integrated-run feature. Particle locations/counts are not reactive water-quality concentrations.",
       "diagram": null,
       "diagramCaptionKo": null,
       "diagramCaptionEn": null,
@@ -1125,8 +1125,8 @@
       ],
       "nowKo": "사면 유사·침식·퇴적: 구현 · 조건부 적용.",
       "nowEn": "Hillslope sediment, erosion & deposition: Implemented · conditional use.",
-      "detailKo": "Govers 계열의 대표 운반능 관계입니다. Everaert 계열의 별도 경로와 침강 계산도 존재합니다. 입경·단위·적용 조건을 구분하며 기존 운동파 유사 범위로 한정합니다.",
-      "detailEn": "Representative Govers-family capacity relation; a separate Everaert-family path and settling calculation also exist. Distinguish grain-size units and applicability; limited to legacy kinematic-wave sediment.",
+      "detailKo": "Govers 계열의 대표 운반능 관계입니다. Everaert 계열의 별도 계산 경로와 침강 계산도 있습니다. 입경·단위·적용 조건이 서로 다르며, 적용 범위는 기존 운동파 유사 계산입니다.",
+      "detailEn": "Representative Govers-family capacity relation; a separate Everaert-family path and settling calculation also exist. Check grain-size units and applicability. This applies only to the legacy kinematic-wave sediment path.",
       "diagram": null,
       "diagramCaptionKo": null,
       "diagramCaptionEn": null
@@ -1153,8 +1153,8 @@
       ],
       "nowKo": "하천 유사이송: 구현 · 조건부 적용.",
       "nowEn": "River sediment transport: Implemented · conditional use.",
-      "detailKo": "하도 유사 경로는 유속·경사·입경에 의한 운반능과 유사 공급·퇴적을 연결합니다. LI/DW native 유사는 지원 완료로 안내하지 않습니다.",
-      "detailEn": "Channel sediment links velocity/slope/grain-size-dependent capacity to supply and deposition. Native LI/DW sediment is not advertised as completed.",
+      "detailKo": "하도 유사 경로는 유속·경사·입경에 의한 운반능과 유사 공급·퇴적을 연결합니다. LI/DW 자체 유사 계산은 아직 지원 완료 단계가 아닙니다.",
+      "detailEn": "The channel sediment calculation links velocity/slope/grain-size-dependent capacity to supply and deposition. Sediment transport for the local-inertial and dynamic-wave solvers is not a completed feature.",
       "diagram": null,
       "diagramCaptionKo": null,
       "diagramCaptionEn": null
@@ -1181,8 +1181,8 @@
       ],
       "nowKo": "보존성 물질·염료 추적: 구현 완료.",
       "nowEn": "Conservative material & dye tracking: Implemented.",
-      "detailKo": "수리계산에서 확정된 물의 이동량을 이용하여 보존성 물질의 질량을 수송하고 농도를 계산합니다. 사면·토양 전체 반응성 수질 및 다중입도 유사와 구분합니다.",
-      "detailEn": "Transport conservative mass using accepted river water transfers to compute concentration; distinguish full soil/slope transport, reactive water quality and multi-size sediment.",
+      "detailKo": "수리계산에서 확정된 물의 이동량을 이용하여 보존성 물질의 질량을 수송하고 농도를 계산합니다. 사면·토양을 포함한 반응성 수질 해석이나 다중입도 유사 해석은 아닙니다.",
+      "detailEn": "Transport conservative mass using accepted river water transfers to compute concentration. This does not cover full soil/hillslope transport, reactive water quality or multi-size sediment.",
       "diagram": null,
       "diagramCaptionKo": null,
       "diagramCaptionEn": null
@@ -1293,7 +1293,7 @@
       ],
       "nowKo": "Flood Viewer 범람 결과 분석: 공개 준비 중.",
       "nowEn": "Flood Viewer · flood results: Release candidate.",
-      "detailKo": "공간 분포·침수심·시계열 조회 및 계산 시각 연계를 통해 수평 수리 결과를 분석합니다. Viewer 표시와 실제 수치해석은 구분합니다.",
+      "detailKo": "공간 분포, 침수심, 시계열을 계산 시각과 연계해 조회하며 평면 수리해석 결과를 분석합니다. Viewer의 화면 표시는 수치해석과 별개입니다.",
       "detailEn": "Analyze horizontal hydraulic outputs through spatial fields, inundation depth and synchronized time-series views; visualization is not a solver.",
       "diagram": null,
       "diagramCaptionKo": null,
@@ -1350,8 +1350,8 @@
       ],
       "nowKo": "Estuary2DV 종·연직 2차원 하구 해석: 구현 완료 · 정식 배포 예정.",
       "nowEn": "Estuary2DV longitudinal–vertical estuary hydraulics: Implemented · official distribution planned.",
-      "detailKo": "실측 단면 폭과 고정 표고층의 부분 셀로 습윤 체적을 계산합니다. 정수압·Boussinesq 근사, 선택형 EOS-80 밀도와 경압력, 보존형 열·염분 수송을 사용합니다. 선택형 염분 FCT는 보정 플럭스를 제한하며 Richardson 수 기반 혼합은 지원 조건에서 적용합니다. 반음해 자유수면 및 분산 GMRES 경로를 구분하고 실행 방식에 맞는 출력·재시작을 사용합니다. 1D 계산 결과를 경계조건으로 사용하는 순차 해석이며 2DV 계산 결과는 1D 수리 계산에 되먹임하지 않습니다.",
-      "detailEn": "Compute wet volumes using measured section widths and fixed-elevation partial cells. Use hydrostatic/Boussinesq assumptions, selectable EOS-80 density/baroclinic pressure and conservative heat/salt transport. Optional salt FCT limits correction fluxes; Richardson-number mixing is configuration dependent. Distinguish semi-implicit free-surface and distributed GMRES paths and use matching output/restart support. Sequential 2DV uses completed 1D results as boundary conditions; 2DV results do not feed back into 1D hydraulics.",
+      "detailKo": "실측 단면 폭과 고정 표고층의 부분 셀로 습윤 체적을 계산합니다. 정수압·Boussinesq 근사, 선택형 EOS-80 밀도와 경압력, 보존형 열·염분 수송을 사용합니다. 선택형 염분 FCT는 보정 플럭스를 제한하며 Richardson 수 기반 혼합은 지원 조건에서 적용합니다. 반음해 자유수면 및 분산 GMRES 경로를 구분하고 실행 방식에 맞는 출력·재시작을 사용합니다. 1D 계산 결과를 경계조건으로 사용하는 순차 해석이며 2DV 계산 결과는 1D 수리 계산에 반영하지 않습니다.",
+      "detailEn": "Compute wet volumes using measured section widths and fixed-elevation partial cells. Use hydrostatic/Boussinesq assumptions, selectable EOS-80 density/baroclinic pressure and conservative heat/salt transport. Optional salt FCT limits correction fluxes; Richardson-number mixing is configuration dependent. Semi-implicit free-surface and distributed GMRES are separate paths; use the output/restart support that matches the chosen path. Sequential 2DV uses completed 1D results as boundary conditions; 2DV results do not feed back into 1D hydraulics.",
       "diagram": null,
       "diagramCaptionKo": null,
       "diagramCaptionEn": null
@@ -1377,7 +1377,7 @@
       "nowKo": "River Viewer 하천 결과 분석: 개발 완료 · 정식 배포 예정.",
       "nowEn": "River Viewer · river results: Complete · official distribution planned.",
       "detailKo": "하천 단면 번호와 계산 시각을 기준으로 종단면, 횡단면, 시계열을 연결합니다. 하구 결과를 볼 때는 사용 중인 버전에서 지원하는 연직 자료 형식을 확인하세요.",
-      "detailEn": "Link longitudinal, cross-section and time-series views by section identity and simulation time; verify supported vertical-output formats and distribution separately.",
+      "detailEn": "Link longitudinal, cross-section and time-series views by section identity and simulation time; check supported vertical-profile output formats and distribution status.",
       "diagram": null,
       "diagramCaptionKo": null,
       "diagramCaptionEn": null,
@@ -1396,7 +1396,7 @@
             "Model overview",
             "K-DRUM 모형 개요",
             "Physically based grid-distributed watershed modeling",
-            "물리 기반 격자형 분포형 유역 해석"
+            "물리 기반의 격자형 분포형 유역 모형"
           ],
           [
             1,
@@ -1452,12 +1452,12 @@
             "Initial-state stabilization",
             "초기상태 안정화",
             "Warm-up and initial-state stabilization; stabilization should be checked for each basin and starting condition",
-            "워밍업과 초기상태 안정화: 유역별 상태 확인 필요"
+            "워밍업과 초기상태 안정화(안정 여부는 유역별 확인 필요)"
           ],
           [
             8,
-            "Hot Start",
-            "상태 저장·재시작 (Hot Start)",
+            "HotStart",
+            "상태 저장·재시작 (HotStart)",
             "Reuse saved model states to continue a simulation",
             "저장된 모의 상태를 다음 계산에 연계"
           ]
@@ -1477,7 +1477,7 @@
           ],
           [
             10,
-            "Sub-basin evaluation & calibration",
+            "Subbasin evaluation & calibration",
             "소유역·다지점 평가 및 보정",
             "Multi-site evaluation and water-balance-oriented optimization",
             "다지점 평가와 물수지 기반 매개변수 최적화"
@@ -1505,9 +1505,9 @@
           ],
           [
             13,
-            "1D-2D flood analysis",
+            "1D–2D flood analysis",
             "1D-2D 홍수범람",
-            "Completed 1D–2D coupling and 2D inundation; multi-resolution is selectively supported",
+            "Completed 1D–2D coupling and 2D inundation; multi-resolution grids are supported for selected configurations",
             "하천과 범람원 사이의 물 이동과 관심 구간의 격자 해상도"
           ]
         ]
@@ -1522,7 +1522,7 @@
             "Sediment & tracers",
             "유사·추적물질·입자",
             "Sediment, conservative tracer and particle transport extensions",
-            "유사 및 보존성 물질·입자 이송 확장"
+            "유사 및 보존성 물질·입자 이송으로 확장"
           ],
           [
             15,
@@ -1550,7 +1550,7 @@
             "K-DRUM value & integration",
             "K-DRUM 핵심가치와 확장",
             "Digital interpretation of connected watershed and river processes",
-            "유역-하천 연계 물순환의 디지털 해석과 확장"
+            "유역과 하천을 연계한 물순환 해석과 확장"
           ]
         ]
       ]
@@ -1617,7 +1617,7 @@
     ],
     "featureStatus": [
       [
-        "Implemented hydrology and hydraulics · research separated",
+        "Implemented hydrology and hydraulics · research items shown separately",
         "유역 수문·하천수리"
       ],
       [
@@ -1638,7 +1638,7 @@
       ],
       [
         "Established snow accumulation and melt",
-        "적설·융설 구현"
+        "계산 기능 구현"
       ],
       [
         "D-layer storage and delayed return implemented",
@@ -1685,7 +1685,7 @@
         "결과 출력·물수지 분석 구현"
       ],
       [
-        "Hydrology/hydraulics implemented · tools and research separate",
+        "Hydrology/hydraulics implemented · tools and research listed separately",
         "하구 해석 선택 가능"
       ]
     ]

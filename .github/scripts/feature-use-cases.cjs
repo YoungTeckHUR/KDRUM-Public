@@ -38,7 +38,7 @@ const cases={
 'multires':['관심 구간의 지형 해상도는 유지하고 주변 격자를 묶어 계산량을 줄입니다. 적용 범위는 해석 방식에 따라 달라집니다.','When balancing domain size and resolution in areas of interest'],
 'flood-extras':['필요에 따라 범람원에 직접 내리는 비와 배수, 구조물의 영향을 추가합니다.','When considering rainfall, drainage and other floodplain processes'],
 'sed-hill':['사면의 토양 특성과 유출량이 침식과 퇴적에 미치는 영향을 분석하는 연구 기능입니다.','When researching hillslope erosion and deposition'],
-'sed-river':['하천으로 유입되는 유사량과 하천이 운반할 수 있는 양을 비교해 유사의 이동과 퇴적을 연구합니다.','When researching sediment transport and deposition in rivers'],
+'sed-river':['하천으로 유입되는 유사량과 하천이 운반할 수 있는 양을 비교해 유사의 이동과 퇴적을 분석하는 연구 기능입니다.','When researching sediment transport and deposition in rivers'],
 'dye':['물과 함께 이동하는 보존성 물질을 추적해 각 구간에 남거나 하류로 빠져나가는 양을 계산합니다.','When researching the transport of a conservative substance'],
 'wq':['보존성 물질의 이동은 추적할 수 있습니다. 질소·인 등 반응성 물질의 생성과 소멸을 계산하는 기능은 현재 비활성 상태입니다.','When checking the current availability of water-quality processes'],
 'parallel':['유역 격자 계산을 여러 프로세스와 스레드에 나누어 처리합니다. 하천망 연립방정식은 별도의 계산 절차를 따릅니다.','When choosing an execution mode for available computing resources'],

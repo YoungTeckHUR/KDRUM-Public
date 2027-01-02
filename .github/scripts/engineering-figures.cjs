@@ -63,9 +63,9 @@ function diagram(type,lang){const L=(a,b)=>lang==='ko'?a:b;let s='';
   s+=arrow(130,390,290,390)+arrow(490,388,660,388)+label(240,310,'断面 i'.replace('断面','단면'),'Section i')+text(475,315,'i + 1');
   s+=arrow(160,250,750,250,c.teal,true)+label(300,220,'수위 영향의 전달','Water-level influence');
   s+=panel(885,185,270,385,'선택형 1D 해법','Selected 1D solvers');
-  s+=label(905,260,'국부관성','Local inertia',21)+label(905,295,'가속·수위경사·마찰','Acceleration / head / drag',17)+label(905,365,'동역학파','Dynamic wave',21)+label(905,400,'대류 관성 포함','Includes advection',18)+label(905,465,'플럭스·음해법 선택은','Flux / implicit choice:',17)+label(905,495,'활성 해법의 지원 범위','active solver scope',18);
+  s+=label(905,260,'국부관성','Local inertia',21)+label(905,295,'가속·수위경사·마찰','Acceleration / head / drag',17)+label(905,365,'동역학파','Dynamic wave',21)+label(905,400,'대류 관성 포함','Includes advection',18)+label(905,465,'플럭스·음해법 선택은','Flux / implicit options:',17)+label(905,495,'활성 해법의 지원 범위','active solver scope',18);
   s+=label(100,535,'하상 zb','Bed zb',21)+label(650,330,'수위 η','Stage η',21);
-  s+=note('단면 기하와 상·하류 경계가 수리응답을 결정합니다. 세부 시간적분과 반복해법은 기능 본문을 따릅니다.','Section geometry and boundary conditions control the response; time stepping and solvers follow the text.');
+  s+=note('단면 기하와 상·하류 경계가 수리응답을 결정합니다. 시간적분과 반복해법은 기능 설명을 참고하세요.','Section geometry and boundary conditions control the response; time stepping and solvers follow the text.');
  }else if(type==='inertia2d'||type==='swe2d'){
   s+=rect(90,190,660,390,'#f0eee8')+poly('M90 390Q260 180 400 340T750 260V440Q540 560 400 460T90 540Z',c.water,c.blue)+grid(90,190,11,6,60,65);
   s+=rect(390,320,60,65,'#8bbbd2',c.blue)+arrow(420,350,510,350)+arrow(420,350,420,440);
@@ -90,7 +90,7 @@ function diagram(type,lang){const L=(a,b)=>lang==='ko'?a:b;let s='';
   s+=label(90,265,dam?'저장 V · 수위 H':'상류 수위',dam?'Storage V · stage H':'Upstream stage',22)+label(365,520,dam?'방류 Q':'월류 Q',dam?'Release Q':'Overflow Q',21);
   s+=rect(645,355,215,115,c.water,c.blue)+rect(900,410,230,60,c.water,c.blue)+rect(860,240,40,165,'#c4c9c8',c.bed)+rect(645,470,485,65,c.soil)+arrow(780,440,1005,440,c.blue,true);
   s+=arrow(875,410,875,465,c.ink,true)+text(910,390,'a',23)+label(660,305,'상·하류 수위차 ΔH','Head difference ΔH',22)+label(945,520,'하류 수위','Tailwater',20);
-  s+=note(dam?'수위–저수량 역산, 개도·변화율·하류 제약의 적용은 기능별 조건을 따릅니다. 실제 운영 지시가 아닙니다.':'잠수와 역류는 구조물별 적용 조건이 다릅니다. 그림은 비례도면·시설 운영자료가 아닙니다.',dam?'Stage–storage inversion, opening/ramp and downstream limits follow feature scope; this is not an operating instruction.':'Submergence and reverse flow depend on the structure law. This is not an as-built drawing or operating record.');
+  s+=note(dam?'수위–저수량 역산, 개도·변화율·하류 제약의 적용은 기능별 조건을 따릅니다. 실제 운영 지시가 아닙니다.':'잠수와 역류는 구조물별 적용 조건이 다릅니다. 그림은 축척 도면이나 시설 운영자료가 아닙니다.',dam?'Stage–storage inversion, opening/ramp and downstream limits follow feature scope; this is not an operating instruction.':'Submergence and reverse flow depend on the structure law. This is not an as-built drawing or operating record.');
  }else if(type==='thermal'){
   s+=panel(45,180,530,400,'토양층 열전도','Heat conduction in soil')+panel(620,180,535,400,'하천의 현열수송','River sensible-heat transport');
   for(let j=0;j<4;j++){s+=rect(90,290+j*58,350,58,['#efe1c7','#e9e0d2','#e3e4df','#dce7e6'][j])+text(110,327+j*58,['A','B','C','D'][j],24);if(j<3)s+=arrow(310,323+j*58,310,365+j*58,c.orange,true);}
@@ -121,7 +121,7 @@ function diagram(type,lang){const L=(a,b)=>lang==='ko'?a:b;let s='';
   s+=note(tracer?'보존성 물질은 반응 소멸항이 없는 경우를 뜻합니다. 점은 개념 표현이며 계산된 입자 궤적이 아닙니다.':'입경·유속·경사와 활성 계산기법에 따라 이송·침식·퇴적을 계산합니다. 점은 설명용입니다.',tracer?'Conservative transport has no reactive decay term. Dots are conceptual, not computed particle trajectories.':'Transport, erosion and deposition depend on grain size, flow and the active method. Dots are illustrative.');
  }else if(type==='parallel'){
   for(let k=0;k<3;k++){s+=rect(90+k*330,210,300,315,['#e4eee8','#e1eaf2','#eee7dc'][k])+grid(90+k*330,210,5,7,60,45)+text(240+k*330,180,'MPI rank '+k,25,c.ink,'middle');s+=label(110+k*330,565,'영역 내부 계산','Interior computation',20);}
-  s+=arrow(355,340,445,340,c.blue,true)+arrow(685,340,775,340,c.blue,true)+label(155,610,'OpenMP: rank 내부 병렬 루프','OpenMP: parallel loops within each rank',23);
+  s+=arrow(355,340,445,340,c.blue,true)+arrow(685,340,775,340,c.blue,true)+label(155,610,'OpenMP: 랭크 내부 병렬 루프','OpenMP: parallel loops within each rank',23);
   s+=note('MPI 경계정보 교환과 OpenMP 공유 메모리 계산을 구분합니다. 분할 수와 실제 지원은 해법·빌드에 따릅니다.','Distinguish MPI boundary exchange from shared-memory OpenMP. Actual partitioning/support depends on solver and build.');
  }else if(type==='system'){
   s+=label(55,145,'강우·기상 · 지형·토양 · 초기·경계조건','Rain / weather · terrain / soil · initial and boundary data',25);
@@ -134,10 +134,10 @@ function diagram(type,lang){const L=(a,b)=>lang==='ko'?a:b;let s='';
   s+=panel(805,465,350,125,'결과 출력·분석','Output and analysis')+label(825,535,'수지 · NetCDF · Viewer','Budgets · NetCDF · viewers',19);
   s+=route('M215 590V610H980V590',c.teal,2)+arrow(980,603,980,590,c.teal)+route('M765 375H785V445H980V465',c.blue,2);
   s+=arrow(595,420,595,465)+arrow(980,420,980,465)+arrow(765,525,805,525)+arrow(215,420,215,465,c.teal);
-  s+=label(45,627,'양방향 연계 기준: 국부관성. 최신 1D–Full SWE 양방향은 향후 확장.','Bilateral baseline: local inertia. Latest 1D–Full SWE bilateral coupling is a future extension.',18);
-  s+=label(45,661,'모든 기능의 동시 실행을 의미하지 않습니다. 설정·해법·입력에 따라 선택합니다.','Paths are selected by settings, solver and inputs; not all functions run together.',18);
+  s+=label(45,627,'양방향 연계는 국부관성 기준이며, 1D–Full SWE 양방향 연계는 향후 확장 범위입니다.','Two-way coupling uses local inertia. 1D–Full SWE two-way coupling is a future extension.',18);
+  s+=label(45,661,'기능은 설정·해법·입력에 따라 선택하며, 모두 동시에 실행하는 것은 아닙니다.','Paths are selected by settings, solver and inputs; not all functions run together.',18);
  }
- return `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc" lang="${lang}"><title id="title">${esc(title)}</title><desc id="desc">${esc((type==='system'?L('개발 완료된 선택형 수리 기능의 연결. ','Connections between completed selective hydraulics. '):'')+L('물리·수치 개념 설명용 그림. 실제 계산 결과나 프로그램 화면이 아닙니다.','Engineering concept illustration, not a simulation result or software screenshot.'))}</desc><rect width="1200" height="720" fill="white"/><g font-family="Malgun Gothic,Arial,sans-serif" stroke-linejoin="round" stroke-linecap="round">${text(44,42,L('수문·수리 공학 개념도','HYDROLOGY / HYDRAULICS'),16,c.muted)}${text(44,88,title,32)}${line(44,110,1156,110,'#b6cbd6')}${s}${text(44,700,L('개념도 · 비례 축척 아님 · 실제 모의 결과 아님','Concept diagram · not to scale · not a simulation result'),15,c.muted)}</g></svg>\n`;
+ return `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc" lang="${lang}"><title id="title">${esc(title)}</title><desc id="desc">${esc((type==='system'?L('개발 완료된 선택형 수리 기능의 연결. ','Connections between hydrology and selected completed hydraulic modules. '):'')+L('물리·수치 개념 설명용 그림. 실제 계산 결과나 프로그램 화면이 아닙니다.','Engineering concept illustration, not a simulation result or software screenshot.'))}</desc><rect width="1200" height="720" fill="white"/><g font-family="Malgun Gothic,Arial,sans-serif" stroke-linejoin="round" stroke-linecap="round">${text(44,42,L('수문·수리 공학 개념도','HYDROLOGY / HYDRAULICS'),16,c.muted)}${text(44,88,title,32)}${line(44,110,1156,110,'#b6cbd6')}${s}${text(44,700,L('개념도 · 비례 축척 아님 · 실제 모의 결과 아님','Concept diagram · not to scale · not a simulation result'),15,c.muted)}</g></svg>\n`;
 }
 function build(){const out=path.resolve(__dirname,'../../docs',directory);fs.mkdirSync(out,{recursive:true});for(const type of Object.keys(titles))for(const lang of ['ko','en'])fs.writeFileSync(path.join(out,type+'-'+lang+'.svg'),diagram(type,lang));for(const lang of ['ko','en']){fs.writeFileSync(path.resolve(__dirname,'../../docs/assets/diagrams/model-workflow-'+lang+'.svg'),diagram('system',lang));fs.writeFileSync(path.resolve(__dirname,'../../docs/assets/diagrams/grid-water-cycle-'+lang+'.svg'),diagram('layers',lang));}}
 function asset(item,lang,pre=''){const type=features[item.id];return type?{src:pre+directory+'/'+type+'-'+lang+'.svg',width:1200,height:720,caption:titles[type][lang==='ko'?0:1],shared:false}:null;}

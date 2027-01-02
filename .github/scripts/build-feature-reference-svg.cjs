@@ -31,7 +31,7 @@ function diagram(name,lang){
   line(395,262,427,262,undefined,true)+route('M600 353V399')+route('M460 353V382H225V401')+text(274,373,L('강우','Rain'),20)+route('M975 353V435H776')+
   box(435,412,330,155,L('적설 저장량 · 융설','Snow storage / melt'),[L('남은 적설량 갱신','Update remaining snow'),L('융설수 산정','Calculate meltwater')],'#ecf6f3')+
   box(60,412,330,155,L('수문 입력','Hydrologic input'),[L('강우 + 융설수','Rain + meltwater'),L('침투 · 유출 계산으로','To infiltration and runoff')])+
-  route('M435 492H401')+text(810,515,L('직접 일사·적설 이동','Radiation / snow transport'),22,600)+text(810,547,L('해석과 구분','are not directly solved'),22)+
+  route('M435 492H401')+text(810,515,L('직접 일사·적설 이동','Radiation / snow transport'),22,600)+text(810,547,L('해석은 아님','are not directly solved'),22)+
   text(600,623,L('경사·방향은 융설계수에 반영되며, 그림은 계산 결과가 아닙니다.','Slope and direction modify melt factors; no simulation result is shown.'),24,400,'middle'));
  if(name==='deep-storage-path'){
   let body=rect(60,195,500,400,'#f8fbfc','#aac7d7',14)+text(86,235,L('단위격자 다층 저장구조','Multi-layer unit-cell storage'),28,700);
@@ -53,7 +53,7 @@ function diagram(name,lang){
   box(60,218,310,236,L('원자료','Source data'),[L('지형 · 강우 · 하천','Terrain · rain · rivers'),L('좌표 · 시간 · 단위','Coordinates · units')])+line(380,330,425,330,undefined,true)+
   box(440,218,310,236,L('정합성 검사','Consistency checks'),[L('공간 · 시간 범위','Space · time extent'),L('연결성 · 값의 범위','Connectivity · ranges')])+line(760,330,805,330,undefined,true)+
   box(820,218,320,236,L('점검 결과','Check results'),[L('문제 항목과 경고','Issues and warnings'),L('실행 준비 상태','Readiness for execution')],'#ecf6f3')+
-  text(600,560,L('점검 범위와 개발 상태는 각 기능 설명에 따릅니다.','Check scope and availability follow each capability description.'),25,500,'middle'));
+  text(600,560,L('점검 범위와 개발 상태는 각 기능 설명을 참고하세요.','Check scope and availability vary by capability; see each description.'),25,500,'middle'));
  if(name==='rainfall-coverage'){
   let body=box(350,194,500,106,L('강우자료의 시간 구간','Time intervals in rainfall inputs'));
   body+=route('M600 301V326H225V352')+route('M600 301V352')+route('M600 326H975V352');
@@ -61,7 +61,7 @@ function diagram(name,lang){
   items.forEach(([title,desc,color],i)=>{const x=60+i*375;body+=box(x,370,330,134,title,[desc],color);});
   body+=route('M225 506V537H600',false)+route('M600 506V565')+route('M975 506V537H600',false);
   body+=text(600,609,L('유형별 시간수 집계 → 실행 결과요약','Hours by category → execution report'),29,700,'middle');
-  return frame(name,lang,L('강우자료 완전성 점검','Rainfall input completeness'),L('관측·예측·결측의 구성과 누락 상태를 요약합니다.','Summarize observed, forecast and missing periods.'),body);
+  return frame(name,lang,L('강우자료 완전성 점검','Rainfall input completeness'),L('관측·예측·결측 자료의 구성 현황을 요약합니다.','Summarize observed, forecast and missing periods.'),body);
  }
  if(name==='initial-state-warmup')return frame(name,lang,L('워밍업과 초기상태 조정','Warm-up and initial-state adjustment'),L('초기상태 반복 조정과 목표지점 오차 진단의 관계입니다.','Initial-state adjustment is evaluated against the target discharge.'),
   box(60,220,295,162,L('초기상태','Initial states'),[L('토양 · 유출 상태','Soil and runoff states')])+
@@ -236,7 +236,7 @@ function diagram(name,lang){
   body+=rect(835,205,305,365,'#f5f9fb','#aac7d7',14)+text(861,245,L('비교·검토','Compare and review'),27,700);
   body+=rect(870,302,235,155,'#edf7f4','#83b9ae',10)+text(987,336,L('저수지 수위·저류','Reservoir level / storage'),18,700,'middle')+text(987,369,L('방류량·시점','Release amount / timing'),17,500,'middle','#486171')+text(987,401,L('하류 제약조건','Downstream constraints'),17,500,'middle','#486171')+text(987,432,L('물수지·운영한계','Balance / operating limits'),17,500,'middle','#486171');
   body+=rect(870,475,235,55,'#fff6e7','#e6bf7d',8)+(lang==='ko'?text(987,509,'운영자가 대안을 비교',17,700,'middle','#75470f'):(text(987,496,'Operator compares',14,700,'middle','#75470f')+text(987,516,'alternatives',14,700,'middle','#75470f')));
-  body+=text(600,620,L('예측은 대안 비교의 입력이며, 그림은 자동 의사결정이나 실제 방류량을 의미하지 않습니다.','Forecasts support alternative comparison; the schematic does not imply automatic decisions or actual releases.'),17,600,'middle');
+  body+=text(600,620,L('예측값은 대안 비교의 입력입니다. 그림은 자동 의사결정 결과나 실제 방류량이 아닙니다.','Forecasts support alternative comparison; the schematic does not imply automatic decisions or actual releases.'),17,600,'middle');
   return frame(name,lang,L('예측 기반 저수지 운영대안 비교','Forecast-based reservoir scenario comparison'),L('같은 예측조건에서 여러 방류대안의 저수지·하류 영향을 비교합니다.','Compare reservoir and downstream effects of alternative releases under common forecast conditions.'),body);
  }
  if(name==='sediment-transport-pathways'){
@@ -361,7 +361,7 @@ function diagram(name,lang){
     body+=text(665,y-7,'XS-'+String(i+1).padStart(2,'0'),17,700);
   });
   body+=route('M930 310V468')+text(956,337,L('수위 η','Water level η'),20,700)+text(956,377,L('유량 Q','Discharge Q'),20,700)+text(956,410,L('상·하류','Up/downstream'),18,500,'start','#486171')+text(956,434,L('상호영향','interaction'),18,500,'start','#486171');
-  body+=text(646,555,L('단면 형상은 보존하고 종단 위치·연결성을 정합','Preserve section shape; align elevation and connectivity'),18,500,'start','#486171');
+  body+=text(646,555,L('단면 형상은 유지하고 종단 위치와 연결성을 맞춤','Preserve section shape; align elevation and connectivity'),18,500,'start','#486171');
   body+=text(600,625,L('입력: 하천망·횡단면·경계조건  →  해석: 연속·운동량  →  결과: 수위 η · 유량 Q','Inputs: network · sections · boundaries  →  solve continuity/momentum  →  level η · discharge Q'),20,600,'middle');
   return frame(name,lang,L('1D 하천망 수리와 단면 연결','1D river-network hydraulics and cross sections'),L('Reach별 횡단면과 연결점을 따라 수위·유량을 함께 해석합니다.','Water level and discharge are linked through reaches, sections and network junctions.'),body);
  }

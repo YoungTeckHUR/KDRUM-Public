@@ -8,30 +8,30 @@
       "asset_path": "assets/diagrams/additional-figures-20261201/dam-arrivals-ko.svg",
       "language": "ko",
       "title": "두 댐의 방류가 하류에서 만날 때",
-      "alt": "A댐과 B댐 방류수가 같은 하류 지점에 도달하는 시간대를 막대로 표시했습니다. B댐의 방류를 늦추면 두 막대가 겹치지 않습니다.",
-      "caption": "두 대안의 유입량과 초기 조건은 같고 B댐의 방류 시작 시각만 다릅니다. 각 막대의 시작과 끝은 방류수가 하류 지점에 도달하는 시간 범위를 나타냅니다. 실제 운영 대안을 비교할 때는 하도 추적으로 도달 시각과 홍수파의 감쇠를 계산하고, 하류 허용유량 초과 여부와 댐별 저류량 변화를 확인합니다.",
+      "alt": "A댐과 B댐에서 방류한 물이 같은 하류 지점에 도달하는 시간대를 막대로 표시했습니다. B댐의 방류를 늦추면 두 막대가 겹치지 않습니다.",
+      "caption": "두 대안의 유입량과 초기 조건은 같고 B댐의 방류 시작 시각만 다릅니다. 각 막대의 시작과 끝은 방류한 물이 하류 지점에 도달하는 시간 범위를 나타냅니다. 실제 운영 대안을 비교할 때는 하도 추적으로 도달 시각과 홍수파의 감쇠를 계산하고, 하류 허용유량 초과 여부와 댐별 저류량 변화를 확인합니다.",
       "anchors": [
         "cap-dam-scenario"
       ],
       "width": 720,
       "height": 756,
-      "bytes": 6176,
-      "sha256": "ece96e79302380b68a62b97d5f52de64fd35c0ee1fee13b1aa1c7a6c449b6279"
+      "bytes": 6186,
+            "sha256": "d67bc8a78a982ac32fb45472f63ddf8e342422430a777d04dacd29db59773b52"
     },
     {
       "topic": "thermal-paths",
       "asset_path": "assets/diagrams/additional-figures-20261201/thermal-paths-ko.svg",
       "language": "ko",
       "title": "토양과 하천에서 열이 이동하는 방향",
-      "alt": "토양층 사이 열전도와 하천 종단을 따라 물이 운반하는 열, 수면의 대기 열교환을 표시한다.",
+      "alt": "토양층 사이 열전도와 하천 종단을 따라 물이 운반하는 열, 수면의 대기 열교환을 표시합니다.",
       "caption": "토양층 간 열전도 방향은 온도 경사에 따라 바뀝니다. 하천은 이동하는 물의 양과 수온에 따라 현열을 전달합니다. 수면의 열교환도 조건에 따라 방향이 바뀝니다.",
       "anchors": [
         "cap-temperature"
       ],
       "width": 720,
       "height": 610,
-      "bytes": 3505,
-      "sha256": "aeb476ee2d00949e52f5e3d888e231b483f943da26a27ecfbc25d57b66bad2a1"
+      "bytes": 3508,
+            "sha256": "69a34a05d3e4a81a08845f73dd4d6bd3b74230928970ed80879292e67b7e7b23"
     },
     {
       "topic": "tracer-budget",
@@ -330,8 +330,8 @@
       ],
       "width": 680,
       "height": 483,
-      "bytes": 2193,
-      "sha256": "09566c6e27c1a5472486e50198d2b074e8f0690aed2ef5a488559cda1d35748f"
+      "bytes": 2192,
+            "sha256": "16188b2ece5a4ddc075abf4a87c5957f136f7cc27419376389074009948b8887"
     },
     {
       "topic": "runoff",
@@ -353,7 +353,7 @@
       "asset_path": "assets/diagrams/feature-figures-20261202/dlayer-en.svg",
       "language": "en",
       "title": "How deep storage connects cells",
-      "alt": "Recharge enters D from C. Flow direction selects the downstream neighbour, and head difference controls transfer when enabled. Return flow enters C before reaching the stream.",
+      "alt": "Recharge enters D from C. Flow direction selects the downstream neighbor, and head difference controls transfer when enabled. Return flow enters C before reaching the stream.",
       "caption": "Percolation from layer C recharges layer D. When intercell transfer is enabled, the head difference controls transfer to layer D in the downstream cell selected by the flow-direction map. Water returning to layer C can reach the river through lateral flow.",
       "anchors": [
         "cap-dlayer"
@@ -391,22 +391,22 @@
       "width": 680,
       "height": 450,
       "bytes": 2335,
-      "sha256": "14a8aef8d59a4281f7a1c222d6c82c351ad5dfd089d9922ef8b2751db9485d67"
+      "sha256": "18bc3527fae81ac17658c81b490196f3a92d148a9b1d0ed36fd1ee3c8559af16"
     },
     {
       "topic": "kw-hill",
       "asset_path": "assets/diagrams/feature-figures-20261202/kw-hill-en.svg",
       "language": "en",
       "title": "Hillslope kinematic wave",
-      "alt": "A one-metre strip illustrates discharge per unit width q. Supply and the difference between inflow and outflow change the stored depth.",
-      "caption": "A one-metre strip illustrates discharge per unit width q. Supply and the difference between inflow and outflow change the stored depth.",
+      "alt": "A one-meter strip illustrates discharge per unit width q. Supply and the difference between inflow and outflow change the stored depth.",
+      "caption": "A one-meter strip illustrates discharge per unit width q. Supply and the difference between inflow and outflow change the stored depth.",
       "anchors": [
         "cap-kw-hill"
       ],
       "width": 680,
       "height": 447,
       "bytes": 2149,
-      "sha256": "12a6a87f912cf4d46c735c1d9966997c47c2237c30f4e90f4b46a6cc8d5348a9"
+      "sha256": "3a4930d198b4a2a8750139974a8381ccf9b92a659714104c58b0c9c5ca039849"
     },
     {
       "topic": "kw-river",
@@ -436,7 +436,7 @@
       "width": 680,
       "height": 470,
       "bytes": 2086,
-      "sha256": "5cf62a993533ad65ca97bc36b3dde306a89320d90e027ec60dda1dfe581672dc"
+      "sha256": "2a1a85ae590bc53ec88e6acd22a7b20958dd5142c7435ead7c1b07f5384e9d60"
     },
     {
       "topic": "subbasin-report",
@@ -504,7 +504,7 @@
       "language": "en",
       "title": "Branches, confluences and cross-section connectivity",
       "alt": "Schematic of a river network with tributary inflow, a downstream branch and cross sections along connected reaches.",
-      "caption": "Branch and confluence hydraulics connect reach discharges with junction stage and storage. Junction storage changes reflect net inflow over time. The following image is an actual single-time Viewer example.",
+      "caption": "Branch and confluence hydraulics connect reach discharges with junction stage and storage. Junction storage changes reflect net inflow over time.",
       "anchors": [
         "cap-junction"
       ],

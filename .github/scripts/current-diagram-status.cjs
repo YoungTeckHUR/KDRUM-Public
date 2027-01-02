@@ -20,7 +20,7 @@ const changes={
   ['양방향 교환: 통제된 개발 검증 · 전체 유역의 운영 인증을 의미하지 않습니다.','동일 교환체적을 반대 부호로 반영 · 유역별 자료와 경계조건에 맞춰 적용합니다.']
  ],
  'river-floodplain-en.svg':[
-  ['Developing hydraulic extensions · 1D river, 2D floodplain and exchange directions.','Completed hydraulic modules · river, floodplain and two-way exchange.'],
+  ['Developing hydraulic extensions · 1D river, 2D floodplain and exchange directions.','Completed hydraulic modules: river, floodplain and two-way exchange.'],
   ['1D + 2D hydraulics: in development','1D + 2D hydraulics: complete'],
   ['Exchange: controlled development validation · no production certification is implied.','Same exchange volume, opposite signs · apply with basin-specific data and boundaries.']
  ],
@@ -48,9 +48,9 @@ const changes={
 const descriptions={
  "model-workflow-ko.svg": "강우, 지형·토양 및 초기상태를 받아 분포형 수문과 운동파 유출을 계산한다. 개발 완료된 1D 하천수리와 2D 범람 및 양방향 교환 경로를 통해 유량, 수위, 침수심을 해석한다.",
  "model-workflow-en.svg": "Rainfall, terrain, soil and initial states feed distributed hydrology and kinematic routing. Completed 1D river and 2D inundation modules with two-way exchange provide discharge, stage and flood-depth analysis.",
- "river-floodplain-ko.svg": "1D 하천과 2D 범람원 사이의 양방향 체적 교환을 평면도와 단면도로 설명한다. 하천수리, 범람 및 양방향 교환은 개발 완료된 기능이다. 동일한 교환체적을 두 영역에 반대 부호로 반영한다.",
+ "river-floodplain-ko.svg": "1D 하천과 2D 범람원 사이의 양방향 체적 교환을 평면도와 단면도로 설명합니다. 하천수리, 범람 및 양방향 교환은 개발 완료된 기능입니다. 동일한 교환체적을 두 영역에 반대 부호로 반영합니다.",
  "river-floodplain-en.svg": "Plan and cross-section views illustrate completed 1D river, 2D inundation and two-way exchange functions. The same exchanged volume is applied with opposite signs to the river and floodplain.",
- "program-workflow-ko.svg": "K-DRUM Studio에서 입력을 작성하고 K-DRUM Core의 수문·1D·2D 계산 결과를 NetCDF 등으로 출력하여 Flood Viewer로 해석한다. K-DRUM Studio는 개발 중이고, Flood Viewer는 공개 준비 중이다. ChannelBed는 선택적 지형 보완 기능, River Viewer는 개발 완료·정식 배포 예정이며 Estuary2DV는 Core에 통합되며, 1D 계산 결과를 경계조건으로 사용해 순차 해석한다.",
+ "program-workflow-ko.svg": "K-DRUM Studio에서 입력자료를 작성하고, K-DRUM Core의 수문·1D·2D 계산 결과를 NetCDF 등으로 출력해 Flood Viewer에서 분석합니다. K-DRUM Studio는 개발 중, Flood Viewer는 공개 준비 중입니다. ChannelBed는 선택형 지형 보완 기능이며, River Viewer는 개발을 완료했고 정식 배포 예정입니다. Estuary2DV는 Core에 통합되며, 1D 계산 결과를 경계조건으로 받아 순차 해석합니다.",
  "program-workflow-en.svg": "K-DRUM Studio prepares inputs. Core computes hydrology and 1D/2D hydraulics; implemented NetCDF output feeds result analysis. K-DRUM Studio is in development and Flood Viewer is a release candidate. ChannelBed provides selective terrain support, River Viewer is complete with official distribution planned, and Estuary2DV is an optional Core-integrated sequential module driven by completed 1D results."
 };
 for(const [file,pairs] of Object.entries(changes)){

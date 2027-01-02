@@ -27,7 +27,7 @@ function diagram(id,lang){const L=(k,e)=>lang==='ko'?k:e;let body,title,subtitle
   body+=line(420,280,520,280,undefined,true)+text(470,263,'Qᵢ₋½',24,600,'middle');
   body+=line(700,303,800,303,undefined,true)+text(750,283,'Qᵢ₊½',24,600,'middle');
   body+=text(330,508,'−Qᵢ₋½',25,600,'middle')+text(610,508,'+Qᵢ₋½ − Qᵢ₊½',25,600,'middle')+text(890,508,'+Qᵢ₊½',25,600,'middle');
-  body+=text(600,576,L('각 셀: 저장 변화 = 시간간격 × 순유입량','Each cell: storage change = time step × net inflow'),28,600,'middle');
+  body+=text(600,576,L('각 셀: 저장 변화 = 시간간격 × 순유입 유량','Each cell: storage change = time step × net inflow'),28,600,'middle');
   body+=text(600,625,L('전체 합계에는 외부 경계·소스·손실만 남습니다.','Only external boundaries, sources and losses remain in the sum.'),24,500,'middle');
  }
  if(id==='flood-extras'){
@@ -81,11 +81,11 @@ function diagram(id,lang){const L=(k,e)=>lang==='ko'?k:e;let body,title,subtitle
  }
  if(id==='netcdf'){
   title=L('결과 파일을 비교하기 전 확인할 축','Check the axes before comparing files');subtitle=L('형식은 같아도 파일별 격자와 저장 시각은 다를 수 있습니다.','A common format can contain different grids and output times.');
-  body=box(60,210,510,260,L('유역 격자 결과','Watershed-grid output'),[L('MPI 다중 rank · 부분 격자 병합','MPI ranks · merge grid partitions'),'KDRUM_GRID.nc',L('격자 좌표 · 저장 시각','Grid coordinates · output times')])+box(630,210,510,260,L('범람 결과','Flood output'),[L('좌표 · 범람격자','Coordinates · flood grid'),L('별도 출력 간격 가능','May use a different interval'),L('사용 가능한 수리 변수','Available hydraulic variables')],'#ecf6f3');
+  body=box(60,210,510,260,L('유역 격자 결과','Watershed-grid output'),[L('MPI 다중 랭크 · 부분 격자 병합','MPI ranks · merge grid partitions'),'KDRUM_GRID.nc',L('격자 좌표 · 저장 시각','Grid coordinates · output times')])+box(630,210,510,260,L('범람 결과','Flood output'),[L('좌표 · 범람격자','Coordinates · flood grid'),L('별도 출력 간격 가능','May use a different interval'),L('사용 가능한 수리 변수','Available hydraulic variables')],'#ecf6f3');
   body+=route('M315 482V522H600V550')+route('M885 482V522H610',false)+text(600,601,L('위치·시간 정렬 → 변수·단위 확인 → 비교','Align location/time → check variables/units → compare'),28,600,'middle');
  }
  if(id==='viewer'){
-  title=L('위치와 시간 변화를 함께 읽기','Read location and time together');subtitle=L('FloodViewer의 분석 역할을 설명하는 개념도입니다.','Conceptual analysis views for FloodViewer.');
+  title=L('위치와 시간 변화를 함께 읽기','Read location and time together');subtitle=L('FloodViewer의 분석 역할을 설명하는 개념도입니다.','Conceptual analysis views for Flood Viewer.');
   body=rect(60,200,510,360)+rect(630,200,510,360)+text(90,246,L('평면 공간분포','Plan-view distribution'),29,700)+text(660,246,L('선택 위치의 시간 변화','Time variation at a location'),28,700);
   for(let y=0;y<5;y++)for(let x=0;x<8;x++)body+=rect(96+x*51,282+y*45,49,43,(x+y)%4===0?'#70b9d5':(x+y)%3===0?'#b6dbe9':'#e0eef4','#fff',0);
   body+=`<circle cx="274" cy="394" r="16" fill="#f6a21a" stroke="#163c58" stroke-width="3"/>`+line(295,394,650,394,undefined,true);
@@ -97,7 +97,7 @@ function diagram(id,lang){const L=(k,e)=>lang==='ko'?k:e;let body,title,subtitle
   body=rect(60,190,300,405,'#f5f9fb','#aac7d7',14)+text(84,226,L('공간 자료','Spatial data'),28,700)+text(84,252,L('원자료·공간입력 구축','Source + spatial build'),18,600,'start','#486171');
   const leftRows=[[L('DEM → 유역·흐름방향','DEM → basin · flow'),260],[L('하천망 → 계산격자','Streams → model grid'),327],[L('토지피복·토양·토심','Land cover · soil · depth'),394],[L('강우·기상·검증·단면','Rain · met · validation · XS'),461]];
   leftRows.forEach(([label,y],i)=>{body+=rect(84,y,252,52,'#fff','#d4e1e8',7)+text(210,y+34,label,i===3?18:20,600,'middle');});
-  body+=text(210,552,L('검증된 공간산출물의 계보 확인','Check spatial lineage'),20,600,'middle','#486171');
+  body+=text(210,552,L('검증된 공간자료의 생성 이력 확인','Check spatial lineage'),20,600,'middle','#486171');
   body+=line(370,392,410,392,'#247eaa',true);
   body+=rect(425,190,365,405,'#edf7f4','#83b9ae',14)+text(452,226,L('프로젝트','Project'),28,700)+text(452,252,L('단계별 구축·검증','Guided build + validation'),18,600,'start','#486171');
   const stages=[[L('01–03','01–03'),L('공간격자·유출경로 · 강우','Grid/flow paths · rainfall'),300]];
@@ -109,7 +109,7 @@ function diagram(id,lang){const L=(k,e)=>lang==='ko'?k:e;let body,title,subtitle
   body+=rect(875,205,265,145,'#f5f9fb','#aac7d7',12)+text(900,247,L('작업공간 저장','Save workspace'),25,700)+text(900,288,L('작성 상태 보존','Preserve authoring state'),20)+text(900,320,L('엔진 입력은 유지','Engine inputs unchanged'),20);
   body+=rect(875,390,265,160,'#e9f5ef','#83b9ae',12)+text(900,426,L('K-DRUM 입력','K-DRUM inputs'),25,700)+text(900,454,L('입력자료 생성','Generate inputs'),18,600,'start','#486171')+text(900,487,L('검증된 변경만 반영','Apply reviewed changes'),19)+text(900,519,L('실행 입력으로 생성','Ready for execution'),19);
   body+=rect(882,568,112,42,'#fff','#aac7d7',21)+text(938,596,'Base',18,700,'middle')+rect(1008,568,126,42,'#fff','#aac7d7',21)+text(1071,596,'Scenario',18,700,'middle');
-  body+=text(600,642,L('Base와 시나리오를 분리해 의도치 않은 원본 변경을 방지','Keep Base and scenarios isolated to protect the original setup'),22,500,'middle');
+  body+=text(600,642,L('기준안과 시나리오를 분리해 원본이 의도치 않게 바뀌는 것을 방지','Keep Base and scenarios isolated to protect the original setup'),22,500,'middle');
  }
  if(!body)throw Error(id);return frame(id,lang,title,subtitle,body);
 }
