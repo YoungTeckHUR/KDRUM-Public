@@ -286,5 +286,137 @@
       "Run the same 1,600 cells of the shallow water tank with one and four OpenMP threads.",
       "At 3 s all depths agree at output precision. MPI and runtime are outside this comparison."
     ]
+  ],
+  "et": [
+    [
+      "일조 시간이 달라지면?",
+      "6월 21일 정오, 북위 36°, 표고 100 m, 기온 25°C, 이슬점 15°C, 100 m 높이 풍속 2 m/s에서 일조율만 바꿨습니다.",
+      "한 시간의 FAO-56 기준 증발산량은 일조율 0에서 0.261 mm, 1에서 0.643 mm입니다. 실제 식생의 물 소비량은 제외했습니다."
+    ],
+    [
+      "How does sunshine change the estimate?",
+      "At noon on 21 June at 36°N and elevation 100 m, air is 25°C, dew point 15°C and wind at 100 m is 2 m/s.",
+      "Hourly FAO-56 reference evapotranspiration rises from 0.261 to 0.643 mm as the sunshine fraction rises from 0 to 1. Plant uptake is outside the test."
+    ]
+  ],
+  "warmup": [
+    [
+      "같은 유입량에 언제 가까워질까요?",
+      "폭 4 m, 길이 100 m, 경사 0.0025, 조도 0.035인 하도에 1 m³/s를 한 시간 보냈습니다. 초기 유량은 0 또는 0.8 m³/s입니다.",
+      "출구 유량이 1 m³/s의 ±0.001 m³/s 안에 계속 머문 첫 시각은 220초와 175초였습니다. 하도 초기화만 비교했습니다."
+    ],
+    [
+      "How long until flow settles?",
+      "Send 1 m³/s for one hour into a 100 m channel, width 4 m, slope 0.0025 and roughness 0.035. Start at 0 or 0.8 m³/s.",
+      "Outflow stays within 0.001 m³/s of inflow from 220 or 175 s. This tests channel initial conditions."
+    ]
+  ],
+  "dlayer": [
+    [
+      "열흘 동안 얼마나 되돌아올까요?",
+      "용량 100 mm인 D층에 20 mm를 주고 지연복귀계수만 시간당 0.01과 0.05로 바꿨습니다. 복귀 지수 1, 사수와 심부 손실은 0입니다.",
+      "열흘 뒤 남은 물은 13.506 mm와 5.861 mm입니다. D층의 지연복귀만 계산했습니다."
+    ],
+    [
+      "What remains after ten days?",
+      "Supply 20 mm to a 100 mm deep store. Change the hourly return coefficient from 0.01 to 0.05, with exponent 1, no dead storage and no deep loss.",
+      "After ten days 13.506 and 5.861 mm remain. Only delayed return was applied."
+    ]
+  ],
+  "river-infil": [
+    [
+      "심부 저장 공간이 가득 차면?",
+      "하천에 5 m³가 있고 한 구간의 잠재 침투량은 2 m³입니다. 심부 저장 여력만 10 m³ 또는 0으로 두었습니다.",
+      "계획된 이동량은 각각 2 m³와 0입니다. 이동 전 가용량을 제한하는 단계만 확인했습니다."
+    ],
+    [
+      "What if deep storage is full?",
+      "A channel holds 5 m³ and potential infiltration is 2 m³. Deep storage has room for 10 or 0 m³.",
+      "Planned transfers are 2 and 0 m³. The test covers the inventory limit before transfer."
+    ]
+  ],
+  "channelbed": [
+    [
+      "하상 한 지점을 내리면?",
+      "같은 수로의 100 m 간격 세 단면에 하상 표고 9·9.5·9 m를 주고 가운데만 8.5 m로 낮췄습니다. 최소 경사는 0.001입니다.",
+      "종단 보완 후 세 표고는 9·8.9·8.8 m와 9·8.5·8.4 m였습니다. 설계 단면의 하상 보완만 비교했습니다."
+    ],
+    [
+      "What if one bed level is lowered?",
+      "Three sections 100 m apart start at 9, 9.5 and 9 m. Lower the middle to 8.5 m with a minimum gradient of 0.001.",
+      "Profile adjustment yields 9, 8.9 and 8.8 m in the first case, then 9, 8.5 and 8.4 m. Only profile adjustment was tested."
+    ]
+  ],
+  "run-report": [
+    [
+      "마지막 1초의 유출이 빠지면?",
+      "02 A의 기말 저류량은 그대로 두고 유출 합계에서 마지막 1초만 뺀 사본을 수지 요약 함수에 넣었습니다.",
+      "잔차가 −0.0000059 m³에서 +0.021615 m³로 달라졌습니다. 시각 누락은 별도로 검사했습니다."
+    ],
+    [
+      "What if the last second of outflow is missing?",
+      "Keep final storage from 02 A and omit only the last second of discharge from the balance report input.",
+      "The residual shifts from −0.0000059 to +0.021615 m³. A separate time check identified the gap."
+    ]
+  ],
+  "subbasin-report": [
+    [
+      "어느 쪽에 내린 비일까요?",
+      "1 ha와 3 ha인 두 구역에서 작은 쪽에만 10 mm를 준 직후 모든 물이 지표에 남았다고 두었습니다.",
+      "영역별 수지 요약의 강우 체적은 100 m³와 0 m³입니다. 전체 면적에 고르게 환산하면 2.5 mm입니다. 유출 전파는 제외했습니다."
+    ],
+    [
+      "Which subbasin received the rain?",
+      "Apply 10 mm to the smaller of two areas of 1 and 3 ha. All water is still stored at the instant of accounting.",
+      "The area summaries contain 100 and 0 m³, or 2.5 mm across the whole basin. This is an accounting test."
+    ]
+  ],
+  "multires": [
+    [
+      "격자를 묶으면 물의 양이 달라질까요?",
+      "1 m 크기 16×16 평지 격자에 수심 0.5 m를 두었습니다. 중앙 부근의 세밀 격자 보호 반경을 0 m와 2 m로 바꿨습니다.",
+      "256개를 각각 148개와 166개의 계산 구역으로 묶어도 저장량은 128 m³입니다. 격자 구성과 저류 환산만 확인했습니다."
+    ],
+    [
+      "Does coarsening change storage?",
+      "Start from a flat 16 × 16 grid of 1 m cells at depth 0.5 m. Protect the area near the central source with a radius of 0 or 2 m.",
+      "Grouping 256 cells into 148 or 166 units preserves 128 m³. This checks mesh geometry and storage conversion."
+    ]
+  ],
+  "viewer": [
+    [
+      "같은 하천 수위 부근의 두 장면",
+      "실험 01의 NetCDF에서 범람 수심을 골라 416초와 1,408초를 열었습니다. 하천 수위는 각각 1.501 m와 1.496 m였습니다.",
+      "수심장을 면적 적분한 물통 저류량은 104.92 m³와 159.94 m³였습니다."
+    ],
+    [
+      "Two frames near the same river stage",
+      "Open the flood depth grid in experiment 01 at 416 and 1,408 s. River stages are 1.501 and 1.496 m.",
+      "Integrating the saved depths over the tank gives 104.92 and 159.94 m³ of stored water."
+    ]
+  ],
+  "inputstudio": [
+    [
+      "왼쪽 둔턱만 바꾼 두 입력",
+      "횡거리 0·20·40 m에서 표고 15·12·16 m인 합성 단면을 복사하고 첫 측점만 0.5 m 올렸습니다.",
+      "Studio에서 각각 열어 표고 15·12·16 m와 15.5·12·16 m를 확인했습니다. 입력 표시만 시험했습니다."
+    ],
+    [
+      "Two profiles with one bank changed",
+      "At offsets 0, 20 and 40 m the elevations are 15, 12 and 16 m. Raise the first point by 0.5 m in a copy.",
+      "Studio displays 15, 12 and 16 m and then 15.5, 12 and 16 m. Only input display was tested."
+    ]
+  ],
+  "river-viewer": [
+    [
+      "흐름의 부호가 바뀌는 시각",
+      "실험 01의 확정 단면 자료를 1분 간격으로 변환해 중앙 단면의 시계열을 열었습니다.",
+      "10분과 11분의 유량은 +0.723 m³/s와 −0.334 m³/s입니다. 두 시각 사이의 정확한 전환 시점은 추정하지 않습니다."
+    ],
+    [
+      "When does the flow change sign?",
+      "Open the centre section in the 1D viewer using one-minute samples of the accepted section data from experiment 01.",
+      "Discharge is +0.723 m³/s at minute 10 and −0.334 m³/s at minute 11. These samples do not locate the exact reversal."
+    ]
   ]
 }

@@ -5,7 +5,10 @@
       "coupling",
       "wb-1d2d",
       "local-inertia",
-      "netcdf"
+      "netcdf",
+      "dwnet",
+      "viewer",
+      "river-viewer"
     ],
     "topic": "exchange",
     "title": [
